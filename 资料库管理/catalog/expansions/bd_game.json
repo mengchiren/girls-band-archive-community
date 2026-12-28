@@ -1,0 +1,7520 @@
+{
+  "works": [
+    {
+      "id": "BD-WORK-0021",
+      "title": "BanG Dream! Morfonication",
+      "medium": "tv",
+      "track": "BD-MORFONICATION",
+      "track_order": 1
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-024001",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/00_四团与手游.md",
+      "role": "index",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-0121",
+        "BD-CHAR-0122",
+        "BD-CHAR-0123",
+        "BD-CHAR-0124",
+        "BD-CHAR-0125",
+        "BD-CHAR-0126",
+        "BD-CHAR-0127",
+        "BD-CHAR-0128",
+        "BD-CHAR-0129",
+        "BD-CHAR-0130",
+        "BD-CHAR-0131",
+        "BD-CHAR-0132",
+        "BD-CHAR-0133",
+        "BD-CHAR-0134",
+        "BD-CHAR-0135",
+        "BD-CHAR-0136",
+        "BD-CHAR-0137",
+        "BD-CHAR-0138",
+        "BD-CHAR-0139",
+        "BD-CHAR-0140",
+        "BD-CHAR-0141",
+        "BD-CHAR-0142",
+        "BD-CHAR-0143",
+        "BD-CHAR-0144",
+        "BD-CHAR-0145",
+        "BD-CHAR-0146",
+        "BD-CHAR-0147",
+        "BD-CHAR-0148",
+        "BD-CHAR-0149",
+        "BD-CHAR-0150",
+        "BD-CHAR-0151",
+        "BD-CHAR-0152",
+        "BD-CHAR-0153",
+        "BD-CHAR-0154",
+        "BD-CHAR-0155"
+      ],
+      "works": [
+        "BD-WORK-0003",
+        "BD-WORK-0021"
+      ]
+    },
+    {
+      "id": "DOC-024002",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/01_Afterglow的屋顶与商店街.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0014",
+        "BD-CHAR-0126",
+        "BD-CHAR-0127",
+        "BD-CHAR-0128",
+        "BD-CHAR-0129",
+        "BD-CHAR-0130"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-024003",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/02_PastelPalettes的工作现场.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0015",
+        "BD-CHAR-0131",
+        "BD-CHAR-0132",
+        "BD-CHAR-0133",
+        "BD-CHAR-0134",
+        "BD-CHAR-0135"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-024004",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/03_HelloHappyWorld的节目与幕后.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0016",
+        "BD-CHAR-0141",
+        "BD-CHAR-0142",
+        "BD-CHAR-0143",
+        "BD-CHAR-0144",
+        "BD-CHAR-0145"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-024005",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/04_Morfonica的学校与作曲.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0017",
+        "BD-CHAR-0151",
+        "BD-CHAR-0152",
+        "BD-CHAR-0153",
+        "BD-CHAR-0154",
+        "BD-CHAR-0155"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-024006",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/05_Morfonication两话场景.md",
+      "role": "episode",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0017",
+        "BD-CHAR-0151",
+        "BD-CHAR-0152",
+        "BD-CHAR-0153",
+        "BD-CHAR-0154",
+        "BD-CHAR-0155"
+      ],
+      "works": [
+        "BD-WORK-0021"
+      ]
+    },
+    {
+      "id": "DOC-024007",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/06_另三团的手游场景.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-0121",
+        "BD-CHAR-0122",
+        "BD-CHAR-0123",
+        "BD-CHAR-0124",
+        "BD-CHAR-0125",
+        "BD-CHAR-0136",
+        "BD-CHAR-0137",
+        "BD-CHAR-0138",
+        "BD-CHAR-0139",
+        "BD-CHAR-0140",
+        "BD-CHAR-0146",
+        "BD-CHAR-0147",
+        "BD-CHAR-0148",
+        "BD-CHAR-0149",
+        "BD-CHAR-0150"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-024008",
+      "path": "BanG Dream!/11_乐队写作资料/03_四团与手游/07_跨团场景与学年切换.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-0121",
+        "BD-CHAR-0122",
+        "BD-CHAR-0123",
+        "BD-CHAR-0124",
+        "BD-CHAR-0125",
+        "BD-CHAR-0126",
+        "BD-CHAR-0127",
+        "BD-CHAR-0128",
+        "BD-CHAR-0129",
+        "BD-CHAR-0130",
+        "BD-CHAR-0131",
+        "BD-CHAR-0132",
+        "BD-CHAR-0133",
+        "BD-CHAR-0134",
+        "BD-CHAR-0135",
+        "BD-CHAR-0136",
+        "BD-CHAR-0137",
+        "BD-CHAR-0138",
+        "BD-CHAR-0139",
+        "BD-CHAR-0140",
+        "BD-CHAR-0141",
+        "BD-CHAR-0142",
+        "BD-CHAR-0143",
+        "BD-CHAR-0144",
+        "BD-CHAR-0145",
+        "BD-CHAR-0146",
+        "BD-CHAR-0147",
+        "BD-CHAR-0148",
+        "BD-CHAR-0149",
+        "BD-CHAR-0150",
+        "BD-CHAR-0151",
+        "BD-CHAR-0152",
+        "BD-CHAR-0153",
+        "BD-CHAR-0154",
+        "BD-CHAR-0155"
+      ],
+      "works": [
+        "BD-WORK-0003"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-080001",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev6",
+      "cue": "回忆里，初二始业式之后兰显得没精神，巴等人注意到，她们还没找到新的相处办法。"
+    },
+    {
+      "id": "SRC-080002",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/6.json",
+      "locator": "日本版 第１話『曇天』 (event06-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080003",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev6",
+      "cue": "固定的生活先被排课改变，组团才成为五人给彼此留出共同时间的做法。"
+    },
+    {
+      "id": "SRC-080004",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev6",
+      "cue": "五人久违凑在一起，找到即使不在一班也可以相处的办法，后来共同组团。"
+    },
+    {
+      "id": "SRC-080005",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/6.json",
+      "locator": "日本版 第４話『一緒にいたい』 (event06-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080006",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev54",
+      "cue": "放久了才再次凑齐的五人看到兰拿出的歌词，这一次未能像以往那样顺利进入制作。"
+    },
+    {
+      "id": "SRC-080007",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/54.json",
+      "locator": "日本版 第3話『新曲完成？』 (event54-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080008",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev54",
+      "cue": "摩卡维持平常的态度，莉莎在相处中仍看出她有异样。"
+    },
+    {
+      "id": "SRC-080009",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/54.json",
+      "locator": "日本版 第8話『それぞれの想い』 (event54-08) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080010",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev94",
+      "cue": "鸫在路上遇见兰，把摩卡近来不对劲这件事告诉她。"
+    },
+    {
+      "id": "SRC-080011",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/94.json",
+      "locator": "日本版 第３話『いつも通りであるがゆえ』 (event94-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080012",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev94",
+      "cue": "在花展后的归途，兰当面回数摩卡陪过自己的几件小事，向她道谢。"
+    },
+    {
+      "id": "SRC-080013",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event94_rip/Scenarioevent94-06.asset",
+      "locator": "日本版 第５話『ここにいて、ここにいる』 (event94-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080014",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev94",
+      "cue": "兰能够以明确感谢拉近关系，同时保留不追问对方的界线。"
+    },
+    {
+      "id": "SRC-080015",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev129",
+      "cue": "试音之后队员回顾当时的情况，夸赞兰当场的勇气。"
+    },
+    {
+      "id": "SRC-080016",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/129.json",
+      "locator": "日本版 第３話『蘭の勇気に乾杯！』 (event129-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080017",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev129",
+      "cue": "Afterglow 出现在 GIRLS JAM 舞台上时，观众席起了议论，五人依然全力演奏。"
+    },
+    {
+      "id": "SRC-080018",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/129.json",
+      "locator": "日本版 第１５話『最高のライブに必要なこと』 (event129-15) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080019",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev229",
+      "cue": "沙绫碰见鸫时，鸫问她是否想过乐队会持续多久，并说自己害怕乐队突然结束。"
+    },
+    {
+      "id": "SRC-080020",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event229_rip/Scenarioevent229-03.asset",
+      "locator": "日本版 第２話『涙雨』 (event229-03) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080021",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev229",
+      "cue": "鸫先向沙绫询问持续时间，这种借旁人的故事说自己的方法，给后续直面兰留出了缓冲。"
+    },
+    {
+      "id": "SRC-080022",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev229",
+      "cue": "屋顶突然下雨，鸫鼓起勇气叫住兰。"
+    },
+    {
+      "id": "SRC-080023",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/229.json",
+      "locator": "日本版 第３話『長雨』 (event229-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080024",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev239",
+      "cue": "八强赛登台前，摩卡直接对兰提出要用自己的声音和她较量，兰答应放开来演。"
+    },
+    {
+      "id": "SRC-080025",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event239_rip/Scenarioevent239-06.asset",
+      "locator": "日本版 第５話『ケンカ、しよっか』 (event239-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080026",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev239",
+      "cue": "舞台上的公开对抗可以读作一次私人交流，台下知道声音不寻常，台上当事人知道摩卡事前提出过什么。"
+    },
+    {
+      "id": "SRC-080027",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev239",
+      "cue": "正式演出时，两把吉他顶在一起，观众席上的 MASKING、LAYER 和知由都听见了。"
+    },
+    {
+      "id": "SRC-080028",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event239_rip/Scenarioevent239-06.asset",
+      "locator": "日本版 第５話『ケンカ、しよっか』 (event239-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080029",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev239",
+      "cue": "Afterglow 八强赛获胜后，兰回想摩卡的声音并作出某种决定。"
+    },
+    {
+      "id": "SRC-080030",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/239.json",
+      "locator": "日本版 エンディング『ぶつかり合う音』 (event239-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080031",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev268",
+      "cue": "绯玛丽在电话里邀请兰看她们四人的演出。"
+    },
+    {
+      "id": "SRC-080032",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event268_rip/Scenarioevent268-05.asset",
+      "locator": "日本版 第４話『褪せない夕陽を君に』 (event268-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080033",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev268",
+      "cue": "正式演出时绯玛丽等四人上台，兰站在台下仰望她们。"
+    },
+    {
+      "id": "SRC-080034",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/268.json",
+      "locator": "日本版 第５話『極彩色に染まって』 (event268-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080035",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev306",
+      "cue": "屋顶上兰用本子记歌词，摩卡在讲义背面记旋律片段。纸被吹走，兰提议下去找，摩卡说记得住时自然还会想起来，没必要去找。"
+    },
+    {
+      "id": "SRC-080036",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event306_rip/Scenarioevent306-01.asset",
+      "locator": "日本版 オープニング『一期一会のキラーフレーズ』 (event306-01) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080037",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev306",
+      "cue": "两人把作品记录在不同介质上，既有对记录的不同态度，也让关系能通过一张微不足道的纸表现出来。"
+    },
+    {
+      "id": "SRC-080038",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev306",
+      "cue": "摩卡拿到自己的本子，开始把她的东西写进去。"
+    },
+    {
+      "id": "SRC-080039",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/306.json",
+      "locator": "日本版 エンディング『いつかきっと、エターナル』 (event306-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080040",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev336",
+      "cue": "巴去摩卡房间赶海报，进门差点踩到书。两人一起翻设计资料没有定下方案，便聊到初二文化祭那次紧赶慢赶的首次演出。"
+    },
+    {
+      "id": "SRC-080041",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event336_rip/Scenarioevent336-03.asset",
+      "locator": "日本版 第２話『一番ギリギリだったヤツ』 (event336-03) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080042",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev336",
+      "cue": "回忆的校园演出结束，五人回屋顶一起看晚霞。"
+    },
+    {
+      "id": "SRC-080043",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/336.json",
+      "locator": "日本版 第５話『夕焼け』 (event336-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080044",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev346",
+      "cue": "修学旅行的夜里，绯玛丽承认原本请巴帮她维持热闹，因为越开心越想到要告别。兰让她难过时就在朋友面前哭。"
+    },
+    {
+      "id": "SRC-080045",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event346_rip/Scenarioevent346-06.asset",
+      "locator": "日本版 第５話『寂しさもありのままで』 (event346-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080046",
+      "kind": "internal",
+      "doc": "DOC-024002",
+      "anchor": "ev346",
+      "cue": "来到修学旅行的最后一天，绯玛丽在一片开阔景色前继续回望这趟旅程。"
+    },
+    {
+      "id": "SRC-080047",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/346.json",
+      "locator": "日本版 エンディング『旅は終われども』 (event346-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080048",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev8",
+      "cue": "彩得知自己憧憬的偶像组合将解散。"
+    },
+    {
+      "id": "SRC-080049",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/8.json",
+      "locator": "日本版 オープニング『電撃解散！？』 (event08-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080050",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev8",
+      "cue": "日菜向姐姐纱夜讲了自己刚开始学吉他的原因。"
+    },
+    {
+      "id": "SRC-080051",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/8.json",
+      "locator": "日本版 第３話『あたしのきっかけ、私のきっかけ』 (event08-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080052",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev24",
+      "cue": "在羽泽咖啡店，伊芙告诉聚在桌边的朋友，她初到日本时朋友很少，却向芬兰朋友汉妮说自己交了许多朋友，好让对方放心。"
+    },
+    {
+      "id": "SRC-080053",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event24_rip/Scenarioevent24-02.asset",
+      "locator": "日本版 第１話『ブシ失格』 (event24-02) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080054",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev24",
+      "cue": "伊芙的武士道把一件本想保护朋友的善意谎言变成她必须亲口说明的事。"
+    },
+    {
+      "id": "SRC-080055",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev24",
+      "cue": "伊芙在招待汉妮的时候知道，汉妮早就察觉自己说了假话。"
+    },
+    {
+      "id": "SRC-080056",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/24.json",
+      "locator": "日本版 第５話『大事な友達』 (event24-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080057",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev46",
+      "cue": "得知暂停活动的消息后，彩对正在打扫练习室的伊芙说出不安。"
+    },
+    {
+      "id": "SRC-080058",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/46.json",
+      "locator": "日本版 第7話『それがブシドー！』 (event46-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080059",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev46",
+      "cue": "夹在合同公演准备与电影工作之间，千圣向工作人员讲出真心话。"
+    },
+    {
+      "id": "SRC-080060",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/46.json",
+      "locator": "日本版 第13話『それでもパスパレが好き』 (event46-13) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080061",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev135",
+      "cue": "彩等人追上跑出事务所的千圣，千圣这才断断续续地说出自己离开的原因。"
+    },
+    {
+      "id": "SRC-080062",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/135.json",
+      "locator": "日本版 第７話『震える身体』 (event135-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080063",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev135",
+      "cue": "麻弥和日菜为向 Afterglow 打听，到屋顶去找她们。"
+    },
+    {
+      "id": "SRC-080064",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/135.json",
+      "locator": "日本版 第１０話『違うストーリー』 (event135-10) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080065",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev323",
+      "cue": "迷你专辑制作敲定后，五人讨论各自作词的方向。"
+    },
+    {
+      "id": "SRC-080066",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/323.json",
+      "locator": "日本版 第１話『歌詞のテーマ』 (event323-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080067",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev323",
+      "cue": "千圣私下向日菜请教，日菜说自己写词时先想到粉丝，然后把浮现的词写下来。"
+    },
+    {
+      "id": "SRC-080068",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event323_rip/Scenarioevent323-05.asset",
+      "locator": "日本版 第４話『さらけ出せなくて』 (event323-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080069",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev323",
+      "cue": "职业演员的熟练与写自己的词时是否自在是两种能力，千圣公开工作的专业度并不会替她解决表达问题。"
+    },
+    {
+      "id": "SRC-080070",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev337",
+      "cue": "巡演进入最后一段时，彩翻开已经有段时间没看的梦想笔记。"
+    },
+    {
+      "id": "SRC-080071",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/337.json",
+      "locator": "日本版 オープニング『『夢ノート』を開いて』 (event337-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080072",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev337",
+      "cue": "彩对千圣说，自己挑一个很厚的梦想笔记，是因为相信今后还会有新梦想，不想碰到页数不够。"
+    },
+    {
+      "id": "SRC-080073",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event337_rip/Scenarioevent337-06.asset",
+      "locator": "日本版 第５話『雨上がりの空に』 (event337-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080074",
+      "kind": "internal",
+      "doc": "DOC-024003",
+      "anchor": "ev337",
+      "cue": "笔记里预留的空白有助于她把刚实现的目标理解成一段过程。"
+    },
+    {
+      "id": "SRC-080075",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev35",
+      "cue": "看到绯玛丽为舞步发愁，育美邀请她和身边的人来自己家吃父亲做的可乐饼。"
+    },
+    {
+      "id": "SRC-080076",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event35_rip/Scenarioevent35-05.asset",
+      "locator": "日本版 第４話『秘密の練習』 (event35-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080077",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev35",
+      "cue": "白色情人节音乐剧成功演完，薰向伸手帮她的大家道谢。"
+    },
+    {
+      "id": "SRC-080078",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/35.json",
+      "locator": "日本版 エンディング『ハッピーホワイトデー』 (event35-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080079",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev141",
+      "cue": "花音在王城里走丢，遇见帮她的人。"
+    },
+    {
+      "id": "SRC-080080",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/141.json",
+      "locator": "日本版 第４話『思いがけない出会い』 (event141-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080081",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev141",
+      "cue": "心说，即使与大家分开也不寂寞。听到这话的美咲等人难掩动摇。"
+    },
+    {
+      "id": "SRC-080082",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/141.json",
+      "locator": "日本版 第８話『わけわかんない！』 (event141-08) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080083",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev141",
+      "cue": "心把对方是否因相聚而快乐放在前面，她的朋友还需要确认自己的不可替代性。"
+    },
+    {
+      "id": "SRC-080084",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev208",
+      "cue": "演出前，妮可莉娜向 Hello Happy 五人道谢，说她们此前给自己的世界带来了很多笑容。"
+    },
+    {
+      "id": "SRC-080085",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event208_rip/Scenarioevent208-04.asset",
+      "locator": "日本版 第３話『これまでとこれからの笑顔』 (event208-04) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080086",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev208",
+      "cue": "美咲首次以奥泽美咲本人的身份登台。"
+    },
+    {
+      "id": "SRC-080087",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/208.json",
+      "locator": "日本版 第５話『ステージの熱』 (event208-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080088",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev275",
+      "cue": "花音和心决定体验做海豚表演训练员，先去跟两只海豚打招呼。"
+    },
+    {
+      "id": "SRC-080089",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/275.json",
+      "locator": "日本版 第４話『ピッピとキュー』 (event275-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080090",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev275",
+      "cue": "最终轮到花音与心的海豚表演开场。"
+    },
+    {
+      "id": "SRC-080091",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/275.json",
+      "locator": "日本版 エンディング『信頼のハイタッチ！』 (event275-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080092",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev283",
+      "cue": "团员讨论如何给在病室的薰的粉丝带去笑容。"
+    },
+    {
+      "id": "SRC-080093",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/283.json",
+      "locator": "日本版 第１話『笑顔のためのエトセトラ』 (event283-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080094",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev283",
+      "cue": "美咲在家深夜整理请求，起初拿旧配信当背景音，结果看得入神，评论一条也没整理好。"
+    },
+    {
+      "id": "SRC-080095",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event283_rip/Scenarioevent283-04.asset",
+      "locator": "日本版 第３話『真夜中、静かな音』 (event283-04) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080096",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev283",
+      "cue": "玩偶的外形既是演出手段，也是美咲调节自己在公共场合暴露程度的手段。"
+    },
+    {
+      "id": "SRC-080097",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev351",
+      "cue": "五人从商店街开始为绘本收集回忆，心想把北泽家的可乐饼画进去，还提议由花音当绘本的负责人。"
+    },
+    {
+      "id": "SRC-080098",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event351_rip/Scenarioevent351-02.asset",
+      "locator": "日本版 第１話『絵本作り開始！』 (event351-02) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080099",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev351",
+      "cue": "由花音主导绘本可以串起她平时的观察与团体认可，责任也有机会落到黏土、纸样和版面之外的日常选择里。"
+    },
+    {
+      "id": "SRC-080100",
+      "kind": "internal",
+      "doc": "DOC-024004",
+      "anchor": "ev351",
+      "cue": "哈皮内尔王国出现花音的绘本，孩子们笑着阅读。"
+    },
+    {
+      "id": "SRC-080101",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/351.json",
+      "locator": "日本版 エンディング『まっしろなページ』 (event351-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080102",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev165",
+      "cue": "透子与瑠唯一来到画室便在争论，透子越说越急，瑠唯相对镇静。"
+    },
+    {
+      "id": "SRC-080103",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/165.json",
+      "locator": "日本版 第４話『火花散る二人』 (event165-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080104",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev165",
+      "cue": "真白到学生会室找瑠唯道歉，瑠唯在那里对她说起自己的想法。"
+    },
+    {
+      "id": "SRC-080105",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/165.json",
+      "locator": "日本版 第１３話『心の奥に秘めた想い』 (event165-13) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080106",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev223",
+      "cue": "理事会公布消息后，透子与瑠唯围绕校规发生冲突。"
+    },
+    {
+      "id": "SRC-080107",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/223.json",
+      "locator": "日本版 第１話『校則がもたらした余波』 (event223-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080108",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev223",
+      "cue": "瑠唯说明审查会每月举行两次，下次就在下周。她请大家回忆参加乐队之后怎样变了，选出有用的例子，然后由她整理成申请资料。"
+    },
+    {
+      "id": "SRC-080109",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event223_rip/Scenarioevent223-06.asset",
+      "locator": "日本版 第５話『バンドを通して見つけたもの』 (event223-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080110",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev223",
+      "cue": "校规冲突逼团员从彼此吵对错改成用材料说明校外活动的价值。"
+    },
+    {
+      "id": "SRC-080111",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev259",
+      "cue": "为月之森音乐祭收集签名期间，真白听了持反对意见学生的想法。"
+    },
+    {
+      "id": "SRC-080112",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/259.json",
+      "locator": "日本版 第１話『その道を阻むのは』 (event259-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080113",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev259",
+      "cue": "听过真白演讲的学生带着签好的表来找成员，还主动表示会从第二天起分发请愿表。"
+    },
+    {
+      "id": "SRC-080114",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event259_rip/Scenarioevent259-05.asset",
+      "locator": "日本版 第４話『届いた言の葉』 (event259-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080115",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev282",
+      "cue": "真白听过瑠唯的烦恼，暂时没有把她说的事告知队友。"
+    },
+    {
+      "id": "SRC-080116",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/282.json",
+      "locator": "日本版 第３話『戸惑いを内に秘め』 (event282-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080117",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev282",
+      "cue": "真白鼓励瑠唯即使还没法确认选择对不对，也试着往自己看中的方向走。"
+    },
+    {
+      "id": "SRC-080118",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event282_rip/Scenarioevent282-06.asset",
+      "locator": "日本版 第５話『あなたの道、私の道』 (event282-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080119",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev282",
+      "cue": "此前需要别人为她确认长处的人，也可以成为瑠唯在创作上愿意听取的一方。"
+    },
+    {
+      "id": "SRC-080120",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev318",
+      "cue": "筑紫为两团公演向瑠唯提出，提高自己的声部难度。"
+    },
+    {
+      "id": "SRC-080121",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event318_rip/Scenarioevent318-02.asset",
+      "locator": "日本版 第１話『最善の選択』 (event318-02) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080122",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev318",
+      "cue": "筑紫提出的是以增加难度表达承担，瑠唯评估的是目前整体乐队需要的谱。"
+    },
+    {
+      "id": "SRC-080123",
+      "kind": "internal",
+      "doc": "DOC-024005",
+      "anchor": "ev318",
+      "cue": "次日早上，真白偶遇筑紫，向她说起自己听完前一天合奏的感受。"
+    },
+    {
+      "id": "SRC-080124",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/318.json",
+      "locator": "日本版 エンディング『それは陽だまりのような輝き』 (event318-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080125",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf1",
+      "cue": "距暑假已不远，透子把七深与筑紫叫来筹划夏日活动，乐队假期已有很多演出。"
+    },
+    {
+      "id": "SRC-080126",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/937522e876e75de1#page=4",
+      "locator": "ブシロード 2022年6月3日プレスリリース → 各話タイトル・あらすじ → #1",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080127",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf1",
+      "cue": "真白遇见以前的同学。对方提起她初中时也常留心小东西，她听后匆忙离开。"
+    },
+    {
+      "id": "SRC-080128",
+      "kind": "secondary",
+      "url": "https://en.wikipedia.org/wiki/List_of_BanG_Dream!_episodes#Morfonication_(2022)",
+      "locator": "Morfonication (2022) → #1 あらすじ",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080129",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf1",
+      "cue": "真白中途离开练习，随她视点出现的蝴蝶和周围景物变暗。"
+    },
+    {
+      "id": "SRC-080130",
+      "kind": "secondary",
+      "url": "https://en.wikipedia.org/wiki/List_of_BanG_Dream!_episodes#Morfonication_(2022)",
+      "locator": "Morfonication (2022) → #1 あらすじ",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080131",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "伙伴为了帮受挫的真白，在暑假开始时以写新歌为由决定办月之森合宿。"
+    },
+    {
+      "id": "SRC-080132",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/937522e876e75de1#page=4",
+      "locator": "ブシロード 2022年6月3日プレスリリース → 各話タイトル・あらすじ → #2",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080133",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "真白解释，旧同学的话使她觉得依旧像过去的自己，她原来靠想象写歌词。七深提出，对方也可能只是在回忆共同经历。"
+    },
+    {
+      "id": "SRC-080134",
+      "kind": "secondary",
+      "url": "https://en.wikipedia.org/wiki/List_of_BanG_Dream!_episodes#Morfonication_(2022)",
+      "locator": "Morfonication (2022) → #2 あらすじ",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080135",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "按进藤亚麻音对场景的回顾，透子在放烟花时坦率地向真白道歉。"
+    },
+    {
+      "id": "SRC-080136",
+      "kind": "interview",
+      "url": "https://spice.eplus.jp/articles/308092",
+      "locator": "進藤あまね・Ayasa 対談 → アニメ本編と花火の場面について",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080137",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "后段以完成的《寄る辺のSunny, Sunny》表现真白重新写词的结果。"
+    },
+    {
+      "id": "SRC-080138",
+      "kind": "secondary",
+      "url": "https://en.wikipedia.org/wiki/List_of_BanG_Dream!_episodes#Morfonication_(2022)",
+      "locator": "Morfonication (2022) → #2 あらすじ",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080139",
+      "kind": "official",
+      "url": "https://bang-dream.com/discographies/3088",
+      "locator": "Morfonica 5th Single 商品情報 → 曲名及びアニメ挿入歌表記",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080140",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev41",
+      "cue": "香澄与沙绫先去里美家见里美。"
+    },
+    {
+      "id": "SRC-080141",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/41.json",
+      "locator": "日本版 第9話『どうしたらいい？』 (event41-09) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080142",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev41",
+      "cue": "有咲说也许自己没留在 PoPiPa 她们会更好，香澄明确否定了这个说法。"
+    },
+    {
+      "id": "SRC-080143",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/41.json",
+      "locator": "日本版 第11話『当たり前は偉大』 (event41-11) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080144",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev43",
+      "cue": "友希那回顾演出时想到观众离场的原因。"
+    },
+    {
+      "id": "SRC-080145",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/43.json",
+      "locator": "日本版 第4話『失われた音』 (event43-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080146",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev43",
+      "cue": "友希那在练习中越说越严厉，亚子已经难以忍受。"
+    },
+    {
+      "id": "SRC-080147",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/43.json",
+      "locator": "日本版 第6話『響く不協和音』 (event43-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080148",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev147",
+      "cue": "香澄为实现线上直播，直接去向店主说明请求。"
+    },
+    {
+      "id": "SRC-080149",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/147.json",
+      "locator": "日本版 第５話『LIFE』 (event147-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080150",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev147",
+      "cue": "里美把当时的困境告诉在国外的姐姐优里，对方的话给了她新的想法。"
+    },
+    {
+      "id": "SRC-080151",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/147.json",
+      "locator": "日本版 第７話『まず、やってみよう。』 (event147-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080152",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev156",
+      "cue": "当 Roselia 表示有意向下一阶段迈进，事务所提出一个她们没预料到的条件。"
+    },
+    {
+      "id": "SRC-080153",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/156.json",
+      "locator": "日本版 第７話『求められた代償』 (event156-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080154",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev156",
+      "cue": "亚子和燐子对合奏《LOUDER》时感觉到的违和有了猜测。"
+    },
+    {
+      "id": "SRC-080155",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/156.json",
+      "locator": "日本版 第１１話『音の迷い』 (event156-11) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080156",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev166",
+      "cue": "瑞依和多惠谈到以前相处的经历，之后多惠提出一个新主意。"
+    },
+    {
+      "id": "SRC-080157",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/166.json",
+      "locator": "日本版 第１話『ふたりの約束』 (event166-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080158",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev166",
+      "cue": "为了组一次只持续一天的临时乐队，瑞依和多惠各自回队友那里取得许可。"
+    },
+    {
+      "id": "SRC-080159",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/166.json",
+      "locator": "日本版 第２話『RASとポピパ』 (event166-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080160",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev166",
+      "cue": "临时组合先向原团开口，可以把朋友关系和乐队职责写进同一段程序。"
+    },
+    {
+      "id": "SRC-080161",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev172",
+      "cue": "知由把自己关在储藏间，瑞依等人决定由自己做些什么。"
+    },
+    {
+      "id": "SRC-080162",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/172.json",
+      "locator": "日本版 第９話『私達にできること』 (event172-09) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080163",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev172",
+      "cue": "瑞依等人写出一首新曲后带着它来敲知由关着的门。"
+    },
+    {
+      "id": "SRC-080164",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/172.json",
+      "locator": "日本版 第１１話『あなたの番だよ』 (event172-11) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080165",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev172",
+      "cue": "原本听制作人给任务的四人把主动写成的东西送还给她，关系变化通过工作流程表现出来。"
+    },
+    {
+      "id": "SRC-080166",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev210",
+      "cue": "沙绫到羽泽咖啡店与鸫谈话，借由对话开始辨认自己真正想走的方向。"
+    },
+    {
+      "id": "SRC-080167",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/210.json",
+      "locator": "日本版 第１話『それぞれの希望』 (event210-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080168",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev210",
+      "cue": "里美赶到公园，听沙绫说正在困扰自己的事情。"
+    },
+    {
+      "id": "SRC-080169",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/210.json",
+      "locator": "日本版 第４話『真っ暗に星を探して』 (event210-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080170",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev237",
+      "cue": "RAS 试用视频会议，成员谈到早宫。"
+    },
+    {
+      "id": "SRC-080171",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/237.json",
+      "locator": "日本版 第１話『みんなといれば』 (event237-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080172",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev237",
+      "cue": "在一次自主练习后，瑞依复盘当日的练习。"
+    },
+    {
+      "id": "SRC-080173",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/237.json",
+      "locator": "日本版 第４話『この胸を焦がす熱』 (event237-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080174",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev264",
+      "cue": "莉莎当面提出不再为这次工作写歌词，队友因此受到冲击。"
+    },
+    {
+      "id": "SRC-080175",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/264.json",
+      "locator": "日本版 第１話『バラバラな音』 (event264-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080176",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev264",
+      "cue": "将莉莎的作词犹豫写成具体分工暂失，更能表现二人后来为何要单独相谈。"
+    },
+    {
+      "id": "SRC-080177",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev264",
+      "cue": "莉莎在公园告诉友希那，自己从 AMF 结束后到那次练习前一直没有碰贝斯，也道出她提出不写词的原因：觉得如今的自己不够资格替 Roselia 写歌。"
+    },
+    {
+      "id": "SRC-080178",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event264_rip/Scenarioevent264-06.asset",
+      "locator": "日本版 第５話『２人、あの公園で』 (event264-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080179",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev288",
+      "cue": "MASKING 去录音棚帮忙，鼓技得到肯定。"
+    },
+    {
+      "id": "SRC-080180",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/288.json",
+      "locator": "日本版 第１話『その輝きは強く』 (event288-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080181",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev288",
+      "cue": "MASKING 把烦恼告诉 LOCK，两人逐一梳理这些感受。"
+    },
+    {
+      "id": "SRC-080182",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/288.json",
+      "locator": "日本版 第５話『『仲間』』 (event288-06) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080183",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev352",
+      "cue": "大学志愿申请开始后，PoPiPa 五人谈到各自想报哪所学校。"
+    },
+    {
+      "id": "SRC-080184",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/352.json",
+      "locator": "日本版 オープニング『ちょっと特別なこと』 (event352-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080185",
+      "kind": "internal",
+      "doc": "DOC-024007",
+      "anchor": "ev352",
+      "cue": "休息替同伴看包时，有咲向沙绫说，她担心各自上大学后五人难再随时一起玩，也想过这趟可能是高中最后一次一起旅行。"
+    },
+    {
+      "id": "SRC-080186",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event352_rip/Scenarioevent352-05.asset",
+      "locator": "日本版 第４話『上の空の理由は』 (event352-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080187",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev64",
+      "cue": "日菜和心一起办天文社宣传活动。"
+    },
+    {
+      "id": "SRC-080188",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/64.json",
+      "locator": "日本版 第３話『天文部は魅力いっぱい』 (event64-04) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080189",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev64",
+      "cue": "纱夜在羽泽咖啡店的反省会建议，以冬季代表星座为观察对象，由日菜讲相关故事。"
+    },
+    {
+      "id": "SRC-080190",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event64_rip/Scenarioevent64-05.asset",
+      "locator": "日本版 第４話『お姉ちゃんのアドバイス』 (event64-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080191",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev64",
+      "cue": "日菜更重视这间社团独占的趣味，纱夜更在意陌生听众怎样理解社团，两个尺度都具体可见。"
+    },
+    {
+      "id": "SRC-080192",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev69",
+      "cue": "商店街的周日，沙绫和巴先到鸫所在的地方找她。"
+    },
+    {
+      "id": "SRC-080193",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/69.json",
+      "locator": "日本版 第１話『三毛猫発見？』 (event69-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080194",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev69",
+      "cue": "沙绫一行到洋装店门前找育美与亚子。"
+    },
+    {
+      "id": "SRC-080195",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/69.json",
+      "locator": "日本版 第２話『商店街組、集結』 (event69-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080196",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev217",
+      "cue": "Afterglow 五人在家庭餐厅聚集，谈到升上高三之后彼此的变化。"
+    },
+    {
+      "id": "SRC-080197",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/217.json",
+      "locator": "日本版 第５話『大人の階段』 (event217-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080198",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev217",
+      "cue": "千圣与花音去购买新居所需的物品。"
+    },
+    {
+      "id": "SRC-080199",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/217.json",
+      "locator": "日本版 第１３話『新生活に彩りを』 (event217-13) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080200",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev217",
+      "cue": "买新居用品可以让大学生活的变化落在熟人之间的商量上。"
+    },
+    {
+      "id": "SRC-080201",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev217",
+      "cue": "七深和筑紫谈起自己的打工变化，真白听到了她们谈话。"
+    },
+    {
+      "id": "SRC-080202",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/217.json",
+      "locator": "日本版 第１６話『バイト、絶好調！』 (event217-16) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080203",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev266",
+      "cue": "纱夜和摩卡在清早的便利店相遇，两人先前都熬了一夜。"
+    },
+    {
+      "id": "SRC-080204",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/266.json",
+      "locator": "日本版 オープニング『思わぬ出会い』 (event266-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080205",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev266",
+      "cue": "真白原本已经稍冷静些，后来随着集体度假活动扩大又紧张起来。"
+    },
+    {
+      "id": "SRC-080206",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/266.json",
+      "locator": "日本版 第４話『それぞれの社交性』 (event266-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080207",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev304",
+      "cue": "瑞依为参加庆典登门向燐子借浴衣。"
+    },
+    {
+      "id": "SRC-080208",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/304.json",
+      "locator": "日本版 第１話『お祭り前の高揚感』 (event304-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080209",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev304",
+      "cue": "日菜接连尝试自己想做的事，瑞依对她的行动方式一时有些不知所措。"
+    },
+    {
+      "id": "SRC-080210",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/304.json",
+      "locator": "日本版 第４話『ゆっくりと、手を引いて』 (event304-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080211",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev317",
+      "cue": "七深在新年街头遇到迷路的花音。"
+    },
+    {
+      "id": "SRC-080212",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/317.json",
+      "locator": "日本版 オープニング『新年早々……』 (event317-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080213",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev317",
+      "cue": "七深找到在神社走散的花音，两人一起等其他同伴回来。"
+    },
+    {
+      "id": "SRC-080214",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/317.json",
+      "locator": "日本版 エンディング『迷子じゃなくて』 (event317-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080215",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev317",
+      "cue": "这次带回花音的是喜欢和同伴一道行动的七深，群体的欢乐与两人等候时的低声段落可以互为前后景。"
+    },
+    {
+      "id": "SRC-080216",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev350",
+      "cue": "彩偶然遇见知由，发现她和平常的样子有些不同。"
+    },
+    {
+      "id": "SRC-080217",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/350.json",
+      "locator": "日本版 第１話『一緒にやらない？』 (event350-02) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080218",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev350",
+      "cue": "各人商量过筹办方式后，圣诞派对当天先动手做蛋糕。"
+    },
+    {
+      "id": "SRC-080219",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/350.json",
+      "locator": "日本版 第４話『今日はクリスマス』 (event350-05) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080220",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev17",
+      "cue": "千圣答应在羽丘文化祭客串朱丽叶，初看似乎已经很适应这个角色。"
+    },
+    {
+      "id": "SRC-080221",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/17.json",
+      "locator": "日本版 第２話『役への向き合い方』 (event17-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080222",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev17",
+      "cue": "两人演完后，有莉莎等观众来交谈，这时千圣又说起一件让伙伴意外的事。"
+    },
+    {
+      "id": "SRC-080223",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/17.json",
+      "locator": "日本版 エンディング『『かおちゃん』』 (event17-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080224",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev100",
+      "cue": "小时候，千圣允许来家里的薰看台本但请她保密，还请薰替其他角色念台词，陪自己练习。"
+    },
+    {
+      "id": "SRC-080225",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event100_rip/Scenarioevent100-03.asset",
+      "locator": "日本版 第２話『ふたりだけのお稽古』 (event100-03) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080226",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev100",
+      "cue": "尚未学会把伤人的一句台词当作表演的薰，已经会为了千圣考虑怎样接住她。"
+    },
+    {
+      "id": "SRC-080227",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev100",
+      "cue": "时点回到现在的两人，她们回顾并谈起共同的过去。"
+    },
+    {
+      "id": "SRC-080228",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/100.json",
+      "locator": "日本版 エンディング『二人の役者』 (event100-07) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080229",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev206",
+      "cue": "千圣收到薰的邀请函，想起过往的记忆。"
+    },
+    {
+      "id": "SRC-080230",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/206.json",
+      "locator": "日本版 オープニング『道の先は見えなくて』 (event206-01) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080231",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev206",
+      "cue": "千圣对麻弥和伊芙说，她已选定申请四叶女子的文学部，但仍在想艺术学部的表演和庆鹏女子大学会不会更适合自己。"
+    },
+    {
+      "id": "SRC-080232",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event206_rip/Scenarioevent206-05.asset",
+      "locator": "日本版 第４話『シュレディンガーの路』 (event206-05) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080233",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev327",
+      "cue": "薰与千圣在公园排练，出现一位小观众。"
+    },
+    {
+      "id": "SRC-080234",
+      "kind": "secondary",
+      "url": "https://bestdori.com/api/events/327.json",
+      "locator": "日本版 第２話『公園のパ・ド・ドゥ』 (event327-03) → stories[].synopsis[0]",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080235",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev327",
+      "cue": "其他人还没到齐时，薰对千圣说自己想把这一场演到极限，也想给她看看从小练到现在的自己走到了哪里。"
+    },
+    {
+      "id": "SRC-080236",
+      "kind": "original",
+      "url": "https://bestdori.com/assets/jp/scenario/eventstory/event327_rip/Scenarioevent327-06.asset",
+      "locator": "日本版 第５話『沸々』 (event327-06) → Base.talkData",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-080237",
+      "kind": "internal",
+      "doc": "DOC-024008",
+      "anchor": "ev327",
+      "cue": "童年排练里的照料者可以在两人长大后接受对方反过来推动，还能守住自己对整场作品的判断。"
+    }
+  ],
+  "units": [
+    {
+      "id": "BD-UNIT-3001",
+      "work": "BD-WORK-0003",
+      "seq": 6,
+      "label": "活动 6　夕影、鮮明になって",
+      "source": "SRC-080001"
+    },
+    {
+      "id": "BD-UNIT-3002",
+      "work": "BD-WORK-0003",
+      "seq": 54,
+      "label": "活动 54　ツナグ、ソラモヨウ",
+      "source": "SRC-080006"
+    },
+    {
+      "id": "BD-UNIT-3003",
+      "work": "BD-WORK-0003",
+      "seq": 94,
+      "label": "活动 94　それぞれの道、結ぶ茜空",
+      "source": "SRC-080010"
+    },
+    {
+      "id": "BD-UNIT-3004",
+      "work": "BD-WORK-0003",
+      "seq": 129,
+      "label": "活动 129　ONE OF US",
+      "source": "SRC-080015"
+    },
+    {
+      "id": "BD-UNIT-3005",
+      "work": "BD-WORK-0003",
+      "seq": 229,
+      "label": "活动 229　残照、落ちる影は黒くとも",
+      "source": "SRC-080019"
+    },
+    {
+      "id": "BD-UNIT-3006",
+      "work": "BD-WORK-0003",
+      "seq": 239,
+      "label": "活动 239　互いの音、空の果て",
+      "source": "SRC-080024"
+    },
+    {
+      "id": "BD-UNIT-3007",
+      "work": "BD-WORK-0003",
+      "seq": 268,
+      "label": "活动 268　夕影、鮮やかに溶け出して",
+      "source": "SRC-080031"
+    },
+    {
+      "id": "BD-UNIT-3008",
+      "work": "BD-WORK-0003",
+      "seq": 306,
+      "label": "活动 306　パンと、ノートと、ギターと、きみ",
+      "source": "SRC-080035"
+    },
+    {
+      "id": "BD-UNIT-3009",
+      "work": "BD-WORK-0003",
+      "seq": 336,
+      "label": "活动 336　あの夕映えに誓って",
+      "source": "SRC-080040"
+    },
+    {
+      "id": "BD-UNIT-3010",
+      "work": "BD-WORK-0003",
+      "seq": 346,
+      "label": "活动 346　夕日の先に羽を広げて",
+      "source": "SRC-080044"
+    },
+    {
+      "id": "BD-UNIT-3011",
+      "work": "BD-WORK-0003",
+      "seq": 8,
+      "label": "活动 8　あゆみ続けた道、彩られる未来",
+      "source": "SRC-080048"
+    },
+    {
+      "id": "BD-UNIT-3012",
+      "work": "BD-WORK-0003",
+      "seq": 24,
+      "label": "活动 24　イヴのホームパーティへようこそ",
+      "source": "SRC-080052"
+    },
+    {
+      "id": "BD-UNIT-3013",
+      "work": "BD-WORK-0003",
+      "seq": 46,
+      "label": "活动 46　もういちど ルミナス",
+      "source": "SRC-080057"
+    },
+    {
+      "id": "BD-UNIT-3014",
+      "work": "BD-WORK-0003",
+      "seq": 135,
+      "label": "活动 135　TITLE IDOL",
+      "source": "SRC-080061"
+    },
+    {
+      "id": "BD-UNIT-3015",
+      "work": "BD-WORK-0003",
+      "seq": 323,
+      "label": "活动 323　千の言葉でも足りないくらい",
+      "source": "SRC-080065"
+    },
+    {
+      "id": "BD-UNIT-3016",
+      "work": "BD-WORK-0003",
+      "seq": 337,
+      "label": "活动 337　真っ白なページ、紡いでいく彩り",
+      "source": "SRC-080070"
+    },
+    {
+      "id": "BD-UNIT-3017",
+      "work": "BD-WORK-0003",
+      "seq": 35,
+      "label": "活动 35　儚さ薫るホワイトデーミュージカル",
+      "source": "SRC-080075"
+    },
+    {
+      "id": "BD-UNIT-3018",
+      "work": "BD-WORK-0003",
+      "seq": 141,
+      "label": "活动 141　にこにこねくと！",
+      "source": "SRC-080079"
+    },
+    {
+      "id": "BD-UNIT-3019",
+      "work": "BD-WORK-0003",
+      "seq": 208,
+      "label": "活动 208　旅立つ人へ",
+      "source": "SRC-080084"
+    },
+    {
+      "id": "BD-UNIT-3020",
+      "work": "BD-WORK-0003",
+      "seq": 275,
+      "label": "活动 275　探検！体験！ワクワクアクアリウム！",
+      "source": "SRC-080088"
+    },
+    {
+      "id": "BD-UNIT-3021",
+      "work": "BD-WORK-0003",
+      "seq": 283,
+      "label": "活动 283　遠き君へのカーテンコール",
+      "source": "SRC-080092"
+    },
+    {
+      "id": "BD-UNIT-3022",
+      "work": "BD-WORK-0003",
+      "seq": 351,
+      "label": "活动 351　紡ぐえがおの物語",
+      "source": "SRC-080097"
+    },
+    {
+      "id": "BD-UNIT-3023",
+      "work": "BD-WORK-0003",
+      "seq": 165,
+      "label": "活动 165　fly with the night",
+      "source": "SRC-080102"
+    },
+    {
+      "id": "BD-UNIT-3024",
+      "work": "BD-WORK-0003",
+      "seq": 223,
+      "label": "活动 223　迷える蝶たちのトライトーン",
+      "source": "SRC-080106"
+    },
+    {
+      "id": "BD-UNIT-3025",
+      "work": "BD-WORK-0003",
+      "seq": 259,
+      "label": "活动 259　月の森に響く未来へのアルス・ノヴァ",
+      "source": "SRC-080111"
+    },
+    {
+      "id": "BD-UNIT-3026",
+      "work": "BD-WORK-0003",
+      "seq": 282,
+      "label": "活动 282　あなたの道に続くカノン",
+      "source": "SRC-080115"
+    },
+    {
+      "id": "BD-UNIT-3027",
+      "work": "BD-WORK-0003",
+      "seq": 318,
+      "label": "活动 318　あなたを照らすオーバード",
+      "source": "SRC-080120"
+    },
+    {
+      "id": "BD-UNIT-3028",
+      "work": "BD-WORK-0021",
+      "seq": 1,
+      "label": "第1话 夏モニカ計画",
+      "source": "SRC-080125"
+    },
+    {
+      "id": "BD-UNIT-3029",
+      "work": "BD-WORK-0021",
+      "seq": 2,
+      "label": "第2话 Shining days",
+      "source": "SRC-080131"
+    },
+    {
+      "id": "BD-UNIT-3030",
+      "work": "BD-WORK-0003",
+      "seq": 41,
+      "label": "活动 41　二重の虹（ダブル レインボウ）",
+      "source": "SRC-080140"
+    },
+    {
+      "id": "BD-UNIT-3031",
+      "work": "BD-WORK-0003",
+      "seq": 43,
+      "label": "活动 43　Neo-Aspect",
+      "source": "SRC-080144"
+    },
+    {
+      "id": "BD-UNIT-3032",
+      "work": "BD-WORK-0003",
+      "seq": 147,
+      "label": "活动 147　Live Beyond!!",
+      "source": "SRC-080148"
+    },
+    {
+      "id": "BD-UNIT-3033",
+      "work": "BD-WORK-0003",
+      "seq": 156,
+      "label": "活动 156　Sprechchor",
+      "source": "SRC-080152"
+    },
+    {
+      "id": "BD-UNIT-3034",
+      "work": "BD-WORK-0003",
+      "seq": 166,
+      "label": "活动 166　１００回生まれ変わっても",
+      "source": "SRC-080156"
+    },
+    {
+      "id": "BD-UNIT-3035",
+      "work": "BD-WORK-0003",
+      "seq": 172,
+      "label": "活动 172　CORUSCATE -DNA-",
+      "source": "SRC-080161"
+    },
+    {
+      "id": "BD-UNIT-3036",
+      "work": "BD-WORK-0003",
+      "seq": 210,
+      "label": "活动 210　ベーカリーの明かりは落ちて",
+      "source": "SRC-080166"
+    },
+    {
+      "id": "BD-UNIT-3037",
+      "work": "BD-WORK-0003",
+      "seq": 237,
+      "label": "活动 237　A step to the WORLD",
+      "source": "SRC-080170"
+    },
+    {
+      "id": "BD-UNIT-3038",
+      "work": "BD-WORK-0003",
+      "seq": 264,
+      "label": "活动 264　白き想い、約束を咲かせて",
+      "source": "SRC-080174"
+    },
+    {
+      "id": "BD-UNIT-3039",
+      "work": "BD-WORK-0003",
+      "seq": 288,
+      "label": "活动 288　Illumination and Shadow",
+      "source": "SRC-080179"
+    },
+    {
+      "id": "BD-UNIT-3040",
+      "work": "BD-WORK-0003",
+      "seq": 352,
+      "label": "活动 352　Stars in my heart",
+      "source": "SRC-080183"
+    },
+    {
+      "id": "BD-UNIT-3041",
+      "work": "BD-WORK-0003",
+      "seq": 64,
+      "label": "活动 64　ふたつ星のアンサンブル",
+      "source": "SRC-080187"
+    },
+    {
+      "id": "BD-UNIT-3042",
+      "work": "BD-WORK-0003",
+      "seq": 69,
+      "label": "活动 69　お休みの日は商店街へ",
+      "source": "SRC-080192"
+    },
+    {
+      "id": "BD-UNIT-3043",
+      "work": "BD-WORK-0003",
+      "seq": 217,
+      "label": "活动 217　Let's start new party!",
+      "source": "SRC-080196"
+    },
+    {
+      "id": "BD-UNIT-3044",
+      "work": "BD-WORK-0003",
+      "seq": 266,
+      "label": "活动 266　サマーバケーションは突然に",
+      "source": "SRC-080203"
+    },
+    {
+      "id": "BD-UNIT-3045",
+      "work": "BD-WORK-0003",
+      "seq": 304,
+      "label": "活动 304　祭囃子、胸高鳴って",
+      "source": "SRC-080207"
+    },
+    {
+      "id": "BD-UNIT-3046",
+      "work": "BD-WORK-0003",
+      "seq": 317,
+      "label": "活动 317　迷い道の先、福来たる",
+      "source": "SRC-080211"
+    },
+    {
+      "id": "BD-UNIT-3047",
+      "work": "BD-WORK-0003",
+      "seq": 350,
+      "label": "活动 350　君が為にベルは鳴る",
+      "source": "SRC-080216"
+    },
+    {
+      "id": "BD-UNIT-3048",
+      "work": "BD-WORK-0003",
+      "seq": 17,
+      "label": "活动 17　儚世に咲く薔薇の名は",
+      "source": "SRC-080220"
+    },
+    {
+      "id": "BD-UNIT-3049",
+      "work": "BD-WORK-0003",
+      "seq": 100,
+      "label": "活动 100　幼き日の面影は今もそばに",
+      "source": "SRC-080224"
+    },
+    {
+      "id": "BD-UNIT-3050",
+      "work": "BD-WORK-0003",
+      "seq": 206,
+      "label": "活动 206　その鐘は夜を知らない",
+      "source": "SRC-080229"
+    },
+    {
+      "id": "BD-UNIT-3051",
+      "work": "BD-WORK-0003",
+      "seq": 327,
+      "label": "活动 327　黎明のスタン・バイ",
+      "source": "SRC-080233"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-3001",
+      "name": "初二开学以后的低气压",
+      "unit": "BD-UNIT-3001",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080001",
+        "SRC-080002"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3002",
+      "name": "不同班也能共处的办法",
+      "unit": "BD-UNIT-3001",
+      "participants": [
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080004",
+        "SRC-080005"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3001"
+      ]
+    },
+    {
+      "id": "BD-EVT-3003",
+      "name": "兰拿出新歌的歌词",
+      "unit": "BD-UNIT-3002",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080006",
+        "SRC-080007"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3004",
+      "name": "便利店同事注意到摩卡",
+      "unit": "BD-UNIT-3002",
+      "participants": [
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0138",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080008",
+        "SRC-080009"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3003"
+      ]
+    },
+    {
+      "id": "BD-EVT-3005",
+      "name": "鸫把摩卡的近况告诉兰",
+      "unit": "BD-UNIT-3003",
+      "participants": [
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080010",
+        "SRC-080011"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3006",
+      "name": "花展归途谈山茶花与相伴",
+      "unit": "BD-UNIT-3003",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080012",
+        "SRC-080013"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3005"
+      ]
+    },
+    {
+      "id": "BD-EVT-3007",
+      "name": "试听后的内部复盘",
+      "unit": "BD-UNIT-3004",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080015",
+        "SRC-080016"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3008",
+      "name": "在议论声中演给大众听",
+      "unit": "BD-UNIT-3004",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-080017",
+        "SRC-080018"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3007"
+      ]
+    },
+    {
+      "id": "BD-EVT-3009",
+      "name": "鸫没说出是哪支乐队要停",
+      "unit": "BD-UNIT-3005",
+      "participants": [
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080019",
+        "SRC-080020"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3010",
+      "name": "鸫在屋顶留住兰",
+      "unit": "BD-UNIT-3005",
+      "participants": [
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080022",
+        "SRC-080023"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3009"
+      ]
+    },
+    {
+      "id": "BD-EVT-3011",
+      "name": "八强赛前约用声音争执",
+      "unit": "BD-UNIT-3006",
+      "participants": [
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080024",
+        "SRC-080025"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3012",
+      "name": "从观众席听见两把吉他交锋",
+      "unit": "BD-UNIT-3006",
+      "participants": [
+        {
+          "person": "BD-CHAR-0127",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0146",
+          "role": "audience"
+        },
+        {
+          "person": "BD-CHAR-0148",
+          "role": "audience"
+        },
+        {
+          "person": "BD-CHAR-0150",
+          "role": "audience"
+        }
+      ],
+      "sources": [
+        "SRC-080027",
+        "SRC-080028"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014",
+        "BD-BAND-0013"
+      ],
+      "after": [
+        "BD-EVT-3011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3013",
+      "name": "获胜后的兰听回摩卡的意思",
+      "unit": "BD-UNIT-3006",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080029",
+        "SRC-080030"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3012"
+      ]
+    },
+    {
+      "id": "BD-EVT-3014",
+      "name": "绯玛丽打电话邀请兰看演出",
+      "unit": "BD-UNIT-3007",
+      "participants": [
+        {
+          "person": "BD-CHAR-0128",
+          "role": "caller"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "receiver"
+        }
+      ],
+      "sources": [
+        "SRC-080031",
+        "SRC-080032"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3015",
+      "name": "兰在台下看现在的四人",
+      "unit": "BD-UNIT-3007",
+      "participants": [
+        {
+          "person": "BD-CHAR-0126",
+          "role": "audience"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-080033",
+        "SRC-080034"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3016",
+      "name": "写词的本子和吹走的纸",
+      "unit": "BD-UNIT-3008",
+      "participants": [
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080035",
+        "SRC-080036"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3017",
+      "name": "摩卡开始留下自己的笔记",
+      "unit": "BD-UNIT-3008",
+      "participants": [
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080038",
+        "SRC-080039"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3018",
+      "name": "两个人为海报临时留宿",
+      "unit": "BD-UNIT-3009",
+      "participants": [
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080040",
+        "SRC-080041"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3019"
+      ]
+    },
+    {
+      "id": "BD-EVT-3019",
+      "name": "从文化祭的台上退回屋顶",
+      "unit": "BD-UNIT-3009",
+      "participants": [
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080042",
+        "SRC-080043"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3020",
+      "name": "旅行里能在朋友面前哭",
+      "unit": "BD-UNIT-3010",
+      "participants": [
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ]
+    },
+    {
+      "id": "BD-EVT-3021",
+      "name": "修学旅行的最后一天",
+      "unit": "BD-UNIT-3010",
+      "participants": [
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080046",
+        "SRC-080047"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0014"
+      ],
+      "after": [
+        "BD-EVT-3020"
+      ]
+    },
+    {
+      "id": "BD-EVT-3022",
+      "name": "偶像得知自己崇拜的团要解散",
+      "unit": "BD-UNIT-3011",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080048",
+        "SRC-080049"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3023",
+      "name": "日菜谈起为什么开始弹吉他",
+      "unit": "BD-UNIT-3011",
+      "participants": [
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0137",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080050",
+        "SRC-080051"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3022"
+      ]
+    },
+    {
+      "id": "BD-EVT-3024",
+      "name": "伊芙在咖啡店坦白给朋友扯过谎",
+      "unit": "BD-UNIT-3012",
+      "participants": [
+        {
+          "person": "BD-CHAR-0135",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0134",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0122",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3025",
+      "name": "汉妮早已看穿伊芙的隐瞒",
+      "unit": "BD-UNIT-3012",
+      "participants": [
+        {
+          "person": "BD-CHAR-0135",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080055",
+        "SRC-080056"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3024"
+      ]
+    },
+    {
+      "id": "BD-EVT-3026",
+      "name": "彩向打扫场地的伊芙说不安",
+      "unit": "BD-UNIT-3013",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0135",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080057",
+        "SRC-080058"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3027",
+      "name": "千圣在电影工作现场说真心话",
+      "unit": "BD-UNIT-3013",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080059",
+        "SRC-080060"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3026"
+      ]
+    },
+    {
+      "id": "BD-EVT-3028",
+      "name": "千圣跑出事务所后向大家开口",
+      "unit": "BD-UNIT-3014",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080061",
+        "SRC-080062"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3029",
+      "name": "日菜和麻弥向外团取经",
+      "unit": "BD-UNIT-3014",
+      "participants": [
+        {
+          "person": "BD-CHAR-0134",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080063",
+        "SRC-080064"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3028"
+      ]
+    },
+    {
+      "id": "BD-EVT-3030",
+      "name": "五人为迷你专辑讨论写词",
+      "unit": "BD-UNIT-3015",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0134",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0135",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080065",
+        "SRC-080066"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3031",
+      "name": "日菜写给脑海中的粉丝",
+      "unit": "BD-UNIT-3015",
+      "participants": [
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080067",
+        "SRC-080068"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3030"
+      ]
+    },
+    {
+      "id": "BD-EVT-3032",
+      "name": "巡演接近尾声时翻开梦想本",
+      "unit": "BD-UNIT-3016",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080070",
+        "SRC-080071"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ]
+    },
+    {
+      "id": "BD-EVT-3033",
+      "name": "彩向千圣解释为什么买很厚的本子",
+      "unit": "BD-UNIT-3016",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080072",
+        "SRC-080073"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0015"
+      ],
+      "after": [
+        "BD-EVT-3032"
+      ]
+    },
+    {
+      "id": "BD-EVT-3034",
+      "name": "舞步卡住后的可乐饼邀约",
+      "unit": "BD-UNIT-3017",
+      "participants": [
+        {
+          "person": "BD-CHAR-0143",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0145",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080075",
+        "SRC-080076"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3035",
+      "name": "薰向为音乐剧帮忙的人道谢",
+      "unit": "BD-UNIT-3017",
+      "participants": [
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080077",
+        "SRC-080078"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3034"
+      ]
+    },
+    {
+      "id": "BD-EVT-3036",
+      "name": "花音在城里迷路",
+      "unit": "BD-UNIT-3018",
+      "participants": [
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080079",
+        "SRC-080080"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3037",
+      "name": "听见离别也不寂寞",
+      "unit": "BD-UNIT-3018",
+      "participants": [
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0145",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080081",
+        "SRC-080082"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3036"
+      ]
+    },
+    {
+      "id": "BD-EVT-3038",
+      "name": "妮可莉娜感谢大家给过她笑容",
+      "unit": "BD-UNIT-3019",
+      "participants": [
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0145",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0143",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3039",
+      "name": "以奥泽美咲本人站上舞台",
+      "unit": "BD-UNIT-3019",
+      "participants": [
+        {
+          "person": "BD-CHAR-0145",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-080086",
+        "SRC-080087"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3038"
+      ]
+    },
+    {
+      "id": "BD-EVT-3040",
+      "name": "第一次和海豚搭档打招呼",
+      "unit": "BD-UNIT-3020",
+      "participants": [
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080088",
+        "SRC-080089"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3041",
+      "name": "两人的海豚表演开场",
+      "unit": "BD-UNIT-3020",
+      "participants": [
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080090",
+        "SRC-080091"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3040"
+      ]
+    },
+    {
+      "id": "BD-EVT-3042",
+      "name": "讨论怎样把演出送到病室",
+      "unit": "BD-UNIT-3021",
+      "participants": [
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080092",
+        "SRC-080093"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3043",
+      "name": "美咲深夜回看米歇尔的配信",
+      "unit": "BD-UNIT-3021",
+      "participants": [
+        {
+          "person": "BD-CHAR-0145",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080094",
+        "SRC-080095"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3042"
+      ]
+    },
+    {
+      "id": "BD-EVT-3044",
+      "name": "到精肉店记录可乐饼",
+      "unit": "BD-UNIT-3022",
+      "participants": [
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0143",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0145",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080097",
+        "SRC-080098"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ]
+    },
+    {
+      "id": "BD-EVT-3045",
+      "name": "绘本到达哈皮内尔的孩子手里",
+      "unit": "BD-UNIT-3022",
+      "participants": [
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080100",
+        "SRC-080101"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0016"
+      ],
+      "after": [
+        "BD-EVT-3044"
+      ]
+    },
+    {
+      "id": "BD-EVT-3046",
+      "name": "画室里热与冷的争执",
+      "unit": "BD-UNIT-3023",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080102",
+        "SRC-080103"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3047",
+      "name": "真白去学生会室面对瑠唯",
+      "unit": "BD-UNIT-3023",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080104",
+        "SRC-080105"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3046"
+      ]
+    },
+    {
+      "id": "BD-EVT-3048",
+      "name": "校规公布后的冲突",
+      "unit": "BD-UNIT-3024",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080106",
+        "SRC-080107"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3049",
+      "name": "把乐队经验写进送审资料",
+      "unit": "BD-UNIT-3024",
+      "participants": [
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3048"
+      ]
+    },
+    {
+      "id": "BD-EVT-3050",
+      "name": "真白听见反对收集签名的意见",
+      "unit": "BD-UNIT-3025",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080111",
+        "SRC-080112"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3051",
+      "name": "发言之后收签进展转顺",
+      "unit": "BD-UNIT-3025",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3050"
+      ]
+    },
+    {
+      "id": "BD-EVT-3052",
+      "name": "真白把瑠唯的烦恼留在谈话里",
+      "unit": "BD-UNIT-3026",
+      "participants": [
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080115",
+        "SRC-080116"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3053",
+      "name": "真白请作曲者相信自己一步",
+      "unit": "BD-UNIT-3026",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080117",
+        "SRC-080118"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3052"
+      ]
+    },
+    {
+      "id": "BD-EVT-3054",
+      "name": "筑紫觉得自己的鼓谱还可以更难",
+      "unit": "BD-UNIT-3027",
+      "participants": [
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0155",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080120",
+        "SRC-080121"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3055",
+      "name": "真白隔天说了合奏听感",
+      "unit": "BD-UNIT-3027",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080123",
+        "SRC-080124"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3054"
+      ]
+    },
+    {
+      "id": "BD-EVT-3056",
+      "name": "透子邀请两人筹备夏季计划",
+      "unit": "BD-UNIT-3028",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080125",
+        "SRC-080126"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3057",
+      "name": "真白在旧同学面前想起初中",
+      "unit": "BD-UNIT-3028",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080127",
+        "SRC-080128"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3056"
+      ]
+    },
+    {
+      "id": "BD-EVT-3058",
+      "name": "真白离开练习与颜色退去",
+      "unit": "BD-UNIT-3028",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080129",
+        "SRC-080130"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3057"
+      ]
+    },
+    {
+      "id": "BD-EVT-3059",
+      "name": "以新曲创作为由安排校内合宿",
+      "unit": "BD-UNIT-3029",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080131",
+        "SRC-080132"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ]
+    },
+    {
+      "id": "BD-EVT-3060",
+      "name": "烟花之前说出了自己为何写不下去",
+      "unit": "BD-UNIT-3029",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080133",
+        "SRC-080134"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3059"
+      ]
+    },
+    {
+      "id": "BD-EVT-3061",
+      "name": "透子在烟花一幕向真白道歉",
+      "unit": "BD-UNIT-3029",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080135",
+        "SRC-080136"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3059"
+      ]
+    },
+    {
+      "id": "BD-EVT-3062",
+      "name": "重新写完的歌进入演出",
+      "unit": "BD-UNIT-3029",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080137",
+        "SRC-080138",
+        "SRC-080139"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3061",
+        "BD-EVT-3060"
+      ]
+    },
+    {
+      "id": "BD-EVT-3063",
+      "name": "沙绫与香澄登门找里美",
+      "unit": "BD-UNIT-3030",
+      "participants": [
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0121",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0123",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080140",
+        "SRC-080141"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3064",
+      "name": "有咲问自己是否根本不该留在队里",
+      "unit": "BD-UNIT-3030",
+      "participants": [
+        {
+          "person": "BD-CHAR-0125",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0121",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080142",
+        "SRC-080143"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ],
+      "after": [
+        "BD-EVT-3063"
+      ]
+    },
+    {
+      "id": "BD-EVT-3065",
+      "name": "友希那复盘观众为什么离场",
+      "unit": "BD-UNIT-3031",
+      "participants": [
+        {
+          "person": "BD-CHAR-0136",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080144",
+        "SRC-080145"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ]
+    },
+    {
+      "id": "BD-EVT-3066",
+      "name": "练习失衡，越来越难接受严厉要求",
+      "unit": "BD-UNIT-3031",
+      "participants": [
+        {
+          "person": "BD-CHAR-0139",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0136",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080146",
+        "SRC-080147"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ],
+      "after": [
+        "BD-EVT-3065"
+      ]
+    },
+    {
+      "id": "BD-EVT-3067",
+      "name": "香澄当面向店主争取直播",
+      "unit": "BD-UNIT-3032",
+      "participants": [
+        {
+          "person": "BD-CHAR-0121",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080148",
+        "SRC-080149"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3068",
+      "name": "里美把直播瓶颈讲给在国外的优里",
+      "unit": "BD-UNIT-3032",
+      "participants": [
+        {
+          "person": "BD-CHAR-0123",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080150",
+        "SRC-080151"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ],
+      "after": [
+        "BD-EVT-3067"
+      ]
+    },
+    {
+      "id": "BD-EVT-3069",
+      "name": "有意走职业路线时接到意外提议",
+      "unit": "BD-UNIT-3033",
+      "participants": [
+        {
+          "person": "BD-CHAR-0136",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080152",
+        "SRC-080153"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ]
+    },
+    {
+      "id": "BD-EVT-3070",
+      "name": "亚子与燐子各自听出合奏里的不同",
+      "unit": "BD-UNIT-3033",
+      "participants": [
+        {
+          "person": "BD-CHAR-0139",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0140",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080154",
+        "SRC-080155"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ],
+      "after": [
+        "BD-EVT-3069"
+      ]
+    },
+    {
+      "id": "BD-EVT-3071",
+      "name": "多惠与瑞依回顾小时候的约定",
+      "unit": "BD-UNIT-3034",
+      "participants": [
+        {
+          "person": "BD-CHAR-0122",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080156",
+        "SRC-080157"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013",
+        "BD-BAND-0011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3072",
+      "name": "先征得两团许可再做一日限定",
+      "unit": "BD-UNIT-3034",
+      "participants": [
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0122",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080158",
+        "SRC-080159"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013",
+        "BD-BAND-0011"
+      ],
+      "after": [
+        "BD-EVT-3071"
+      ]
+    },
+    {
+      "id": "BD-EVT-3073",
+      "name": "知由关进柜子后其他人决定行动",
+      "unit": "BD-UNIT-3035",
+      "participants": [
+        {
+          "person": "BD-CHAR-0150",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080161",
+        "SRC-080162"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ]
+    },
+    {
+      "id": "BD-EVT-3074",
+      "name": "四人带着写好的新曲来敲门",
+      "unit": "BD-UNIT-3035",
+      "participants": [
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0150",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080163",
+        "SRC-080164"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ],
+      "after": [
+        "BD-EVT-3073"
+      ]
+    },
+    {
+      "id": "BD-EVT-3075",
+      "name": "沙绫在羽泽咖啡店谈进路",
+      "unit": "BD-UNIT-3036",
+      "participants": [
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080166",
+        "SRC-080167"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3076",
+      "name": "里美在公园听沙绫说出苦处",
+      "unit": "BD-UNIT-3036",
+      "participants": [
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0123",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080168",
+        "SRC-080169"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ],
+      "after": [
+        "BD-EVT-3075"
+      ]
+    },
+    {
+      "id": "BD-EVT-3077",
+      "name": "视频会议提及早宫",
+      "unit": "BD-UNIT-3037",
+      "participants": [
+        {
+          "person": "BD-CHAR-0150",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080170",
+        "SRC-080171"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ]
+    },
+    {
+      "id": "BD-EVT-3078",
+      "name": "自主练完让瑞依复盘",
+      "unit": "BD-UNIT-3037",
+      "participants": [
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0148",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080172",
+        "SRC-080173"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ],
+      "after": [
+        "BD-EVT-3077"
+      ]
+    },
+    {
+      "id": "BD-EVT-3079",
+      "name": "莉莎提出辞去作词",
+      "unit": "BD-UNIT-3038",
+      "participants": [
+        {
+          "person": "BD-CHAR-0138",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080174",
+        "SRC-080175"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ]
+    },
+    {
+      "id": "BD-EVT-3080",
+      "name": "友希那在公园听到莉莎停写的理由",
+      "unit": "BD-UNIT-3038",
+      "participants": [
+        {
+          "person": "BD-CHAR-0138",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0136",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080177",
+        "SRC-080178"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0012"
+      ],
+      "after": [
+        "BD-EVT-3079"
+      ]
+    },
+    {
+      "id": "BD-EVT-3081",
+      "name": "录音棚的外援工作",
+      "unit": "BD-UNIT-3039",
+      "participants": [
+        {
+          "person": "BD-CHAR-0148",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080179",
+        "SRC-080180"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ]
+    },
+    {
+      "id": "BD-EVT-3082",
+      "name": "MASKING 告诉 LOCK 自己的烦恼",
+      "unit": "BD-UNIT-3039",
+      "participants": [
+        {
+          "person": "BD-CHAR-0148",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0147",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080181",
+        "SRC-080182"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0013"
+      ],
+      "after": [
+        "BD-EVT-3081"
+      ]
+    },
+    {
+      "id": "BD-EVT-3083",
+      "name": "申请入学时谈各自志望校",
+      "unit": "BD-UNIT-3040",
+      "participants": [
+        {
+          "person": "BD-CHAR-0121",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080183",
+        "SRC-080184"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ]
+    },
+    {
+      "id": "BD-EVT-3084",
+      "name": "沙绫替大家看包时听见有咲的顾虑",
+      "unit": "BD-UNIT-3040",
+      "participants": [
+        {
+          "person": "BD-CHAR-0125",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080185",
+        "SRC-080186"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0011"
+      ],
+      "after": [
+        "BD-EVT-3083"
+      ]
+    },
+    {
+      "id": "BD-EVT-3085",
+      "name": "日菜与心为天文社拉观众",
+      "unit": "BD-UNIT-3041",
+      "participants": [
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080187",
+        "SRC-080188"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3086",
+      "name": "纱夜提议从冬季星座开始",
+      "unit": "BD-UNIT-3041",
+      "participants": [
+        {
+          "person": "BD-CHAR-0137",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0141",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0138",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BD-EVT-3085"
+      ]
+    },
+    {
+      "id": "BD-EVT-3087",
+      "name": "沙绫与巴先去找鸫",
+      "unit": "BD-UNIT-3042",
+      "participants": [
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080192",
+        "SRC-080193"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3088",
+      "name": "在服装店门口会合",
+      "unit": "BD-UNIT-3042",
+      "participants": [
+        {
+          "person": "BD-CHAR-0124",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0143",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0139",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080194",
+        "SRC-080195"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3087"
+      ]
+    },
+    {
+      "id": "BD-EVT-3089",
+      "name": "高三的 Afterglow 在家庭餐厅聊变化",
+      "unit": "BD-UNIT-3043",
+      "participants": [
+        {
+          "person": "BD-CHAR-0128",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0126",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0129",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0130",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080196",
+        "SRC-080197"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3090",
+      "name": "千圣与花音采购新居用品",
+      "unit": "BD-UNIT-3043",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080198",
+        "SRC-080199"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3091",
+      "name": "七深与筑紫聊打工的变化",
+      "unit": "BD-UNIT-3043",
+      "participants": [
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080201",
+        "SRC-080202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3092",
+      "name": "清早便利店遇见通宵后的对方",
+      "unit": "BD-UNIT-3044",
+      "participants": [
+        {
+          "person": "BD-CHAR-0137",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0127",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080203",
+        "SRC-080204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3093",
+      "name": "假期越大真白越紧张",
+      "unit": "BD-UNIT-3044",
+      "participants": [
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080205",
+        "SRC-080206"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3092"
+      ]
+    },
+    {
+      "id": "BD-EVT-3094",
+      "name": "瑞依到燐子家借浴衣",
+      "unit": "BD-UNIT-3045",
+      "participants": [
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0140",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080207",
+        "SRC-080208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3095",
+      "name": "日菜拉着瑞依逛自己想逛的摊",
+      "unit": "BD-UNIT-3045",
+      "participants": [
+        {
+          "person": "BD-CHAR-0132",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0146",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080209",
+        "SRC-080210"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3094"
+      ]
+    },
+    {
+      "id": "BD-EVT-3096",
+      "name": "七深在新年街上遇见走失的花音",
+      "unit": "BD-UNIT-3046",
+      "participants": [
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080211",
+        "SRC-080212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3097",
+      "name": "七深在神社找到花音",
+      "unit": "BD-UNIT-3046",
+      "participants": [
+        {
+          "person": "BD-CHAR-0153",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0144",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080213",
+        "SRC-080214"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3096"
+      ]
+    },
+    {
+      "id": "BD-EVT-3098",
+      "name": "彩先看出知由和平常不同",
+      "unit": "BD-UNIT-3047",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0150",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080216",
+        "SRC-080217"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3099",
+      "name": "圣诞派对从做蛋糕开始",
+      "unit": "BD-UNIT-3047",
+      "participants": [
+        {
+          "person": "BD-CHAR-0131",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0150",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080218",
+        "SRC-080219"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3098"
+      ]
+    },
+    {
+      "id": "BD-EVT-3100",
+      "name": "千圣到羽丘客串朱丽叶",
+      "unit": "BD-UNIT-3048",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080220",
+        "SRC-080221"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3101",
+      "name": "文化祭谢幕后聊到旧称呼",
+      "unit": "BD-UNIT-3048",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0138",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080222",
+        "SRC-080223"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3100"
+      ]
+    },
+    {
+      "id": "BD-EVT-3102",
+      "name": "千圣请薰帮自己读台词",
+      "unit": "BD-UNIT-3049",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080224",
+        "SRC-080225"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-EVT-3103",
+      "name": "两位演员在当下谈幼年",
+      "unit": "BD-UNIT-3049",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080227",
+        "SRC-080228"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-3102"
+      ]
+    },
+    {
+      "id": "BD-EVT-3104",
+      "name": "薰送来一封公演邀请",
+      "unit": "BD-UNIT-3050",
+      "participants": [
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080229",
+        "SRC-080230"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3105",
+      "name": "千圣在递交志愿前说出犹豫",
+      "unit": "BD-UNIT-3050",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0134",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0135",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080231",
+        "SRC-080232"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BD-EVT-3104"
+      ]
+    },
+    {
+      "id": "BD-EVT-3106",
+      "name": "公园里的两人排练来了小观众",
+      "unit": "BD-UNIT-3051",
+      "participants": [
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080233",
+        "SRC-080234"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-3107",
+      "name": "两位演员提前进场试更冒险的演法",
+      "unit": "BD-UNIT-3051",
+      "participants": [
+        {
+          "person": "BD-CHAR-0142",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0133",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-080235",
+        "SRC-080236"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BD-EVT-3106"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-3001",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "回忆里，初二始业式之后兰显得没精神，巴等人注意到，她们还没找到新的相处办法。",
+      "event": "BD-EVT-3001",
+      "revealed_in": "BD-UNIT-3001",
+      "sources": [
+        "SRC-080001",
+        "SRC-080002"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3002",
+      "subject": "BD-CHAR-0126",
+      "kind": "interpretation",
+      "text": "固定的生活先被排课改变，组团才成为五人给彼此留出共同时间的做法。",
+      "event": "BD-EVT-3001",
+      "revealed_in": "BD-UNIT-3001",
+      "sources": [
+        "SRC-080003",
+        "SRC-080002"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3003",
+      "subject": "BD-CHAR-0130",
+      "kind": "fact",
+      "text": "五人久违凑在一起，找到即使不在一班也可以相处的办法，后来共同组团。",
+      "event": "BD-EVT-3002",
+      "revealed_in": "BD-UNIT-3001",
+      "sources": [
+        "SRC-080004",
+        "SRC-080005"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3004",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "放久了才再次凑齐的五人看到兰拿出的歌词，这一次未能像以往那样顺利进入制作。",
+      "event": "BD-EVT-3003",
+      "revealed_in": "BD-UNIT-3002",
+      "sources": [
+        "SRC-080006",
+        "SRC-080007"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3005",
+      "subject": "BD-CHAR-0127",
+      "kind": "fact",
+      "text": "摩卡维持平常的态度，莉莎在相处中仍看出她有异样。",
+      "event": "BD-EVT-3004",
+      "revealed_in": "BD-UNIT-3002",
+      "sources": [
+        "SRC-080008",
+        "SRC-080009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3006",
+      "subject": "BD-CHAR-0130",
+      "kind": "fact",
+      "text": "鸫在路上遇见兰，把摩卡近来不对劲这件事告诉她。",
+      "event": "BD-EVT-3005",
+      "revealed_in": "BD-UNIT-3003",
+      "sources": [
+        "SRC-080010",
+        "SRC-080011"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3007",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "在花展后的归途，兰当面回数摩卡陪过自己的几件小事，向她道谢。",
+      "event": "BD-EVT-3006",
+      "revealed_in": "BD-UNIT-3003",
+      "sources": [
+        "SRC-080012",
+        "SRC-080013"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3008",
+      "subject": "BD-CHAR-0126",
+      "kind": "interpretation",
+      "text": "兰能够以明确感谢拉近关系，同时保留不追问对方的界线。",
+      "event": "BD-EVT-3006",
+      "revealed_in": "BD-UNIT-3003",
+      "sources": [
+        "SRC-080014",
+        "SRC-080013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3009",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "试音之后队员回顾当时的情况，夸赞兰当场的勇气。",
+      "event": "BD-EVT-3007",
+      "revealed_in": "BD-UNIT-3004",
+      "sources": [
+        "SRC-080015",
+        "SRC-080016"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3010",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "Afterglow 出现在 GIRLS JAM 舞台上时，观众席起了议论，五人依然全力演奏。",
+      "event": "BD-EVT-3008",
+      "revealed_in": "BD-UNIT-3004",
+      "sources": [
+        "SRC-080017",
+        "SRC-080018"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3011",
+      "subject": "BD-CHAR-0130",
+      "kind": "fact",
+      "text": "沙绫碰见鸫时，鸫问她是否想过乐队会持续多久，并说自己害怕乐队突然结束。",
+      "event": "BD-EVT-3009",
+      "revealed_in": "BD-UNIT-3005",
+      "sources": [
+        "SRC-080019",
+        "SRC-080020"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3012",
+      "subject": "BD-CHAR-0130",
+      "kind": "interpretation",
+      "text": "鸫先向沙绫询问持续时间，这种借旁人的故事说自己的方法，给后续直面兰留出了缓冲。",
+      "event": "BD-EVT-3009",
+      "revealed_in": "BD-UNIT-3005",
+      "sources": [
+        "SRC-080021",
+        "SRC-080020"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3013",
+      "subject": "BD-CHAR-0130",
+      "kind": "fact",
+      "text": "屋顶突然下雨，鸫鼓起勇气叫住兰。",
+      "event": "BD-EVT-3010",
+      "revealed_in": "BD-UNIT-3005",
+      "sources": [
+        "SRC-080022",
+        "SRC-080023"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3014",
+      "subject": "BD-CHAR-0127",
+      "kind": "fact",
+      "text": "八强赛登台前，摩卡直接对兰提出要用自己的声音和她较量，兰答应放开来演。",
+      "event": "BD-EVT-3011",
+      "revealed_in": "BD-UNIT-3006",
+      "sources": [
+        "SRC-080024",
+        "SRC-080025"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3015",
+      "subject": "BD-CHAR-0127",
+      "kind": "interpretation",
+      "text": "舞台上的公开对抗可以读作一次私人交流，台下知道声音不寻常，台上当事人知道摩卡事前提出过什么。",
+      "event": "BD-EVT-3011",
+      "revealed_in": "BD-UNIT-3006",
+      "sources": [
+        "SRC-080026",
+        "SRC-080025"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3016",
+      "subject": "BD-CHAR-0127",
+      "kind": "fact",
+      "text": "正式演出时，两把吉他顶在一起，观众席上的 MASKING、LAYER 和知由都听见了。",
+      "event": "BD-EVT-3012",
+      "revealed_in": "BD-UNIT-3006",
+      "sources": [
+        "SRC-080027",
+        "SRC-080028"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3017",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "Afterglow 八强赛获胜后，兰回想摩卡的声音并作出某种决定。",
+      "event": "BD-EVT-3013",
+      "revealed_in": "BD-UNIT-3006",
+      "sources": [
+        "SRC-080029",
+        "SRC-080030"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3018",
+      "subject": "BD-CHAR-0128",
+      "kind": "fact",
+      "text": "绯玛丽在电话里邀请兰看她们四人的演出。",
+      "event": "BD-EVT-3014",
+      "revealed_in": "BD-UNIT-3007",
+      "sources": [
+        "SRC-080031",
+        "SRC-080032"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3019",
+      "subject": "BD-CHAR-0126",
+      "kind": "fact",
+      "text": "正式演出时绯玛丽等四人上台，兰站在台下仰望她们。",
+      "event": "BD-EVT-3015",
+      "revealed_in": "BD-UNIT-3007",
+      "sources": [
+        "SRC-080033",
+        "SRC-080034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3020",
+      "subject": "BD-CHAR-0127",
+      "kind": "fact",
+      "text": "屋顶上兰用本子记歌词，摩卡在讲义背面记旋律片段。纸被吹走，兰提议下去找，摩卡说记得住时自然还会想起来，没必要去找。",
+      "event": "BD-EVT-3016",
+      "revealed_in": "BD-UNIT-3008",
+      "sources": [
+        "SRC-080035",
+        "SRC-080036"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3021",
+      "subject": "BD-CHAR-0127",
+      "kind": "interpretation",
+      "text": "两人把作品记录在不同介质上，既有对记录的不同态度，也让关系能通过一张微不足道的纸表现出来。",
+      "event": "BD-EVT-3016",
+      "revealed_in": "BD-UNIT-3008",
+      "sources": [
+        "SRC-080037",
+        "SRC-080036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3022",
+      "subject": "BD-CHAR-0127",
+      "kind": "fact",
+      "text": "摩卡拿到自己的本子，开始把她的东西写进去。",
+      "event": "BD-EVT-3017",
+      "revealed_in": "BD-UNIT-3008",
+      "sources": [
+        "SRC-080038",
+        "SRC-080039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3023",
+      "subject": "BD-CHAR-0129",
+      "kind": "fact",
+      "text": "巴去摩卡房间赶海报，进门差点踩到书。两人一起翻设计资料没有定下方案，便聊到初二文化祭那次紧赶慢赶的首次演出。",
+      "event": "BD-EVT-3018",
+      "revealed_in": "BD-UNIT-3009",
+      "sources": [
+        "SRC-080040",
+        "SRC-080041"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3024",
+      "subject": "BD-CHAR-0129",
+      "kind": "fact",
+      "text": "回忆的校园演出结束，五人回屋顶一起看晚霞。",
+      "event": "BD-EVT-3019",
+      "revealed_in": "BD-UNIT-3009",
+      "sources": [
+        "SRC-080042",
+        "SRC-080043"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3025",
+      "subject": "BD-CHAR-0128",
+      "kind": "fact",
+      "text": "修学旅行的夜里，绯玛丽承认原本请巴帮她维持热闹，因为越开心越想到要告别。兰让她难过时就在朋友面前哭。",
+      "event": "BD-EVT-3020",
+      "revealed_in": "BD-UNIT-3010",
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3026",
+      "subject": "BD-CHAR-0128",
+      "kind": "fact",
+      "text": "来到修学旅行的最后一天，绯玛丽在一片开阔景色前继续回望这趟旅程。",
+      "event": "BD-EVT-3021",
+      "revealed_in": "BD-UNIT-3010",
+      "sources": [
+        "SRC-080046",
+        "SRC-080047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3027",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "彩得知自己憧憬的偶像组合将解散。",
+      "event": "BD-EVT-3022",
+      "revealed_in": "BD-UNIT-3011",
+      "sources": [
+        "SRC-080048",
+        "SRC-080049"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3028",
+      "subject": "BD-CHAR-0132",
+      "kind": "fact",
+      "text": "日菜向姐姐纱夜讲了自己刚开始学吉他的原因。",
+      "event": "BD-EVT-3023",
+      "revealed_in": "BD-UNIT-3011",
+      "sources": [
+        "SRC-080050",
+        "SRC-080051"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3029",
+      "subject": "BD-CHAR-0135",
+      "kind": "fact",
+      "text": "在羽泽咖啡店，伊芙告诉聚在桌边的朋友，她初到日本时朋友很少，却向芬兰朋友汉妮说自己交了许多朋友，好让对方放心。",
+      "event": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3030",
+      "subject": "BD-CHAR-0135",
+      "kind": "interpretation",
+      "text": "伊芙的武士道把一件本想保护朋友的善意谎言变成她必须亲口说明的事。",
+      "event": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "sources": [
+        "SRC-080054",
+        "SRC-080053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3031",
+      "subject": "BD-CHAR-0135",
+      "kind": "fact",
+      "text": "伊芙在招待汉妮的时候知道，汉妮早就察觉自己说了假话。",
+      "event": "BD-EVT-3025",
+      "revealed_in": "BD-UNIT-3012",
+      "sources": [
+        "SRC-080055",
+        "SRC-080056"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3032",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "得知暂停活动的消息后，彩对正在打扫练习室的伊芙说出不安。",
+      "event": "BD-EVT-3026",
+      "revealed_in": "BD-UNIT-3013",
+      "sources": [
+        "SRC-080057",
+        "SRC-080058"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3033",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "夹在合同公演准备与电影工作之间，千圣向工作人员讲出真心话。",
+      "event": "BD-EVT-3027",
+      "revealed_in": "BD-UNIT-3013",
+      "sources": [
+        "SRC-080059",
+        "SRC-080060"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3034",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "彩等人追上跑出事务所的千圣，千圣这才断断续续地说出自己离开的原因。",
+      "event": "BD-EVT-3028",
+      "revealed_in": "BD-UNIT-3014",
+      "sources": [
+        "SRC-080061",
+        "SRC-080062"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3035",
+      "subject": "BD-CHAR-0134",
+      "kind": "fact",
+      "text": "麻弥和日菜为向 Afterglow 打听，到屋顶去找她们。",
+      "event": "BD-EVT-3029",
+      "revealed_in": "BD-UNIT-3014",
+      "sources": [
+        "SRC-080063",
+        "SRC-080064"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3036",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "迷你专辑制作敲定后，五人讨论各自作词的方向。",
+      "event": "BD-EVT-3030",
+      "revealed_in": "BD-UNIT-3015",
+      "sources": [
+        "SRC-080065",
+        "SRC-080066"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3037",
+      "subject": "BD-CHAR-0132",
+      "kind": "fact",
+      "text": "千圣私下向日菜请教，日菜说自己写词时先想到粉丝，然后把浮现的词写下来。",
+      "event": "BD-EVT-3031",
+      "revealed_in": "BD-UNIT-3015",
+      "sources": [
+        "SRC-080067",
+        "SRC-080068"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3038",
+      "subject": "BD-CHAR-0133",
+      "kind": "interpretation",
+      "text": "职业演员的熟练与写自己的词时是否自在是两种能力，千圣公开工作的专业度并不会替她解决表达问题。",
+      "event": "BD-EVT-3031",
+      "revealed_in": "BD-UNIT-3015",
+      "sources": [
+        "SRC-080069",
+        "SRC-080068"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3039",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "巡演进入最后一段时，彩翻开已经有段时间没看的梦想笔记。",
+      "event": "BD-EVT-3032",
+      "revealed_in": "BD-UNIT-3016",
+      "sources": [
+        "SRC-080070",
+        "SRC-080071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3040",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "彩对千圣说，自己挑一个很厚的梦想笔记，是因为相信今后还会有新梦想，不想碰到页数不够。",
+      "event": "BD-EVT-3033",
+      "revealed_in": "BD-UNIT-3016",
+      "sources": [
+        "SRC-080072",
+        "SRC-080073"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3041",
+      "subject": "BD-CHAR-0131",
+      "kind": "interpretation",
+      "text": "笔记里预留的空白有助于她把刚实现的目标理解成一段过程。",
+      "event": "BD-EVT-3033",
+      "revealed_in": "BD-UNIT-3016",
+      "sources": [
+        "SRC-080074",
+        "SRC-080073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3042",
+      "subject": "BD-CHAR-0143",
+      "kind": "fact",
+      "text": "看到绯玛丽为舞步发愁，育美邀请她和身边的人来自己家吃父亲做的可乐饼。",
+      "event": "BD-EVT-3034",
+      "revealed_in": "BD-UNIT-3017",
+      "sources": [
+        "SRC-080075",
+        "SRC-080076"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3043",
+      "subject": "BD-CHAR-0142",
+      "kind": "fact",
+      "text": "白色情人节音乐剧成功演完，薰向伸手帮她的大家道谢。",
+      "event": "BD-EVT-3035",
+      "revealed_in": "BD-UNIT-3017",
+      "sources": [
+        "SRC-080077",
+        "SRC-080078"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3044",
+      "subject": "BD-CHAR-0144",
+      "kind": "fact",
+      "text": "花音在王城里走丢，遇见帮她的人。",
+      "event": "BD-EVT-3036",
+      "revealed_in": "BD-UNIT-3018",
+      "sources": [
+        "SRC-080079",
+        "SRC-080080"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3045",
+      "subject": "BD-CHAR-0141",
+      "kind": "fact",
+      "text": "心说，即使与大家分开也不寂寞。听到这话的美咲等人难掩动摇。",
+      "event": "BD-EVT-3037",
+      "revealed_in": "BD-UNIT-3018",
+      "sources": [
+        "SRC-080081",
+        "SRC-080082"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3046",
+      "subject": "BD-CHAR-0141",
+      "kind": "interpretation",
+      "text": "心把对方是否因相聚而快乐放在前面，她的朋友还需要确认自己的不可替代性。",
+      "event": "BD-EVT-3037",
+      "revealed_in": "BD-UNIT-3018",
+      "sources": [
+        "SRC-080083",
+        "SRC-080082"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3047",
+      "subject": "BD-CHAR-0141",
+      "kind": "fact",
+      "text": "演出前，妮可莉娜向 Hello Happy 五人道谢，说她们此前给自己的世界带来了很多笑容。",
+      "event": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3048",
+      "subject": "BD-CHAR-0145",
+      "kind": "fact",
+      "text": "美咲首次以奥泽美咲本人的身份登台。",
+      "event": "BD-EVT-3039",
+      "revealed_in": "BD-UNIT-3019",
+      "sources": [
+        "SRC-080086",
+        "SRC-080087"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3049",
+      "subject": "BD-CHAR-0144",
+      "kind": "fact",
+      "text": "花音和心决定体验做海豚表演训练员，先去跟两只海豚打招呼。",
+      "event": "BD-EVT-3040",
+      "revealed_in": "BD-UNIT-3020",
+      "sources": [
+        "SRC-080088",
+        "SRC-080089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3050",
+      "subject": "BD-CHAR-0144",
+      "kind": "fact",
+      "text": "最终轮到花音与心的海豚表演开场。",
+      "event": "BD-EVT-3041",
+      "revealed_in": "BD-UNIT-3020",
+      "sources": [
+        "SRC-080090",
+        "SRC-080091"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3051",
+      "subject": "BD-CHAR-0142",
+      "kind": "fact",
+      "text": "团员讨论如何给在病室的薰的粉丝带去笑容。",
+      "event": "BD-EVT-3042",
+      "revealed_in": "BD-UNIT-3021",
+      "sources": [
+        "SRC-080092",
+        "SRC-080093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3052",
+      "subject": "BD-CHAR-0145",
+      "kind": "fact",
+      "text": "美咲在家深夜整理请求，起初拿旧配信当背景音，结果看得入神，评论一条也没整理好。",
+      "event": "BD-EVT-3043",
+      "revealed_in": "BD-UNIT-3021",
+      "sources": [
+        "SRC-080094",
+        "SRC-080095"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3053",
+      "subject": "BD-CHAR-0145",
+      "kind": "interpretation",
+      "text": "玩偶的外形既是演出手段，也是美咲调节自己在公共场合暴露程度的手段。",
+      "event": "BD-EVT-3043",
+      "revealed_in": "BD-UNIT-3021",
+      "sources": [
+        "SRC-080096",
+        "SRC-080095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3054",
+      "subject": "BD-CHAR-0144",
+      "kind": "fact",
+      "text": "五人从商店街开始为绘本收集回忆，心想把北泽家的可乐饼画进去，还提议由花音当绘本的负责人。",
+      "event": "BD-EVT-3044",
+      "revealed_in": "BD-UNIT-3022",
+      "sources": [
+        "SRC-080097",
+        "SRC-080098"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3055",
+      "subject": "BD-CHAR-0144",
+      "kind": "interpretation",
+      "text": "由花音主导绘本可以串起她平时的观察与团体认可，责任也有机会落到黏土、纸样和版面之外的日常选择里。",
+      "event": "BD-EVT-3044",
+      "revealed_in": "BD-UNIT-3022",
+      "sources": [
+        "SRC-080099",
+        "SRC-080098"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3056",
+      "subject": "BD-CHAR-0144",
+      "kind": "fact",
+      "text": "哈皮内尔王国出现花音的绘本，孩子们笑着阅读。",
+      "event": "BD-EVT-3045",
+      "revealed_in": "BD-UNIT-3022",
+      "sources": [
+        "SRC-080100",
+        "SRC-080101"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3057",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "透子与瑠唯一来到画室便在争论，透子越说越急，瑠唯相对镇静。",
+      "event": "BD-EVT-3046",
+      "revealed_in": "BD-UNIT-3023",
+      "sources": [
+        "SRC-080102",
+        "SRC-080103"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3058",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白到学生会室找瑠唯道歉，瑠唯在那里对她说起自己的想法。",
+      "event": "BD-EVT-3047",
+      "revealed_in": "BD-UNIT-3023",
+      "sources": [
+        "SRC-080104",
+        "SRC-080105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3059",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "理事会公布消息后，透子与瑠唯围绕校规发生冲突。",
+      "event": "BD-EVT-3048",
+      "revealed_in": "BD-UNIT-3024",
+      "sources": [
+        "SRC-080106",
+        "SRC-080107"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3060",
+      "subject": "BD-CHAR-0155",
+      "kind": "fact",
+      "text": "瑠唯说明审查会每月举行两次，下次就在下周。她请大家回忆参加乐队之后怎样变了，选出有用的例子，然后由她整理成申请资料。",
+      "event": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3061",
+      "subject": "BD-CHAR-0154",
+      "kind": "interpretation",
+      "text": "校规冲突逼团员从彼此吵对错改成用材料说明校外活动的价值。",
+      "event": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "sources": [
+        "SRC-080110",
+        "SRC-080109"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3062",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "为月之森音乐祭收集签名期间，真白听了持反对意见学生的想法。",
+      "event": "BD-EVT-3050",
+      "revealed_in": "BD-UNIT-3025",
+      "sources": [
+        "SRC-080111",
+        "SRC-080112"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3063",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "听过真白演讲的学生带着签好的表来找成员，还主动表示会从第二天起分发请愿表。",
+      "event": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3064",
+      "subject": "BD-CHAR-0155",
+      "kind": "fact",
+      "text": "真白听过瑠唯的烦恼，暂时没有把她说的事告知队友。",
+      "event": "BD-EVT-3052",
+      "revealed_in": "BD-UNIT-3026",
+      "sources": [
+        "SRC-080115",
+        "SRC-080116"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3065",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白鼓励瑠唯即使还没法确认选择对不对，也试着往自己看中的方向走。",
+      "event": "BD-EVT-3053",
+      "revealed_in": "BD-UNIT-3026",
+      "sources": [
+        "SRC-080117",
+        "SRC-080118"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3066",
+      "subject": "BD-CHAR-0151",
+      "kind": "interpretation",
+      "text": "此前需要别人为她确认长处的人，也可以成为瑠唯在创作上愿意听取的一方。",
+      "event": "BD-EVT-3053",
+      "revealed_in": "BD-UNIT-3026",
+      "sources": [
+        "SRC-080119",
+        "SRC-080118"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3067",
+      "subject": "BD-CHAR-0154",
+      "kind": "fact",
+      "text": "筑紫为两团公演向瑠唯提出，提高自己的声部难度。",
+      "event": "BD-EVT-3054",
+      "revealed_in": "BD-UNIT-3027",
+      "sources": [
+        "SRC-080120",
+        "SRC-080121"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3068",
+      "subject": "BD-CHAR-0154",
+      "kind": "interpretation",
+      "text": "筑紫提出的是以增加难度表达承担，瑠唯评估的是目前整体乐队需要的谱。",
+      "event": "BD-EVT-3054",
+      "revealed_in": "BD-UNIT-3027",
+      "sources": [
+        "SRC-080122",
+        "SRC-080121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3069",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "次日早上，真白偶遇筑紫，向她说起自己听完前一天合奏的感受。",
+      "event": "BD-EVT-3055",
+      "revealed_in": "BD-UNIT-3027",
+      "sources": [
+        "SRC-080123",
+        "SRC-080124"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3070",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "距暑假已不远，透子把七深与筑紫叫来筹划夏日活动，乐队假期已有很多演出。",
+      "event": "BD-EVT-3056",
+      "revealed_in": "BD-UNIT-3028",
+      "sources": [
+        "SRC-080125",
+        "SRC-080126"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3071",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白遇见以前的同学。对方提起她初中时也常留心小东西，她听后匆忙离开。",
+      "event": "BD-EVT-3057",
+      "revealed_in": "BD-UNIT-3028",
+      "sources": [
+        "SRC-080127",
+        "SRC-080128"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3072",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白中途离开练习，随她视点出现的蝴蝶和周围景物变暗。",
+      "event": "BD-EVT-3058",
+      "revealed_in": "BD-UNIT-3028",
+      "sources": [
+        "SRC-080129",
+        "SRC-080130"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3073",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "伙伴为了帮受挫的真白，在暑假开始时以写新歌为由决定办月之森合宿。",
+      "event": "BD-EVT-3059",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-080131",
+        "SRC-080132"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3074",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白解释，旧同学的话使她觉得依旧像过去的自己，她原来靠想象写歌词。七深提出，对方也可能只是在回忆共同经历。",
+      "event": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-080133",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3075",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "按进藤亚麻音对场景的回顾，透子在放烟花时坦率地向真白道歉。",
+      "event": "BD-EVT-3061",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-080135",
+        "SRC-080136"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3076",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "后段以完成的《寄る辺のSunny, Sunny》表现真白重新写词的结果。",
+      "event": "BD-EVT-3062",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-080137",
+        "SRC-080138",
+        "SRC-080139"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3077",
+      "subject": "BD-CHAR-0124",
+      "kind": "fact",
+      "text": "香澄与沙绫先去里美家见里美。",
+      "event": "BD-EVT-3063",
+      "revealed_in": "BD-UNIT-3030",
+      "sources": [
+        "SRC-080140",
+        "SRC-080141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3078",
+      "subject": "BD-CHAR-0125",
+      "kind": "fact",
+      "text": "有咲说也许自己没留在 PoPiPa 她们会更好，香澄明确否定了这个说法。",
+      "event": "BD-EVT-3064",
+      "revealed_in": "BD-UNIT-3030",
+      "sources": [
+        "SRC-080142",
+        "SRC-080143"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3079",
+      "subject": "BD-CHAR-0136",
+      "kind": "fact",
+      "text": "友希那回顾演出时想到观众离场的原因。",
+      "event": "BD-EVT-3065",
+      "revealed_in": "BD-UNIT-3031",
+      "sources": [
+        "SRC-080144",
+        "SRC-080145"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3080",
+      "subject": "BD-CHAR-0139",
+      "kind": "fact",
+      "text": "友希那在练习中越说越严厉，亚子已经难以忍受。",
+      "event": "BD-EVT-3066",
+      "revealed_in": "BD-UNIT-3031",
+      "sources": [
+        "SRC-080146",
+        "SRC-080147"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3081",
+      "subject": "BD-CHAR-0121",
+      "kind": "fact",
+      "text": "香澄为实现线上直播，直接去向店主说明请求。",
+      "event": "BD-EVT-3067",
+      "revealed_in": "BD-UNIT-3032",
+      "sources": [
+        "SRC-080148",
+        "SRC-080149"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3082",
+      "subject": "BD-CHAR-0123",
+      "kind": "fact",
+      "text": "里美把当时的困境告诉在国外的姐姐优里，对方的话给了她新的想法。",
+      "event": "BD-EVT-3068",
+      "revealed_in": "BD-UNIT-3032",
+      "sources": [
+        "SRC-080150",
+        "SRC-080151"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3083",
+      "subject": "BD-CHAR-0136",
+      "kind": "fact",
+      "text": "当 Roselia 表示有意向下一阶段迈进，事务所提出一个她们没预料到的条件。",
+      "event": "BD-EVT-3069",
+      "revealed_in": "BD-UNIT-3033",
+      "sources": [
+        "SRC-080152",
+        "SRC-080153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3084",
+      "subject": "BD-CHAR-0139",
+      "kind": "fact",
+      "text": "亚子和燐子对合奏《LOUDER》时感觉到的违和有了猜测。",
+      "event": "BD-EVT-3070",
+      "revealed_in": "BD-UNIT-3033",
+      "sources": [
+        "SRC-080154",
+        "SRC-080155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3085",
+      "subject": "BD-CHAR-0122",
+      "kind": "fact",
+      "text": "瑞依和多惠谈到以前相处的经历，之后多惠提出一个新主意。",
+      "event": "BD-EVT-3071",
+      "revealed_in": "BD-UNIT-3034",
+      "sources": [
+        "SRC-080156",
+        "SRC-080157"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3086",
+      "subject": "BD-CHAR-0146",
+      "kind": "fact",
+      "text": "为了组一次只持续一天的临时乐队，瑞依和多惠各自回队友那里取得许可。",
+      "event": "BD-EVT-3072",
+      "revealed_in": "BD-UNIT-3034",
+      "sources": [
+        "SRC-080158",
+        "SRC-080159"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3087",
+      "subject": "BD-CHAR-0146",
+      "kind": "interpretation",
+      "text": "临时组合先向原团开口，可以把朋友关系和乐队职责写进同一段程序。",
+      "event": "BD-EVT-3072",
+      "revealed_in": "BD-UNIT-3034",
+      "sources": [
+        "SRC-080160",
+        "SRC-080159"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3088",
+      "subject": "BD-CHAR-0150",
+      "kind": "fact",
+      "text": "知由把自己关在储藏间，瑞依等人决定由自己做些什么。",
+      "event": "BD-EVT-3073",
+      "revealed_in": "BD-UNIT-3035",
+      "sources": [
+        "SRC-080161",
+        "SRC-080162"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3089",
+      "subject": "BD-CHAR-0146",
+      "kind": "fact",
+      "text": "瑞依等人写出一首新曲后带着它来敲知由关着的门。",
+      "event": "BD-EVT-3074",
+      "revealed_in": "BD-UNIT-3035",
+      "sources": [
+        "SRC-080163",
+        "SRC-080164"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3090",
+      "subject": "BD-CHAR-0146",
+      "kind": "interpretation",
+      "text": "原本听制作人给任务的四人把主动写成的东西送还给她，关系变化通过工作流程表现出来。",
+      "event": "BD-EVT-3074",
+      "revealed_in": "BD-UNIT-3035",
+      "sources": [
+        "SRC-080165",
+        "SRC-080164"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3091",
+      "subject": "BD-CHAR-0124",
+      "kind": "fact",
+      "text": "沙绫到羽泽咖啡店与鸫谈话，借由对话开始辨认自己真正想走的方向。",
+      "event": "BD-EVT-3075",
+      "revealed_in": "BD-UNIT-3036",
+      "sources": [
+        "SRC-080166",
+        "SRC-080167"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3092",
+      "subject": "BD-CHAR-0124",
+      "kind": "fact",
+      "text": "里美赶到公园，听沙绫说正在困扰自己的事情。",
+      "event": "BD-EVT-3076",
+      "revealed_in": "BD-UNIT-3036",
+      "sources": [
+        "SRC-080168",
+        "SRC-080169"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3093",
+      "subject": "BD-CHAR-0150",
+      "kind": "fact",
+      "text": "RAS 试用视频会议，成员谈到早宫。",
+      "event": "BD-EVT-3077",
+      "revealed_in": "BD-UNIT-3037",
+      "sources": [
+        "SRC-080170",
+        "SRC-080171"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3094",
+      "subject": "BD-CHAR-0146",
+      "kind": "fact",
+      "text": "在一次自主练习后，瑞依复盘当日的练习。",
+      "event": "BD-EVT-3078",
+      "revealed_in": "BD-UNIT-3037",
+      "sources": [
+        "SRC-080172",
+        "SRC-080173"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3095",
+      "subject": "BD-CHAR-0138",
+      "kind": "fact",
+      "text": "莉莎当面提出不再为这次工作写歌词，队友因此受到冲击。",
+      "event": "BD-EVT-3079",
+      "revealed_in": "BD-UNIT-3038",
+      "sources": [
+        "SRC-080174",
+        "SRC-080175"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3096",
+      "subject": "BD-CHAR-0138",
+      "kind": "interpretation",
+      "text": "将莉莎的作词犹豫写成具体分工暂失，更能表现二人后来为何要单独相谈。",
+      "event": "BD-EVT-3079",
+      "revealed_in": "BD-UNIT-3038",
+      "sources": [
+        "SRC-080176",
+        "SRC-080175"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3097",
+      "subject": "BD-CHAR-0138",
+      "kind": "fact",
+      "text": "莉莎在公园告诉友希那，自己从 AMF 结束后到那次练习前一直没有碰贝斯，也道出她提出不写词的原因：觉得如今的自己不够资格替 Roselia 写歌。",
+      "event": "BD-EVT-3080",
+      "revealed_in": "BD-UNIT-3038",
+      "sources": [
+        "SRC-080177",
+        "SRC-080178"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3098",
+      "subject": "BD-CHAR-0148",
+      "kind": "fact",
+      "text": "MASKING 去录音棚帮忙，鼓技得到肯定。",
+      "event": "BD-EVT-3081",
+      "revealed_in": "BD-UNIT-3039",
+      "sources": [
+        "SRC-080179",
+        "SRC-080180"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3099",
+      "subject": "BD-CHAR-0148",
+      "kind": "fact",
+      "text": "MASKING 把烦恼告诉 LOCK，两人逐一梳理这些感受。",
+      "event": "BD-EVT-3082",
+      "revealed_in": "BD-UNIT-3039",
+      "sources": [
+        "SRC-080181",
+        "SRC-080182"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3100",
+      "subject": "BD-CHAR-0121",
+      "kind": "fact",
+      "text": "大学志愿申请开始后，PoPiPa 五人谈到各自想报哪所学校。",
+      "event": "BD-EVT-3083",
+      "revealed_in": "BD-UNIT-3040",
+      "sources": [
+        "SRC-080183",
+        "SRC-080184"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3101",
+      "subject": "BD-CHAR-0125",
+      "kind": "fact",
+      "text": "休息替同伴看包时，有咲向沙绫说，她担心各自上大学后五人难再随时一起玩，也想过这趟可能是高中最后一次一起旅行。",
+      "event": "BD-EVT-3084",
+      "revealed_in": "BD-UNIT-3040",
+      "sources": [
+        "SRC-080185",
+        "SRC-080186"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3102",
+      "subject": "BD-CHAR-0132",
+      "kind": "fact",
+      "text": "日菜和心一起办天文社宣传活动。",
+      "event": "BD-EVT-3085",
+      "revealed_in": "BD-UNIT-3041",
+      "sources": [
+        "SRC-080187",
+        "SRC-080188"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3103",
+      "subject": "BD-CHAR-0137",
+      "kind": "fact",
+      "text": "纱夜在羽泽咖啡店的反省会建议，以冬季代表星座为观察对象，由日菜讲相关故事。",
+      "event": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3104",
+      "subject": "BD-CHAR-0137",
+      "kind": "interpretation",
+      "text": "日菜更重视这间社团独占的趣味，纱夜更在意陌生听众怎样理解社团，两个尺度都具体可见。",
+      "event": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "sources": [
+        "SRC-080191",
+        "SRC-080190"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3105",
+      "subject": "BD-CHAR-0124",
+      "kind": "fact",
+      "text": "商店街的周日，沙绫和巴先到鸫所在的地方找她。",
+      "event": "BD-EVT-3087",
+      "revealed_in": "BD-UNIT-3042",
+      "sources": [
+        "SRC-080192",
+        "SRC-080193"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3106",
+      "subject": "BD-CHAR-0124",
+      "kind": "fact",
+      "text": "沙绫一行到洋装店门前找育美与亚子。",
+      "event": "BD-EVT-3088",
+      "revealed_in": "BD-UNIT-3042",
+      "sources": [
+        "SRC-080194",
+        "SRC-080195"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3107",
+      "subject": "BD-CHAR-0128",
+      "kind": "fact",
+      "text": "Afterglow 五人在家庭餐厅聚集，谈到升上高三之后彼此的变化。",
+      "event": "BD-EVT-3089",
+      "revealed_in": "BD-UNIT-3043",
+      "sources": [
+        "SRC-080196",
+        "SRC-080197"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3108",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "千圣与花音去购买新居所需的物品。",
+      "event": "BD-EVT-3090",
+      "revealed_in": "BD-UNIT-3043",
+      "sources": [
+        "SRC-080198",
+        "SRC-080199"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3109",
+      "subject": "BD-CHAR-0133",
+      "kind": "interpretation",
+      "text": "买新居用品可以让大学生活的变化落在熟人之间的商量上。",
+      "event": "BD-EVT-3090",
+      "revealed_in": "BD-UNIT-3043",
+      "sources": [
+        "SRC-080200",
+        "SRC-080199"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3110",
+      "subject": "BD-CHAR-0153",
+      "kind": "fact",
+      "text": "七深和筑紫谈起自己的打工变化，真白听到了她们谈话。",
+      "event": "BD-EVT-3091",
+      "revealed_in": "BD-UNIT-3043",
+      "sources": [
+        "SRC-080201",
+        "SRC-080202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3111",
+      "subject": "BD-CHAR-0137",
+      "kind": "fact",
+      "text": "纱夜和摩卡在清早的便利店相遇，两人先前都熬了一夜。",
+      "event": "BD-EVT-3092",
+      "revealed_in": "BD-UNIT-3044",
+      "sources": [
+        "SRC-080203",
+        "SRC-080204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3112",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白原本已经稍冷静些，后来随着集体度假活动扩大又紧张起来。",
+      "event": "BD-EVT-3093",
+      "revealed_in": "BD-UNIT-3044",
+      "sources": [
+        "SRC-080205",
+        "SRC-080206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3113",
+      "subject": "BD-CHAR-0146",
+      "kind": "fact",
+      "text": "瑞依为参加庆典登门向燐子借浴衣。",
+      "event": "BD-EVT-3094",
+      "revealed_in": "BD-UNIT-3045",
+      "sources": [
+        "SRC-080207",
+        "SRC-080208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3114",
+      "subject": "BD-CHAR-0132",
+      "kind": "fact",
+      "text": "日菜接连尝试自己想做的事，瑞依对她的行动方式一时有些不知所措。",
+      "event": "BD-EVT-3095",
+      "revealed_in": "BD-UNIT-3045",
+      "sources": [
+        "SRC-080209",
+        "SRC-080210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3115",
+      "subject": "BD-CHAR-0153",
+      "kind": "fact",
+      "text": "七深在新年街头遇到迷路的花音。",
+      "event": "BD-EVT-3096",
+      "revealed_in": "BD-UNIT-3046",
+      "sources": [
+        "SRC-080211",
+        "SRC-080212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3116",
+      "subject": "BD-CHAR-0153",
+      "kind": "fact",
+      "text": "七深找到在神社走散的花音，两人一起等其他同伴回来。",
+      "event": "BD-EVT-3097",
+      "revealed_in": "BD-UNIT-3046",
+      "sources": [
+        "SRC-080213",
+        "SRC-080214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3117",
+      "subject": "BD-CHAR-0153",
+      "kind": "interpretation",
+      "text": "这次带回花音的是喜欢和同伴一道行动的七深，群体的欢乐与两人等候时的低声段落可以互为前后景。",
+      "event": "BD-EVT-3097",
+      "revealed_in": "BD-UNIT-3046",
+      "sources": [
+        "SRC-080215",
+        "SRC-080214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3118",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "彩偶然遇见知由，发现她和平常的样子有些不同。",
+      "event": "BD-EVT-3098",
+      "revealed_in": "BD-UNIT-3047",
+      "sources": [
+        "SRC-080216",
+        "SRC-080217"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3119",
+      "subject": "BD-CHAR-0131",
+      "kind": "fact",
+      "text": "各人商量过筹办方式后，圣诞派对当天先动手做蛋糕。",
+      "event": "BD-EVT-3099",
+      "revealed_in": "BD-UNIT-3047",
+      "sources": [
+        "SRC-080218",
+        "SRC-080219"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3120",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "千圣答应在羽丘文化祭客串朱丽叶，初看似乎已经很适应这个角色。",
+      "event": "BD-EVT-3100",
+      "revealed_in": "BD-UNIT-3048",
+      "sources": [
+        "SRC-080220",
+        "SRC-080221"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3121",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "两人演完后，有莉莎等观众来交谈，这时千圣又说起一件让伙伴意外的事。",
+      "event": "BD-EVT-3101",
+      "revealed_in": "BD-UNIT-3048",
+      "sources": [
+        "SRC-080222",
+        "SRC-080223"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3122",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "小时候，千圣允许来家里的薰看台本但请她保密，还请薰替其他角色念台词，陪自己练习。",
+      "event": "BD-EVT-3102",
+      "revealed_in": "BD-UNIT-3049",
+      "sources": [
+        "SRC-080224",
+        "SRC-080225"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3123",
+      "subject": "BD-CHAR-0142",
+      "kind": "interpretation",
+      "text": "尚未学会把伤人的一句台词当作表演的薰，已经会为了千圣考虑怎样接住她。",
+      "event": "BD-EVT-3102",
+      "revealed_in": "BD-UNIT-3049",
+      "sources": [
+        "SRC-080226",
+        "SRC-080225"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3124",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "时点回到现在的两人，她们回顾并谈起共同的过去。",
+      "event": "BD-EVT-3103",
+      "revealed_in": "BD-UNIT-3049",
+      "sources": [
+        "SRC-080227",
+        "SRC-080228"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3125",
+      "subject": "BD-CHAR-0142",
+      "kind": "fact",
+      "text": "千圣收到薰的邀请函，想起过往的记忆。",
+      "event": "BD-EVT-3104",
+      "revealed_in": "BD-UNIT-3050",
+      "sources": [
+        "SRC-080229",
+        "SRC-080230"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3126",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "千圣对麻弥和伊芙说，她已选定申请四叶女子的文学部，但仍在想艺术学部的表演和庆鹏女子大学会不会更适合自己。",
+      "event": "BD-EVT-3105",
+      "revealed_in": "BD-UNIT-3050",
+      "sources": [
+        "SRC-080231",
+        "SRC-080232"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3127",
+      "subject": "BD-CHAR-0133",
+      "kind": "fact",
+      "text": "薰与千圣在公园排练，出现一位小观众。",
+      "event": "BD-EVT-3106",
+      "revealed_in": "BD-UNIT-3051",
+      "sources": [
+        "SRC-080233",
+        "SRC-080234"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-3128",
+      "subject": "BD-CHAR-0142",
+      "kind": "fact",
+      "text": "其他人还没到齐时，薰对千圣说自己想把这一场演到极限，也想给她看看从小练到现在的自己走到了哪里。",
+      "event": "BD-EVT-3107",
+      "revealed_in": "BD-UNIT-3051",
+      "sources": [
+        "SRC-080235",
+        "SRC-080236"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-3129",
+      "subject": "BD-CHAR-0133",
+      "kind": "interpretation",
+      "text": "童年排练里的照料者可以在两人长大后接受对方反过来推动，还能守住自己对整场作品的判断。",
+      "event": "BD-EVT-3107",
+      "revealed_in": "BD-UNIT-3051",
+      "sources": [
+        "SRC-080237",
+        "SRC-080236"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0138",
+      "claim": "BD-CLAIM-3005",
+      "at": "BD-EVT-3004",
+      "revealed_in": "BD-UNIT-3002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080008",
+        "SRC-080009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3006",
+      "at": "BD-EVT-3005",
+      "revealed_in": "BD-UNIT-3003",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-080010",
+        "SRC-080011"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0127",
+      "claim": "BD-CLAIM-3007",
+      "at": "BD-EVT-3006",
+      "revealed_in": "BD-UNIT-3003",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080012",
+        "SRC-080013"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0124",
+      "claim": "BD-CLAIM-3011",
+      "at": "BD-EVT-3009",
+      "revealed_in": "BD-UNIT-3005",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080019",
+        "SRC-080020"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3014",
+      "at": "BD-EVT-3011",
+      "revealed_in": "BD-UNIT-3006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080024",
+        "SRC-080025"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0146",
+      "claim": "BD-CLAIM-3016",
+      "at": "BD-EVT-3012",
+      "revealed_in": "BD-UNIT-3006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080027",
+        "SRC-080028"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0148",
+      "claim": "BD-CLAIM-3016",
+      "at": "BD-EVT-3012",
+      "revealed_in": "BD-UNIT-3006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080027",
+        "SRC-080028"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0150",
+      "claim": "BD-CLAIM-3016",
+      "at": "BD-EVT-3012",
+      "revealed_in": "BD-UNIT-3006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080027",
+        "SRC-080028"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3018",
+      "at": "BD-EVT-3014",
+      "revealed_in": "BD-UNIT-3007",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080031",
+        "SRC-080032"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3019",
+      "at": "BD-EVT-3015",
+      "revealed_in": "BD-UNIT-3007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080033",
+        "SRC-080034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3020",
+      "at": "BD-EVT-3016",
+      "revealed_in": "BD-UNIT-3008",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080035",
+        "SRC-080036"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0127",
+      "claim": "BD-CLAIM-3023",
+      "at": "BD-EVT-3018",
+      "revealed_in": "BD-UNIT-3009",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080040",
+        "SRC-080041"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0126",
+      "claim": "BD-CLAIM-3025",
+      "at": "BD-EVT-3020",
+      "revealed_in": "BD-UNIT-3010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0127",
+      "claim": "BD-CLAIM-3025",
+      "at": "BD-EVT-3020",
+      "revealed_in": "BD-UNIT-3010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0129",
+      "claim": "BD-CLAIM-3025",
+      "at": "BD-EVT-3020",
+      "revealed_in": "BD-UNIT-3010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0130",
+      "claim": "BD-CLAIM-3025",
+      "at": "BD-EVT-3020",
+      "revealed_in": "BD-UNIT-3010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080044",
+        "SRC-080045"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0137",
+      "claim": "BD-CLAIM-3028",
+      "at": "BD-EVT-3023",
+      "revealed_in": "BD-UNIT-3011",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080050",
+        "SRC-080051"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0130",
+      "claim": "BD-CLAIM-3029",
+      "at": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0133",
+      "claim": "BD-CLAIM-3029",
+      "at": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0134",
+      "claim": "BD-CLAIM-3029",
+      "at": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0122",
+      "claim": "BD-CLAIM-3029",
+      "at": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0144",
+      "claim": "BD-CLAIM-3029",
+      "at": "BD-EVT-3024",
+      "revealed_in": "BD-UNIT-3012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080052",
+        "SRC-080053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0135",
+      "claim": "BD-CLAIM-3032",
+      "at": "BD-EVT-3026",
+      "revealed_in": "BD-UNIT-3013",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080057",
+        "SRC-080058"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0131",
+      "claim": "BD-CLAIM-3034",
+      "at": "BD-EVT-3028",
+      "revealed_in": "BD-UNIT-3014",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080061",
+        "SRC-080062"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0133",
+      "claim": "BD-CLAIM-3037",
+      "at": "BD-EVT-3031",
+      "revealed_in": "BD-UNIT-3015",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080067",
+        "SRC-080068"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0133",
+      "claim": "BD-CLAIM-3040",
+      "at": "BD-EVT-3033",
+      "revealed_in": "BD-UNIT-3016",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080072",
+        "SRC-080073"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0128",
+      "claim": "BD-CLAIM-3042",
+      "at": "BD-EVT-3034",
+      "revealed_in": "BD-UNIT-3017",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080075",
+        "SRC-080076"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0129",
+      "claim": "BD-CLAIM-3042",
+      "at": "BD-EVT-3034",
+      "revealed_in": "BD-UNIT-3017",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080075",
+        "SRC-080076"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0145",
+      "claim": "BD-CLAIM-3042",
+      "at": "BD-EVT-3034",
+      "revealed_in": "BD-UNIT-3017",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080075",
+        "SRC-080076"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0145",
+      "claim": "BD-CLAIM-3045",
+      "at": "BD-EVT-3037",
+      "revealed_in": "BD-UNIT-3018",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080081",
+        "SRC-080082"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0141",
+      "claim": "BD-CLAIM-3047",
+      "at": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0144",
+      "claim": "BD-CLAIM-3047",
+      "at": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0142",
+      "claim": "BD-CLAIM-3047",
+      "at": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0145",
+      "claim": "BD-CLAIM-3047",
+      "at": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0143",
+      "claim": "BD-CLAIM-3047",
+      "at": "BD-EVT-3038",
+      "revealed_in": "BD-UNIT-3019",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080084",
+        "SRC-080085"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0144",
+      "claim": "BD-CLAIM-3054",
+      "at": "BD-EVT-3044",
+      "revealed_in": "BD-UNIT-3022",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080097",
+        "SRC-080098"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3060",
+      "at": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0152",
+      "claim": "BD-CLAIM-3060",
+      "at": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3060",
+      "at": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-3060",
+      "at": "BD-EVT-3049",
+      "revealed_in": "BD-UNIT-3024",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080108",
+        "SRC-080109"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3062",
+      "at": "BD-EVT-3050",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080111",
+        "SRC-080112"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3063",
+      "at": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0152",
+      "claim": "BD-CLAIM-3063",
+      "at": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3063",
+      "at": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-3063",
+      "at": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0155",
+      "claim": "BD-CLAIM-3063",
+      "at": "BD-EVT-3051",
+      "revealed_in": "BD-UNIT-3025",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080113",
+        "SRC-080114"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3064",
+      "at": "BD-EVT-3052",
+      "revealed_in": "BD-UNIT-3026",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080115",
+        "SRC-080116"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0155",
+      "claim": "BD-CLAIM-3065",
+      "at": "BD-EVT-3053",
+      "revealed_in": "BD-UNIT-3026",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080117",
+        "SRC-080118"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0155",
+      "claim": "BD-CLAIM-3067",
+      "at": "BD-EVT-3054",
+      "revealed_in": "BD-UNIT-3027",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080120",
+        "SRC-080121"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-3069",
+      "at": "BD-EVT-3055",
+      "revealed_in": "BD-UNIT-3027",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080123",
+        "SRC-080124"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0121",
+      "claim": "BD-CLAIM-3078",
+      "at": "BD-EVT-3064",
+      "revealed_in": "BD-UNIT-3030",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080142",
+        "SRC-080143"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0123",
+      "claim": "BD-CLAIM-3092",
+      "at": "BD-EVT-3076",
+      "revealed_in": "BD-UNIT-3036",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080168",
+        "SRC-080169"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0136",
+      "claim": "BD-CLAIM-3097",
+      "at": "BD-EVT-3080",
+      "revealed_in": "BD-UNIT-3038",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080177",
+        "SRC-080178"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0147",
+      "claim": "BD-CLAIM-3099",
+      "at": "BD-EVT-3082",
+      "revealed_in": "BD-UNIT-3039",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080181",
+        "SRC-080182"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0124",
+      "claim": "BD-CLAIM-3101",
+      "at": "BD-EVT-3084",
+      "revealed_in": "BD-UNIT-3040",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080185",
+        "SRC-080186"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0132",
+      "claim": "BD-CLAIM-3103",
+      "at": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0141",
+      "claim": "BD-CLAIM-3103",
+      "at": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0130",
+      "claim": "BD-CLAIM-3103",
+      "at": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0138",
+      "claim": "BD-CLAIM-3103",
+      "at": "BD-EVT-3086",
+      "revealed_in": "BD-UNIT-3041",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080189",
+        "SRC-080190"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3110",
+      "at": "BD-EVT-3091",
+      "revealed_in": "BD-UNIT-3043",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080201",
+        "SRC-080202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3115",
+      "at": "BD-EVT-3096",
+      "revealed_in": "BD-UNIT-3046",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080211",
+        "SRC-080212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3116",
+      "at": "BD-EVT-3097",
+      "revealed_in": "BD-UNIT-3046",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080213",
+        "SRC-080214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0142",
+      "claim": "BD-CLAIM-3122",
+      "at": "BD-EVT-3102",
+      "revealed_in": "BD-UNIT-3049",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080224",
+        "SRC-080225"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0133",
+      "claim": "BD-CLAIM-3125",
+      "at": "BD-EVT-3104",
+      "revealed_in": "BD-UNIT-3050",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-080229",
+        "SRC-080230"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0134",
+      "claim": "BD-CLAIM-3126",
+      "at": "BD-EVT-3105",
+      "revealed_in": "BD-UNIT-3050",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080231",
+        "SRC-080232"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0135",
+      "claim": "BD-CLAIM-3126",
+      "at": "BD-EVT-3105",
+      "revealed_in": "BD-UNIT-3050",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080231",
+        "SRC-080232"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0133",
+      "claim": "BD-CLAIM-3128",
+      "at": "BD-EVT-3107",
+      "revealed_in": "BD-UNIT-3051",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080235",
+        "SRC-080236"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-080001",
+      "target": "BD-CLAIM-3011",
+      "note": "沙绫是否在本活动稍后听到兰关于去留的原话，需要另证。第2话听到了鸫对乐队可能突然结束的担忧。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-080002",
+      "target": "BD-CLAIM-3045",
+      "note": "这次争执之后伙伴们各在何时明确理解奥泽美咲与米歇尔的关系，需要分别对日服活动全文。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-080003",
+      "target": "BD-CLAIM-3071",
+      "note": "旧同学的说话原词和语调待逐镜核验。不能根据真白受到打击就确认其原意。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-080004",
+      "target": "BD-CLAIM-3089",
+      "note": "目前能定位四人自发制作的新曲动作。知由何时主动向每个人讲起母亲需要分话原文确认。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-080005",
+      "target": "BD-CLAIM-3100",
+      "note": "活动 352 的简介支持志愿讨论。各自具体志愿、最终录取与就学尚待对应更充分证据。",
+      "status": "open"
+    }
+  ],
+  "version": "1.0"
+}

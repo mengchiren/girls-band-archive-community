@@ -1,0 +1,3302 @@
+{
+  "people": [
+    {
+      "id": "BD-CHAR-0001",
+      "name": "丰川祥子",
+      "aliases": [
+        "豊川 祥子",
+        "豊川祥子",
+        "とがわ さきこ",
+        "とがわさきこ",
+        "Oblivionis",
+        "オブリビオニス",
+        "さき",
+        "さきちゃん",
+        "祥子",
+        "大祥老师",
+        "Togawa Sakiko",
+        "Sakiko Togawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/丰川祥子.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/丰川祥子.md",
+        "03_AveMujica/02_角色/主要角色/丰川祥子.md"
+      ],
+      "group": "Ave Mujica",
+      "note": "CRYCHIC 与 Ave Mujica 键盘手。两季原档都注明 Oblivionis。"
+    },
+    {
+      "id": "BD-CHAR-0002",
+      "name": "高松灯",
+      "aliases": [
+        "高松 燈",
+        "高松燈",
+        "たかまつ ともり",
+        "たかまつともり",
+        "ともりん",
+        "Tomori",
+        "燈",
+        "Takamatsu Tomori",
+        "Tomori Takamatsu"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/高松灯.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/高松灯.md",
+        "03_AveMujica/02_角色/次要角色/高松灯.md"
+      ],
+      "group": "MyGO!!!!!",
+      "note": "两季均为羽丘的主唱兼作词者，曾在 CRYCHIC 演唱。"
+    },
+    {
+      "id": "BD-CHAR-0003",
+      "name": "千早爱音",
+      "aliases": [
+        "千早 愛音",
+        "千早愛音",
+        "ちはや あのん",
+        "ちはやあのん",
+        "あのちゃん",
+        "Anon",
+        "爱音",
+        "阿农",
+        "Chihaya Anon",
+        "Anon Chihaya"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/千早爱音.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/千早爱音.md",
+        "03_AveMujica/02_角色/次要角色/千早爱音.md"
+      ],
+      "group": "MyGO!!!!!",
+      "note": "羽丘、与灯同班、MyGO!!!!! 节奏吉他手三项相符。"
+    },
+    {
+      "id": "BD-CHAR-0004",
+      "name": "要乐奈",
+      "aliases": [
+        "要 楽奈",
+        "要楽奈",
+        "かなめ らーな",
+        "かなめらーな",
+        "野良猫",
+        "乐奈",
+        "Rāna",
+        "Raana",
+        "Kaname Raana",
+        "Raana Kaname",
+        "Kaname Rāna",
+        "Kaname Rana",
+        "Rāna Kaname",
+        "Rana Kaname"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/要乐奈.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/要乐奈.md",
+        "03_AveMujica/02_角色/次要角色/要乐奈.md"
+      ],
+      "group": "MyGO!!!!!",
+      "note": "在 RiNG 出没的吉他手，都筑诗船的外孙女。"
+    },
+    {
+      "id": "BD-CHAR-0005",
+      "name": "长崎爽世",
+      "aliases": [
+        "長崎 そよ",
+        "長崎そよ",
+        "ながさき そよ",
+        "ながさきそよ",
+        "一ノ瀬 そよ",
+        "一ノ瀬そよ",
+        "Ichinose Soyo",
+        "长崎素世",
+        "そよりん",
+        "そよちゃん",
+        "爽世",
+        "Soyo",
+        "Nagasaki Soyo",
+        "Soyo Nagasaki"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/长崎爽世.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/长崎爽世.md",
+        "03_AveMujica/02_角色/次要角色/长崎爽世.md"
+      ],
+      "group": "MyGO!!!!!",
+      "note": "旧姓一ノ瀬。两季均为月之森学生和贝斯手，旧译长崎素世供检索。"
+    },
+    {
+      "id": "BD-CHAR-0006",
+      "name": "椎名立希",
+      "aliases": [
+        "椎名 立希",
+        "しいな たき",
+        "しいなたき",
+        "りっきー",
+        "立希",
+        "Taki",
+        "Shiina Taki",
+        "Taki Shiina"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/椎名立希.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/椎名立希.md",
+        "03_AveMujica/02_角色/次要角色/椎名立希.md"
+      ],
+      "group": "MyGO!!!!!",
+      "note": "在 RiNG 打工的鼓手兼作曲者，两季均与初华、海铃同班。"
+    },
+    {
+      "id": "BD-CHAR-0007",
+      "name": "若叶睦",
+      "aliases": [
+        "若葉 睦",
+        "若葉睦",
+        "わかば むつみ",
+        "わかばむつみ",
+        "Mortis",
+        "モーティス",
+        "墨缇丝",
+        "ムーコ",
+        "睦子米",
+        "睦",
+        "Wakaba Mutsumi",
+        "Mutsumi Wakaba"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/若叶睦.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/主要角色/若叶睦.md",
+        "03_AveMujica/02_角色/主要角色/若叶睦.md"
+      ],
+      "group": "Ave Mujica",
+      "note": "Mortis 同时用作舞台名和叙事中的自称。人物只登记一次，具体行动和发言要按场景区分。"
+    },
+    {
+      "id": "BD-CHAR-0008",
+      "name": "三角初华",
+      "aliases": [
+        "三角 初華",
+        "三角初華",
+        "みすみ ういか",
+        "みすみういか",
+        "Doloris",
+        "ドロリス",
+        "初華",
+        "初华",
+        "三角 初音",
+        "三角初音",
+        "みすみ はつね",
+        "みすみはつね",
+        "Misumi Hatsune",
+        "Hatsune Misumi",
+        "ういちゃん",
+        "Uika",
+        "Misumi Uika",
+        "Uika Misumi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/三角初华.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/次要角色/三角初华.md",
+        "03_AveMujica/02_角色/主要角色/三角初华.md"
+      ],
+      "group": "Ave Mujica",
+      "note": "以三角初华名义参加 sumimi 与 Ave Mujica 的姐姐。妹妹见 BD-CHAR-0101。"
+    },
+    {
+      "id": "BD-CHAR-0009",
+      "name": "八幡海铃",
+      "aliases": [
+        "八幡 海鈴",
+        "八幡海鈴",
+        "やはた うみり",
+        "やはたうみり",
+        "Timoris",
+        "ティモリス",
+        "海铃",
+        "ウミコ",
+        "Umiri",
+        "Yahata Umiri",
+        "Umiri Yahata"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/八幡海铃.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/次要角色/八幡海铃.md",
+        "03_AveMujica/02_角色/主要角色/八幡海铃.md"
+      ],
+      "group": "Ave Mujica",
+      "note": "花咲川的贝斯手，分季档分别从支援活动与 Ave Mujica 展开。"
+    },
+    {
+      "id": "BD-CHAR-0010",
+      "name": "祐天寺若麦",
+      "aliases": [
+        "祐天寺 にゃむ",
+        "祐天寺にゃむ",
+        "ゆうてんじ にゃむ",
+        "ゆうてんじにゃむ",
+        "Amoris",
+        "アモーリス",
+        "にゃむち",
+        "喵姆亲",
+        "祐天寺喵梦",
+        "若麦",
+        "Nyamu",
+        "Yūtenji Nyamu",
+        "Yutenji Nyamu",
+        "Nyamu Yūtenji",
+        "Nyamu Yutenji"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/祐天寺若麦.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/祐天寺若麦.md",
+        "03_AveMujica/02_角色/主要角色/祐天寺若麦.md"
+      ],
+      "group": "Ave Mujica",
+      "note": "以にゃむち活动的视频投稿者。续作对应 Amoris 的鼓手身份。"
+    },
+    {
+      "id": "BD-CHAR-0101",
+      "name": "三角初华（妹妹）",
+      "aliases": [
+        "三角 初華",
+        "三角初華",
+        "みすみ ういか",
+        "みすみういか",
+        "三角初华",
+        "三角初華（妹妹）",
+        "Uika",
+        "Misumi Uika",
+        "Uika Misumi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/三角初华（妹妹）.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/三角初华（妹妹）.md"
+      ],
+      "group": "三角家",
+      "note": "本名为三角初华的妹妹。与艺名相同的姐姐 BD-CHAR-0008 分开，Doloris 只指姐姐。"
+    },
+    {
+      "id": "BD-CHAR-0102",
+      "name": "丰川定治",
+      "aliases": [
+        "豊川 定治",
+        "豊川定治",
+        "とがわ さだはる",
+        "とがわさだはる",
+        "Togawa Sadaharu",
+        "Sadaharu Togawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/丰川定治.md",
+      "seasons": [
+        "03_AveMujica/02_角色/次要角色/丰川定治.md"
+      ],
+      "group": "丰川家",
+      "note": "祥子的外祖父，瑞穗的父亲。"
+    },
+    {
+      "id": "BD-CHAR-0103",
+      "name": "丰川清告",
+      "aliases": [
+        "豊川 清告",
+        "豊川清告",
+        "とがわ きよつぐ",
+        "とがわきよつぐ",
+        "Togawa Kiyotsugu",
+        "Kiyotsugu Togawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/丰川清告.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/丰川清告.md",
+        "03_AveMujica/02_角色/次要角色/丰川清告.md"
+      ],
+      "group": "丰川家",
+      "note": "祥子的父亲。两季分别讲共同居住与此前的工作、家庭变故。"
+    },
+    {
+      "id": "BD-CHAR-0104",
+      "name": "丰川瑞穗",
+      "aliases": [
+        "豊川 瑞穂",
+        "豊川瑞穂",
+        "とがわ みずほ",
+        "とがわみずほ",
+        "Togawa Mizuho",
+        "Mizuho Togawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/丰川瑞穗.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/丰川瑞穗.md"
+      ],
+      "group": "丰川家",
+      "note": "祥子的母亲，清告的妻子。"
+    },
+    {
+      "id": "BD-CHAR-0105",
+      "name": "千早爱音的母亲",
+      "aliases": [
+        "愛音母",
+        "爱音母亲",
+        "爱音妈妈"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/千早爱音的母亲.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/千早爱音的母亲.md"
+      ],
+      "group": "千早家",
+      "note": "MyGO 第 5 话以亲属称呼列名，保留未具名身份。"
+    },
+    {
+      "id": "BD-CHAR-0106",
+      "name": "山田えみ",
+      "aliases": [
+        "山田 えみ",
+        "山田さん",
+        "山田绘美",
+        "山田惠美",
+        "Yamada Emi",
+        "Emi Yamada"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/山田えみ.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/山田えみ.md"
+      ],
+      "group": "若叶家",
+      "note": "MyGO 第 13 话的山田えみ。中文译名有异写，沿用原档标题。"
+    },
+    {
+      "id": "BD-CHAR-0107",
+      "name": "希艾拉",
+      "aliases": [
+        "シエラ",
+        "茜艾拉"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/希艾拉.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/希艾拉.md"
+      ],
+      "group": "Ave Mujica 配角",
+      "note": "按第 8 话演职员表中的シエラ区分セーナ，不用声优兼役推定身份。"
+    },
+    {
+      "id": "BD-CHAR-0108",
+      "name": "末广",
+      "aliases": [
+        "末広"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/末广.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/末广.md"
+      ],
+      "group": "Ave Mujica 配角",
+      "note": "第 9 话声优表同一演员另列女子生徒B，人物维持分开。"
+    },
+    {
+      "id": "BD-CHAR-0109",
+      "name": "校长",
+      "aliases": [
+        "校長",
+        "月之森校长",
+        "Tsukinomori Principal"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/校长.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/校长.md"
+      ],
+      "group": "月之森女子学园",
+      "note": "MyGO 第 9 话的学校管理者。与仁菜在熊本原高中的校长分别登记。"
+    },
+    {
+      "id": "BD-CHAR-0110",
+      "name": "森美奈美",
+      "aliases": [
+        "森 みなみ",
+        "森みなみ",
+        "もり みなみ",
+        "もりみなみ",
+        "みなみちゃん",
+        "森南",
+        "Mori Minami",
+        "Minami Mori"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/森美奈美.md",
+      "seasons": [
+        "03_AveMujica/02_角色/次要角色/森美奈美.md"
+      ],
+      "group": "若叶家",
+      "note": "演员，若叶睦的母亲。中文另译森南。"
+    },
+    {
+      "id": "BD-CHAR-0111",
+      "name": "椎名真希",
+      "aliases": [
+        "椎名 真希",
+        "しいな まき",
+        "しいなまき",
+        "Shiina Maki",
+        "Maki Shiina"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/椎名真希.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/椎名真希.md"
+      ],
+      "group": "椎名家",
+      "note": "立希的姐姐。与《轻音少女》乐队鼓手真希分属不同作品。"
+    },
+    {
+      "id": "BD-CHAR-0112",
+      "name": "瑟娜",
+      "aliases": [
+        "セーナ"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/瑟娜.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/瑟娜.md"
+      ],
+      "group": "Ave Mujica 配角",
+      "note": "第 8 话声优表另列セーナ，应与シエラ分开。"
+    },
+    {
+      "id": "BD-CHAR-0113",
+      "name": "真次凛凛子",
+      "aliases": [
+        "真次 凛々子",
+        "真次凛々子",
+        "まつぎ りりこ",
+        "まつぎりりこ",
+        "Matsugi Ririko",
+        "Ririko Matsugi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/真次凛凛子.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/次要角色/真次凛凛子.md"
+      ],
+      "group": "RiNG",
+      "note": "从 SPACE 到 RiNG 的工作人员，乐奈的旧识。"
+    },
+    {
+      "id": "BD-CHAR-0114",
+      "name": "纯田真奈",
+      "aliases": [
+        "純田 まな",
+        "純田まな",
+        "すみた まな",
+        "すみたまな",
+        "まな",
+        "Mana",
+        "纯田まな",
+        "Sumita Mana",
+        "Mana Sumita"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/纯田真奈.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/纯田真奈.md",
+        "03_AveMujica/02_角色/其他角色/纯田真奈.md"
+      ],
+      "group": "sumimi",
+      "note": "两季均为初华的搭档。与 GBC 里智的旧队友まな分开。"
+    },
+    {
+      "id": "BD-CHAR-0115",
+      "name": "胜浦",
+      "aliases": [
+        "勝浦"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/胜浦.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/胜浦.md"
+      ],
+      "group": "演艺事务所",
+      "note": "Ave 第 9、12 话的事务所相关角色，具体职务待核。"
+    },
+    {
+      "id": "BD-CHAR-0116",
+      "name": "若叶隆文",
+      "aliases": [
+        "若葉 隆文",
+        "若葉隆文",
+        "わかば たかふみ",
+        "わかばたかふみ",
+        "たあくん"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/若叶隆文.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/若叶隆文.md"
+      ],
+      "group": "若叶家",
+      "note": "若叶睦的父亲，森美奈美的丈夫。"
+    },
+    {
+      "id": "BD-CHAR-0117",
+      "name": "都筑诗船",
+      "aliases": [
+        "都築 詩船",
+        "都築詩船",
+        "つづき しふね",
+        "つづきしふね",
+        "オーナー",
+        "Tsuzuki Shifune",
+        "Shifune Tsuzuki"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/都筑诗船.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/都筑诗船.md"
+      ],
+      "group": "SPACE",
+      "note": "SPACE 前负责人，乐奈的外祖母。"
+    },
+    {
+      "id": "BD-CHAR-0118",
+      "name": "长崎爽世的母亲",
+      "aliases": [
+        "そよの母",
+        "爽世母亲",
+        "爽世妈妈"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/长崎爽世的母亲.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/长崎爽世的母亲.md"
+      ],
+      "group": "长崎家",
+      "note": "第 9 话回忆里的爽世母亲，沿用亲属称呼。"
+    },
+    {
+      "id": "BD-CHAR-0119",
+      "name": "高松光",
+      "aliases": [
+        "高松 ひかり",
+        "高松ひかり",
+        "たかまつ ひかり",
+        "たかまつひかり",
+        "燈の母親"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/高松光.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/高松光.md"
+      ],
+      "group": "高松家",
+      "note": "高松灯的母亲，分季原档采用高松光。"
+    },
+    {
+      "id": "BD-CHAR-0120",
+      "name": "高松由司",
+      "aliases": [
+        "高松 由司"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/高松由司.md",
+      "seasons": [
+        "02_MyGO!!!!!/02_角色/其他角色/高松由司.md"
+      ],
+      "group": "高松家",
+      "note": "高松灯的父亲。现有日方资料未给姓名完整注音。"
+    },
+    {
+      "id": "BD-CHAR-0121",
+      "name": "户山香澄",
+      "aliases": [
+        "戸山 香澄",
+        "戸山香澄",
+        "とやま かすみ",
+        "とやまかすみ",
+        "Toyama Kasumi",
+        "Kasumi Toyama"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/户山香澄.md",
+      "seasons": [],
+      "group": "Poppin’Party",
+      "note": "主唱兼吉他手，户山明日香的姐姐。"
+    },
+    {
+      "id": "BD-CHAR-0122",
+      "name": "花园多惠",
+      "aliases": [
+        "花園 たえ",
+        "花園たえ",
+        "はなぞの たえ",
+        "はなぞのたえ",
+        "ハナゾノ",
+        "HANAZONO",
+        "おたえ",
+        "Hanazono Tae",
+        "Tae Hanazono"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/花园多惠.md",
+      "seasons": [],
+      "group": "Poppin’Party",
+      "note": "Poppin’Party 吉他手。曾为 RAISE A SUILEN 支援，沿用同一人物编号。"
+    },
+    {
+      "id": "BD-CHAR-0123",
+      "name": "牛込里美",
+      "aliases": [
+        "牛込 りみ",
+        "牛込りみ",
+        "うしごめ りみ",
+        "うしごめりみ",
+        "Ushigome Rimi",
+        "Rimi Ushigome"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/牛込里美.md",
+      "seasons": [],
+      "group": "Poppin’Party",
+      "note": "贝斯手，牛込百合的妹妹。"
+    },
+    {
+      "id": "BD-CHAR-0124",
+      "name": "山吹沙绫",
+      "aliases": [
+        "山吹 沙綾",
+        "山吹沙綾",
+        "やまぶき さあや",
+        "やまぶきさあや",
+        "Saaya Yamabuki",
+        "Yamabuki Saaya",
+        "Yamabuki Sāya",
+        "Yamabuki Saya",
+        "Sāya Yamabuki",
+        "Saya Yamabuki"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/山吹沙绫.md",
+      "seasons": [],
+      "group": "Poppin’Party",
+      "note": "鼓手，家里经营山吹面包店。"
+    },
+    {
+      "id": "BD-CHAR-0125",
+      "name": "市谷有咲",
+      "aliases": [
+        "市ヶ谷 有咲",
+        "市ヶ谷有咲",
+        "いちがや ありさ",
+        "いちがやありさ",
+        "Ichigaya Arisa",
+        "Arisa Ichigaya"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/市谷有咲.md",
+      "seasons": [],
+      "group": "Poppin’Party",
+      "note": "键盘手，乐队在她家流星堂的仓库排练。"
+    },
+    {
+      "id": "BD-CHAR-0126",
+      "name": "美竹兰",
+      "aliases": [
+        "美竹 蘭",
+        "美竹蘭",
+        "みたけ らん",
+        "みたけらん",
+        "Mitake Ran",
+        "Ran Mitake"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/美竹兰.md",
+      "seasons": [],
+      "group": "Afterglow",
+      "note": "主唱兼吉他手，出身花道世家。"
+    },
+    {
+      "id": "BD-CHAR-0127",
+      "name": "青叶摩卡",
+      "aliases": [
+        "青葉 モカ",
+        "青葉モカ",
+        "あおば もか",
+        "あおばもか",
+        "Aoba Moca",
+        "Moca Aoba"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/青叶摩卡.md",
+      "seasons": [],
+      "group": "Afterglow",
+      "note": "吉他手，与今井莉莎一起打工。"
+    },
+    {
+      "id": "BD-CHAR-0128",
+      "name": "上原绯玛丽",
+      "aliases": [
+        "上原 ひまり",
+        "上原ひまり",
+        "うえはら ひまり",
+        "うえはらひまり",
+        "Uehara Himari",
+        "Himari Uehara"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/上原绯玛丽.md",
+      "seasons": [],
+      "group": "Afterglow",
+      "note": "贝斯手兼队长。"
+    },
+    {
+      "id": "BD-CHAR-0129",
+      "name": "宇田川巴",
+      "aliases": [
+        "宇田川 巴",
+        "うだがわ ともえ",
+        "うだがわともえ",
+        "Udagawa Tomoe",
+        "Tomoe Udagawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/宇田川巴.md",
+      "seasons": [],
+      "group": "Afterglow",
+      "note": "鼓手，Roselia 鼓手宇田川亚子的姐姐。"
+    },
+    {
+      "id": "BD-CHAR-0130",
+      "name": "羽泽鸫",
+      "aliases": [
+        "羽沢 つぐみ",
+        "羽沢つぐみ",
+        "はざわ つぐみ",
+        "はざわつぐみ",
+        "Hazawa Tsugumi",
+        "Tsugumi Hazawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/羽泽鸫.md",
+      "seasons": [],
+      "group": "Afterglow",
+      "note": "键盘手，家里经营羽泽咖啡店。"
+    },
+    {
+      "id": "BD-CHAR-0131",
+      "name": "丸山彩",
+      "aliases": [
+        "丸山 彩",
+        "まるやま あや",
+        "まるやまあや",
+        "Maruyama Aya",
+        "Aya Maruyama"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/丸山彩.md",
+      "seasons": [],
+      "group": "Pastel＊Palettes",
+      "note": "主唱兼队长，曾与花音一起打工。"
+    },
+    {
+      "id": "BD-CHAR-0132",
+      "name": "冰川日菜",
+      "aliases": [
+        "氷川 日菜",
+        "氷川日菜",
+        "ひかわ ひな",
+        "ひかわひな",
+        "日菜",
+        "Hina",
+        "Hikawa Hina",
+        "Hina Hikawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/冰川日菜.md",
+      "seasons": [],
+      "group": "Pastel＊Palettes",
+      "note": "吉他手，冰川纱夜的双胞胎妹妹。检索日菜时另有 GBC 的雏。"
+    },
+    {
+      "id": "BD-CHAR-0133",
+      "name": "白鹭千圣",
+      "aliases": [
+        "白鷺 千聖",
+        "白鷺千聖",
+        "しらさぎ ちさと",
+        "しらさぎちさと",
+        "Shirasagi Chisato",
+        "Chisato Shirasagi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/白鹭千圣.md",
+      "seasons": [],
+      "group": "Pastel＊Palettes",
+      "note": "贝斯手，童星出身。"
+    },
+    {
+      "id": "BD-CHAR-0134",
+      "name": "大和麻弥",
+      "aliases": [
+        "大和 麻弥",
+        "やまと まや",
+        "やまとまや",
+        "Yamato Maya",
+        "Maya Yamato"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/大和麻弥.md",
+      "seasons": [],
+      "group": "Pastel＊Palettes",
+      "note": "鼓手，有录音室演奏经验。"
+    },
+    {
+      "id": "BD-CHAR-0135",
+      "name": "若宫伊芙",
+      "aliases": [
+        "若宮 イヴ",
+        "若宮イヴ",
+        "わかみや イヴ",
+        "わかみやイヴ",
+        "Wakamiya Eve",
+        "Eve Wakamiya"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/若宫伊芙.md",
+      "seasons": [],
+      "group": "Pastel＊Palettes",
+      "note": "键盘手，曾做杂志模特。"
+    },
+    {
+      "id": "BD-CHAR-0136",
+      "name": "凑友希那",
+      "aliases": [
+        "湊 友希那",
+        "湊友希那",
+        "みなと ゆきな",
+        "みなとゆきな",
+        "Minato Yukina",
+        "Yukina Minato"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/凑友希那.md",
+      "seasons": [],
+      "group": "Roselia",
+      "note": "主唱，与今井莉莎自幼相识。"
+    },
+    {
+      "id": "BD-CHAR-0137",
+      "name": "冰川纱夜",
+      "aliases": [
+        "氷川 紗夜",
+        "氷川紗夜",
+        "ひかわ さよ",
+        "ひかわさよ",
+        "Hikawa Sayo",
+        "Sayo Hikawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/冰川纱夜.md",
+      "seasons": [],
+      "group": "Roselia",
+      "note": "吉他手，冰川日菜的双胞胎姐姐。"
+    },
+    {
+      "id": "BD-CHAR-0138",
+      "name": "今井莉莎",
+      "aliases": [
+        "今井 リサ",
+        "今井リサ",
+        "いまい リサ",
+        "いまいリサ",
+        "Imai Lisa",
+        "Lisa Imai"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/今井莉莎.md",
+      "seasons": [],
+      "group": "Roselia",
+      "note": "贝斯手，与青叶摩卡一起打工。"
+    },
+    {
+      "id": "BD-CHAR-0139",
+      "name": "宇田川亚子",
+      "aliases": [
+        "宇田川 あこ",
+        "宇田川あこ",
+        "うだがわ あこ",
+        "うだがわあこ",
+        "Udagawa Ako",
+        "Ako Udagawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/宇田川亚子.md",
+      "seasons": [],
+      "group": "Roselia",
+      "note": "鼓手，Afterglow 鼓手宇田川巴的妹妹。"
+    },
+    {
+      "id": "BD-CHAR-0140",
+      "name": "白金燐子",
+      "aliases": [
+        "白金 燐子",
+        "しろかね りんこ",
+        "しろかねりんこ",
+        "Shirokane Rinko",
+        "Rinko Shirokane"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/白金燐子.md",
+      "seasons": [],
+      "group": "Roselia",
+      "note": "键盘手，与亚子通过网络游戏结识。"
+    },
+    {
+      "id": "BD-CHAR-0141",
+      "name": "弦卷心",
+      "aliases": [
+        "弦巻 こころ",
+        "弦巻こころ",
+        "つるまき こころ",
+        "つるまきこころ",
+        "Tsurumaki Kokoro",
+        "Kokoro Tsurumaki"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/弦卷心.md",
+      "seasons": [],
+      "group": "Hello, Happy World!",
+      "note": "主唱，邀请米歇尔入团。"
+    },
+    {
+      "id": "BD-CHAR-0142",
+      "name": "濑田薰",
+      "aliases": [
+        "瀬田 薫",
+        "瀬田薫",
+        "せた かおる",
+        "せたかおる",
+        "Seta Kaoru",
+        "Kaoru Seta"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/濑田薰.md",
+      "seasons": [],
+      "group": "Hello, Happy World!",
+      "note": "吉他手，戏剧部成员。"
+    },
+    {
+      "id": "BD-CHAR-0143",
+      "name": "北泽育美",
+      "aliases": [
+        "北沢 はぐみ",
+        "北沢はぐみ",
+        "きたざわ はぐみ",
+        "きたざわはぐみ",
+        "Kitazawa Hagumi",
+        "Hagumi Kitazawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/北泽育美.md",
+      "seasons": [],
+      "group": "Hello, Happy World!",
+      "note": "贝斯手，家里经营北泽肉店。"
+    },
+    {
+      "id": "BD-CHAR-0144",
+      "name": "松原花音",
+      "aliases": [
+        "松原 花音",
+        "まつばら かのん",
+        "まつばらかのん",
+        "Matsubara Kanon",
+        "Kanon Matsubara"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/松原花音.md",
+      "seasons": [],
+      "group": "Hello, Happy World!",
+      "note": "鼓手，与彩一起打工。"
+    },
+    {
+      "id": "BD-CHAR-0145",
+      "name": "奥泽美咲",
+      "aliases": [
+        "奥沢 美咲",
+        "奥沢美咲",
+        "おくさわ みさき",
+        "おくさわみさき",
+        "米歇尔",
+        "ミッシェル",
+        "Michelle",
+        "Okusawa Misaki",
+        "Misaki Okusawa"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/奥泽美咲.md",
+      "seasons": [],
+      "group": "Hello, Happy World!",
+      "note": "演出时穿米歇尔玩偶服担任 DJ。检索归到同一人，故事中的其他人物未必知道这层身份。"
+    },
+    {
+      "id": "BD-CHAR-0146",
+      "name": "和奏瑞依",
+      "aliases": [
+        "和奏 レイ",
+        "和奏レイ",
+        "わかな レイ",
+        "わかなレイ",
+        "LAYER",
+        "レイヤ",
+        "Wakana Rei",
+        "Rei Wakana"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/和奏瑞依.md",
+      "seasons": [],
+      "group": "RAISE A SUILEN",
+      "note": "贝斯兼主唱，花园多惠的儿时伙伴。"
+    },
+    {
+      "id": "BD-CHAR-0147",
+      "name": "朝日六花",
+      "aliases": [
+        "朝日 六花",
+        "あさひ ろっか",
+        "あさひろっか",
+        "LOCK",
+        "ロック",
+        "Asahi Rokka",
+        "Rokka Asahi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/朝日六花.md",
+      "seasons": [],
+      "group": "RAISE A SUILEN",
+      "note": "吉他手，在 Galaxy 打工。"
+    },
+    {
+      "id": "BD-CHAR-0148",
+      "name": "佐藤增姬",
+      "aliases": [
+        "佐藤 ますき",
+        "佐藤ますき",
+        "さとう ますき",
+        "さとうますき",
+        "MASKING",
+        "マスキング",
+        "Satō Masuki",
+        "Sato Masuki",
+        "Masuki Satō",
+        "Masuki Sato"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/佐藤增姬.md",
+      "seasons": [],
+      "group": "RAISE A SUILEN",
+      "note": "鼓手，Galaxy 店主的女儿。"
+    },
+    {
+      "id": "BD-CHAR-0149",
+      "name": "鳰原令王那",
+      "aliases": [
+        "鳰原 令王那",
+        "にゅうばら れおな",
+        "にゅうばられおな",
+        "PAREO",
+        "パレオ",
+        "Nyūbara Reona",
+        "Nyubara Reona",
+        "Reona Nyūbara",
+        "Reona Nyubara"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/鳰原令王那.md",
+      "seasons": [],
+      "group": "RAISE A SUILEN",
+      "note": "键盘手，曾在网上发布键盘翻奏。"
+    },
+    {
+      "id": "BD-CHAR-0150",
+      "name": "珠手知由",
+      "aliases": [
+        "珠手 ちゆ",
+        "珠手ちゆ",
+        "たまで ちゆ",
+        "たまでちゆ",
+        "CHU²",
+        "CHU2",
+        "チュチュ",
+        "Tamade Chiyu",
+        "Chiyu Tamade"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/珠手知由.md",
+      "seasons": [],
+      "group": "RAISE A SUILEN",
+      "note": "DJ 兼制作人，CHU2 供不便输入上标时查询。"
+    },
+    {
+      "id": "BD-CHAR-0151",
+      "name": "仓田真白",
+      "aliases": [
+        "倉田 ましろ",
+        "倉田ましろ",
+        "くらた ましろ",
+        "くらたましろ",
+        "Kurata Mashiro",
+        "Mashiro Kurata"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/仓田真白.md",
+      "seasons": [],
+      "group": "Morfonica",
+      "note": "月之森的主唱。主档引用广町七深的分季稿作背景，该稿只归七深。"
+    },
+    {
+      "id": "BD-CHAR-0152",
+      "name": "桐谷透子",
+      "aliases": [
+        "桐ヶ谷 透子",
+        "桐ヶ谷透子",
+        "きりがや とうこ",
+        "きりがやとうこ",
+        "Kirigaya Tōko",
+        "Kirigaya Toko",
+        "Tōko Kirigaya",
+        "Toko Kirigaya"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/桐谷透子.md",
+      "seasons": [],
+      "group": "Morfonica",
+      "note": "吉他手，家中经营和服店。日文姓氏保留ヶ。"
+    },
+    {
+      "id": "BD-CHAR-0153",
+      "name": "广町七深",
+      "aliases": [
+        "広町 七深",
+        "広町七深",
+        "ひろまち ななみ",
+        "ひろまちななみ",
+        "Hiromachi Nanami",
+        "Nanami Hiromachi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/广町七深.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/广町七深.md"
+      ],
+      "group": "Morfonica",
+      "note": "月之森的贝斯手，Ave 客串档也登记在此。"
+    },
+    {
+      "id": "BD-CHAR-0154",
+      "name": "二叶筑紫",
+      "aliases": [
+        "二葉 つくし",
+        "二葉つくし",
+        "ふたば つくし",
+        "ふたばつくし",
+        "Futaba Tsukushi",
+        "Tsukushi Futaba"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/二叶筑紫.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/二叶筑紫.md"
+      ],
+      "group": "Morfonica",
+      "note": "鼓手兼队长，Ave 客串档以同一乐队、同一担当核对。"
+    },
+    {
+      "id": "BD-CHAR-0155",
+      "name": "八潮瑠唯",
+      "aliases": [
+        "八潮 瑠唯",
+        "やしお るい",
+        "やしおるい",
+        "Yashio Rui",
+        "Rui Yashio"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/八潮瑠唯.md",
+      "seasons": [
+        "03_AveMujica/02_角色/其他角色/八潮瑠唯.md"
+      ],
+      "group": "Morfonica",
+      "note": "小提琴手兼作曲，Ave 客串档以同一乐队、同一担当核对。"
+    },
+    {
+      "id": "BD-CHAR-0156",
+      "name": "仲町あられ",
+      "aliases": [
+        "仲町 あられ",
+        "なかまち あられ",
+        "なかまちあられ",
+        "えれあ",
+        "Nakamachi Arale",
+        "Arale Nakamachi"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/仲町あられ.md",
+      "seasons": [],
+      "group": "夢限大みゅーたいぷ",
+      "note": "主唱，原活动名えれあ。"
+    },
+    {
+      "id": "BD-CHAR-0157",
+      "name": "宫永ののか",
+      "aliases": [
+        "宮永 ののか",
+        "宮永ののか",
+        "みやなが ののか",
+        "みやながののか",
+        "うさイーターちゃん",
+        "Miyanaga Nonoka",
+        "Nonoka Miyanaga"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/宫永ののか.md",
+      "seasons": [],
+      "group": "夢限大みゅーたいぷ",
+      "note": "吉他手，儿时以うさイーターちゃん活动。"
+    },
+    {
+      "id": "BD-CHAR-0158",
+      "name": "峰月律",
+      "aliases": [
+        "峰月 律",
+        "みねつき りつ",
+        "みねつきりつ",
+        "クレマチス",
+        "Minetsuki Ritsu",
+        "Ritsu Minetsuki"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/峰月律.md",
+      "seasons": [],
+      "group": "夢限大みゅーたいぷ",
+      "note": "节奏吉他手。与《轻音少女》鼓手田井中律分属不同作品。"
+    },
+    {
+      "id": "BD-CHAR-0159",
+      "name": "藤都子",
+      "aliases": [
+        "藤 都子",
+        "ふじ みやこ",
+        "ふじみやこ",
+        "富士見夜子",
+        "Fuji Miyako",
+        "Miyako Fuji"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/藤都子.md",
+      "seasons": [],
+      "group": "夢限大みゅーたいぷ",
+      "note": "键盘手，同时以富士見夜子为笔名连载漫画。"
+    },
+    {
+      "id": "BD-CHAR-0160",
+      "name": "千石ユノ",
+      "aliases": [
+        "千石 ユノ",
+        "せんごく ユノ",
+        "せんごくユノ",
+        "Sengoku Yuno",
+        "Yuno Sengoku"
+      ],
+      "main": "BanG Dream!/03_人物档案/人物/千石ユノ.md",
+      "seasons": [],
+      "group": "夢限大みゅーたいぷ",
+      "note": "DJ，兼管音序，过去在其他乐队弹贝斯。"
+    },
+    {
+      "id": "KON-CHAR-0001",
+      "name": "平泽唯",
+      "aliases": [
+        "平沢 唯",
+        "平沢唯",
+        "ひらさわ ゆい",
+        "ひらさわゆい",
+        "呆唯",
+        "ゆいちゃん",
+        "唯前辈",
+        "唯",
+        "Yui",
+        "Hirasawa Yui",
+        "Yui Hirasawa"
+      ],
+      "main": "01_轻音少女/02_角色/主要角色/平泽唯.md",
+      "seasons": [],
+      "group": "放课后茶时",
+      "note": "主音吉他兼主唱，平泽忧的姐姐。"
+    },
+    {
+      "id": "KON-CHAR-0002",
+      "name": "秋山澪",
+      "aliases": [
+        "秋山 澪",
+        "あきやま みお",
+        "あきやまみお",
+        "Mio",
+        "澪ちゃん",
+        "小澪",
+        "澪",
+        "Akiyama Mio",
+        "Mio Akiyama"
+      ],
+      "main": "01_轻音少女/02_角色/主要角色/秋山澪.md",
+      "seasons": [],
+      "group": "放课后茶时",
+      "note": "贝斯兼主唱，与律自幼相识。"
+    },
+    {
+      "id": "KON-CHAR-0003",
+      "name": "田井中律",
+      "aliases": [
+        "田井中 律",
+        "たいなか りつ",
+        "たいなかりつ",
+        "りっちゃん",
+        "律队",
+        "律酱",
+        "Ritsu",
+        "Tainaka Ritsu",
+        "Ritsu Tainaka"
+      ],
+      "main": "01_轻音少女/02_角色/主要角色/田井中律.md",
+      "seasons": [],
+      "group": "放课后茶时",
+      "note": "鼓手兼部长，弟弟是田井中聪。"
+    },
+    {
+      "id": "KON-CHAR-0004",
+      "name": "琴吹紬",
+      "aliases": [
+        "琴吹 紬",
+        "ことぶき つむぎ",
+        "ことぶきつむぎ",
+        "ムギ",
+        "ムギちゃん",
+        "紬酱",
+        "Mugi",
+        "Tsumugi",
+        "Kotobuki Tsumugi",
+        "Tsumugi Kotobuki"
+      ],
+      "main": "01_轻音少女/02_角色/主要角色/琴吹紬.md",
+      "seasons": [],
+      "group": "放课后茶时",
+      "note": "键盘手。琴吹家的管家和齐藤堇分别建档。"
+    },
+    {
+      "id": "KON-CHAR-0005",
+      "name": "中野梓",
+      "aliases": [
+        "中野 梓",
+        "なかの あずさ",
+        "なかのあずさ",
+        "梓喵",
+        "あずにゃん",
+        "梓cat",
+        "Azusa",
+        "Nakano Azusa",
+        "Azusa Nakano"
+      ],
+      "main": "01_轻音少女/02_角色/主要角色/中野梓.md",
+      "seasons": [],
+      "group": "放课后茶时",
+      "note": "吉他手，后来带领若叶 Girls。梓喵2号是她照料过的猫。"
+    },
+    {
+      "id": "KON-CHAR-0006",
+      "name": "山中佐和子",
+      "aliases": [
+        "山中 さわ子",
+        "山中さわ子",
+        "やまなか さわこ",
+        "やまなかさわこ",
+        "山中泽子",
+        "さわちゃん",
+        "さわ子先生",
+        "凯瑟琳",
+        "キャサリン",
+        "Catherine",
+        "Yamanaka Sawako",
+        "Sawako Yamanaka"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/山中佐和子.md",
+      "seasons": [],
+      "group": "樱丘轻音部与学生会",
+      "note": "轻音部顾问。DEATH DEVIL 活动名也归入此档。"
+    },
+    {
+      "id": "KON-CHAR-0007",
+      "name": "真锅和",
+      "aliases": [
+        "真鍋 和",
+        "真鍋和",
+        "まなべ のどか",
+        "まなべのどか",
+        "和ちゃん",
+        "和和",
+        "和大人",
+        "Manabe Nodoka",
+        "Nodoka Manabe"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/真锅和.md",
+      "seasons": [],
+      "group": "樱丘轻音部与学生会",
+      "note": "学生会长，平泽唯的儿时伙伴。"
+    },
+    {
+      "id": "KON-CHAR-0008",
+      "name": "曾我部惠",
+      "aliases": [
+        "曽我部 恵",
+        "曽我部恵",
+        "そかべ めぐみ",
+        "そかべめぐみ",
+        "曾我部前辈",
+        "Sokabe Megumi",
+        "Megumi Sokabe"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/曾我部惠.md",
+      "seasons": [],
+      "group": "樱丘轻音部与学生会",
+      "note": "真锅和之前的学生会长，澪的粉丝俱乐部会长。"
+    },
+    {
+      "id": "KON-CHAR-0009",
+      "name": "平泽忧",
+      "aliases": [
+        "平沢 憂",
+        "平沢憂",
+        "ひらさわ うい",
+        "ひらさわうい",
+        "忧酱",
+        "憂ちゃん",
+        "小忧",
+        "Hirasawa Ui",
+        "Ui Hirasawa"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/平泽忧.md",
+      "seasons": [],
+      "group": "樱丘轻音部与学生会",
+      "note": "唯的妹妹。后来在漫画高校篇参加若叶 Girls。"
+    },
+    {
+      "id": "KON-CHAR-0010",
+      "name": "铃木纯",
+      "aliases": [
+        "鈴木 純",
+        "鈴木純",
+        "すずき じゅん",
+        "すずきじゅん",
+        "純ちゃん",
+        "Suzuki Jun",
+        "Jun Suzuki"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/铃木纯.md",
+      "seasons": [],
+      "group": "樱丘轻音部与学生会",
+      "note": "忧与梓的同学，铃木淳司的妹妹。"
+    },
+    {
+      "id": "KON-CHAR-0011",
+      "name": "齐藤堇",
+      "aliases": [
+        "斉藤 菫",
+        "斉藤菫",
+        "さいとう すみれ",
+        "さいとうすみれ",
+        "斯密蕾",
+        "スミーレ",
+        "スミーレちゃん",
+        "Saitō Sumire",
+        "Saito Sumire",
+        "Sumire Saitō",
+        "Sumire Saito"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/齐藤堇.md",
+      "seasons": [],
+      "group": "漫画 · highschool",
+      "note": "若叶 Girls 的鼓手。与管家齐藤的关系在不同资料里有出入。"
+    },
+    {
+      "id": "KON-CHAR-0012",
+      "name": "奥田直",
+      "aliases": [
+        "奥田 直",
+        "おくだ なお",
+        "おくだなお",
+        "奥田さん",
+        "Okuda Nao",
+        "Nao Okuda"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/奥田直.md",
+      "seasons": [],
+      "group": "漫画 · highschool",
+      "note": "若叶 Girls 中负责制作、扩声和词曲。"
+    },
+    {
+      "id": "KON-CHAR-0013",
+      "name": "铃木淳司",
+      "aliases": [
+        "鈴木 淳司",
+        "鈴木淳司",
+        "すずき あつし",
+        "すずきあつし",
+        "あっちゃん",
+        "小淳",
+        "Suzuki Atsushi",
+        "Atsushi Suzuki"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/铃木淳司.md",
+      "seasons": [],
+      "group": "漫画 · highschool",
+      "note": "铃木纯的哥哥。动画指南书先提及设定，高校篇交代姓名与出场。"
+    },
+    {
+      "id": "KON-CHAR-0014",
+      "name": "和田晶",
+      "aliases": [
+        "和田 晶",
+        "わだ あきら",
+        "わだあきら",
+        "Wada Akira",
+        "Akira Wada"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/和田晶.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "恩那组吉他手。"
+    },
+    {
+      "id": "KON-CHAR-0015",
+      "name": "吉田菖",
+      "aliases": [
+        "吉田 菖",
+        "よしだ あやめ",
+        "よしだあやめ",
+        "アヤメ",
+        "小菖",
+        "Yoshida Ayame",
+        "Ayame Yoshida"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/吉田菖.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "恩那组鼓手。"
+    },
+    {
+      "id": "KON-CHAR-0016",
+      "name": "林幸",
+      "aliases": [
+        "林 幸",
+        "はやし さち",
+        "はやしさち",
+        "Hayashi Sachi",
+        "Sachi Hayashi"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/林幸.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "恩那组贝斯手。"
+    },
+    {
+      "id": "KON-CHAR-0017",
+      "name": "吉井香奈",
+      "aliases": [
+        "吉井 香奈",
+        "よしい かな",
+        "よしいかな",
+        "Yoshii Kana",
+        "Kana Yoshii"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/吉井香奈.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "N 女子大学轻音部部长，弹吉他。"
+    },
+    {
+      "id": "KON-CHAR-0018",
+      "name": "广濑千代",
+      "aliases": [
+        "廣瀬 千代",
+        "廣瀬千代"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/广濑千代.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "N 女子大学轻音部四年级生，弹贝斯。"
+    },
+    {
+      "id": "KON-CHAR-0019",
+      "name": "前田",
+      "aliases": [
+        "前田学长"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/前田.md",
+      "seasons": [],
+      "group": "漫画 · college",
+      "note": "恩那组三人的高中前辈，在唱片公司工作，原档只记姓氏。"
+    },
+    {
+      "id": "KON-CHAR-0020",
+      "name": "佐久间紫",
+      "aliases": [
+        "佐久間 紫",
+        "佐久間紫",
+        "さくま ゆかり",
+        "さくまゆかり",
+        "小紫",
+        "Sakuma Yukari",
+        "Yukari Sakuma"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/佐久间紫.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音同好会的鼓手，胡桃的妹妹。"
+    },
+    {
+      "id": "KON-CHAR-0021",
+      "name": "清水枫",
+      "aliases": [
+        "清水 楓",
+        "清水楓",
+        "しみず かえで",
+        "しみずかえで",
+        "小枫",
+        "Shimizu Kaede",
+        "Kaede Shimizu"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/清水枫.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音同好会的贝斯手。"
+    },
+    {
+      "id": "KON-CHAR-0022",
+      "name": "泽部真帆",
+      "aliases": [
+        "澤部 真帆",
+        "澤部真帆",
+        "さわべ まほ",
+        "さわべまほ",
+        "Sawabe Maho",
+        "Maho Sawabe"
+      ],
+      "main": "01_轻音少女/02_角色/次要角色/泽部真帆.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘的吉他手，也参加篮球部。"
+    },
+    {
+      "id": "KON-CHAR-0023",
+      "name": "佐藤莉子",
+      "aliases": [
+        "佐藤 莉子",
+        "さとう りこ",
+        "さとうりこ",
+        "Satō Riko",
+        "Sato Riko",
+        "Riko Satō",
+        "Riko Sato"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐藤莉子.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音同好会代表。"
+    },
+    {
+      "id": "KON-CHAR-0024",
+      "name": "佐久间胡桃",
+      "aliases": [
+        "佐久間 胡桃",
+        "佐久間胡桃"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐久间胡桃.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "紫的姐姐，就读樱丘。"
+    },
+    {
+      "id": "KON-CHAR-0025",
+      "name": "山本夏音",
+      "aliases": [
+        "山本 夏音",
+        "やまもと かの",
+        "やまもとかの"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/山本夏音.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音部的贝斯手。"
+    },
+    {
+      "id": "KON-CHAR-0026",
+      "name": "岩崎志奈乃",
+      "aliases": [
+        "岩崎 しなの",
+        "岩崎しなの"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/岩崎志奈乃.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音部的吉他手。"
+    },
+    {
+      "id": "KON-CHAR-0027",
+      "name": "岛田花凛",
+      "aliases": [
+        "島田 花凛",
+        "島田花凛",
+        "嶋田 花凛",
+        "嶋田花凛",
+        "しまだ かりん",
+        "しまだかりん"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/岛田花凛.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "篮球部成员，真帆的朋友。两种日文姓氏写法均作检索入口。"
+    },
+    {
+      "id": "KON-CHAR-0028",
+      "name": "川边理沙",
+      "aliases": [
+        "川辺 リサ",
+        "川辺リサ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/川边理沙.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音部主唱，与大竹兰花一起入部。"
+    },
+    {
+      "id": "KON-CHAR-0029",
+      "name": "大竹兰花",
+      "aliases": [
+        "大竹 蘭花",
+        "大竹蘭花"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/大竹兰花.md",
+      "seasons": [],
+      "group": "漫画 · Shuffle",
+      "note": "光丘轻音部吉他手，与川边理沙一起入部。"
+    },
+    {
+      "id": "KON-CHAR-0030",
+      "name": "平泽父",
+      "aliases": [
+        "唯の父",
+        "唯的父亲",
+        "忧的父亲"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/平泽父.md",
+      "seasons": [],
+      "group": "家人与邻里",
+      "note": "唯与忧的父亲，原档未列名字。"
+    },
+    {
+      "id": "KON-CHAR-0031",
+      "name": "平泽母",
+      "aliases": [
+        "唯の母",
+        "唯的母亲",
+        "忧的母亲"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/平泽母.md",
+      "seasons": [],
+      "group": "家人与邻里",
+      "note": "唯与忧的母亲，原档未列名字。"
+    },
+    {
+      "id": "KON-CHAR-0032",
+      "name": "一文字富",
+      "aliases": [
+        "一文字 とみ",
+        "一文字とみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/一文字富.md",
+      "seasons": [],
+      "group": "家人与邻里",
+      "note": "平泽家的邻居。"
+    },
+    {
+      "id": "KON-CHAR-0033",
+      "name": "田井中聪",
+      "aliases": [
+        "田井中 聡",
+        "田井中聡"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/田井中聪.md",
+      "seasons": [],
+      "group": "家人与邻里",
+      "note": "律的弟弟。"
+    },
+    {
+      "id": "KON-CHAR-0034",
+      "name": "齐藤管家",
+      "aliases": [
+        "斉藤",
+        "琴吹家管家"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/齐藤管家.md",
+      "seasons": [],
+      "group": "家人与邻里",
+      "note": "照看琴吹紬，原档只记姓氏。"
+    },
+    {
+      "id": "KON-CHAR-0035",
+      "name": "冲山阳二",
+      "aliases": [
+        "沖山 陽二",
+        "沖山陽二",
+        "樱丘校长"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/冲山阳二.md",
+      "seasons": [],
+      "group": "樱丘教职员",
+      "note": "樱丘高中校长。月之森与熊本校长另有档案。"
+    },
+    {
+      "id": "KON-CHAR-0036",
+      "name": "堀込老师",
+      "aliases": [
+        "堀込",
+        "堀込先生"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/堀込老师.md",
+      "seasons": [],
+      "group": "樱丘教职员",
+      "note": "古文教师，曾担任佐和子的班主任。"
+    },
+    {
+      "id": "KON-CHAR-0037",
+      "name": "河口纪美",
+      "aliases": [
+        "河口 紀美",
+        "河口紀美",
+        "クリスティーナ",
+        "Christina",
+        "かわぐち のりみ",
+        "かわぐちのりみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/河口纪美.md",
+      "seasons": [],
+      "group": "樱丘轻音部前辈与旧识",
+      "note": "DEATH DEVIL 吉他手，佐和子的旧同学。"
+    },
+    {
+      "id": "KON-CHAR-0038",
+      "name": "川上",
+      "aliases": [
+        "Janis",
+        "Janice",
+        "洁妮丝"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/川上.md",
+      "seasons": [],
+      "group": "樱丘轻音部前辈与旧识",
+      "note": "Live House 经理，曾在樱丘轻音部活动。"
+    },
+    {
+      "id": "KON-CHAR-0039",
+      "name": "美穗子",
+      "aliases": [
+        "ミホコ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/美穗子.md",
+      "seasons": [],
+      "group": "樱丘轻音部前辈与旧识",
+      "note": "轻音部毕业生，与启介结婚。"
+    },
+    {
+      "id": "KON-CHAR-0040",
+      "name": "启介",
+      "aliases": [
+        "ケイスケ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/启介.md",
+      "seasons": [],
+      "group": "樱丘轻音部前辈与旧识",
+      "note": "第二季第 10 话婚礼中的新郎。"
+    },
+    {
+      "id": "KON-CHAR-0041",
+      "name": "真希",
+      "aliases": [
+        "マキ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/真希.md",
+      "seasons": [],
+      "group": "Love Crysis",
+      "note": "与律相识的鼓手。邦多利中立希的姐姐椎名真希另有编号。"
+    },
+    {
+      "id": "KON-CHAR-0042",
+      "name": "绫",
+      "aliases": [
+        "綾",
+        "アヤ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/绫.md",
+      "seasons": [],
+      "group": "Love Crysis",
+      "note": "贝斯手，喜欢秋山澪。"
+    },
+    {
+      "id": "KON-CHAR-0043",
+      "name": "诗穗",
+      "aliases": [
+        "詩穂",
+        "シホ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/诗穗.md",
+      "seasons": [],
+      "group": "Love Crysis",
+      "note": "吉他手，名字见剧场版分镜。"
+    },
+    {
+      "id": "KON-CHAR-0044",
+      "name": "沙耶香",
+      "aliases": [
+        "サヤカ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/沙耶香.md",
+      "seasons": [],
+      "group": "デスバンバンジー",
+      "note": "第一季第 14 话登场的吉他手。"
+    },
+    {
+      "id": "KON-CHAR-0045",
+      "name": "艾莉",
+      "aliases": [
+        "エリ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/艾莉.md",
+      "seasons": [],
+      "group": "デスバンバンジー",
+      "note": "第一季第 14 话登场的鼓手。另有三年二班的瀧エリ。"
+    },
+    {
+      "id": "KON-CHAR-0046",
+      "name": "露伊",
+      "aliases": [
+        "ルイ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/露伊.md",
+      "seasons": [],
+      "group": "デスバンバンジー",
+      "note": "第一季第 14 话登场的贝斯手。"
+    },
+    {
+      "id": "KON-CHAR-0047",
+      "name": "星野瞳",
+      "aliases": [
+        "星野 ひとみ",
+        "星野ひとみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/星野瞳.md",
+      "seasons": [],
+      "group": "校外配角",
+      "note": "MAXBurger 店员，琴吹紬的同事。"
+    },
+    {
+      "id": "KON-CHAR-0048",
+      "name": "三浦一子",
+      "aliases": [
+        "三浦 一子"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/三浦一子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 34。"
+    },
+    {
+      "id": "KON-CHAR-0049",
+      "name": "中岛信代",
+      "aliases": [
+        "中島 信代",
+        "中島信代",
+        "なかじま のぶよ",
+        "なかじまのぶよ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/中岛信代.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 27。"
+    },
+    {
+      "id": "KON-CHAR-0050",
+      "name": "中西敏美",
+      "aliases": [
+        "中西 とし美",
+        "中西とし美",
+        "なかにし としみ",
+        "なかにしとしみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/中西敏美.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 28。"
+    },
+    {
+      "id": "KON-CHAR-0051",
+      "name": "佐久间英子",
+      "aliases": [
+        "佐久間 英子",
+        "佐久間英子"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐久间英子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 12。"
+    },
+    {
+      "id": "KON-CHAR-0052",
+      "name": "佐伯三花",
+      "aliases": [
+        "佐伯 三花",
+        "さえき みか",
+        "さえきみか"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐伯三花.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 11。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0053",
+      "name": "佐佐木曜子",
+      "aliases": [
+        "佐々木 曜子",
+        "佐々木曜子",
+        "ささき ようこ",
+        "ささきようこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐佐木曜子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 14。"
+    },
+    {
+      "id": "KON-CHAR-0054",
+      "name": "佐藤茜",
+      "aliases": [
+        "佐藤 アカネ",
+        "佐藤アカネ",
+        "さとう あかね",
+        "さとうあかね"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐藤茜.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 15。"
+    },
+    {
+      "id": "KON-CHAR-0055",
+      "name": "佐野圭子",
+      "aliases": [
+        "佐野 圭子",
+        "さの けいこ",
+        "さのけいこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/佐野圭子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 16。"
+    },
+    {
+      "id": "KON-CHAR-0056",
+      "name": "冈田春菜",
+      "aliases": [
+        "岡田 春菜",
+        "岡田春菜",
+        "おかだ はるな",
+        "おかだはるな"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/冈田春菜.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 5。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0057",
+      "name": "卷上君子",
+      "aliases": [
+        "巻上 キミ子",
+        "巻上キミ子",
+        "まきがみ きみこ",
+        "まきがみきみこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/卷上君子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 31。"
+    },
+    {
+      "id": "KON-CHAR-0058",
+      "name": "和岛真纪",
+      "aliases": [
+        "和嶋 まき",
+        "和嶋まき",
+        "わじま まき",
+        "わじままき"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/和岛真纪.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 38。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0059",
+      "name": "土屋爱",
+      "aliases": [
+        "土屋 愛",
+        "土屋愛",
+        "つちや あい",
+        "つちやあい"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/土屋爱.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 26。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0060",
+      "name": "太田潮",
+      "aliases": [
+        "太田 潮",
+        "おおた うしお",
+        "おおたうしお"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/太田潮.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 4。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0061",
+      "name": "宫本哲世",
+      "aliases": [
+        "宮本 アキヨ",
+        "宮本アキヨ",
+        "みやもと あきよ",
+        "みやもとあきよ",
+        "宫本明代"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/宫本哲世.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 35。按毕业班名册的宮本アキヨ检索，宫本明代是资料中的另一种译写。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0062",
+      "name": "小矶司",
+      "aliases": [
+        "小磯 つかさ",
+        "小磯つかさ",
+        "こいそ つかさ",
+        "こいそつかさ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/小矶司.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 9。"
+    },
+    {
+      "id": "KON-CHAR-0063",
+      "name": "岛千鹤",
+      "aliases": [
+        "島 ちずる",
+        "島ちずる",
+        "しま ちずる",
+        "しまちずる"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/岛千鹤.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 18。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0064",
+      "name": "木下静香",
+      "aliases": [
+        "木下 しずか",
+        "木下しずか",
+        "きのした しずか",
+        "きのしたしずか"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/木下静香.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 7。"
+    },
+    {
+      "id": "KON-CHAR-0065",
+      "name": "木村文惠",
+      "aliases": [
+        "木村 文恵",
+        "木村文恵",
+        "きむら ふみえ",
+        "きむらふみえ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/木村文惠.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 8。"
+    },
+    {
+      "id": "KON-CHAR-0066",
+      "name": "松本美冬",
+      "aliases": [
+        "松本 美冬",
+        "まつもと みふゆ",
+        "まつもとみふゆ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/松本美冬.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 32。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0067",
+      "name": "柴矢俊美",
+      "aliases": [
+        "柴矢 俊美",
+        "しばや としみ",
+        "しばやとしみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/柴矢俊美.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 17。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0068",
+      "name": "樱井夏香",
+      "aliases": [
+        "桜井 夏香",
+        "桜井夏香",
+        "さくらい なつか",
+        "さくらいなつか",
+        "なっちゃん"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/樱井夏香.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 13。"
+    },
+    {
+      "id": "KON-CHAR-0069",
+      "name": "泷绘里",
+      "aliases": [
+        "瀧 エリ",
+        "瀧エリ",
+        "たき えり",
+        "たきえり",
+        "泷绘理"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/泷绘里.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 23。名字写作エリ，排球部成员。与同名的乐队鼓手分开。"
+    },
+    {
+      "id": "KON-CHAR-0070",
+      "name": "清水响子",
+      "aliases": [
+        "清水 響子",
+        "清水響子",
+        "しみず きょうこ",
+        "しみずきょうこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/清水响子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 19。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0071",
+      "name": "矢田真澄",
+      "aliases": [
+        "矢田 ますみ",
+        "矢田ますみ",
+        "やだ ますみ",
+        "やだますみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/矢田真澄.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 36。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0072",
+      "name": "砂原良美",
+      "aliases": [
+        "砂原 よしみ",
+        "砂原よしみ",
+        "すなはら よしみ",
+        "すなはらよしみ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/砂原良美.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 20。"
+    },
+    {
+      "id": "KON-CHAR-0073",
+      "name": "立花姬子",
+      "aliases": [
+        "立花 姫子",
+        "立花姫子",
+        "たちばな ひめこ",
+        "たちばなひめこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/立花姬子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 24。"
+    },
+    {
+      "id": "KON-CHAR-0074",
+      "name": "若王子莓",
+      "aliases": [
+        "若王子 いちご",
+        "若王子いちご",
+        "若王子一戀",
+        "わかおうじ いちご",
+        "わかおうじいちご"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/若王子莓.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 37。"
+    },
+    {
+      "id": "KON-CHAR-0075",
+      "name": "菊池多惠",
+      "aliases": [
+        "菊池 多恵",
+        "菊池多恵",
+        "きくち たえ",
+        "きくちたえ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/菊池多惠.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 6。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0076",
+      "name": "近田春子",
+      "aliases": [
+        "近田 春子"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/近田春子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 25。"
+    },
+    {
+      "id": "KON-CHAR-0077",
+      "name": "远藤未知子",
+      "aliases": [
+        "遠藤 未知子",
+        "遠藤未知子",
+        "えんどう みちこ",
+        "えんどうみちこ",
+        "マメ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/远藤未知子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 3。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0078",
+      "name": "野岛千佳",
+      "aliases": [
+        "野島 ちか",
+        "野島ちか",
+        "のじま ちか",
+        "のじまちか"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/野岛千佳.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 29。"
+    },
+    {
+      "id": "KON-CHAR-0079",
+      "name": "饭田庆子",
+      "aliases": [
+        "飯田 慶子",
+        "飯田慶子",
+        "いいだ けいこ",
+        "いいだけいこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/饭田庆子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 2。假名为旧稿所列通行读法，未见官方注音。"
+    },
+    {
+      "id": "KON-CHAR-0080",
+      "name": "高桥风子",
+      "aliases": [
+        "高橋 風子",
+        "高橋風子",
+        "たかはし ふうこ",
+        "たかはしふうこ"
+      ],
+      "main": "01_轻音少女/02_角色/其他角色/高桥风子.md",
+      "seasons": [],
+      "group": "樱丘三年二班",
+      "note": "樱丘三年二班，出席编号 22。"
+    },
+    {
+      "id": "GBC-CHAR-0001",
+      "name": "井芹仁菜",
+      "aliases": [
+        "井芹 仁菜",
+        "いせり にな",
+        "いせりにな",
+        "Nina",
+        "小孩姐",
+        "27",
+        "Iseri Nina",
+        "Nina Iseri"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/主要角色/井芹仁菜.md",
+      "seasons": [],
+      "group": "无刺有刺",
+      "note": "来自熊本的主唱，曾与雏同校。"
+    },
+    {
+      "id": "GBC-CHAR-0002",
+      "name": "河原木桃香",
+      "aliases": [
+        "河原木 桃香",
+        "かわらぎ ももか",
+        "かわらぎももか",
+        "Momoka",
+        "mmk",
+        "m0m0ka",
+        "Kawaragi Momoka",
+        "Momoka Kawaragi"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/主要角色/河原木桃香.md",
+      "seasons": [],
+      "group": "无刺有刺",
+      "note": "吉他手，曾在旧钻石星尘活动。"
+    },
+    {
+      "id": "GBC-CHAR-0003",
+      "name": "安和昴",
+      "aliases": [
+        "安和 すばる",
+        "安和すばる",
+        "あわ すばる",
+        "あわすばる",
+        "Subaru",
+        "Pleia",
+        "プレア",
+        "486",
+        "Awa Subaru",
+        "Subaru Awa"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/主要角色/安和昴.md",
+      "seasons": [],
+      "group": "无刺有刺",
+      "note": "鼓手，安和天童的孙女。另有 Pleia 的活动名。"
+    },
+    {
+      "id": "GBC-CHAR-0004",
+      "name": "海老冢智",
+      "aliases": [
+        "海老塚 智",
+        "海老塚智",
+        "えびづか とも",
+        "えびづかとも",
+        "Tomo",
+        "小智",
+        "Ebizuka Tomo",
+        "Tomo Ebizuka"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/主要角色/海老冢智.md",
+      "seasons": [],
+      "group": "无刺有刺",
+      "note": "键盘手，与卢帕有旧团经历。"
+    },
+    {
+      "id": "GBC-CHAR-0005",
+      "name": "卢帕",
+      "aliases": [
+        "ルパ",
+        "鲁帕",
+        "RUPA"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/主要角色/卢帕.md",
+      "seasons": [],
+      "group": "无刺有刺",
+      "note": "贝斯手。官方只写ルパ，不补姓氏。"
+    },
+    {
+      "id": "GBC-CHAR-0006",
+      "name": "雏",
+      "aliases": [
+        "ヒナ",
+        "日菜",
+        "阳菜",
+        "Hina"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/雏.md",
+      "seasons": [],
+      "group": "钻石星尘",
+      "note": "仁菜的旧友，桃香离队后的主唱。别名日菜也可能命中邦多利吉他手。"
+    },
+    {
+      "id": "GBC-CHAR-0007",
+      "name": "凛",
+      "aliases": [
+        "リン",
+        "Rin"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/凛.md",
+      "seasons": [],
+      "group": "钻石星尘",
+      "note": "吉他手，与爱自幼相识。"
+    },
+    {
+      "id": "GBC-CHAR-0008",
+      "name": "娜娜",
+      "aliases": [
+        "ナナ",
+        "奈奈",
+        "Nana"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/娜娜.md",
+      "seasons": [],
+      "group": "钻石星尘",
+      "note": "贝斯手，另译奈奈。"
+    },
+    {
+      "id": "GBC-CHAR-0009",
+      "name": "爱",
+      "aliases": [
+        "アイ",
+        "Ai"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/爱.md",
+      "seasons": [],
+      "group": "钻石星尘",
+      "note": "鼓手，与凛自幼相识。"
+    },
+    {
+      "id": "GBC-CHAR-0010",
+      "name": "井芹凉音",
+      "aliases": [
+        "井芹 涼音",
+        "井芹涼音",
+        "いせり すずね",
+        "いせりすずね",
+        "Iseri Suzune",
+        "Suzune Iseri"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/井芹凉音.md",
+      "seasons": [],
+      "group": "井芹家",
+      "note": "仁菜的姐姐。"
+    },
+    {
+      "id": "GBC-CHAR-0011",
+      "name": "井芹宗男",
+      "aliases": [
+        "井芹 宗男",
+        "いせり むねお",
+        "いせりむねお",
+        "Iseri Muneo",
+        "Muneo Iseri"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/井芹宗男.md",
+      "seasons": [],
+      "group": "井芹家",
+      "note": "仁菜的父亲。"
+    },
+    {
+      "id": "GBC-CHAR-0012",
+      "name": "井芹靖惠",
+      "aliases": [
+        "井芹 靖恵",
+        "井芹靖恵",
+        "いせり やすえ",
+        "いせりやすえ",
+        "Iseri Yasue",
+        "Yasue Iseri"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/井芹靖惠.md",
+      "seasons": [],
+      "group": "井芹家",
+      "note": "仁菜的母亲。"
+    },
+    {
+      "id": "GBC-CHAR-0013",
+      "name": "安和天童",
+      "aliases": [
+        "安和 天童",
+        "あわ てんどう",
+        "あわてんどう",
+        "Awa Tendō",
+        "Awa Tendo",
+        "Tendō Awa",
+        "Tendo Awa"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/安和天童.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "昴的祖母，演员。"
+    },
+    {
+      "id": "GBC-CHAR-0014",
+      "name": "三浦潮美",
+      "aliases": [
+        "三浦 潮美",
+        "みうら しおみ",
+        "みうらしおみ",
+        "三浦潮海",
+        "Shiomi Miura",
+        "Miura Shiomi"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/三浦潮美.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "黄金射手的星探与经纪人，随无刺有刺签约线登场。另有潮海的写法。"
+    },
+    {
+      "id": "GBC-CHAR-0015",
+      "name": "林",
+      "aliases": [
+        "はやし",
+        "おっちゃん",
+        "Hayashi"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/林.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "塞尔维亚之夜的负责人，与旧钻石星尘相识。"
+    },
+    {
+      "id": "GBC-CHAR-0016",
+      "name": "美音",
+      "aliases": [
+        "ミネ",
+        "Mine"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/美音.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "桃香憧憬的摇滚乐手。"
+    },
+    {
+      "id": "GBC-CHAR-0017",
+      "name": "京子",
+      "aliases": [
+        "キョーコ"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/京子.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "第 1 话登场的街头乐手。"
+    },
+    {
+      "id": "GBC-CHAR-0018",
+      "name": "乐队男",
+      "aliases": [
+        "バンド男"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/乐队男.md",
+      "seasons": [],
+      "group": "演艺与音乐工作者",
+      "note": "第 5 话演出前登场。与日比野华男同一声优，人物分开。"
+    },
+    {
+      "id": "GBC-CHAR-0019",
+      "name": "あんず",
+      "aliases": [
+        "Anzu"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/あんず.md",
+      "seasons": [],
+      "group": "智与卢帕的旧乐队",
+      "note": "依原档用名登记。第 9 话片尾未指明对应哪位成员。"
+    },
+    {
+      "id": "GBC-CHAR-0020",
+      "name": "まな",
+      "aliases": [
+        "Mana"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/まな.md",
+      "seasons": [],
+      "group": "智与卢帕的旧乐队",
+      "note": "依原档用名登记。与邦多利的純田まな分别检索。"
+    },
+    {
+      "id": "GBC-CHAR-0021",
+      "name": "校长",
+      "aliases": [
+        "校長",
+        "仁菜原高中校长",
+        "熊本校长"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/校长.md",
+      "seasons": [],
+      "group": "学校与生活",
+      "note": "井芹仁菜在熊本原高中的校长。另有月之森校长 BD-CHAR-0109。"
+    },
+    {
+      "id": "GBC-CHAR-0022",
+      "name": "日比野华男",
+      "aliases": [
+        "日比野 華男",
+        "日比野華男",
+        "ひびの はなお",
+        "ひびのはなお",
+        "Hanao Hibino",
+        "Hibino Hanao"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/次要角色/日比野华男.md",
+      "seasons": [],
+      "group": "学校与生活",
+      "note": "桃香的合租室友。与第 5 话的乐队男分别登记。"
+    },
+    {
+      "id": "GBC-CHAR-0023",
+      "name": "补习班女学生",
+      "aliases": [
+        "予備校女子生徒",
+        "预备校女学生"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/补习班女学生.md",
+      "seasons": [],
+      "group": "学校与生活",
+      "note": "第 5 话与仁菜同一补习班，原档按演职员表立目。"
+    },
+    {
+      "id": "GBC-CHAR-0024",
+      "name": "加藤嗄生",
+      "aliases": [
+        "加藤 嗄生",
+        "かとう さき",
+        "かとうさき",
+        "Katō Saki",
+        "Kato Saki",
+        "Saki Katō",
+        "Saki Kato"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/加藤嗄生.md",
+      "seasons": [],
+      "group": "First Riff · F-272",
+      "note": "游戏原创乐队主唱。"
+    },
+    {
+      "id": "GBC-CHAR-0025",
+      "name": "宇田川琴",
+      "aliases": [
+        "宇田川 琴",
+        "うだがわ こと",
+        "うだがわこと",
+        "Udagawa Koto",
+        "Koto Udagawa"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/宇田川琴.md",
+      "seasons": [],
+      "group": "First Riff · F-272",
+      "note": "游戏原创乐队吉他手。与邦多利的宇田川姐妹分属不同世界。"
+    },
+    {
+      "id": "GBC-CHAR-0026",
+      "name": "黑宫八月",
+      "aliases": [
+        "黒宮 八月",
+        "黒宮八月",
+        "くろみや はづき",
+        "くろみやはづき",
+        "Kuromiya Hazuki",
+        "Hazuki Kuromiya"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/黑宫八月.md",
+      "seasons": [],
+      "group": "First Riff · F-272",
+      "note": "游戏原创乐队吉他手。"
+    },
+    {
+      "id": "GBC-CHAR-0027",
+      "name": "浅井萌萌乃",
+      "aliases": [
+        "浅井 萌々乃",
+        "浅井萌々乃",
+        "あさい ももの",
+        "あさいももの",
+        "Asai Momono",
+        "Momono Asai"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/浅井萌萌乃.md",
+      "seasons": [],
+      "group": "First Riff · F-272",
+      "note": "游戏原创乐队贝斯手。"
+    },
+    {
+      "id": "GBC-CHAR-0028",
+      "name": "中村有",
+      "aliases": [
+        "中村 有",
+        "なかむら あり",
+        "なかむらあり",
+        "Nakamura Ari",
+        "Ari Nakamura"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/中村有.md",
+      "seasons": [],
+      "group": "First Riff · F-272",
+      "note": "游戏原创乐队鼓手。"
+    },
+    {
+      "id": "GBC-CHAR-0029",
+      "name": "橘田枫",
+      "aliases": [
+        "橘田 楓",
+        "橘田楓",
+        "きつた かえで",
+        "きつたかえで",
+        "Kitsuta Kaede",
+        "Kaede Kitsuta"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/橘田枫.md",
+      "seasons": [],
+      "group": "First Riff · Canna Lily",
+      "note": "游戏原创乐队主唱。"
+    },
+    {
+      "id": "GBC-CHAR-0030",
+      "name": "星亚矢芽",
+      "aliases": [
+        "星 亜矢芽",
+        "星亜矢芽",
+        "ほし あやめ",
+        "ほしあやめ",
+        "Hoshi Ayame",
+        "Ayame Hoshi"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/星亚矢芽.md",
+      "seasons": [],
+      "group": "First Riff · Canna Lily",
+      "note": "游戏原创乐队吉他手。"
+    },
+    {
+      "id": "GBC-CHAR-0031",
+      "name": "榊原紫苑",
+      "aliases": [
+        "榊原 紫苑",
+        "さかきばら しおん",
+        "さかきばらしおん",
+        "Sakakibara Shion",
+        "Shion Sakakibara"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/榊原紫苑.md",
+      "seasons": [],
+      "group": "First Riff · Canna Lily",
+      "note": "游戏原创乐队贝斯手。"
+    },
+    {
+      "id": "GBC-CHAR-0032",
+      "name": "千崎龙胆",
+      "aliases": [
+        "千ヶ崎 竜胆",
+        "千ヶ崎竜胆",
+        "ちがさき りんどう",
+        "ちがさきりんどう",
+        "Chigasaki Rindō",
+        "Chigasaki Rindo",
+        "Rindō Chigasaki",
+        "Rindo Chigasaki"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/千崎龙胆.md",
+      "seasons": [],
+      "group": "First Riff · Canna Lily",
+      "note": "游戏原创乐队鼓手。"
+    },
+    {
+      "id": "GBC-CHAR-0033",
+      "name": "雪志摩ナズナ",
+      "aliases": [
+        "雪志摩 ナズナ",
+        "ゆきしま なずな",
+        "ゆきしまなずな",
+        "雪志摩荠",
+        "Yukishima Nazuna",
+        "Nazuna Yukishima"
+      ],
+      "main": "04_哭泣少女乐队_GBC/02_角色/其他角色/雪志摩ナズナ.md",
+      "seasons": [],
+      "group": "First Riff · Canna Lily",
+      "note": "游戏原创乐队键盘手。中文另译雪志摩荠。"
+    }
+  ],
+  "issues": [
+    {
+      "target": "BD-CHAR-0001",
+      "note": "两份分季档都提及父亲因损失被追责，也转述初音的自责。对照 Ave 第 1、11 话，核清哪些经过可由独立材料支持，避免将任何一人的自白当作完整因果。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0002",
+      "note": "MyGO 原档据手游对话整理称她偏爱牛奶。先核对卡面剧情，不能从初次见面点咖啡推定口味。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0003",
+      "note": "MyGO 原档并列了中学时朋友很多与缺少亲近朋友的说法。回查第 5 话，区分受欢迎与亲密关系。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0004",
+      "note": "MyGO 原档对祖母留下的吉他是否在游戏中称为 Miraculous Scarlet 有保留。需核对对话，区分乐队名与乐器爱称。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0005",
+      "note": "MyGO 原档的待考段落列出陪护睦两天、三天三夜两说。对照续作的日夜转换再确定时长。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0006",
+      "note": "MyGO 原档把她与灯的住处相距两站列为待核。核对实际乘车段，不把提前下车等同于住所间距。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0007",
+      "note": "Ave 人物档将 Mortis 面具花纹分别写作菊与雏菊。核对舞台设定图的原文标注。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0008",
+      "note": "MyGO 原档把第 1 话演职员表、第 7 话画面和第 10 话与灯交谈列为不同口径。标记首登场时分开核对署名、画面和对话。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0009",
+      "note": "Ave 原档同时收录只用五弦贝斯、在支援活动也用四弦的说法。核对支援场景与本团演出的乐器。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0010",
+      "note": "Ave 原档有熊本与福冈、熊本方言与博多方言两组说法。分别核对出身、居住史与通话用语。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0101",
+      "note": "Ave 原档提示分集声优表未单列妹妹。核对片尾署名，再判断能否确认由姐姐的声优兼演。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0102",
+      "note": "Ave 原档关于定治是否设计陷害清告存在推断。核对监督访谈与第 11 话，区分清告进言、遭追责和幕后动机。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0103",
+      "note": "Ave 原档记英文资料将他在 MyGO 时期的身高列为 175 厘米。需找出原设定表再采用。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0106",
+      "note": "MyGO 原档中山田绘美、山田惠美两种译写并存。核对正式中文字幕，暂保留日文标题及两个检索入口。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0107",
+      "note": "第 8 话声优表与中文资料对シエラ和セーナ的配音归属有出入。核对演职员表及原场景，再判定希艾拉是否兼任店员、是否为乐队成员。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0108",
+      "note": "Ave 第 9 话以末広单列，部分资料称男性，另有资料未标。核查角色设定，避免沿用兼役女子生徒B的资料。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0110",
+      "note": "Ave 原档列演员与兼任医生两种职业记述。医生一说仅见个别整理，待核对设定出处。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0111",
+      "note": "MyGO 分季稿和统一主档均并列月之森毕业与羽丘毕业两说。需查原作对白或官方设定集确认学校和社团职务。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0112",
+      "note": "Ave 第 8 话原档中セーナ是否担任吉他主唱仅见部分整理，另有与シエラ声优混记的情况，待核原场景。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0115",
+      "note": "第 12 话感想称其为社长，演职员表仅列姓名。需对照事务所场面的称呼确认职务。",
+      "status": "open"
+    },
+    {
+      "target": "BD-CHAR-0120",
+      "note": "MyGO 原档只在英文资料里找到 Yoshiji 的读法。核对官方注音后再补入读音。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0001",
+      "note": "基本信息把瞳色分别写作棕、黑。需参考同一版本的角色色指定资料。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0002",
+      "note": "《ふわふわ時間》的分段演唱有不同说法。分开核对第一季第 6、11 话和唱片版本的主唱及和声。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0003",
+      "note": "旧稿的瞳色资料有金色与 hazel 两种说法，待对照动画色指定。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0004",
+      "note": "旧稿记体重为 53 或 54 公斤，需核对相同学年的设定页。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0005",
+      "note": "旧稿对接任部长的具体话数有分歧。第 24、26 话的播放次序与故事时间不同，需区分镜头呈现和实际交接。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0006",
+      "note": "旧稿并列 1982 与 1984 两种出生年，月日信息不足以确定年份。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0007",
+      "note": "旧稿把一、二年级班级写作 3 组转 1 组，另有两年均为 2 组的说法。需按漫画、动画分别核对。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0008",
+      "note": "个人档对第二季登场回及领结色修正有多种记载，需区分电视初播与影碟版。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0009",
+      "note": "个人档对最终升学去向有不同说法。区分志愿校、录取与确定入读的证据。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0010",
+      "note": "生日 4 月 8 日与白羊座在资料里属推定。确认角色设定页，勿用歌词反推日期。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0011",
+      "note": "高校篇的班级有一年四组、一年二组两说。与奥田直的同班信息交叉核对。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0034",
+      "note": "琴吹紬、齐藤堇的资料对管家与堇的亲属关系说法不一。按漫画与动画分开查证，避免从同姓推断父女。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0012",
+      "note": "高校篇的班级有一年四组、一年二组两说。核对与齐藤堇同班的原始画格。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0013",
+      "note": "主档列出纯称其为「あっちゃん」与「あつちゃん」的差异，核对漫画中促音的原始写法。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0014",
+      "note": "日文人物介绍记为恩那组吉他手，其他整理还写兼主唱，需核对演出分工。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0015",
+      "note": "个人档对制服执念归于菖还是吉井香奈有不同转述，回查漫画对话。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0016",
+      "note": "身高有 168 与 169 厘米两种记载，需查原始人物页。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0020",
+      "note": "旧稿分别用律的现场演出与喜欢大音量解释选鼓原因，核对第一卷说明及本人对白。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0021",
+      "note": "选择贝斯的动机有舞台演奏与舞台意外两种解读，需核对漫画原话。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0022",
+      "note": "原档列出的吉他配色与贴面型号主要来自画面考据，需对照正式器材表。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0023",
+      "note": "旧稿同时列有从未演奏和以鼓为主、也会吉他贝斯的说法。核对同好会成立前后的本人发言。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0024",
+      "note": "日文资料和 Fandom 对胡桃就读樱丘的学年记录不一致，需按漫画时间点核对。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0027",
+      "note": "日文资料的「嶋田」与另一组资料的「島田」并存，核对 Shuffle 第 4 话首次具名处。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0038",
+      "note": "部分资料列为 DEATH DEVIL 成员，另有资料只确认参加过轻音部。需查固定阵容或演出署名。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0048",
+      "note": "名字有かずこ、いちこ两种读法，初登场及第 6 话配音也有歧义。核对影碟班级资料与演员表。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0049",
+      "note": "原档转述有博客称角色以山田监督为原型。待查访谈原句。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0051",
+      "note": "英子有ひでこ、えいこ两种读法，另有资料误写成美子。以毕业寄语保留姓名，注音待核。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0059",
+      "note": "剧中配音署名主要依据 Fandom，其余演员资料未点名，需核对有台词的场景。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0056",
+      "note": "男友设定来自二手转述，需核对影碟班级介绍原文。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0061",
+      "note": "同一位宮本アキヨ另译宫本明代。核对正式译名及第 24 话仅署同班同学的演员表。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0062",
+      "note": "毕业时的黑板寄语仅有暂定判读，需核对影像原文。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0065",
+      "note": "永田依子、后藤麻衣两种配音署名缺乏分集对照，核查第一季第 6 话及第二季台词。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0067",
+      "note": "姓名中的俊美读音来自拆读，黑板寄语也未辨认，待核原始资料。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0068",
+      "note": "个人档将夏香读作なつか，影碟特典未见注音。需核对姓名读法。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0069",
+      "note": "瀧エリ见泷绘里、泷绘理两种译写。核对正式译名，避免和外团鼓手エリ混淆。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0075",
+      "note": "商品页另写菊地，班级介绍作菊池。以毕业署名核对姓氏及たえ的读法。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0076",
+      "note": "姓氏有ちかだ与きんだ两种读法。点名顺序只能提示候选，需查有声资料。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0077",
+      "note": "配音资料写平井ゆり，原档未取得具名演员表。待查角色署名。",
+      "status": "open"
+    },
+    {
+      "target": "KON-CHAR-0079",
+      "note": "第 3 话的声优记录与立花姬子有混记可能，需查原演员表。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0005",
+      "note": "家庭经历有双亲、亲族和分次丧亲等不同转述。先核对第 7、10 话原话，再判定人员范围及先后。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0003",
+      "note": "个人档的鼓组型号有 Pearl Roadshow、Reference Pure 两说。分开核对动画和现实演出器材。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0002",
+      "note": "旧钻石星尘四人退学的年份来自二手整理，需查官方年表或本篇回忆。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0006",
+      "note": "第 13 话有绝交与参与言语欺凌两种转述。核对仁菜的回忆及当事人对话，区分未支持和主动参与。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0007",
+      "note": "配音者漆山ゆうき在中文资料中有优纪、优希两种写法，需核对正式中文署名。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0008",
+      "note": "舞台剧资料中有凛与娜娜的演员对调，需对照该场演出名单，不能套用动画配音表。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0014",
+      "note": "个人档同时记录三浦潮美与三浦潮海。原档以日文姓名潮美为准，潮海供查旧译，待核正式字幕。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0015",
+      "note": "个人档内场馆所在地有东京与川崎两说，核对场地地址及剧情地点。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0016",
+      "note": "第 11 话是否由美音介绍京子与无刺有刺相识，主要见于单一整理，待对照场景。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0018",
+      "note": "附录漫画中憧憬桃香、担当主唱吉他等说法仅见二手整理，待核原刊。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0019",
+      "note": "第 9 话片尾仅列メンバーA、B，无法据此判定あんず对应哪一位、担任鼓还是吉他。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0020",
+      "note": "现有资料对まな的鼓手或吉他手身份有出入。待核第 9 话回忆段与角色补充资料。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0010",
+      "note": "仁菜回川崎前从凉音处拿到新钥匙的说法出自二手整理，待核第 10 话原场景。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0011",
+      "note": "有关向校长索取推荐信的条件与具体家训仅见转述，需要与第 10 话交叉核对。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0012",
+      "note": "母亲常批评仁菜的说法与对家庭对白的转述需分开核对，避免用评价替代行动。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0013",
+      "note": "有关家中其他人是否排斥演艺职业的说法主要见于二手资料。核对祖母本人发言与昴的理解。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0022",
+      "note": "原档借助罗马字 Hanao 推定读音，需查官方注音。总集篇是否删去其镜头也待核。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0030",
+      "note": "中文旧资料误作星亚失苗。原档按游戏人物页使用星亜矢芽，待核正式本地化译名。",
+      "status": "open"
+    },
+    {
+      "target": "GBC-CHAR-0033",
+      "note": "游戏人名原表记为雪志摩ナズナ，另有雪志摩荠的译法。核对正式中文写法。",
+      "status": "open"
+    }
+  ],
+  "unassigned": [
+    {
+      "path": "01_轻音少女/02_角色/其他角色/小猪.md",
+      "reason": "轻音部饲养的猪鼻龟。保留动物角色原档，全文可查，不分配人物编号。"
+    },
+    {
+      "path": "01_轻音少女/02_角色/其他角色/梓喵2号.md",
+      "reason": "铃木纯饲养的猫。保留动物角色原档，不并入中野梓的人物档。"
+    }
+  ]
+}

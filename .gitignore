@@ -2,7 +2,16 @@ node_modules/
 dist/
 *.log
 .env*
-*.zip
 __pycache__/
+*.pyc
+*.zip
+.venv/
+var/
+*.sqlite3
+*.sqlite3-*
+*.sqlite3.previous
 .DS_Store
 Thumbs.db
+.pi/
+.scratch/
+data-build/

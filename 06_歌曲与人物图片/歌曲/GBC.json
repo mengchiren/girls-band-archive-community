@@ -1,0 +1,6580 @@
+[
+  {
+    "id": "GBC-MUSIC-00001",
+    "world": "GBC",
+    "title": "名もなき何もかも",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无名的一切",
+      "Nameless Name"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-05-29",
+    "lyrics": "飛内将大、タカノシンヤ",
+    "composer": "飛内将大",
+    "arranger": "玉井健二、飛内将大",
+    "note": "TV 第 7 话也使用现场剪辑。",
+    "songIds": [
+      "GBC-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/0a/3c/fa0a3cb8-0c9c-0c0b-b483-eda823922d3c/mzaf_10208301391706299585.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874674",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0jrHfN5wyKbu4zkBP7epP4",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=dDwN4MgcIlU",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00002",
+    "world": "GBC",
+    "title": "偽りの理",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "虚伪之理",
+      "no rhyme nor reason"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-05-29",
+    "lyrics": "KOHD",
+    "composer": "KOHD",
+    "arranger": "玉井健二、KOHD",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/aa/73/48aa735a-2e50-423b-72d0-b77ccb6e975d/mzaf_3430592085019996717.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874679",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3Oh0SxSTGR3hvurPdTB0dF",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=LgoRQSPS-3Y",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00003",
+    "world": "GBC",
+    "title": "気鬱、白濁す",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "忧郁，染上白浊",
+      "white drizzle in gloom"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-06-26",
+    "lyrics": "Misty mint",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、KOHD",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/91/81/119181a3-f5aa-09d6-0ff8-cbcb8d7088bb/mzaf_12104987929523298222.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874681",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6Rqp1aj4LyBoWMGSfeagWA",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=7R7EcEefRNI",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00004",
+    "world": "GBC",
+    "title": "理想的パラドクスとは",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "何为理想的悖论",
+      "Ideal Paradox"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-07-24",
+    "lyrics": "キクイケタロウ",
+    "composer": "キクイケタロウ",
+    "arranger": "玉井健二、百田留衣",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9c/6c/b7/9c6cb718-712f-242a-731b-96c2d70f900b/mzaf_4472371205006760278.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874682",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6ZUdQvfh3GKoVsRfLrJXsF",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=U_Nq0HeJDNY",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00005",
+    "world": "GBC",
+    "title": "爆ぜて咲く",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "绽裂盛放",
+      "Bleeding Hearts"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-08-28",
+    "lyrics": "Misty mint",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、百田留衣",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/5c/fb/245cfb6a-f542-006f-4792-230b26a7c62a/mzaf_17645962612772562354.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874683",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5cZMc5WnKgd4nE74xkfe2g",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=LU3f8ZGfd5g",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00006",
+    "world": "GBC",
+    "title": "黎明を穿つ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "穿透黎明",
+      "Piercing the dawn of time"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-09-25",
+    "lyrics": "キクイケタロウ、Mumei",
+    "composer": "キクイケタロウ",
+    "arranger": "玉井健二、大西省吾",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/94/79/35947914-7808-4d3e-4254-fcd7d23abd8b/mzaf_5532835147532748732.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874684",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2TXPS2OwMmGfLbMcABJRvb",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=wYmNq-2bLsI",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00007",
+    "world": "GBC",
+    "title": "極私的極彩色アンサー",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "极私的极彩色答案",
+      "Answer to Extreme"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-10-23",
+    "lyrics": "吉岡大地",
+    "composer": "吉岡大地",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/f9/ff/c3f9ff8a-f709-a281-31c8-017bb8c3092b/mzaf_13731476789171669168.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874687",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/06Qfw9n4gASI6ZL7NuAXA1",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=8eFicWRSgT8",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00008",
+    "world": "GBC",
+    "title": "傷つき傷つけ痛くて辛い",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "受伤伤人又痛又苦",
+      "Hurtful & Painful"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-11-27",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/c5/f3/5dc5f3a3-4b79-624c-c2cc-0fb0abe6b41d/mzaf_10397460908242565499.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874688",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4c0510w8We6kVir35sH7Tr",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=p2augTPjtYM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00009",
+    "world": "GBC",
+    "title": "運命に賭けたい論理",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "想赌上命运的逻辑",
+      "Lonely fate to be destined"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2023-12-18",
+    "lyrics": "カイザー恵理菜",
+    "composer": "カイザー恵理菜",
+    "arranger": "玉井健二、南田健吾",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/1d/92/781d9213-886c-c723-38c5-9fd437b73d31/mzaf_16924917831924719521.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874690",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6IWH4RgCXy0x0t7pzhDm51",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=waC_L2udTco",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00010",
+    "world": "GBC",
+    "title": "サヨナラサヨナラサヨナラ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "再见再见再见",
+      "Underneath"
+    ],
+    "version": "",
+    "release": "棘アリ",
+    "date": "2024-01-29",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/5c/1a/315c1a98-618c-ddf6-5571-017d72688914/mzaf_910414406438586437.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1740874691",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/66kLo0UVfFRNpirNeZuu59",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7238/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=EuBGsmThfu0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00011",
+    "world": "GBC",
+    "title": "雑踏、僕らの街",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "喧嚣，我们的街道",
+      "Wrong World"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-04-06",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "TV 片头。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a0/4e/ba/a04eba08-e4d8-633e-405b-89acecdd768a/mzaf_10512548253258590965.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003782",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00012",
+    "world": "GBC",
+    "title": "誰にもなれない私だから",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "因为我无法成为任何人",
+      "I'm Nobody"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-04-13",
+    "lyrics": "カイザー恵理菜",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、南田健吾",
+    "note": "TV 片尾。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/a9/45/02a9457c-42bf-8515-3e97-f281f8a714f8/mzaf_6586439274232175.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003783",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00013",
+    "world": "GBC",
+    "title": "空の箱",
+    "artist": "井芹仁菜、河原木桃香",
+    "category": "角色歌",
+    "aliases": [
+      "空之箱",
+      "VOID",
+      "トゲナシトゲアリ",
+      "空の箱 (井芹仁菜、河原木桃香)"
+    ],
+    "version": "井芹仁菜、河原木桃香",
+    "release": "棘ナシ",
+    "date": "2024-04-06",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、南田健吾",
+    "note": "TV 第 1 话插曲。理名与夕莉。第 1 话川崎站前合唱。",
+    "songIds": [
+      "GBC-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/57/11/c3571150-5db0-dd90-3df1-dc9c922a2776/mzaf_11901889384343788663.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003786",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00014",
+    "world": "GBC",
+    "title": "声なき魚",
+    "artist": "新川崎（仮）",
+    "category": "角色歌",
+    "aliases": [
+      "无声之鱼",
+      "Voiceless Fish",
+      "トゲナシトゲアリ",
+      "声なき魚 (新川崎(仮))"
+    ],
+    "version": "新川崎（仮）",
+    "release": "棘ナシ",
+    "date": "2024-04-20",
+    "lyrics": "大西省吾、カイザー恵理菜",
+    "composer": "大西省吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 第 3 话新川崎（仮）演出。新川崎（仮）为动画内的乐队名，音源平台按トゲナシトゲアリ发行。",
+    "songIds": [
+      "GBC-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a2/4e/7c/a24e7cea-dd3a-1ac5-d6b8-f2c513a9638f/mzaf_6416253174659851776.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003788",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00015",
+    "world": "GBC",
+    "title": "視界の隅 朽ちる音",
+    "artist": "新川崎（仮）",
+    "category": "角色歌",
+    "aliases": [
+      "视野一隅 腐朽之音",
+      "What to raise",
+      "トゲナシトゲアリ",
+      "視界の隅 朽ちる音 (新川崎(仮))"
+    ],
+    "version": "新川崎（仮）",
+    "release": "棘ナシ",
+    "date": "2024-05-04",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "TV 第 5 话新川崎（仮）演出。新川崎（仮）为动画内的乐队名，音源平台按トゲナシトゲアリ发行。",
+    "songIds": [
+      "GBC-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c1/95/4f/c1954fc0-2453-2a64-29a8-e3161d673454/mzaf_17754447263954447680.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003789",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00016",
+    "world": "GBC",
+    "title": "心象的フラクタル",
+    "artist": "beni-shouga",
+    "category": "角色歌",
+    "aliases": [
+      "心象的碎形",
+      "Mind playing Fractal",
+      "トゲナシトゲアリ",
+      "心象的フラクタル (beni-shouga)"
+    ],
+    "version": "beni-shouga",
+    "release": "棘ナシ",
+    "date": "2024-05-11",
+    "lyrics": "okoge",
+    "composer": "okoge",
+    "arranger": "玉井健二、高橋亮人",
+    "note": "TV 第 6 话。动画内为小飒与鲁帕的组合，音源平台按トゲナシトゲアリ发行。",
+    "songIds": [
+      "GBC-SONG-0006"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/75/15/bc751536-b6bc-7833-2672-de0291901358/mzaf_17729504463716293671.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003790",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00017",
+    "world": "GBC",
+    "title": "空白とカタルシス",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "空白与宣泄",
+      "Emptiness and Catharsis"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-06-15",
+    "lyrics": "永澤和真、Misty mint",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、百田留衣",
+    "note": "TV 第 11 话。剧中设定为井芹仁菜作词。",
+    "songIds": [
+      "GBC-SONG-0008"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/86/7c/2f/867c2fb8-a2e1-6d92-24ec-9032d22fa9f7/mzaf_11808435586691629595.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003792",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00018",
+    "world": "GBC",
+    "title": "運命の華",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "命运之花",
+      "I’m here"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-06-29",
+    "lyrics": "カイザー恵理菜",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、永澤和真",
+    "note": "TV 第 13 话。",
+    "songIds": [
+      "GBC-SONG-0009"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/e1/e8/dde1e870-6ce9-0009-3dc9-b415fbaba173/mzaf_4518868362947425798.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003793",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00019",
+    "world": "GBC",
+    "title": "Cycle Of Sorrow",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "悲伤循环"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-06-15",
+    "lyrics": "古賀頌哉",
+    "composer": "古賀頌哉",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 第 11 话。主唱ヒナ（近藤玲奈）。",
+    "songIds": [
+      "GBC-SONG-0007"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/2a/97/032a9709-b13c-db0b-9474-cef97d4e2865/mzaf_3091036483809923742.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003794",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00020",
+    "world": "GBC",
+    "title": "ETERNAL FLAME 〜空の箱〜",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "永恒之火 ～空之箱～"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-05-25",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 第 5、8 话。钻石星尘新阵容，由ヒナ（近藤玲奈）主唱。",
+    "songIds": [
+      "GBC-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/93/32/a4933285-e0e6-a580-370f-1456d746f8bd/mzaf_5932248996135817309.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003795",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00021",
+    "world": "GBC",
+    "title": "闇に溶けてく",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "溶于黑暗"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-08-28",
+    "lyrics": "Misty mint",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、秋浦智裕",
+    "note": "《棘ナシ》新增录音。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ba/f8/a3/baf8a30f-a624-9647-36cf-8f23409dc622/mzaf_8031297314930387922.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003796",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "《棘ナシ》官方试听",
+        "url": "https://www.youtube.com/watch?v=U_D3wY3gdvw",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00022",
+    "world": "GBC",
+    "title": "蝶に結いた赤い糸",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "系于蝶的红线"
+    ],
+    "version": "",
+    "release": "棘ナシ",
+    "date": "2024-08-28",
+    "lyrics": "カイザー恵理菜",
+    "composer": "葉上誠次郎",
+    "arranger": "玉井健二、百田留衣",
+    "note": "《棘ナシ》新增录音。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/01/1d/10011df1-778c-d19f-7b09-e0121fb5b57b/mzaf_14661822731449259821.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1763003797",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-7246/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "《棘ナシ》官方试听",
+        "url": "https://www.youtube.com/watch?v=ldP5dCBXvNM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00023",
+    "world": "GBC",
+    "title": "碧いif",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "湛蓝的如果"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-06-26",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "第 1 卷初回特典。2025-10-03 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/8b/f2/db8bf24a-8021-d7be-4264-00ce1d59ed7a/mzaf_16178382676041589864.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282676",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 1 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=xYDOOmWwnfc",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00024",
+    "world": "GBC",
+    "title": "無知のち私",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无知之后的我"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-07-31",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "第 2 卷初回特典。2025-10-10 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/47/1e/6e471ed9-7f1c-d7c7-71de-50c0a4ca5c1e/mzaf_18010547542092870605.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282677",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 2 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=RnhFXl3l7-E",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00025",
+    "world": "GBC",
+    "title": "渇く、憂う",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "渴望、忧郁"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-08-28",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "玉井健二、大西省吾",
+    "note": "第 3 卷初回特典。2025-10-17 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/3b/6d/e43b6d66-1f2a-ff09-635b-a7cf75de53bb/mzaf_1880846802367357551.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282679",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 3 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=Byn9EqGr6v0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00026",
+    "world": "GBC",
+    "title": "吹き消した灯火",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "吹灭的灯火"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-09-25",
+    "lyrics": "カイザー恵理菜",
+    "composer": "小林拓斗",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "第 4 卷初回特典。2025-10-24 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/d0/ec/49d0ecf4-6015-9cdf-232e-a1f46934fda3/mzaf_15160073946581467662.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282681",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00027",
+    "world": "GBC",
+    "title": "生きて生きてゆく",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "活着，继续活下去"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-10-30",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "第 5 卷初回特典。2025-10-31 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/fb/80/e4fb808d-7921-5dee-3355-a0e8ab20d8ae/mzaf_8344408990565740917.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282682",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 5 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=Tm4cCGdqr_U",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00028",
+    "world": "GBC",
+    "title": "臆病な白夜",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "怯懦的白夜"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-11-27",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "第 6 卷初回特典。2025-11-07 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/05/3d/81053d90-ff17-d9eb-605b-93704b3d0e0a/mzaf_16304062865368896555.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282683",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 6 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=Iydswa6NiIM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00029",
+    "world": "GBC",
+    "title": "最期の禱り",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "最后的祈祷"
+    ],
+    "version": "",
+    "release": "小指立てませんか",
+    "date": "2024-12-25",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "第 7 卷初回特典。2025-11-14 开放数字配信，EP 实体 2025-11-19。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/99/a8/df99a8cb-d0f2-e3c4-c5fe-8eeb79c8492b/mzaf_6612422547620397375.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1842282684",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1805/",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "第 7 卷特典官方试听",
+        "url": "https://www.youtube.com/watch?v=z3y2JQZA2OE",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00030",
+    "world": "GBC",
+    "title": "ダレモ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无人",
+      "No one"
+    ],
+    "version": "",
+    "release": "ダレモ",
+    "date": "2025-03-12",
+    "lyrics": "カイザー恵理菜",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、遊部優介",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/33/d7/1933d79b-4157-6436-449d-2234d1b31879/mzaf_17757186903169021150.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1814322948",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/news/2025-04-10-04/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=egoue2V-TAk",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00031",
+    "world": "GBC",
+    "title": "飛べない蝶は夢を見る",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "飞不起来的蝶也会做梦",
+      "Belle papillon"
+    ],
+    "version": "",
+    "release": "ダレモ",
+    "date": "2025-04-28",
+    "lyrics": "青ゐネコ",
+    "composer": "青ゐネコ",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/6d/bb/506dbb85-adac-30b7-1e37-e5a955a56290/mzaf_18098352694579866713.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1814322950",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/news/2025-04-10-04/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=TuaqYVDguXM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00032",
+    "world": "GBC",
+    "title": "ダレモ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无人",
+      "No one"
+    ],
+    "version": "Instrumental",
+    "release": "ダレモ",
+    "date": "2025-05-28",
+    "lyrics": "",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、遊部優介",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/0f/13/9d0f13fa-aeed-f882-db65-f7764bffc546/mzaf_11462441770590438674.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1814323193",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/news/2025-04-10-04/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00033",
+    "world": "GBC",
+    "title": "飛べない蝶は夢を見る",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "飞不起来的蝶也会做梦",
+      "Belle papillon"
+    ],
+    "version": "Instrumental",
+    "release": "ダレモ",
+    "date": "2025-05-28",
+    "lyrics": "",
+    "composer": "青ゐネコ",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/c4/b6/1cc4b682-82ee-5ec3-060e-0f951b3b203e/mzaf_12668395154087422430.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1814323194",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/news/2025-04-10-04/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00034",
+    "world": "GBC",
+    "title": "薄采ディスプレイ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "薄采显示屏",
+      "Fragile Violet"
+    ],
+    "version": "",
+    "release": "薄采ディスプレイ",
+    "date": "2025-06-23",
+    "lyrics": "Misty mint",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、大西省吾",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/8d/b6/df8db657-8ce6-199e-693a-ecdd7bd0dfb6/mzaf_5693603988333974770.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1840069117",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-5787/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=-etkkmuzZmM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00035",
+    "world": "GBC",
+    "title": "蜃気楼ニ問フ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "问蜃楼",
+      "Mirage of the mind"
+    ],
+    "version": "",
+    "release": "薄采ディスプレイ",
+    "date": "2025-08-25",
+    "lyrics": "Fushi",
+    "composer": "Fushi",
+    "arranger": "玉井健二、中野領太",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/60/a9/7a60a925-bf43-08ed-47a6-30544e7a4981/mzaf_8350297630736726470.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1840069118",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-5787/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "GIRLS BAND CRY 官方 MV",
+        "url": "https://www.youtube.com/watch?v=L_32Cn1ViIA",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00036",
+    "world": "GBC",
+    "title": "薄采ディスプレイ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "薄采显示屏",
+      "Fragile Violet"
+    ],
+    "version": "Instrumental",
+    "release": "薄采ディスプレイ",
+    "date": "2025-09-24",
+    "lyrics": "",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、大西省吾",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/18/3d/c9183db8-59f9-a4e3-6cd0-ff24559817d6/mzaf_6985427305914838275.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1840069119",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-5787/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00037",
+    "world": "GBC",
+    "title": "蜃気楼ニ問フ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "问蜃楼",
+      "Mirage of the mind"
+    ],
+    "version": "Instrumental",
+    "release": "薄采ディスプレイ",
+    "date": "2025-09-24",
+    "lyrics": "",
+    "composer": "Fushi",
+    "arranger": "玉井健二、中野領太",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/ed/63/09ed6330-81ac-8720-b361-80ca5d29e744/mzaf_3084015057878912439.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1840069120",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-5787/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00038",
+    "world": "GBC",
+    "title": "もう何もいらない未来",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "已一无所求的未来",
+      "Against All Answers"
+    ],
+    "version": "",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-11-21",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "剧场总集编前篇开场主题曲。日期为歌曲先行数字发行，EP 实体 2025-12-17。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/50/fb/37/50fb378f-aade-6692-7556-1541164afd93/mzaf_4011802620108600863.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824539",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00039",
+    "world": "GBC",
+    "title": "命をくれよ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "给我生命"
+    ],
+    "version": "",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-11-28",
+    "lyrics": "夜to臥",
+    "composer": "夜to臥",
+    "arranger": "玉井健二、大西省吾",
+    "note": "剧场总集编前篇片尾主题曲。日期为歌曲先行数字发行，EP 实体 2025-12-17。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/fc/b4/6ffcb492-537b-b852-5ffb-cc4cb74c5da1/mzaf_7419969645385121686.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824540",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00040",
+    "world": "GBC",
+    "title": "arrow",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-05",
+    "lyrics": "富田拓志",
+    "composer": "富田拓志",
+    "arranger": "玉井健二、KOHD",
+    "note": "剧场总集编后篇开场主题曲。日期为歌曲先行数字发行，EP 实体 2025-12-17。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/32/19/13321942-dc23-4a3f-dbf8-b313cbb52529/mzaf_3958508532126012755.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824542",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00041",
+    "world": "GBC",
+    "title": "荊の薔薇",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "荆棘中的蔷薇"
+    ],
+    "version": "",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-12",
+    "lyrics": "カイザー恵理菜",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "剧场总集编后篇片尾主题曲。日期为歌曲先行数字发行，EP 实体 2025-12-17。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/e2/cb/8de2cb01-fc07-f13c-6afb-b0b13e93888a/mzaf_17448315547181922366.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824543",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00042",
+    "world": "GBC",
+    "title": "もう何もいらない未来",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "已一无所求的未来",
+      "Against All Answers"
+    ],
+    "version": "Instrumental",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-12",
+    "lyrics": "",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "剧场总集编前篇开场主题曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/e7/d5/82e7d511-80ed-eb33-42e5-1e904acef114/mzaf_10561735361158660680.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824545",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00043",
+    "world": "GBC",
+    "title": "命をくれよ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "给我生命"
+    ],
+    "version": "Instrumental",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-12",
+    "lyrics": "",
+    "composer": "夜to臥",
+    "arranger": "玉井健二、大西省吾",
+    "note": "剧场总集编前篇片尾主题曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/61/14/5f61143f-6288-0eed-6ac0-0466c9ac1273/mzaf_16059994323052700431.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824546",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00044",
+    "world": "GBC",
+    "title": "arrow",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [],
+    "version": "Instrumental",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-12",
+    "lyrics": "",
+    "composer": "富田拓志",
+    "arranger": "玉井健二、KOHD",
+    "note": "剧场总集编后篇开场主题曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/2e/4c/c52e4c7d-558c-564c-e69a-b4493d15e2b0/mzaf_5856323863698982677.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824548",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00045",
+    "world": "GBC",
+    "title": "荊の薔薇",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "荆棘中的蔷薇"
+    ],
+    "version": "Instrumental",
+    "release": "全部をさらして生きてやる",
+    "date": "2025-12-12",
+    "lyrics": "",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "剧场总集编后篇片尾主题曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/49/8a/24/498a24dd-a088-fbdf-63a7-cf79f02795e1/mzaf_3447767742018703790.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1855824549",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1811/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00046",
+    "world": "GBC",
+    "title": "十七歳三月",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 1 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8b/2a/de/8b2ade1a-6766-8a1a-ae64-275a7ee6811b/mzaf_3802420946700434258.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648675",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6kJXf7WT9YWnJrCfxq2mIY",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00047",
+    "world": "GBC",
+    "title": "雑踏、僕らの街",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "喧嚣，我们的街道",
+      "Wrong World",
+      "雑踏、僕らの街 (OP)"
+    ],
+    "version": "OP 尺",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "TV 原声第 1 碟第 2 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 片头。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/63/57/3a63574d-0162-3285-8789-eab4bd020988/mzaf_17337652428955414770.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648679",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0WSb729GElkeP6G28GVqum",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片头",
+        "url": "https://www.youtube.com/watch?v=YDLafQ-Rg-k",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00048",
+    "world": "GBC",
+    "title": "雑踏、僕らの街(彷徨う)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 3 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/10/96/b4109618-e698-2043-5b3f-0189c01b933d/mzaf_8605173413313463966.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648681",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/017e4p9ihA5gKyqhtBajsn",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00049",
+    "world": "GBC",
+    "title": "丸福珈琲店(焙煎)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 4 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/96/3b/3e/963b3e3e-250f-2f63-cf5e-5e30c9f9562c/mzaf_8371111552544661095.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648683",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6DTF9fdzUVuRuFaxNkClC0",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00050",
+    "world": "GBC",
+    "title": "仲見世通コネクション",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 5 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/90/f2/ef90f271-1877-5c05-5ccb-58babcc5efaa/mzaf_11300662621889977101.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648685",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6tfEmWWxgRNvtrXo4waIYk",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00051",
+    "world": "GBC",
+    "title": "おしんこ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 6 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/57/98/d157989f-9ee4-5db9-608c-55c977c15ebf/mzaf_17273203105420830235.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648824",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6nL28AWrND5vy0wA1hxkWr",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00052",
+    "world": "GBC",
+    "title": "忘却の蒼",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 7 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/f6/1e/98f61e7d-2527-6e99-b4cc-1419a771346a/mzaf_2377377085356927715.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648845",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/46EQbqTsp6MR3oxvsC1uZQ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00053",
+    "world": "GBC",
+    "title": "雨と疾走とマニフェスト",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 8 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/52/05/d3520524-9146-31f9-ca43-0079f316505f/mzaf_2307396571705338939.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648847",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/17RxZ64sYBG5lerofQ2cYV",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00054",
+    "world": "GBC",
+    "title": "空の箱",
+    "artist": "井芹仁菜、河原木桃香",
+    "category": "角色歌",
+    "aliases": [
+      "空之箱",
+      "VOID",
+      "トゲナシトゲアリ",
+      "空の箱 (井芹仁菜、河原木桃香)",
+      "空の箱 (井芹仁菜、河原木桃香(Live at 川崎駅東口駅前広場 edit))"
+    ],
+    "version": "Live at 川崎駅東口駅前広場 edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、南田健吾",
+    "note": "TV 原声第 1 碟第 9 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 1 话插曲。",
+    "songIds": [
+      "GBC-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/c7/2d/1cc72d41-c3d0-cbb1-7c51-de972005af7c/mzaf_17919563812893782215.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648848",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2USfTqRCtRkJR9WY1DVvsU",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 1 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=pA-pzhQQFBA",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00055",
+    "world": "GBC",
+    "title": "袋小路 - fukurokoji -",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 10 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/13/6a/2a136a43-774c-a4c7-cc50-d5379c6eb671/mzaf_1208718202283785425.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648913",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6Aon2hZqzIJLcQLMx2vpo1",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00056",
+    "world": "GBC",
+    "title": "黄昏の白菜(絹とうふ)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 11 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/dc/6e/eadc6e5e-66ef-7d73-74b1-af6b9724ed59/mzaf_15940664866393464119.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648916",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4A4tsTNnysi59t1BKrcMQD",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00057",
+    "world": "GBC",
+    "title": "鍋と湯気と過去",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 12 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/27/2c/ce272c4a-80f8-e020-30c5-426baa76e79d/mzaf_18154940812896694875.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648918",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6YpVBinEowxZuaPrraNoun",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00058",
+    "world": "GBC",
+    "title": "孤孤孤孤独(腰痛)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 13 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/f8/70/dff870d7-2eff-8a6a-d6ba-aca902f51657/mzaf_9997227463401791741.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648919",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4Qmi6FBAUsY1vq8hLwCMms",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00059",
+    "world": "GBC",
+    "title": "バンドをやって(た)ともだち",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 14 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/98/00/969800b6-08d7-a118-bf92-549432eb32c2/mzaf_8414932796061857980.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648923",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/23KHjeRjuiFCpGEcy1u8Q4",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00060",
+    "world": "GBC",
+    "title": "フェスで人気でそうなバンドの曲",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 15 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/46/c0/23/46c023fa-c197-4e67-76c9-e5d6054ec562/mzaf_17026229273938057162.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648924",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5D99QN8iphWYIMN2EZdk3v",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00061",
+    "world": "GBC",
+    "title": "サイコ大巡礼",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 16 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/ed/27/b7ed2711-0be5-d8d0-83cd-67558c66683c/mzaf_14835732410635443037.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648927",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1jICmgE0REVtMErGKQf1T8",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00062",
+    "world": "GBC",
+    "title": "誰にもなれない私だから",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "因为我无法成为任何人",
+      "I'm Nobody",
+      "誰にもなれない私だから (ED Long Intro ver.)"
+    ],
+    "version": "ED Long Intro ver.",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "カイザー恵理菜",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、南田健吾",
+    "note": "TV 原声第 1 碟第 17 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 片尾。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/51/58/4b515850-05b3-36bc-ec9a-1010a9226ea6/mzaf_5855495207707281834.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648932",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6G7VCy9HenafUbWnmkmGyn",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00063",
+    "world": "GBC",
+    "title": "鳩のアレ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 18 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/51/c1/85/51c18541-8f8f-6ce3-6acf-18a693d3ec65/mzaf_9586238148914322998.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801648935",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5OGYoUbmvkarjPLbdo7Wm8",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00064",
+    "world": "GBC",
+    "title": "夢想LOOP",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 19 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/97/5a/10975af8-a4ba-204b-5dfb-4f3e59a02b3a/mzaf_13636280754902292590.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649120",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2N7H8qLA78xrVwkuT3ddsJ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00065",
+    "world": "GBC",
+    "title": "Coco dos Sonhos",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 20 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/07/72/9a07729c-5614-230c-3811-81f15ac561b3/mzaf_5914698576592470694.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649121",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5umDu48jAVX3MOPyZea6ea",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00066",
+    "world": "GBC",
+    "title": "ごきげんよう(ニセモノ)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 21 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/a6/0f/6da60f1a-291b-0824-6812-db14416414aa/mzaf_10641702915544599096.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649123",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4tihLZAJ8ckDJLOOKQUfFl",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00067",
+    "world": "GBC",
+    "title": "みんなでひとつのものを",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 22 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/73/b6/6673b691-0372-6dc4-11d7-48e75caf3ec2/mzaf_17459294480083903626.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649136",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5K8emlpAcLe1do4QHUAYwX",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00068",
+    "world": "GBC",
+    "title": "誤解と高卒",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 23 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/31/3f/96/313f9693-1845-580b-c855-a53f7dbbc908/mzaf_4125766513209557330.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649140",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0SU0iadNGflpG9ZJDNzr1E",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00069",
+    "world": "GBC",
+    "title": "錯綜と葛藤(の)テーゼ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 24 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/d2/16/98d2167d-912b-2523-70c3-fdcdefa54d76/mzaf_3840554812279658566.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649142",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1gzg5YwsWcEuHPGSxMXVHN",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00070",
+    "world": "GBC",
+    "title": "あーあーあーあーあー",
+    "artist": "agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 25 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/3e/82/ae3e82c7-f22d-4e48-35c1-1ec24de9529b/mzaf_7650100823301422906.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649144",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5gOJ83qvSQHT931G1lMJPB",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00071",
+    "world": "GBC",
+    "title": "endless 9th",
+    "artist": "agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 26 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/56/12/e1561242-fe7d-ed8a-11d1-ee3bbb680033/mzaf_2004074969709919960.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649300",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4wwJoBDlueXhl003PULgcE",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00072",
+    "world": "GBC",
+    "title": "声なき魚",
+    "artist": "新川崎（仮）",
+    "category": "角色歌",
+    "aliases": [
+      "无声之鱼",
+      "Voiceless Fish",
+      "トゲナシトゲアリ",
+      "声なき魚 (新川崎(仮))",
+      "声なき魚 (新川崎(仮)(Live at ラゾーナ川崎プラザ ルーファ広場 edit))"
+    ],
+    "version": "Live at ラゾーナ川崎プラザ ルーファ広場 edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "大西省吾、カイザー恵理菜",
+    "composer": "大西省吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 原声第 1 碟第 27 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 3 话新川崎（仮）演出。",
+    "songIds": [
+      "GBC-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/05/c5/1e/05c51e5e-8667-0c17-7d1c-41682fcc18a5/mzaf_3371044731476887452.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649306",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1twQiMsaU5gAX0DBuqYMUX",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 3 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=sCDwSCYEWoY",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00073",
+    "world": "GBC",
+    "title": "恍惚の定理",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 28 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c5/0f/32/c50f32ce-45cf-0174-2635-46fbd339b4ea/mzaf_9503591951834972772.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649309",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0lJ4jufifkusDW1sYlrYyX",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00074",
+    "world": "GBC",
+    "title": "嘘とconfuse",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 29 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/84/2d/4a842d00-b50e-425c-2edb-8df8bcf81f12/mzaf_3653769086927380735.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649313",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7hPJwzXKpqDiSSdaSbeUC5",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00075",
+    "world": "GBC",
+    "title": "フカフカソファーの喫茶店",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 30 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/1a/81/b11a8175-637c-d17b-8a48-ecbb6e08efcb/mzaf_8416050618587886341.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649320",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1XI375fxg6oK8qSY8p4xEk",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00076",
+    "world": "GBC",
+    "title": "婆のエチュード",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 31 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/fb/6d/d3fb6d55-1f68-d280-a65d-2761b0cc9a11/mzaf_1593702596950126813.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649324",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/26xJ5JjQrYBTIHeli93dn8",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00077",
+    "world": "GBC",
+    "title": "潮騒とすばるのAria",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 32 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/14/0c/b9140c44-c4ca-81fc-2570-03215637aac3/mzaf_15986993037551927752.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649329",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6DzpxU3o58PIKK4yKNj88Q",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00078",
+    "world": "GBC",
+    "title": "具体と抽象",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 33 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/c3/05/4dc305e0-befb-db0c-194b-ffd412361867/mzaf_12971278301497133634.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649454",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0Y5DrSOb8QLkyGIPSz8FZW",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00079",
+    "world": "GBC",
+    "title": "ダイヤモンドダスト(登場)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 34 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/b2/41/abb2416d-1f71-c520-3a59-4ce1bd3dc4ba/mzaf_11965464459806930485.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649456",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/43WHBEzTPYpi5jNZtlCjxC",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00080",
+    "world": "GBC",
+    "title": "むかしからの老舗〜持ち時間20分",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 35 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/11/c8/1e11c828-aa46-f353-dd90-d2d6e47384ad/mzaf_3979183940658170672.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649459",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2BcUABLzc6oHhKF0kUtBir",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00081",
+    "world": "GBC",
+    "title": "二枚舌(Nimaijita)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 36 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/db/35/aedb3533-b2d7-c5a0-f760-f8334663b941/mzaf_1156372284130970886.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649461",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6gcfgtlck24kNA8omA8g98",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00082",
+    "world": "GBC",
+    "title": "人間大戦争",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 37 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/cf/53/5acf53e9-3a4d-9326-4838-d4d3291efa1a/mzaf_3656896864427612082.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649462",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7MBtJ46DZBhFuyUgOQyFwI",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00083",
+    "world": "GBC",
+    "title": "ココロのウーロン茶",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 38 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/ab/1a/40ab1a49-5731-b55c-f6d1-03ef0552dc07/mzaf_9913511163762124552.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649463",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1HLkf5IVOtHdG4EINqwjZt",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00084",
+    "world": "GBC",
+    "title": "SHAZAI(謝)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 39 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/f8/87/a6f887b0-9103-d4f1-7cb2-d33850feb3f4/mzaf_4830391527021758391.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649465",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3XS4TtVa1EkQEi2imbhoCd",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00085",
+    "world": "GBC",
+    "title": "視界の隅 朽ちる音",
+    "artist": "新川崎（仮）",
+    "category": "角色歌",
+    "aliases": [
+      "视野一隅 腐朽之音",
+      "What to raise",
+      "トゲナシトゲアリ",
+      "視界の隅 朽ちる音 (新川崎(仮))",
+      "視界の隅 朽ちる音 (新川崎(仮)(Live at Serbian Night edit))"
+    ],
+    "version": "Live at Serbian Night edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "TV 原声第 1 碟第 40 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 5 话新川崎（仮）演出。",
+    "songIds": [
+      "GBC-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/76/ff/71/76ff7128-239c-9e4c-e343-241008f531bc/mzaf_8495139152072696933.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649470",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/172Bwk50pcJOqTnuFvliJb",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 5 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=hqxzJhn4RZs",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00086",
+    "world": "GBC",
+    "title": "爬虫類のいる家",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 41 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/16/57/4f/16574f93-ea0b-b7a3-5cad-e2f72f089c9e/mzaf_10116722930475860852.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649471",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6e0AFRypEdGtugaVtVgCaZ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00087",
+    "world": "GBC",
+    "title": "たぶん気分(ねぎぬき)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 42 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/16/7e/77167e81-d8a4-618d-ee85-999e294972d1/mzaf_14795084731195759991.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649474",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0kRUDWAFiNnwCMPVdQEEGr",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00088",
+    "world": "GBC",
+    "title": "アンダー・ザ・オニオンズ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 43 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/88/f8/9888f86c-b05c-029c-f713-977d972aad3d/mzaf_1096284764810086529.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649477",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4k9oMRX5I8XVgS9x6Cs1dP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00089",
+    "world": "GBC",
+    "title": "心象的フラクタル",
+    "artist": "beni-shouga",
+    "category": "角色歌",
+    "aliases": [
+      "心象的碎形",
+      "Mind playing Fractal",
+      "トゲナシトゲアリ",
+      "心象的フラクタル (beni-shouga)",
+      "心象的フラクタル (beni-shouga(1chorus edit))"
+    ],
+    "version": "1chorus edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "okoge",
+    "composer": "okoge",
+    "arranger": "玉井健二、高橋亮人",
+    "note": "TV 原声第 1 碟第 44 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 6 话。",
+    "songIds": [
+      "GBC-SONG-0006"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/0c/f7/e10cf76c-2c3c-939d-f0dc-8a73caf09597/mzaf_7805327105211497816.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649783",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3nvIFRL2fjksB2aPjn2wv4",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00090",
+    "world": "GBC",
+    "title": "桃香と桃香",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 1 碟第 45 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e8/01/9a/e8019a7e-f073-6d94-7836-1fddb3ce9c87/mzaf_16811682746681438034.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649787",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6gkxPITstI9kC5LiWO8ZSW",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00091",
+    "world": "GBC",
+    "title": "決意表明(長野の諏訪)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 1 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/47/54/c34754de-9509-71c5-8dbe-285788340738/mzaf_9196641342394149612.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649791",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0Ddji8cx93c5Wrvz0fGQYH",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00092",
+    "world": "GBC",
+    "title": "過去と過去と過去",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 2 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/eb/0a/08eb0a78-1dd5-34ed-d3e1-acaaf19be0f7/mzaf_13635814301746117424.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649995",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/15Mhf5YZN49aPefN3SUnMq",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00093",
+    "world": "GBC",
+    "title": "さよならあの日のメロディ",
+    "artist": "ミネ",
+    "category": "角色歌",
+    "aliases": [
+      "告别那天的旋律",
+      "MiNE"
+    ],
+    "version": "short ver.",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "春尾ヨシダ",
+    "composer": "春尾ヨシダ",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 3 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。第 7 话插曲，真实主唱仝（どう）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/f4/c4/07f4c4a5-9701-cfc1-5d4d-31f6405d7be3/mzaf_358373762760946090.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801649999",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/63yf234r0kL574MNIQTfm0",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00094",
+    "world": "GBC",
+    "title": "ダイヤモンドダスト(客入れ・客出し)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 4 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/72/c5/d472c580-6c70-21c4-906b-bd9bb7346aac/mzaf_5695315800314390201.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650006",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0Tqlyt2YTNVAQVhGxVZ2ku",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00095",
+    "world": "GBC",
+    "title": "ETERNAL FLAME 〜空の箱〜",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "永恒之火 ～空之箱～",
+      "ETERNAL FLAME 〜空の箱〜 (1chorus edit)"
+    ],
+    "version": "1chorus edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 原声第 2 碟第 5 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 5、8 话。钻石星尘新阵容，由ヒナ（近藤玲奈）主唱。",
+    "songIds": [
+      "GBC-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/f5/26/3ff5260e-4fb8-aae0-40b8-e9fc08db51b8/mzaf_3997128900828195047.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650016",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0hy4aKYBQPJc9tGfBi3eqT",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00096",
+    "world": "GBC",
+    "title": "不協(和)音",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 6 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fc/2f/13/fc2f13d6-2876-cbfb-9221-5d519126b54e/mzaf_6510780896774654766.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650145",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7AAZ2gXW9EEksHyKv2RfrP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00097",
+    "world": "GBC",
+    "title": "見えざる手",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 7 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5b/26/34/5b2634f0-3fd5-571b-b8fc-abbff82b12c3/mzaf_668955613400580266.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650152",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4usfRnT51OeieZ663OL0Ny",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00098",
+    "world": "GBC",
+    "title": "まもるべきもの",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 8 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0e/50/eb/0e50eb01-003f-7450-5511-007e5a0274e6/mzaf_14434955484919788137.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650155",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1hpUnc0TTFEbcpSsg7B4uv",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00099",
+    "world": "GBC",
+    "title": "宣戦布告",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 9 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/f6/e0/48f6e016-a6b4-45fe-e14c-e0f6387e1e40/mzaf_10381937281679426045.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650158",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1GlDh4etVoHIZKsb0YB3ND",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00100",
+    "world": "GBC",
+    "title": "家族の肖像",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 10 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/87/ec/9987ece1-9324-c54f-5f87-5350fde625c6/mzaf_7273005201850035587.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650161",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1rTb9khMPtuah0xKAY4Xga",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00101",
+    "world": "GBC",
+    "title": "ただいま、おかえり。",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 11 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/ce/af/bbceaf64-bb9a-d77f-c17b-f45358fe410e/mzaf_4487064004425060631.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650163",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4NyERYYN4SpAzoN9X8Fr3f",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00102",
+    "world": "GBC",
+    "title": "歓声とファンファーレ(窮鼠)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 12 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b1/2d/9e/b12d9efe-3ea1-7c42-89d9-56827b4e09e1/mzaf_14676950096344400415.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650167",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/41l94MdLSwsYoBSBfyPMcE",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00103",
+    "world": "GBC",
+    "title": "ベイキャンプ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 13 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/41/fe/5d/41fe5d03-9ddf-f66a-fa7c-91015caec3a8/mzaf_18339276749791992009.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650350",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6pOB84xTT8e7c1TNjZwwwe",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00104",
+    "world": "GBC",
+    "title": "Cycle Of Sorrow",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "悲伤循环",
+      "Cycle Of Sorrow (Live at BAYCAMP PLANT STAGE edit)"
+    ],
+    "version": "Live at BAYCAMP PLANT STAGE edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "古賀頌哉",
+    "composer": "古賀頌哉",
+    "arranger": "玉井健二、大西省吾",
+    "note": "TV 原声第 2 碟第 14 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 11 话。主唱ヒナ（近藤玲奈）。",
+    "songIds": [
+      "GBC-SONG-0007"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/82/d1/ae82d17e-c886-0612-d77c-2fcf979090a0/mzaf_5951136011640391795.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650355",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5SdVGGTM0Dsqmq19Onq9E0",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 11 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=UnIWvcARb8U",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00105",
+    "world": "GBC",
+    "title": "聞かせてくれ、叫んでくれ、エグってくれ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 15 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/0b/e5/cf0be550-08a7-7d33-3d24-eafb7afd2965/mzaf_6516153619759185882.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650364",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0XABqCLyzt614hTQ89ylqm",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00106",
+    "world": "GBC",
+    "title": "空白とカタルシス",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "空白与宣泄",
+      "Emptiness and Catharsis",
+      "空白とカタルシス (Live at BAYCAMP FREE THROW GARDEN edit)"
+    ],
+    "version": "Live at BAYCAMP FREE THROW GARDEN edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "永澤和真、Misty mint",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、百田留衣",
+    "note": "TV 原声第 2 碟第 16 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 11 话。剧中设定为井芹仁菜作词。",
+    "songIds": [
+      "GBC-SONG-0008"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ff/08/3a/ff083a60-b76b-bdab-61d1-e86830f370ce/mzaf_9565002006369742750.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650369",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3VMfBdLSpQDR1hA0byCVnq",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 11 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=tr8psNtqYxg",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00107",
+    "world": "GBC",
+    "title": "ありがとう。ベニショーガ魂",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 17 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/4c/95/634c95fd-7c4d-8653-10ee-832b088fd684/mzaf_1258805553962758944.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650378",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/28bkq9Fc3GiE0MqHrLPT24",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00108",
+    "world": "GBC",
+    "title": "美人投票",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 18 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/60/00/dc6000ea-a99b-9bdf-358b-f14459e3d313/mzaf_17900876632057015161.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650654",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7uLQBlHDrN9MblllWM2ymG",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00109",
+    "world": "GBC",
+    "title": "野菜の甘味。",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 19 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/20/19/7d/20197d2f-41e7-bc08-65b5-c9fe0b297b2d/mzaf_5803448661159671174.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650662",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/71HyIMAnOHQOcjiunIm0Wb",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00110",
+    "world": "GBC",
+    "title": "運命の華",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "命运之花",
+      "I’m here",
+      "運命の華 (Live at CLUB CITTA' edit)"
+    ],
+    "version": "Live at CLUB CITTA' edit",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "カイザー恵理菜",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、永澤和真",
+    "note": "TV 原声第 2 碟第 20 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 第 13 话。",
+    "songIds": [
+      "GBC-SONG-0009"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/41/b1/2f41b1d3-d553-f79c-4406-5ed731d8b20b/mzaf_16405696218066927867.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650666",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5NrlUrNRPHtIcAl5dISwyI",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 13 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=QwdXJv_gMQM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00111",
+    "world": "GBC",
+    "title": "誰にもなれない私だから",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "因为我无法成为任何人",
+      "I'm Nobody",
+      "誰にもなれない私だから (ED)"
+    ],
+    "version": "ED 尺",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "カイザー恵理菜",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、南田健吾",
+    "note": "TV 原声第 2 碟第 21 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。动画用剪辑。TV 片尾。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b0/62/15/b06215d0-3a1f-72c2-44bc-f56a052e1196/mzaf_5178953195896086725.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801650675",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7ghrZkGuoHcl8Xy5alXCbk",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片尾",
+        "url": "https://www.youtube.com/watch?v=Go6wsJwKf4c",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00112",
+    "world": "GBC",
+    "title": "ルパのきもち",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 22 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1b/fe/47/1bfe4728-542c-fa5f-e22c-4ca7b48f912f/mzaf_4713606082096472219.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651082",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4cg3LLluzoiyQkKHSIxIP9",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00113",
+    "world": "GBC",
+    "title": "ワゴンセールの洋楽ロック",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 23 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/0e/0c/f70e0cf8-10bc-2424-a639-ad784a99824f/mzaf_10824821209678028586.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651094",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/49OCFtCPZLFyi6y4fGxWzp",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00114",
+    "world": "GBC",
+    "title": "東尋坊",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 24 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/ee/c4/06eec4c0-acbf-a4d0-7c29-a2f1d0c1bb5a/mzaf_13029506065732849368.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651097",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2RMf2zhfKZyz1Rmdea4Wjg",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00115",
+    "world": "GBC",
+    "title": "不機嫌なバーボンソーダ",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 25 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c1/9b/33/c19b33fe-c064-fcb9-25c9-a98f136ba397/mzaf_17804041511589667501.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651403",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4OvRgFBFpGMtrnR2MaWjzP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00116",
+    "world": "GBC",
+    "title": "希望の旗を掲げて",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 26 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/95/c0/b395c094-d794-b4cf-8f47-f6afaf9f0f79/mzaf_2667129057664529893.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651419",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4q70GReOUNT6Uwm0JzsEIW",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00117",
+    "world": "GBC",
+    "title": "ウルトラステーション",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 27 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/b0/78/24b07816-f288-d7aa-4aea-83c1aecb2db4/mzaf_3595512428754845481.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651422",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/55Tv7jvgImX66LGZE2ayZB",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00118",
+    "world": "GBC",
+    "title": "ぶんがくJ-ROCK(下北沢)",
+    "artist": "田中ユウスケ & agehasprings",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ『ガールズバンドクライ』オリジナルサウンドトラック",
+    "date": "2024-09-11",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "TV 原声第 2 碟第 28 轨。2024-09-11 实体发行，2025-03-20 开放数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/0c/c5/5d0cc535-f281-af02-04f1-f99b30c385eb/mzaf_3640079169646112507.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1801651427",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4f764aikAvCnZuodWZoAup",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umck-1776/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00119",
+    "world": "GBC",
+    "title": "空の箱",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "空之箱",
+      "VOID",
+      "トゲナシトゲアリ",
+      "空の箱 (井芹仁菜、河原木桃香)"
+    ],
+    "version": "旧钻石星尘（河原木桃香）",
+    "release": "雑踏、僕らの街",
+    "date": "2024-05-22",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "",
+    "note": "第 1 话从耳机中播放的旧录音片段，6th 单曲另收该版本。",
+    "songIds": [
+      "GBC-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00120",
+    "world": "GBC",
+    "title": "空の箱",
+    "artist": "河原木桃香",
+    "category": "角色歌",
+    "aliases": [
+      "空之箱",
+      "VOID",
+      "トゲナシトゲアリ",
+      "空の箱 (井芹仁菜、河原木桃香)"
+    ],
+    "version": "第1話弾き語り",
+    "release": "誰にもなれない私だから",
+    "date": "2024-05-22",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "",
+    "note": "第 1 话川崎站前独唱，夕莉。",
+    "songIds": [
+      "GBC-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00121",
+    "world": "GBC",
+    "title": "心象的フラクタル",
+    "artist": "新川崎（仮）× beni-shouga",
+    "category": "角色歌",
+    "aliases": [
+      "心象的碎形",
+      "Mind playing Fractal",
+      "トゲナシトゲアリ",
+      "心象的フラクタル (beni-shouga)"
+    ],
+    "version": "第 6 话 Session",
+    "release": "視界の隅 朽ちる音",
+    "date": "2024-06-19",
+    "lyrics": "okoge",
+    "composer": "okoge",
+    "arranger": "",
+    "note": "TV 第 6 话合奏的动画剪辑，8th 单曲特典轨。",
+    "songIds": [
+      "GBC-SONG-0006"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00122",
+    "world": "GBC",
+    "title": "名もなき何もかも",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无名的一切",
+      "Nameless Name"
+    ],
+    "version": "Live at clubrockhearts edit",
+    "release": "空白とカタルシス",
+    "date": "2024-07-10",
+    "lyrics": "飛内将大、タカノシンヤ",
+    "composer": "飛内将大",
+    "arranger": "",
+    "note": "TV 第 7 话的动画剪辑，9th 单曲收录。",
+    "songIds": [
+      "GBC-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 7 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=WrWga0k-fzE",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00123",
+    "world": "GBC",
+    "title": "さよならあの日のメロディ",
+    "artist": "ミネ",
+    "category": "角色歌",
+    "aliases": [
+      "告别那天的旋律"
+    ],
+    "version": "第 7 话动画版本",
+    "release": "Cycle Of Sorrow",
+    "date": "2024-07-10",
+    "lyrics": "春尾ヨシダ",
+    "composer": "春尾ヨシダ",
+    "arranger": "",
+    "note": "该实体单曲所列的动画版。另有可试听的 OST short ver.。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      },
+      {
+        "kind": "资料",
+        "label": "agehasprings 制作署名",
+        "url": "https://news.agehasprings.com/news/4357/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00124",
+    "world": "GBC",
+    "title": "名もなき何もかも",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "无名的一切",
+      "Nameless Name"
+    ],
+    "version": "Instrumental",
+    "release": "名もなき何もかも",
+    "date": "2023-07-26",
+    "lyrics": "",
+    "composer": "飛内将大",
+    "arranger": "玉井健二、飛内将大",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [
+      "GBC-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00125",
+    "world": "GBC",
+    "title": "偽りの理",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "虚伪之理",
+      "no rhyme nor reason"
+    ],
+    "version": "Instrumental",
+    "release": "名もなき何もかも",
+    "date": "2023-07-26",
+    "lyrics": "",
+    "composer": "KOHD",
+    "arranger": "玉井健二、KOHD",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00126",
+    "world": "GBC",
+    "title": "気鬱、白濁す",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "忧郁，染上白浊",
+      "white drizzle in gloom"
+    ],
+    "version": "Instrumental",
+    "release": "気鬱、白濁す",
+    "date": "2023-08-30",
+    "lyrics": "",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、KOHD",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00127",
+    "world": "GBC",
+    "title": "理想的パラドクスとは",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "何为理想的悖论",
+      "Ideal Paradox"
+    ],
+    "version": "Instrumental",
+    "release": "気鬱、白濁す",
+    "date": "2023-08-30",
+    "lyrics": "",
+    "composer": "キクイケタロウ",
+    "arranger": "玉井健二、百田留衣",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00128",
+    "world": "GBC",
+    "title": "爆ぜて咲く",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "绽裂盛放",
+      "Bleeding Hearts"
+    ],
+    "version": "Instrumental",
+    "release": "爆ぜて咲く",
+    "date": "2023-10-25",
+    "lyrics": "",
+    "composer": "Misty mint",
+    "arranger": "玉井健二、百田留衣",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00129",
+    "world": "GBC",
+    "title": "黎明を穿つ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "穿透黎明",
+      "Piercing the dawn of time"
+    ],
+    "version": "Instrumental",
+    "release": "爆ぜて咲く",
+    "date": "2023-10-25",
+    "lyrics": "",
+    "composer": "キクイケタロウ",
+    "arranger": "玉井健二、大西省吾",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00130",
+    "world": "GBC",
+    "title": "極私的極彩色アンサー",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "极私的极彩色答案",
+      "Answer to Extreme"
+    ],
+    "version": "Instrumental",
+    "release": "極私的極彩色アンサー",
+    "date": "2023-12-20",
+    "lyrics": "",
+    "composer": "吉岡大地",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00131",
+    "world": "GBC",
+    "title": "傷つき傷つけ痛くて辛い",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "受伤伤人又痛又苦",
+      "Hurtful & Painful"
+    ],
+    "version": "Instrumental",
+    "release": "極私的極彩色アンサー",
+    "date": "2023-12-20",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00132",
+    "world": "GBC",
+    "title": "運命に賭けたい論理",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "想赌上命运的逻辑",
+      "Lonely fate to be destined"
+    ],
+    "version": "Instrumental",
+    "release": "運命に賭けたい論理",
+    "date": "2024-02-28",
+    "lyrics": "",
+    "composer": "カイザー恵理菜",
+    "arranger": "玉井健二、南田健吾",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00133",
+    "world": "GBC",
+    "title": "サヨナラサヨナラサヨナラ",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "再见再见再见",
+      "Underneath"
+    ],
+    "version": "Instrumental",
+    "release": "運命に賭けたい論理",
+    "date": "2024-02-28",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00134",
+    "world": "GBC",
+    "title": "雑踏、僕らの街",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "喧嚣，我们的街道",
+      "Wrong World"
+    ],
+    "version": "Instrumental",
+    "release": "雑踏、僕らの街",
+    "date": "2024-05-22",
+    "lyrics": "",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00135",
+    "world": "GBC",
+    "title": "空の箱",
+    "artist": "トゲナシトゲアリ",
+    "category": "角色歌",
+    "aliases": [
+      "空之箱",
+      "VOID",
+      "トゲナシトゲアリ",
+      "空の箱 (井芹仁菜、河原木桃香)"
+    ],
+    "version": "Instrumental",
+    "release": "雑踏、僕らの街",
+    "date": "2024-05-22",
+    "lyrics": "",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、南田健吾",
+    "note": "CD 所收的伴奏音轨。配套演唱版为 井芹仁菜、河原木桃香。",
+    "songIds": [
+      "GBC-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00136",
+    "world": "GBC",
+    "title": "誰にもなれない私だから",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "因为我无法成为任何人",
+      "I'm Nobody"
+    ],
+    "version": "Instrumental",
+    "release": "誰にもなれない私だから",
+    "date": "2024-05-22",
+    "lyrics": "",
+    "composer": "遊部優介",
+    "arranger": "玉井健二、南田健吾",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00137",
+    "world": "GBC",
+    "title": "声なき魚",
+    "artist": "トゲナシトゲアリ",
+    "category": "角色歌",
+    "aliases": [
+      "无声之鱼",
+      "Voiceless Fish",
+      "トゲナシトゲアリ",
+      "声なき魚 (新川崎(仮))"
+    ],
+    "version": "Instrumental",
+    "release": "誰にもなれない私だから",
+    "date": "2024-05-22",
+    "lyrics": "",
+    "composer": "大西省吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "CD 所收的伴奏音轨。配套演唱版为 新川崎（仮）。",
+    "songIds": [
+      "GBC-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00138",
+    "world": "GBC",
+    "title": "視界の隅 朽ちる音",
+    "artist": "トゲナシトゲアリ",
+    "category": "角色歌",
+    "aliases": [
+      "视野一隅 腐朽之音",
+      "What to raise",
+      "トゲナシトゲアリ",
+      "視界の隅 朽ちる音 (新川崎(仮))"
+    ],
+    "version": "Instrumental",
+    "release": "視界の隅 朽ちる音",
+    "date": "2024-06-19",
+    "lyrics": "",
+    "composer": "大濱健悟",
+    "arranger": "玉井健二、大濱健悟",
+    "note": "CD 所收的伴奏音轨。配套演唱版为 新川崎（仮）。",
+    "songIds": [
+      "GBC-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00139",
+    "world": "GBC",
+    "title": "心象的フラクタル",
+    "artist": "トゲナシトゲアリ",
+    "category": "角色歌",
+    "aliases": [
+      "心象的碎形",
+      "Mind playing Fractal",
+      "トゲナシトゲアリ",
+      "心象的フラクタル (beni-shouga)"
+    ],
+    "version": "Instrumental",
+    "release": "視界の隅 朽ちる音",
+    "date": "2024-06-19",
+    "lyrics": "",
+    "composer": "okoge",
+    "arranger": "玉井健二、高橋亮人",
+    "note": "CD 所收的伴奏音轨。配套演唱版为 beni-shouga。",
+    "songIds": [
+      "GBC-SONG-0006"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00140",
+    "world": "GBC",
+    "title": "空白とカタルシス",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "空白与宣泄",
+      "Emptiness and Catharsis"
+    ],
+    "version": "Instrumental",
+    "release": "空白とカタルシス",
+    "date": "2024-07-10",
+    "lyrics": "",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、百田留衣",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [
+      "GBC-SONG-0008"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00141",
+    "world": "GBC",
+    "title": "運命の華",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "命运之花",
+      "I’m here"
+    ],
+    "version": "Instrumental",
+    "release": "空白とカタルシス",
+    "date": "2024-07-10",
+    "lyrics": "",
+    "composer": "永澤和真",
+    "arranger": "玉井健二、永澤和真",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [
+      "GBC-SONG-0009"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00142",
+    "world": "GBC",
+    "title": "Cycle Of Sorrow",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "悲伤循环"
+    ],
+    "version": "Instrumental",
+    "release": "Cycle Of Sorrow",
+    "date": "2024-07-10",
+    "lyrics": "",
+    "composer": "古賀頌哉",
+    "arranger": "玉井健二、大西省吾",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [
+      "GBC-SONG-0007"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00143",
+    "world": "GBC",
+    "title": "ETERNAL FLAME 〜空の箱〜",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "永恒之火 ～空之箱～"
+    ],
+    "version": "Instrumental",
+    "release": "Cycle Of Sorrow",
+    "date": "2024-07-10",
+    "lyrics": "",
+    "composer": "南田健吾",
+    "arranger": "玉井健二、大西省吾",
+    "note": "CD 所收的伴奏音轨。",
+    "songIds": [
+      "GBC-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://store.toei-anim.co.jp/shop/pages/girlsbandcry.aspx",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00144",
+    "world": "GBC",
+    "title": "群青ミニアチュール",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "群青微缩画"
+    ],
+    "version": "",
+    "release": "劇場版総集編 Blu-ray 特典CD",
+    "date": "2026-07-22",
+    "lyrics": "吉岡大地",
+    "composer": "吉岡大地",
+    "arranger": "玉井健二、南田健吾",
+    "note": "剧场总集编前篇 Blu-ray 初回特典 CD。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://girls-band-cry.com/cinema/goods/post-29.html",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "剧场总集编特典 CD 官方试听",
+        "url": "https://www.youtube.com/watch?v=ZLz3rcIuqfs",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00145",
+    "world": "GBC",
+    "title": "群青ミニアチュール",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "群青微缩画"
+    ],
+    "version": "Instrumental",
+    "release": "劇場版総集編 Blu-ray 特典CD",
+    "date": "2026-07-22",
+    "lyrics": "",
+    "composer": "吉岡大地",
+    "arranger": "玉井健二、南田健吾",
+    "note": "剧场总集编前篇 Blu-ray 初回特典 CD。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://girls-band-cry.com/cinema/goods/post-29.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00146",
+    "world": "GBC",
+    "title": "Weather code 76",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "气象代码 76"
+    ],
+    "version": "",
+    "release": "劇場版総集編 Blu-ray 特典CD",
+    "date": "2026-07-22",
+    "lyrics": "カイザー恵理菜",
+    "composer": "カイザー恵理菜",
+    "arranger": "玉井健二、大西省吾",
+    "note": "剧场总集编后篇 Blu-ray 初回特典 CD。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://girls-band-cry.com/cinema/goods/post-29.html",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "剧场总集编特典 CD 官方试听",
+        "url": "https://www.youtube.com/watch?v=dRsrNVUEkfA",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00147",
+    "world": "GBC",
+    "title": "Weather code 76",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "气象代码 76"
+    ],
+    "version": "Instrumental",
+    "release": "劇場版総集編 Blu-ray 特典CD",
+    "date": "2026-07-22",
+    "lyrics": "",
+    "composer": "カイザー恵理菜",
+    "arranger": "玉井健二、大西省吾",
+    "note": "剧场总集编后篇 Blu-ray 初回特典 CD。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://girls-band-cry.com/cinema/goods/post-29.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00148",
+    "world": "GBC",
+    "title": "残像の高鳴り",
+    "artist": "Canna Lily",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "残像の高鳴り",
+    "date": "2026-06-19",
+    "lyrics": "モモコグミカンパニー",
+    "composer": "松隈ケンタ",
+    "arranger": "SCRAMBLES",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/1e/38/a31e38ab-86f2-2f0c-26bd-38de132b3525/mzaf_5722796073429911276.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6773544705",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://cannalily-official.com/discography/zanzou",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=2gKTaQUFlyY",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00149",
+    "world": "GBC",
+    "title": "変わらない世界と歌",
+    "artist": "Canna Lily",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "変わらない世界と歌",
+    "date": "2026-08-28",
+    "lyrics": "平野眞二郎",
+    "composer": "松隈ケンタ",
+    "arranger": "SCRAMBLES",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/dc/29/6cdc2995-dde2-c77a-077a-046a145a8bd9/mzaf_8352077564215277436.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6800560293",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://cannalily-official.com/discography",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=T_LETYBjj7U",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00150",
+    "world": "GBC",
+    "title": "キズナ",
+    "artist": "Canna Lily",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "キズナ",
+    "date": "2026-11-25",
+    "lyrics": "平野眞二郎",
+    "composer": "平野眞二郎",
+    "arranger": "SCRAMBLES",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/dc/58/2adc58fe-817c-dfc0-2f0c-53512bc6d618/mzaf_2570073289003699704.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 日本区单曲",
+        "url": "https://music.apple.com/jp/album/%E3%82%AD%E3%82%B9-%E3%83%8A/6830457434?i=6830457435",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://cannalily-official.com/discography/kizuna",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=Su6GsZ0iR_w",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00151",
+    "world": "GBC",
+    "title": "Diorama",
+    "artist": "F-272",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "Diorama",
+    "date": "2026-07-13",
+    "lyrics": "404 not found",
+    "composer": "404 not found",
+    "arranger": "404 not found",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6e/16/cb/6e16cb20-33a2-76d9-b647-367e155036d0/mzaf_10732388840133416971.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6786229452",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://f-272.bzone.co.jp/discography/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=3cbYPipPqb4",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00152",
+    "world": "GBC",
+    "title": "A Tragic Mirage",
+    "artist": "F-272",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "A Tragic Mirage",
+    "date": "2026-10-09",
+    "lyrics": "404 not found",
+    "composer": "404 not found",
+    "arranger": "404 not found",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/56/15/e05615b3-b264-a134-b899-47ce3db89049/mzaf_2226332591157187047.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6815917780",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://f-272.bzone.co.jp/discography/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=X9hWo9-7IFI",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00153",
+    "world": "GBC",
+    "title": "Neverland",
+    "artist": "F-272",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "Neverland",
+    "date": "2026-12-25",
+    "lyrics": "404 not found",
+    "composer": "404 not found",
+    "arranger": "",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/da/6a/3cda6ad1-70bc-5990-e4c4-978b91512c2e/mzaf_9273789121738440944.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 日本区单曲",
+        "url": "https://music.apple.com/jp/album/neverland/6842263289?i=6842263742",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://f-272.bzone.co.jp/news/cw1yjendb/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=DaQcXJIGsO0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00154",
+    "world": "GBC",
+    "title": "羽が生えた理由",
+    "artist": "クズミミズク",
+    "category": "原创",
+    "aliases": [
+      "KUZUMIMIZUKU"
+    ],
+    "version": "",
+    "release": "羽が生えた理由",
+    "date": "2026-10-18",
+    "lyrics": "gaogao",
+    "composer": "キクイケコジロウ",
+    "arranger": "玉井健二、大西省吾",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7d/93/d7/7d93d755-c63c-67ea-b13e-ea53ab9cc0e8/mzaf_9564424984885220324.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6817672105",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.kuzumimizuku-official.com/discography/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "First Riff 官方 MV",
+        "url": "https://www.youtube.com/watch?v=kBaxWv9LzbM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00155",
+    "world": "GBC",
+    "title": "泥中のフィロソフィー",
+    "artist": "クズミミズク",
+    "category": "原创",
+    "aliases": [
+      "KUZUMIMIZUKU"
+    ],
+    "version": "",
+    "release": "泥中のフィロソフィー",
+    "date": "2026-12-11",
+    "lyrics": "Nakachi",
+    "composer": "KOHD",
+    "arranger": "玉井健二、KOHD",
+    "note": "First Riff 乐队单曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e5/da/4a/e5da4aaa-3cdd-aa66-2e26-d97dc2f4dac3/mzaf_4073782286788501969.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/6839073842",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.kuzumimizuku-official.com/discography/",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "クズミミズク官方 MV",
+        "url": "https://www.youtube.com/watch?v=oDHwwDAFjN4",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00156",
+    "world": "GBC",
+    "title": "剥き出しの共鳴",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "毫无遮掩的共鸣"
+    ],
+    "version": "First Riff PV 试听",
+    "release": "ガールズバンドクライ First Riff",
+    "date": "2026-11-03",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "游戏主题歌；官方第 1 弹 PV 使用片段。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://gbc-firstriff.com/news/post-13.html",
+        "official": true
+      },
+      {
+        "kind": "试听",
+        "label": "First Riff 官方 PV 片段",
+        "url": "https://www.youtube.com/watch?v=h-loUJpbz6k",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00157",
+    "world": "GBC",
+    "title": "DA-Supernova",
+    "artist": "ダイヤモンドダスト",
+    "category": "原创",
+    "aliases": [],
+    "version": "已公开演出",
+    "release": "赤色の響祭",
+    "date": "2026-11-03",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "钻石星尘在「赤色の響祭」首演的原创曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "资料",
+        "label": "Real Sound 公演报道",
+        "url": "https://realsound.jp/2026/11/post-2582951.html",
+        "official": false
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00158",
+    "world": "GBC",
+    "title": "Days",
+    "artist": "Canna Lily",
+    "category": "原创",
+    "aliases": [],
+    "version": "已公开演出",
+    "release": "赤色の響祭",
+    "date": "2026-11-03",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "「枯れ歌の情景」首演，随后在「赤色の響祭」演出。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "资料",
+        "label": "Real Sound 公演报道",
+        "url": "https://realsound.jp/2026/11/post-2582951.html",
+        "official": false
+      },
+      {
+        "kind": "现场",
+        "label": "Canna Lily 官方 X 现场片段",
+        "url": "https://x.com/CannaLily_GBC/status/2118644559898878247",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00159",
+    "world": "GBC",
+    "title": "視界の隅 朽ちる音",
+    "artist": "トゲナシトゲアリ",
+    "category": "角色歌",
+    "aliases": [
+      "视野一隅 腐朽之音",
+      "What to raise",
+      "トゲナシトゲアリ",
+      "視界の隅 朽ちる音 (新川崎(仮))"
+    ],
+    "version": "鳴動の刻 Live",
+    "release": "鳴動の刻 Live",
+    "date": "2026-03-11",
+    "lyrics": "大濱健悟",
+    "composer": "大濱健悟",
+    "arranger": "",
+    "note": "2025-02-07 パシフィコ横浜现场。另有活动限定 CD。",
+    "songIds": [
+      "GBC-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umxk-1134/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00160",
+    "world": "GBC",
+    "title": "Cycle Of Sorrow",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "悲伤循环"
+    ],
+    "version": "2nd Anniversary LIVE",
+    "release": "2nd Anniversary LIVE",
+    "date": "2026-10-14",
+    "lyrics": "古賀頌哉",
+    "composer": "古賀頌哉",
+    "arranger": "",
+    "note": "2025-04-27 周年公演、有正式影像发行。",
+    "songIds": [
+      "GBC-SONG-0007"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umxk-1147/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00161",
+    "world": "GBC",
+    "title": "ETERNAL FLAME 〜空の箱〜",
+    "artist": "ダイヤモンドダスト",
+    "category": "角色歌",
+    "aliases": [
+      "永恒之火 ～空之箱～"
+    ],
+    "version": "2nd Anniversary LIVE",
+    "release": "2nd Anniversary LIVE",
+    "date": "2026-10-14",
+    "lyrics": "松原さらり",
+    "composer": "南田健吾",
+    "arranger": "",
+    "note": "2025-04-27 周年公演、有正式影像发行。",
+    "songIds": [
+      "GBC-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umxk-1147/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00162",
+    "world": "GBC",
+    "title": "誰にもなれない私だから",
+    "artist": "理名",
+    "category": "原创",
+    "aliases": [
+      "因为我无法成为任何人",
+      "I'm Nobody"
+    ],
+    "version": "奏檄の叫 键盘弹唱",
+    "release": "奏檄の叫 键盘弹唱",
+    "date": "2026-11-04",
+    "lyrics": "カイザー恵理菜",
+    "composer": "遊部優介",
+    "arranger": "",
+    "note": "2025-09-23 日本武道馆公演，理名键盘弹唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umxk-9050/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00163",
+    "world": "GBC",
+    "title": "運命に賭けたい論理",
+    "artist": "トゲナシトゲアリ",
+    "category": "原创",
+    "aliases": [
+      "想赌上命运的逻辑",
+      "Lonely fate to be destined"
+    ],
+    "version": "奏檄の叫 Live",
+    "release": "奏檄の叫 Live",
+    "date": "2026-11-04",
+    "lyrics": "カイザー恵理菜",
+    "composer": "カイザー恵理菜",
+    "arranger": "",
+    "note": "2025-09-23 日本武道馆公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.universal-music.co.jp/togenashitogeari/products/umxk-9050/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "agehasprings 公布的全尺现场",
+        "url": "https://www.youtube.com/watch?v=cj9iElKILw0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "GBC-MUSIC-00164",
+    "world": "GBC",
+    "title": "Diorama",
+    "artist": "F-272",
+    "category": "原创",
+    "aliases": [],
+    "version": "首场单独公演 Live",
+    "release": "首场单独公演 Live",
+    "date": "2026-07-20",
+    "lyrics": "404 not found",
+    "composer": "404 not found",
+    "arranger": "",
+    "note": "F-272 1st ONE-MAN LIVE，开场第一首。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://f-272.bzone.co.jp/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "F-272 官方现场",
+        "url": "https://www.youtube.com/watch?v=t604Tyc-kvU",
+        "official": true
+      }
+    ]
+  }
+]

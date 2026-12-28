@@ -1,0 +1,665 @@
+[
+  {
+    "id": "GBC-CHAR-0001",
+    "name": "井芹仁菜",
+    "images": [
+      {
+        "file": "GBC-CHAR-0001-01.png",
+        "source": "https://girls-band-cry.com/character/nina/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-nina.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画官网具名角色页的单人立绘。",
+        "width": 728,
+        "height": 1891,
+        "sha256": "b8c70c01406d2f5762e5beb8d093b5b4041832d429e686b34128624cd9235e43"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0002",
+    "name": "河原木桃香",
+    "images": [
+      {
+        "file": "GBC-CHAR-0002-01.png",
+        "source": "https://girls-band-cry.com/character/momoka/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-momoka.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画官网具名角色页的单人立绘。",
+        "width": 728,
+        "height": 1891,
+        "sha256": "b22b86cce3f8b6fcc14ade5ce283215a05bc79a417cfa9e822040fd44fd0a961"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0003",
+    "name": "安和昴",
+    "images": [
+      {
+        "file": "GBC-CHAR-0003-01.png",
+        "source": "https://girls-band-cry.com/character/subaru/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-subaru.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画官网具名角色页的单人立绘。",
+        "width": 728,
+        "height": 1891,
+        "sha256": "fb49171f6ad0ee8b8e836efb23f6aa8302a5a617b80e7dab907e7c16bc80fb1a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0004",
+    "name": "海老冢智",
+    "images": [
+      {
+        "file": "GBC-CHAR-0004-01.png",
+        "source": "https://girls-band-cry.com/character/tomo/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-tomo.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画官网具名角色页的单人立绘。",
+        "width": 728,
+        "height": 1891,
+        "sha256": "ec64aecc96be8babb65738b732e2461ce681bfc9e874b7828a8d13c25893870c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0005",
+    "name": "卢帕",
+    "images": [
+      {
+        "file": "GBC-CHAR-0005-01.png",
+        "source": "https://girls-band-cry.com/character/rupa/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-rupa.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画官网具名角色页的单人立绘。",
+        "width": 728,
+        "height": 1891,
+        "sha256": "caabbff630be18be319e2669392c85f399e22233e31b11cc52bcd883b9320a26"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0006",
+    "name": "雏",
+    "images": [
+      {
+        "file": "GBC-CHAR-0006-01.png",
+        "source": "https://girls-band-cry.com/cinema/character/hina/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-hina.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "剧场版新作官网具名角色页的单人立绘。",
+        "width": 708,
+        "height": 1840,
+        "sha256": "0882fdcad3b6f3b957cb06116e1a0b3e9d6ad661b5490362c01eb9df823ce600"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0007",
+    "name": "凛",
+    "images": [
+      {
+        "file": "GBC-CHAR-0007-01.png",
+        "source": "https://girls-band-cry.com/cinema/character/rin/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-rin.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "剧场版新作官网具名角色页的单人立绘。",
+        "width": 708,
+        "height": 1840,
+        "sha256": "a2ee574a7886c5f23aed15f7b13a71e675f4e912c2345c76361fd1f349b6ad4c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0008",
+    "name": "娜娜",
+    "images": [
+      {
+        "file": "GBC-CHAR-0008-01.png",
+        "source": "https://girls-band-cry.com/cinema/character/nana/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-nana.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "剧场版新作官网具名角色页的单人立绘。",
+        "width": 708,
+        "height": 1840,
+        "sha256": "7aa114b58986e66eea2316c16da13e01d9ae56c22cdad30d4e10cd77196f8056"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0009",
+    "name": "爱",
+    "images": [
+      {
+        "file": "GBC-CHAR-0009-01.png",
+        "source": "https://girls-band-cry.com/cinema/character/ai/",
+        "url": "https://girls-band-cry.com/wp-content/themes/gbc_v2/assets/images/common/character/img_body-ai.png",
+        "credit": "《Girls Band Cry》官方／东映动画",
+        "kind": "立绘",
+        "official": true,
+        "note": "剧场版新作官网具名角色页的单人立绘。",
+        "width": 708,
+        "height": 1840,
+        "sha256": "83d176960846b82c26dd3d76f9bf9aac3dc8e1ae023fc3aa9e0227cd9fcc3a47"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0010",
+    "name": "井芹凉音",
+    "images": [
+      {
+        "file": "GBC-CHAR-0010-01.png",
+        "source": "https://anilist.org/characters/336998-suzune-iseri",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b336998-RQQdNi0q8yXg.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Suzune Iseri。",
+        "width": 230,
+        "height": 345,
+        "sha256": "9caea0464f94e43b142a7fe84759dd3bb39690ae5ef9a1fdae224647144d8037"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0011",
+    "name": "井芹宗男",
+    "images": [
+      {
+        "file": "GBC-CHAR-0011-01.png",
+        "source": "https://anilist.org/characters/336996-mueno-iseri",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b336996-SUVeP7eS3N1I.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Mueno Iseri。",
+        "width": 230,
+        "height": 345,
+        "sha256": "3ae486adbdf6d36f1cec8019ce06dfe7e29758451164151bca7002e49a2b05ac"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0012",
+    "name": "井芹靖惠",
+    "images": [
+      {
+        "file": "GBC-CHAR-0012-01.png",
+        "source": "https://anilist.org/characters/339448-yasue-iseri",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b339448-LRJpSh3DeCtk.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Yasue Iseri。",
+        "width": 230,
+        "height": 345,
+        "sha256": "3e465a451d7d05b274b3469d97feb3bfb5b2e18b41f2313f103c6a8580e702ae"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0013",
+    "name": "安和天童",
+    "images": [
+      {
+        "file": "GBC-CHAR-0013-01.png",
+        "source": "https://anilist.org/characters/337001-tendou-awa",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b337001-FYnzh5mQmseO.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Tendou Awa。",
+        "width": 230,
+        "height": 346,
+        "sha256": "e8cf3e52cc5a2550ac39d35e2bf791a5ebd5b29010d5cb43b3c2cb26fe6247fd"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0014",
+    "name": "三浦潮美",
+    "images": [
+      {
+        "file": "GBC-CHAR-0014-01.png",
+        "source": "https://anilist.org/characters/338634-shiomi-miura",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b338634-jr8k1wO82CEZ.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Shiomi Miura。",
+        "width": 230,
+        "height": 345,
+        "sha256": "1c3895b31ed66813a986e495ba8ef2ec17d2e0fc456e9e90dbeb6cc54764ca6d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0015",
+    "name": "林",
+    "images": [
+      {
+        "file": "GBC-CHAR-0015-01.png",
+        "source": "https://anilist.org/characters/336999-hayashi",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b336999-xqmztZNus4ai.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Hayashi。",
+        "width": 230,
+        "height": 345,
+        "sha256": "34cbf1217502963b31b1f6382ed0c8029fd039cc21c60d291c9ae99bcd3a143f"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0016",
+    "name": "美音",
+    "images": [
+      {
+        "file": "GBC-CHAR-0016-01.png",
+        "source": "https://anilist.org/characters/338806-mine",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b338806-dz6mHKheUwi3.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Mine。",
+        "width": 230,
+        "height": 345,
+        "sha256": "f3d2301538eb4565e95ce404c1dfe1e35d64fc391d2b9c148ddf8bd29d58c57a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0017",
+    "name": "京子",
+    "images": [
+      {
+        "file": "GBC-CHAR-0017-01.png",
+        "source": "https://anilist.org/characters/336997-kyouko",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b336997-U1lwUcWRTQqJ.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Kyouko。",
+        "width": 230,
+        "height": 345,
+        "sha256": "fd7ee3d799a5e0f1521ac7b328ae6fa976e983cb2ff3acbb98e684e94522019a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0018",
+    "name": "乐队男",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "GBC-CHAR-0019",
+    "name": "あんず",
+    "images": [],
+    "note": "第9话片尾及 Mau2 演职员表只列「メンバーA/B」，无法将二手资料中的「あんず」与闪回里的两位成员逐一对应。"
+  },
+  {
+    "id": "GBC-CHAR-0020",
+    "name": "まな",
+    "images": [],
+    "note": "第9话片尾及 Mau2 演职员表只列「メンバーA/B」，无法将二手资料中的「まな」与闪回里的两位成员逐一对应。"
+  },
+  {
+    "id": "GBC-CHAR-0021",
+    "name": "校长",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "GBC-CHAR-0022",
+    "name": "日比野华男",
+    "images": [],
+    "note": "AniList 与 Bangumi 使用占位图。第1话评论配图仅清楚显示其他人物，日比野華男仅见遮挡的背影。展览图在当前环境无法正常访问。"
+  },
+  {
+    "id": "GBC-CHAR-0023",
+    "name": "补习班女学生",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "GBC-CHAR-0024",
+    "name": "加藤嗄生",
+    "images": [
+      {
+        "file": "GBC-CHAR-0024-01.png",
+        "source": "https://gbc-firstriff.com/character/f-272/saki/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/f-272/img_character-main-saki.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "c026dd0c8497d9ec928b6cb39713d4043dc850f153237dff6b317d406ffe0796"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0025",
+    "name": "宇田川琴",
+    "images": [
+      {
+        "file": "GBC-CHAR-0025-01.png",
+        "source": "https://gbc-firstriff.com/character/f-272/koto/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/f-272/img_character-main-koto.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "216cc17ce0e275819c2c84cd074a4eaed25f3e3343e1ba5e35336cd84c294def"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0026",
+    "name": "黑宫八月",
+    "images": [
+      {
+        "file": "GBC-CHAR-0026-01.png",
+        "source": "https://gbc-firstriff.com/character/f-272/hazuki/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/f-272/img_character-main-hazuki.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "8c5a19596ca151e70c2ee2c3f7e44b80d741e67be8d78cae9d8006423f159afd"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0027",
+    "name": "浅井萌萌乃",
+    "images": [
+      {
+        "file": "GBC-CHAR-0027-01.png",
+        "source": "https://gbc-firstriff.com/character/f-272/momono/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/f-272/img_character-main-momono.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "8fd2c916ebcd91abfe3e62151dec2f17889ad5bc84ee021491dcaf63e4ddf887"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0028",
+    "name": "中村有",
+    "images": [
+      {
+        "file": "GBC-CHAR-0028-01.png",
+        "source": "https://gbc-firstriff.com/character/f-272/ari/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/f-272/img_character-main-ari.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "04a3db8e6d0d95a1b09b04409afe9de17430cd16ef3d4fce4c90eeb5309e0bc3"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0029",
+    "name": "橘田枫",
+    "images": [
+      {
+        "file": "GBC-CHAR-0029-01.png",
+        "source": "https://gbc-firstriff.com/character/canna-lily/kaede/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/canna-lily/img_character-main-kaede.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "1734f419a6c8ac466e98e475e400357a44f28385e75644fa91a7521a41dfb3d1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0030",
+    "name": "星亚矢芽",
+    "images": [
+      {
+        "file": "GBC-CHAR-0030-01.png",
+        "source": "https://gbc-firstriff.com/character/canna-lily/ayame/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/canna-lily/img_character-main-ayame.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "dd3e284b2a08fc63fa7d9dfdb355830db8655edf508469df1e9efc54fe34c078"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0031",
+    "name": "榊原紫苑",
+    "images": [
+      {
+        "file": "GBC-CHAR-0031-01.png",
+        "source": "https://gbc-firstriff.com/character/canna-lily/shion/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/canna-lily/img_character-main-shion.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "dc51830ec39b1ced197984547e7d6aaf69247ba36ce9dbb330d517b00c6a2996"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0032",
+    "name": "千崎龙胆",
+    "images": [
+      {
+        "file": "GBC-CHAR-0032-01.png",
+        "source": "https://gbc-firstriff.com/character/canna-lily/rindo/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/canna-lily/img_character-main-rindo.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "65e1fe05bbf6bfc13daf224aafb3528b4bf72674bb2d5ccbf02945e2bc3411cb"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0033",
+    "name": "雪志摩ナズナ",
+    "images": [
+      {
+        "file": "GBC-CHAR-0033-01.png",
+        "source": "https://gbc-firstriff.com/character/canna-lily/nazuna/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/canna-lily/img_character-main-nazuna.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "dde4a2739a6b96628f7fd662b3dbde6cefba889aa4005650e5c0b56f04316603"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0034",
+    "name": "若堀若葉",
+    "images": [
+      {
+        "file": "GBC-CHAR-0034-01.png",
+        "source": "https://gbc-firstriff.com/character/kuzumimizuku/wakaba/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/kuzumimizuku/img_character-main-wakaba.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "de66aca686b71a5e35820d58263ae1309bebc78e81e222456cf4e3cec75fe1c2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0035",
+    "name": "飯豊澄羽",
+    "images": [
+      {
+        "file": "GBC-CHAR-0035-01.png",
+        "source": "https://gbc-firstriff.com/character/kuzumimizuku/su/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/kuzumimizuku/img_character-main-su.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "593c54e4bceba5b1a0f78a479635823d77bbbc4fa2c43ca7a26702cb75d0b234"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0036",
+    "name": "乙津歌留多",
+    "images": [
+      {
+        "file": "GBC-CHAR-0036-01.png",
+        "source": "https://gbc-firstriff.com/character/kuzumimizuku/karuta/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/kuzumimizuku/img_character-main-karuta.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "53509dd0484bca2529d3cb6a369a4d91b1321c9d10d49b35dd03cb5665e9c63d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0037",
+    "name": "卯木風薫",
+    "images": [
+      {
+        "file": "GBC-CHAR-0037-01.png",
+        "source": "https://gbc-firstriff.com/character/kuzumimizuku/fuka/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/kuzumimizuku/img_character-main-fuka.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "777268287e029683481852b1ae74a77c7d4425ffc4e6157dccc16fa359f91eb5"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0038",
+    "name": "八峰志乃",
+    "images": [
+      {
+        "file": "GBC-CHAR-0038-01.png",
+        "source": "https://gbc-firstriff.com/character/kuzumimizuku/shino/",
+        "url": "https://gbc-firstriff.com/wp-content/themes/gbc-firstriff_v1/assets/images/band/kuzumimizuku/img_character-main-shino.png",
+        "credit": "《Girls Band Cry First Riff》游戏官方",
+        "kind": "立绘",
+        "official": true,
+        "note": "First Riff 官网具名角色页的单人主立绘。",
+        "width": 2000,
+        "height": 3400,
+        "sha256": "898d2d6916691a00d100ece104086062a0602b864e6ad142fda8ee9d029e713b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "GBC-CHAR-0039",
+    "name": "中田",
+    "images": [
+      {
+        "file": "GBC-CHAR-0039-01.png",
+        "source": "https://anilist.org/characters/339451-nakata",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b339451-IkNTbhe3CnLQ.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "图鉴标注为 Nakata，电视第12、13话的录音工作人员。库内分话资料记录他当面纠正仁菜把中田叫成田中。",
+        "width": 230,
+        "height": 345,
+        "sha256": "4a6fd274c22fa965428410b512f649905eb4845ebb724fcb5a11018f1d35932e"
+      }
+    ],
+    "note": ""
+  }
+]

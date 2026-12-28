@@ -1,0 +1,833 @@
+{
+  "works": [
+    {
+      "id": "BTR-WORK-0004",
+      "title": "孤独摇滚！剧场总集篇前篇《Re:》",
+      "medium": "film",
+      "track": "BTR-FILM",
+      "track_order": 100
+    },
+    {
+      "id": "BTR-WORK-0005",
+      "title": "孤独摇滚！剧场总集篇后篇《Re:Re:》",
+      "medium": "film",
+      "track": "BTR-FILM",
+      "track_order": 200
+    },
+    {
+      "id": "BTR-WORK-0006",
+      "title": "孤独摇滚！前传电影《星のあしあと》（已公布）",
+      "medium": "film",
+      "track": "BTR-FILM",
+      "track_order": 300
+    },
+    {
+      "id": "BTR-WORK-0007",
+      "title": "孤独摇滚！电视动画第2季（已公布）",
+      "medium": "tv",
+      "track": "BTR-TV",
+      "track_order": 200
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-012001",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/00_影像索引.md",
+      "role": "index",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0004",
+        "BTR-WORK-0005",
+        "BTR-WORK-0006",
+        "BTR-WORK-0007"
+      ]
+    },
+    {
+      "id": "DOC-012002",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/01_前篇Re.md",
+      "role": "episode",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0004"
+      ]
+    },
+    {
+      "id": "DOC-012003",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/02_后篇ReRe.md",
+      "role": "episode",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0005"
+      ]
+    },
+    {
+      "id": "DOC-012004",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/03_上映发行与特典.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0004",
+        "BTR-WORK-0005"
+      ]
+    },
+    {
+      "id": "DOC-012005",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/04_从四格到电视动画.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0004",
+        "BTR-WORK-0005"
+      ]
+    },
+    {
+      "id": "DOC-012006",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/05_配音与收音.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0004",
+        "BTR-WORK-0005"
+      ]
+    },
+    {
+      "id": "DOC-012007",
+      "path": "05_孤独摇滚_BTR/03_其他资料/影像与制作/06_二期与前传电影.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0006",
+        "BTR-WORK-0007"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-030001",
+      "kind": "internal",
+      "doc": "DOC-012002",
+      "anchor": "re-opening",
+      "cue": "电影把试演前夜的自贩机谈话提到开场。"
+    },
+    {
+      "id": "SRC-030002",
+      "kind": "internal",
+      "doc": "DOC-012002",
+      "anchor": "re-finale",
+      "cue": "片末保留台风天 STARRY 首次正式公演的落差。"
+    },
+    {
+      "id": "SRC-030003",
+      "kind": "internal",
+      "doc": "DOC-012002",
+      "anchor": "re-finale",
+      "cue": "虹夏在这场说出对一里身份的推断和自己对姐姐、场馆的愿望"
+    },
+    {
+      "id": "SRC-030004",
+      "kind": "internal",
+      "doc": "DOC-012003",
+      "anchor": "rere-kita-prologue",
+      "cue": "喜多想向虹夏和凉解释自己临阵离团，面对手机犹豫。"
+    },
+    {
+      "id": "SRC-030005",
+      "kind": "internal",
+      "doc": "DOC-012003",
+      "anchor": "rere-third-song",
+      "cue": "Aniplex 把《ドッペルゲンガー》定为 STARRY 首次正式公演的第三首，并用作后篇片头。"
+    },
+    {
+      "id": "SRC-030006",
+      "kind": "internal",
+      "doc": "DOC-012003",
+      "anchor": "rere-third-song",
+      "cue": "可以定位到喜多打篮球"
+    },
+    {
+      "id": "SRC-030007",
+      "kind": "internal",
+      "doc": "DOC-012003",
+      "anchor": "rere-festival",
+      "cue": "弦断后由喜多续撑，一里及时用玻璃杯滑奏救场。"
+    },
+    {
+      "id": "SRC-030008",
+      "kind": "internal",
+      "doc": "DOC-012003",
+      "anchor": "rere-rewind",
+      "cue": "在一里去打工途中增入独自坐电车的画面"
+    },
+    {
+      "id": "SRC-030009",
+      "kind": "recollection",
+      "url": "https://ride-on-movie.com/2024/06/08/bocchi-rocks/",
+      "locator": "前篇上映复盘，定位买饮料开场及 STARRY 演出转接外景谈话",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030010",
+      "kind": "recollection",
+      "url": "https://arthanblog.com/%E5%A3%B0%E5%84%AA%E3%81%AE%E8%88%9E%E5%8F%B0%E6%8C%A8%E6%8B%B6%E4%BB%98%E3%81%8D%E3%80%8C%E5%8A%87%E5%A0%B4%E7%B7%8F%E9%9B%86%E7%B7%A8%E3%81%BC%E3%81%A3%E3%81%A1%E3%83%BB%E3%81%96%E3%83%BB%E3%82%8D/",
+      "locator": "前篇回顾，定位把电视第5话谈话挪至开场，以及开头与片尾对应",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030011",
+      "kind": "recollection",
+      "url": "https://ride-on-movie.com/2024/08/09/bocchi-rocks2/",
+      "locator": "后篇复盘，定位片头前喜多对手机的犹豫、文化祭续奏和电车收尾。曲序以 Aniplex 公告为准",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030012",
+      "kind": "recollection",
+      "url": "https://pentan514.livedoor.blog/",
+      "locator": "剧场后篇详细笔记「改変ポイント」，定位「★1話」「★8話」「★9話」",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030013",
+      "kind": "official",
+      "url": "https://bocchi.rocks/omnibus/news/?article_id=65941",
+      "locator": "Aniplex 后篇片头曲公告，明确为纽带乐队初次正式演出的第三曲",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030014",
+      "kind": "interview",
+      "url": "https://www.billboard-japan.com/special/detail/4506",
+      "locator": "青山吉能回顾剧场后篇及第三曲，电影人声独立于专辑录音",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030015",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1728542590",
+      "locator": "ABEMA 动画祭主创座谈，展示喜多打篮球片段用的体操服设定",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030016",
+      "kind": "interview",
+      "url": "https://mantan-web.jp/article/20240811dog00m200053000c.html",
+      "locator": "演员首映后介绍后篇片头的暑假画面，以及喜多一线的观感",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030017",
+      "kind": "recollection",
+      "url": "https://note.com/nebosuke_/n/nb1608f98cfda",
+      "locator": "后篇观影笔记「後編最後のシーンをどう捉えるか」，定位第1话童年镜头",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030018",
+      "kind": "recollection",
+      "url": "https://note.com/saladhowl/n/n52efa79c53f2",
+      "locator": "后篇观影记录，电车、倒带和第1话童年镜头接回",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-030019",
+      "kind": "interview",
+      "url": "https://cocotame.jp/series/108993/",
+      "locator": "音乐制作人员说明本于电视的秀华祭故障、续奏和用酒杯滑奏",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "units": [
+    {
+      "id": "BTR-UNIT-2001",
+      "work": "BTR-WORK-0004",
+      "seq": 1,
+      "label": "《Re:》片首 · 试演前的谈话",
+      "source": "SRC-030001"
+    },
+    {
+      "id": "BTR-UNIT-2002",
+      "work": "BTR-WORK-0004",
+      "seq": 2,
+      "label": "《Re:》片末 · 台风公演与交底",
+      "source": "SRC-030002"
+    },
+    {
+      "id": "BTR-UNIT-2003",
+      "work": "BTR-WORK-0005",
+      "seq": 1,
+      "label": "《Re:Re:》开场 · 喜多回看",
+      "source": "SRC-030004"
+    },
+    {
+      "id": "BTR-UNIT-2004",
+      "work": "BTR-WORK-0005",
+      "seq": 2,
+      "label": "《Re:Re:》片头 · 首演第三曲与暑假",
+      "source": "SRC-030005"
+    },
+    {
+      "id": "BTR-UNIT-2005",
+      "work": "BTR-WORK-0005",
+      "seq": 3,
+      "label": "《Re:Re:》秀华祭 · 一里与喜多临场配合",
+      "source": "SRC-030007"
+    },
+    {
+      "id": "BTR-UNIT-2006",
+      "work": "BTR-WORK-0005",
+      "seq": 4,
+      "label": "《Re:Re:》尾声 · 电车与回溯",
+      "source": "SRC-030008"
+    }
+  ],
+  "events": [
+    {
+      "id": "BTR-EVT-2001",
+      "name": "虹夏在自贩机旁问一里为何想组乐队",
+      "unit": "BTR-UNIT-2001",
+      "after": [
+        "BTR-EVT-2005"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "caller"
+        },
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "receiver"
+        }
+      ],
+      "sources": [
+        "SRC-030001",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-2002",
+      "name": "首次公演曲序：第一首失稳，第二首由一里独奏带入",
+      "unit": "BTR-UNIT-2002",
+      "after": [
+        "BTR-EVT-2001"
+      ],
+      "place": "BTR-PLACE-0001",
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "songs": [
+        "BTR-SONG-0001",
+        "BTR-SONG-0002"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked",
+      "also_in": [
+        "BTR-UNIT-2003"
+      ]
+    },
+    {
+      "id": "BTR-EVT-2003",
+      "name": "居酒屋外虹夏向一里说出推断与愿望",
+      "unit": "BTR-UNIT-2002",
+      "after": [
+        "BTR-EVT-2004"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "caller"
+        },
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "receiver"
+        }
+      ],
+      "sources": [
+        "SRC-030003",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-2004",
+      "name": "片头承接 STARRY 首次正式公演第三首《ドッペルゲンガー》",
+      "unit": "BTR-UNIT-2004",
+      "after": [
+        "BTR-EVT-2002"
+      ],
+      "place": "BTR-PLACE-0001",
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-2005",
+      "name": "首次临时代演前，喜多因自己临阵离团看着手机犹豫",
+      "unit": "BTR-UNIT-2003",
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-030004",
+        "SRC-030011",
+        "SRC-030012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-2006",
+      "name": "后来暑假中，喜多打篮球",
+      "unit": "BTR-UNIT-2004",
+      "after": [
+        "BTR-EVT-2003"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-030006",
+        "SRC-030015",
+        "SRC-030016"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-2007",
+      "name": "秀华祭断弦后喜多撑住节奏，一里杯酒滑奏",
+      "unit": "BTR-UNIT-2005",
+      "after": [
+        "BTR-EVT-2006"
+      ],
+      "place": "BTR-PLACE-0004",
+      "bands": [
+        "BTR-BAND-0001"
+      ],
+      "songs": [
+        "BTR-SONG-0005"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-030007",
+        "SRC-030011",
+        "SRC-030019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-2008",
+      "name": "一里坐电车去打工，画面快速回溯至童年",
+      "unit": "BTR-UNIT-2006",
+      "after": [
+        "BTR-EVT-2007"
+      ],
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-030008",
+        "SRC-030011",
+        "SRC-030017",
+        "SRC-030018"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BTR-CLAIM-2001",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏在试演前问一里想组乐队的理由。前篇把这段谈话摆在开场。",
+      "event": "BTR-EVT-2001",
+      "revealed_in": "BTR-UNIT-2001",
+      "sources": [
+        "SRC-030001",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2002",
+      "subject": "BTR-BAND-0001",
+      "kind": "fact",
+      "text": "首场正式公演第一首《ギターと孤独と蒼い惑星》失稳，一里独奏带入第二首《あのバンド》。",
+      "event": "BTR-EVT-2002",
+      "revealed_in": "BTR-UNIT-2002",
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2003",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏把对一里身份的推断和自己对姐姐与场馆的愿望告诉一里。",
+      "event": "BTR-EVT-2003",
+      "revealed_in": "BTR-UNIT-2002",
+      "sources": [
+        "SRC-030003",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2004",
+      "subject": "BTR-BAND-0001",
+      "kind": "fact",
+      "text": "纽带乐队首次正式公演第三首为《ドッペルゲンガー》，后篇片头使用了该曲。",
+      "event": "BTR-EVT-2004",
+      "revealed_in": "BTR-UNIT-2004",
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2005",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "喜多临阵离团后曾面对手机犹豫该如何向虹夏与凉解释，后篇开场补入此段。",
+      "event": "BTR-EVT-2005",
+      "revealed_in": "BTR-UNIT-2003",
+      "sources": [
+        "SRC-030004",
+        "SRC-030011",
+        "SRC-030012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2006",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "后篇片头的暑假画面包括喜多打篮球，使用了专门绘制的体操服设定。",
+      "event": "BTR-EVT-2006",
+      "revealed_in": "BTR-UNIT-2004",
+      "sources": [
+        "SRC-030006",
+        "SRC-030015",
+        "SRC-030016"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2007",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "秀华祭第二首的一里吉他弦断后，喜多以吉他撑住间奏，随后一里用玻璃杯继续演奏。",
+      "event": "BTR-EVT-2007",
+      "revealed_in": "BTR-UNIT-2005",
+      "sources": [
+        "SRC-030007",
+        "SRC-030011",
+        "SRC-030019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-2008",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "校庆后的上班途中，一里独自乘车，电影在此后以倒叙回到她手持球的童年画面。",
+      "event": "BTR-EVT-2008",
+      "revealed_in": "BTR-UNIT-2006",
+      "sources": [
+        "SRC-030008",
+        "SRC-030011",
+        "SRC-030017",
+        "SRC-030018"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-2001",
+      "at": "BTR-EVT-2001",
+      "revealed_in": "BTR-UNIT-2001",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030001",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-2002",
+      "at": "BTR-EVT-2002",
+      "revealed_in": "BTR-UNIT-2002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-2002",
+      "at": "BTR-EVT-2002",
+      "revealed_in": "BTR-UNIT-2002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-2002",
+      "at": "BTR-EVT-2002",
+      "revealed_in": "BTR-UNIT-2002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-2002",
+      "at": "BTR-EVT-2002",
+      "revealed_in": "BTR-UNIT-2002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030002",
+        "SRC-030009",
+        "SRC-030014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-2003",
+      "at": "BTR-EVT-2003",
+      "revealed_in": "BTR-UNIT-2002",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-030003",
+        "SRC-030009",
+        "SRC-030010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-2004",
+      "at": "BTR-EVT-2004",
+      "revealed_in": "BTR-UNIT-2004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-2004",
+      "at": "BTR-EVT-2004",
+      "revealed_in": "BTR-UNIT-2004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-2004",
+      "at": "BTR-EVT-2004",
+      "revealed_in": "BTR-UNIT-2004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-2004",
+      "at": "BTR-EVT-2004",
+      "revealed_in": "BTR-UNIT-2004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030005",
+        "SRC-030013",
+        "SRC-030014"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-2007",
+      "at": "BTR-EVT-2007",
+      "revealed_in": "BTR-UNIT-2005",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-030007",
+        "SRC-030011",
+        "SRC-030019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-2007",
+      "at": "BTR-EVT-2007",
+      "revealed_in": "BTR-UNIT-2005",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-030007",
+        "SRC-030011",
+        "SRC-030019"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-030001",
+      "target": "DOC-012002",
+      "status": "open",
+      "note": "前篇对金泽八景路演和 STARRY 当天的交叉剪接，待以授权正片核旧图重剪及新增画面的镜头边界。"
+    },
+    {
+      "id": "ISS-030002",
+      "target": "BTR-EVT-2005",
+      "status": "open",
+      "note": "开场有喜多看手机犹豫；短信正文、是否按发送和准确画面次序待对片。"
+    },
+    {
+      "id": "ISS-030003",
+      "target": "DOC-012007",
+      "status": "open",
+      "note": "第2季档期和改编范围、前传电影上映日与歌曲待续报；2027 是电影计划上映年。"
+    },
+    {
+      "id": "ISS-030004",
+      "target": "DOC-012004",
+      "status": "open",
+      "note": "中国大陆、北美连映与日本分部版未同版对片，分镜、外语配音及片前后相异点待发行材料。"
+    }
+  ]
+}

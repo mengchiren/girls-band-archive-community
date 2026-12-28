@@ -1,0 +1,17 @@
+root = "app"
+composition_root = ["main.py"]
+isolated = ["application/*"]
+outside = ["sqlite3","fastapi","uvicorn","nh3","lxml","markdown_it","jsonschema","tools"]
+[[layer]]
+name = "adapter"
+patterns = ["adapters/**"]
+[[layer]]
+name = "application"
+patterns = ["application/**"]
+[[layer]]
+name = "domain"
+patterns = ["application/*/model.py"]
+[[forbidden]]
+layers = ["domain","application"]
+pattern = '''(?i)\b(select\s.+\sfrom|insert\s+into)\b'''
+reason = "SQL 仅用于存储适配器"

@@ -1,0 +1,322 @@
+{
+  "version": "1.0",
+  "worlds": [{"id":"BD","name":"BanG Dream!"}],
+  "works": [
+    {
+      "id": "BD-WORK-0001",
+      "title": "BanG Dream! It's MyGO!!!!!",
+      "medium": "tv",
+      "track": "BD-TV",
+      "track_order": 100
+    },
+    {
+      "id": "BD-WORK-0002",
+      "title": "BanG Dream! Ave Mujica",
+      "medium": "tv",
+      "track": "BD-TV",
+      "track_order": 200
+    }
+  ],
+  "entities": [
+    {"id":"BD-CHAR-0001","name":"丰川祥子","aliases":["豊川 祥子","Oblivionis"]},
+    {"id":"BD-CHAR-0002","name":"高松灯"},
+    {"id":"BD-CHAR-0003","name":"千早爱音"},
+    {"id":"BD-CHAR-0004","name":"要乐奈"},
+    {"id":"BD-CHAR-0005","name":"长崎爽世"},
+    {"id":"BD-CHAR-0006","name":"椎名立希"},
+    {"id":"BD-CHAR-0007","name":"若叶睦"},
+    {"id":"BD-CHAR-0008","name":"三角初华"},
+    {"id":"BD-CHAR-0009","name":"八幡海铃"},
+    {"id":"BD-BAND-0001","name":"CRYCHIC"},
+    {"id":"BD-SONG-0001","name":"春日影"},
+    {"id":"BD-PLACE-0001","name":"RiNG"}
+  ],
+  "documents": [
+    {
+      "id": "DOC-000001",
+      "path": "BanG Dream!/03_人物档案/人物/丰川祥子.md",
+      "role": "main",
+      "subjects": ["BD-CHAR-0001"],
+      "works": ["BD-WORK-0001","BD-WORK-0002"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000002",
+      "path": "02_MyGO!!!!!/02_角色/主要角色/丰川祥子.md",
+      "role": "season",
+      "subjects": ["BD-CHAR-0001"],
+      "works": ["BD-WORK-0001"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000003",
+      "path": "03_AveMujica/02_角色/主要角色/丰川祥子.md",
+      "role": "season",
+      "subjects": ["BD-CHAR-0001"],
+      "works": ["BD-WORK-0002"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000004",
+      "path": "02_MyGO!!!!!/04_剧情详解/01_从雨夜到春日影.md",
+      "role": "episode",
+      "works": ["BD-WORK-0001"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000005",
+      "path": "03_AveMujica/04_剧情详解/01_从揭面到旧友重聚.md",
+      "role": "episode",
+      "works": ["BD-WORK-0002"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000006",
+      "path": "BanG Dream!/08_伏笔与剧情考据/02_两季信息差与回收.md",
+      "role": "topic",
+      "works": ["BD-WORK-0001","BD-WORK-0002"],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000007",
+      "path": "BanG Dream!/07_音乐与演出/02_两季舞台与曲目.md",
+      "role": "topic",
+      "works": ["BD-WORK-0001","BD-WORK-0002"],
+      "stage": "expanded"
+    }
+  ],
+  "sources": [
+    {"id":"SRC-000001","kind":"internal","doc":"DOC-000004","anchor":"ep7","cue":"台上的爽世看清了祥子离开的样子"},
+    {"id":"SRC-000002","kind":"internal","doc":"DOC-000005","anchor":"ep7","cue":"爱音把自己的吉他借给睦"},
+    {"id":"SRC-000003","kind":"internal","doc":"DOC-000006","anchor":"s1","cue":"初华在场外接到她的电话"},
+    {
+      "id": "SRC-000004",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "heading": "《春日影》三次响起",
+      "cue": "这次坐在键盘前参与到底"
+    },
+    {"id":"SRC-000005","kind":"internal","doc":"DOC-000004","anchor":"ep3","cue":"又突然在雨夜宣布离队"},
+    {"id":"SRC-000006","kind":"internal","doc":"DOC-000005","anchor":"ep1","cue":"她曾想维持合练"},
+    {
+      "id": "SRC-000007",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "乐奈听到这里就起了《春日影》的吉他"
+    },
+    {"id":"SRC-000008","kind":"internal","doc":"DOC-000004","anchor":"ep7","cue":"给工作中的三角初华打电话"},
+    {"id":"SRC-000009","kind":"internal","doc":"DOC-000004","anchor":"ep3","cue":"灯写出了《春日影》"},
+    {"id":"SRC-000010","kind":"internal","doc":"DOC-000005","anchor":"ep7","cue":"灯、祥子、睦、爽世和立希演奏"},
+    {
+      "id": "SRC-000011",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "heading": "《春日影》三次响起",
+      "cue": "所以比一心演奏的成员更有余裕去看台下"
+    },
+    {"id":"SRC-000012","kind":"internal","doc":"DOC-000004","anchor":"ep1","cue":"直接说自己要退出 CRYCHIC"},
+    {"id":"SRC-000013","kind":"internal","doc":"DOC-000007","heading":"《春日影》三次响起","cue":"到了《春日影》首演"}
+  ],
+  "units": [
+    {"id":"BD-UNIT-0001","work":"BD-WORK-0001","seq":7,"label":"第7话","source":"SRC-000001"},
+    {"id":"BD-UNIT-0002","work":"BD-WORK-0002","seq":7,"label":"第7话","source":"SRC-000002"},
+    {"id":"BD-UNIT-0003","work":"BD-WORK-0001","seq":3,"label":"第3话","source":"SRC-000005"},
+    {"id":"BD-UNIT-0004","work":"BD-WORK-0002","seq":1,"label":"第1话","source":"SRC-000006"},
+    {"id":"BD-UNIT-0005","work":"BD-WORK-0001","seq":1,"label":"第1话","source":"SRC-000012"}
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-0001",
+      "name": "乐队命名前，五人在 RiNG 演奏《春日影》",
+      "unit": "BD-UNIT-0001",
+      "after": ["BD-EVT-0005"],
+      "place": "BD-PLACE-0001",
+      "songs": ["BD-SONG-0001"],
+      "participants": [
+        {"person":"BD-CHAR-0002","role":"performer"},
+        {"person":"BD-CHAR-0003","role":"performer"},
+        {"person":"BD-CHAR-0004","role":"performer"},
+        {"person":"BD-CHAR-0005","role":"performer"},
+        {"person":"BD-CHAR-0006","role":"performer"},
+        {"person":"BD-CHAR-0001","role":"audience"},
+        {"person":"BD-CHAR-0007","role":"audience"}
+      ],
+      "sources": ["SRC-000001","SRC-000007","SRC-000003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-0002",
+      "name": "离场后，祥子给初华打电话",
+      "unit": "BD-UNIT-0001",
+      "after": ["BD-EVT-0001"],
+      "participants": [{"person":"BD-CHAR-0001","role":"caller"},{"person":"BD-CHAR-0008","role":"receiver"}],
+      "sources": ["SRC-000008","SRC-000003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-0003",
+      "name": "CRYCHIC 旧五人在 RiNG 重奏《春日影》",
+      "unit": "BD-UNIT-0002",
+      "after": ["BD-EVT-0002"],
+      "place": "BD-PLACE-0001",
+      "songs": ["BD-SONG-0001"],
+      "participants": [
+        {"person":"BD-CHAR-0002","role":"performer"},
+        {"person":"BD-CHAR-0001","role":"performer"},
+        {"person":"BD-CHAR-0007","role":"performer"},
+        {"person":"BD-CHAR-0005","role":"performer"},
+        {"person":"BD-CHAR-0006","role":"performer"},
+        {"person":"BD-CHAR-0009","role":"audience"}
+      ],
+      "sources": ["SRC-000002","SRC-000010","SRC-000004"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-0004",
+      "name": "CRYCHIC 首演《春日影》",
+      "unit": "BD-UNIT-0003",
+      "songs": ["BD-SONG-0001"],
+      "bands": ["BD-BAND-0001"],
+      "participants": [
+        {"person":"BD-CHAR-0002","role":"performer"},
+        {"person":"BD-CHAR-0001","role":"performer"},
+        {"person":"BD-CHAR-0007","role":"performer"},
+        {"person":"BD-CHAR-0005","role":"performer"},
+        {"person":"BD-CHAR-0006","role":"performer"}
+      ],
+      "sources": ["SRC-000009","SRC-000013"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-0005",
+      "name": "祥子在雨夜宣布离队",
+      "unit": "BD-UNIT-0005",
+      "after": ["BD-EVT-0004"],
+      "bands": ["BD-BAND-0001"],
+      "participants": [
+        {"person":"BD-CHAR-0001","role":"present"},
+        {"person":"BD-CHAR-0002","role":"present"},
+        {"person":"BD-CHAR-0005","role":"present"},
+        {"person":"BD-CHAR-0006","role":"present"},
+        {"person":"BD-CHAR-0007","role":"present"}
+      ],
+      "sources": ["SRC-000012","SRC-000005","SRC-000006"],
+      "review": "text_checked",
+      "also_in": ["BD-UNIT-0003","BD-UNIT-0004"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-0001",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "祥子在五人演奏《春日影》时中途离开观众席。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-000001","SRC-000003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-0002",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈先起奏《春日影》。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-000007"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-0003",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "祥子在电话里请初华帮她暂且忘掉这一切。",
+      "event": "BD-EVT-0002",
+      "revealed_in": "BD-UNIT-0001",
+      "relation": {"type":"calls","target":"BD-CHAR-0008"},
+      "sources": ["SRC-000008","SRC-000003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-0004",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "旧五人合奏时，祥子在键盘前演奏到结束。",
+      "event": "BD-EVT-0003",
+      "revealed_in": "BD-UNIT-0002",
+      "sources": ["SRC-000004","SRC-000010"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-0005",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "宣布退出前，祥子曾试着兼顾合练和照顾父亲。",
+      "event": "BD-EVT-0005",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-000006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-0006",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "爽世把这次演出看作过渡，这或许使她更注意观众席。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-000011"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-0001",
+      "at": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-000001"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-0002",
+      "at": "BD-EVT-0002",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "unknown",
+      "via": "unknown",
+      "sources": ["SRC-000003"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-0003",
+      "at": "BD-EVT-0002",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-000008"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-0005",
+      "at": "BD-EVT-0005",
+      "revealed_in": "BD-UNIT-0004",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-000005","SRC-000006","SRC-000012"],
+      "review": "text_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-000001",
+      "target": "BD-CLAIM-0006",
+      "note": "回查导演访谈原文，区分受访者说明与本库归纳，再补访谈定位。",
+      "status": "open"
+    }
+  ]
+}

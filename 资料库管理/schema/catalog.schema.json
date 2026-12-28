@@ -1,0 +1,231 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "少女乐队资料库 · 合并后的人工登记资料 v1.0",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "version",
+    "worlds",
+    "works",
+    "entities",
+    "documents",
+    "sources",
+    "units",
+    "events",
+    "claims",
+    "knowledge",
+    "issues"
+  ],
+  "properties": {
+    "version": {"const":"1.0"},
+    "worlds": {"type":"array","items":{"$ref":"#/$defs/world"},"minItems":1,"uniqueItems":true},
+    "works": {"type":"array","items":{"$ref":"#/$defs/work"},"minItems":0,"uniqueItems":true},
+    "entities": {"type":"array","items":{"$ref":"#/$defs/entity"},"minItems":0,"uniqueItems":true},
+    "documents": {"type":"array","items":{"$ref":"#/$defs/document"},"minItems":0,"uniqueItems":true},
+    "sources": {"type":"array","items":{"$ref":"#/$defs/source"},"minItems":0,"uniqueItems":true},
+    "units": {"type":"array","items":{"$ref":"#/$defs/unit"},"minItems":0,"uniqueItems":true},
+    "events": {"type":"array","items":{"$ref":"#/$defs/event"},"minItems":0,"uniqueItems":true},
+    "claims": {"type":"array","items":{"$ref":"#/$defs/claim"},"minItems":0,"uniqueItems":true},
+    "knowledge": {"type":"array","items":{"$ref":"#/$defs/knowledge"},"minItems":0,"uniqueItems":true},
+    "issues": {"type":"array","items":{"$ref":"#/$defs/issue"},"minItems":0,"uniqueItems":true}
+  },
+  "$defs": {
+    "text": {"type":"string","pattern":"\\S"},
+    "worldId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}$"},
+    "workId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-WORK-[0-9]{4,}$"},
+    "unitId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-UNIT-[0-9]{4,}$"},
+    "entityId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-(CHAR|BAND|ORG|PLACE|SONG|ITEM)-[0-9]{4,}$"},
+    "personId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-CHAR-[0-9]{4,}$"},
+    "eventId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-EVT-[0-9]{4,}$"},
+    "claimId": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-CLAIM-[0-9]{4,}$"},
+    "docId": {"type":"string","pattern":"^DOC-[0-9]{6,}$"},
+    "sourceId": {"type":"string","pattern":"^SRC-[0-9]{6,}$"},
+    "review": {"enum":["pending","text_checked","primary_checked","disputed"]},
+    "world": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","name"],
+      "properties": {"id":{"$ref":"#/$defs/worldId"},"name":{"$ref":"#/$defs/text"}}
+    },
+    "work": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","title","medium","track","track_order"],
+      "properties": {
+        "id": {"$ref":"#/$defs/workId"},
+        "title": {"$ref":"#/$defs/text"},
+        "medium": {"enum":["tv","film","ova","short","game","manga","novel","real","other"]},
+        "track": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-[A-Z0-9_]+$"},
+        "track_order": {"type":"integer","minimum":1}
+      }
+    },
+    "entity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","name"],
+      "properties": {
+        "id": {"$ref":"#/$defs/entityId"},
+        "name": {"$ref":"#/$defs/text"},
+        "aliases": {"type":"array","items":{"$ref":"#/$defs/text"},"minItems":1,"uniqueItems":true}
+      }
+    },
+    "document": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","path","role","stage"],
+      "properties": {
+        "id": {"$ref":"#/$defs/docId"},
+        "path": {"type":"string","pattern":"^[^\\\\\\r\\n]+\\.md$"},
+        "role": {"enum":["main","season","episode","topic","index","reference","other"]},
+        "subjects": {"type":"array","items":{"$ref":"#/$defs/entityId"},"minItems":1,"uniqueItems":true},
+        "works": {"type":"array","items":{"$ref":"#/$defs/workId"},"minItems":1,"uniqueItems":true},
+        "stage": {"enum":["draft","expanded","reviewed"]}
+      },
+      "allOf": [
+        {
+          "if": {"properties":{"role":{"enum":["main","season"]}}},
+          "then": {"required":["subjects"],"properties":{"subjects":{"maxItems":1}}}
+        },
+        {
+          "if": {"properties":{"role":{"const":"season"}}},
+          "then": {"required":["works"],"properties":{"works":{"maxItems":1}}}
+        }
+      ]
+    },
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","kind"],
+      "properties": {
+        "id": {"$ref":"#/$defs/sourceId"},
+        "kind": {"enum":["internal","original","official","interview","secondary","recollection"]},
+        "doc": {"$ref":"#/$defs/docId"},
+        "anchor": {"$ref":"#/$defs/text"},
+        "heading": {"$ref":"#/$defs/text"},
+        "cue": {"$ref":"#/$defs/text"},
+        "url": {"type":"string","pattern":"^https?://[^\\s]+$"},
+        "locator": {"$ref":"#/$defs/text"},
+        "checked_on": {"type":"string","format":"date"}
+      },
+      "if": {"properties":{"kind":{"const":"internal"}}},
+      "then": {
+        "required": ["doc","cue"],
+        "not": {"anyOf":[{"required":["url"]},{"required":["locator"]}]},
+        "oneOf": [{"required":["anchor"]},{"required":["heading"]}]
+      },
+      "else": {
+        "required": ["url","locator"],
+        "not": {
+          "anyOf": [{"required":["doc"]},{"required":["anchor"]},{"required":["heading"]},{"required":["cue"]}]
+        }
+      }
+    },
+    "unit": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","work","seq","label","source"],
+      "properties": {
+        "id": {"$ref":"#/$defs/unitId"},
+        "work": {"$ref":"#/$defs/workId"},
+        "seq": {"type":"integer","minimum":1},
+        "label": {"$ref":"#/$defs/text"},
+        "source": {"$ref":"#/$defs/sourceId"}
+      }
+    },
+    "participant": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["person","role"],
+      "properties": {
+        "person": {"$ref":"#/$defs/personId"},
+        "role": {"enum":["performer","audience","caller","receiver","present"]}
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","name","unit","participants","sources","review"],
+      "properties": {
+        "id": {"$ref":"#/$defs/eventId"},
+        "name": {"$ref":"#/$defs/text"},
+        "unit": {"$ref":"#/$defs/unitId"},
+        "after": {"type":"array","items":{"$ref":"#/$defs/eventId"},"minItems":1,"uniqueItems":true},
+        "place": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-PLACE-[0-9]{4,}$"},
+        "songs": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-SONG-[0-9]{4,}$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "bands": {
+          "type": "array",
+          "items": {"type":"string","pattern":"^[A-Z][A-Z0-9]{1,7}-BAND-[0-9]{4,}$"},
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "participants": {"type":"array","items":{"$ref":"#/$defs/participant"},"minItems":1,"uniqueItems":true},
+        "sources": {"type":"array","items":{"$ref":"#/$defs/sourceId"},"minItems":1,"uniqueItems":true},
+        "review": {"$ref":"#/$defs/review"},
+        "also_in": {"type":"array","items":{"$ref":"#/$defs/unitId"},"minItems":1,"uniqueItems":true}
+      }
+    },
+    "relation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["type","target"],
+      "properties": {
+        "type": {"$ref":"#/$defs/text"},
+        "target": {"$ref":"#/$defs/entityId"},
+        "until_event": {"$ref":"#/$defs/eventId"}
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","subject","kind","text","event","revealed_in","sources","review"],
+      "properties": {
+        "id": {"$ref":"#/$defs/claimId"},
+        "subject": {"$ref":"#/$defs/entityId"},
+        "kind": {"enum":["fact","interpretation","hypothesis"]},
+        "text": {"$ref":"#/$defs/text"},
+        "event": {"$ref":"#/$defs/eventId"},
+        "revealed_in": {"$ref":"#/$defs/unitId"},
+        "relation": {"$ref":"#/$defs/relation"},
+        "sources": {"type":"array","items":{"$ref":"#/$defs/sourceId"},"minItems":1,"uniqueItems":true},
+        "review": {"$ref":"#/$defs/review"}
+      }
+    },
+    "knowledge": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["person","claim","at","revealed_in","state","via","sources","review"],
+      "properties": {
+        "person": {"$ref":"#/$defs/personId"},
+        "claim": {"$ref":"#/$defs/claimId"},
+        "at": {"$ref":"#/$defs/eventId"},
+        "revealed_in": {"$ref":"#/$defs/unitId"},
+        "state": {"enum":["knows","believes","unknown","unaware"]},
+        "via": {"enum":["seen","heard","told","inferred","unknown"]},
+        "sources": {"type":"array","items":{"$ref":"#/$defs/sourceId"},"minItems":1,"uniqueItems":true},
+        "review": {"$ref":"#/$defs/review"}
+      },
+      "if": {"properties":{"state":{"enum":["unknown","unaware"]}}},
+      "then": {"properties":{"via":{"const":"unknown"}}},
+      "else": {"properties":{"via":{"not":{"const":"unknown"}}}}
+    },
+    "issue": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id","target","note","status"],
+      "properties": {
+        "id": {"type":"string","pattern":"^ISS-[0-9]{6,}$"},
+        "target": {"$ref":"#/$defs/text"},
+        "note": {"$ref":"#/$defs/text"},
+        "status": {"enum":["open","deferred","resolved"]},
+        "resolution": {"$ref":"#/$defs/text"}
+      },
+      "if": {"properties":{"status":{"const":"resolved"}}},
+      "then": {"required":["resolution"]}
+    }
+  }
+}

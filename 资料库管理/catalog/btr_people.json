@@ -1,0 +1,949 @@
+{
+  "people": [
+    {
+      "id": "BTR-CHAR-0001",
+      "name": "后藤一里",
+      "aliases": [
+        "後藤ひとり",
+        "後藤 ひとり",
+        "ごとうひとり",
+        "後藤一里",
+        "后藤独",
+        "後藤獨",
+        "小孤独",
+        "小孤獨",
+        "小波奇",
+        "波奇酱",
+        "ぼっち",
+        "ぼっちちゃん",
+        "ギターヒーロー",
+        "guitarhero",
+        "Gotō Hitori",
+        "Hitori Goto"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/主要角色/后藤一里.md",
+      "seasons": [],
+      "group": "結束バンド",
+      "note": "结束乐队 主音吉他手兼作词人。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0002",
+      "name": "伊地知虹夏",
+      "aliases": [
+        "伊地知 虹夏",
+        "いじちにじか",
+        "Nijika Ijichi",
+        "Ijichi Nijika",
+        "虹夏"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/主要角色/伊地知虹夏.md",
+      "seasons": [],
+      "group": "結束バンド",
+      "note": "结束乐队 发起人、鼓手；星歌的妹妹。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0003",
+      "name": "山田凉",
+      "aliases": [
+        "山田リョウ",
+        "山田 リョウ",
+        "山田涼",
+        "やまだりょう",
+        "Ryō Yamada",
+        "Ryo Yamada",
+        "凉"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/主要角色/山田凉.md",
+      "seasons": [],
+      "group": "結束バンド",
+      "note": "结束乐队 的贝斯手和主要作曲者。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0004",
+      "name": "喜多郁代",
+      "aliases": [
+        "喜多 郁代",
+        "きたいくよ",
+        "喜多ちゃん",
+        "Kita Ikuyo",
+        "Ikuyo Kita",
+        "喜多"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/主要角色/喜多郁代.md",
+      "seasons": [],
+      "group": "結束バンド",
+      "note": "结束乐队 主唱兼节奏吉他手。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0005",
+      "name": "伊地知星歌",
+      "aliases": [
+        "伊地知 星歌",
+        "いじちせいか",
+        "Seika Ijichi",
+        "Ijichi Seika",
+        "星歌"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/伊地知星歌.md",
+      "seasons": [],
+      "group": "STARRY",
+      "note": "STARRY 店长，伊地知虹夏的姐姐。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0006",
+      "name": "PA小姐",
+      "aliases": [
+        "PAさん",
+        "ＰＡさん",
+        "PA 小姐",
+        "PA桑",
+        "PA姐",
+        "PA-san"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/PA小姐.md",
+      "seasons": [],
+      "group": "STARRY",
+      "note": "STARRY 的现场音响工作人员，原文用职称称呼。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0007",
+      "name": "广井菊理",
+      "aliases": [
+        "廣井きくり",
+        "廣井 きくり",
+        "広井きくり",
+        "ひろいきくり",
+        "廣井菊理",
+        "廣井菊里",
+        "广井菊里",
+        "菊理",
+        "Kikuri Hiroi",
+        "Hiroi Kikuri"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/广井菊理.md",
+      "seasons": [],
+      "group": "SICK HACK",
+      "note": "SICK HACK 的贝斯手兼主唱，《深酒日记》主人公。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0008",
+      "name": "后藤二里",
+      "aliases": [
+        "後藤ふたり",
+        "後藤 ふたり",
+        "ごとうふたり",
+        "後藤二里",
+        "后藤二人",
+        "Futari Goto",
+        "Gotō Futari",
+        "二里"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/后藤二里.md",
+      "seasons": [],
+      "group": "后藤家",
+      "note": "后藤一里的妹妹。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0009",
+      "name": "后藤直树",
+      "aliases": [
+        "後藤直樹",
+        "後藤 直樹",
+        "ごとうなおき",
+        "Gotō Naoki",
+        "Naoki Goto",
+        "直树",
+        "后藤爸爸"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/后藤直树.md",
+      "seasons": [],
+      "group": "后藤家",
+      "note": "后藤一里、二里的父亲。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0010",
+      "name": "后藤美智代",
+      "aliases": [
+        "後藤美智代",
+        "後藤 美智代",
+        "ごとうみちよ",
+        "Gotō Michiyo",
+        "Michiyo Goto",
+        "美智代",
+        "后藤妈妈"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/后藤美智代.md",
+      "seasons": [],
+      "group": "后藤家",
+      "note": "后藤一里、二里的母亲。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0011",
+      "name": "清水伊莱莎",
+      "aliases": [
+        "清水イライザ",
+        "清水 イライザ",
+        "しみずいらいざ",
+        "清水伊萊莎",
+        "清水伊莱扎",
+        "清水艾莉莎",
+        "Eliza Shimizu",
+        "Shimizu Eliza",
+        "イライザ"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/清水伊莱莎.md",
+      "seasons": [],
+      "group": "SICK HACK",
+      "note": "SICK HACK 吉他手。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0012",
+      "name": "岩下志麻",
+      "aliases": [
+        "岩下 志麻",
+        "いわしたしま",
+        "Shima Iwashita",
+        "Iwashita Shima",
+        "志麻",
+        "志麻さま"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/岩下志麻.md",
+      "seasons": [],
+      "group": "SICK HACK",
+      "note": "SICK HACK 鼓手。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0013",
+      "name": "粉丝1号",
+      "aliases": [
+        "ひとりのファン１号",
+        "ひとりのファン1号",
+        "結束バンドのファン1号",
+        "一里粉丝1号",
+        "粉丝一号",
+        "ファン１号",
+        "Fan No.1"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/粉丝1号.md",
+      "seasons": [],
+      "group": "观众与粉丝",
+      "note": "夏天在街演遇到一里的长发观众。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0014",
+      "name": "粉丝2号",
+      "aliases": [
+        "ひとりのファン２号",
+        "ひとりのファン2号",
+        "結束バンドのファン2号",
+        "一里粉丝2号",
+        "粉丝二号",
+        "ファン２号",
+        "Fan No.2"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/粉丝2号.md",
+      "seasons": [],
+      "group": "观众与粉丝",
+      "note": "和粉丝1号一同听到一里街演的短发观众。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0015",
+      "name": "吉田银次郎",
+      "aliases": [
+        "吉田銀次郎",
+        "吉田 銀次郎",
+        "よしだぎんじろう",
+        "Ginjirō Yoshida",
+        "Yoshida Ginjiro",
+        "银次郎"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/吉田银次郎.md",
+      "seasons": [],
+      "group": "FOLT",
+      "note": "新宿 FOLT 的店长。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0016",
+      "name": "大槻悠悠子",
+      "aliases": [
+        "大槻ヨヨコ",
+        "大槻 ヨヨコ",
+        "おおつきよよこ",
+        "Ōtsuki Yoyoko",
+        "Otsuki Yoyoko",
+        "ヨヨコ",
+        "大槻代代子"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/大槻悠悠子.md",
+      "seasons": [],
+      "group": "SIDEROS｜原作与外传",
+      "note": "FOLT 活动的 SIDEROS 吉他主唱及队长；电视侧影待核。",
+      "works": [
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0018",
+      "name": "佐藤爱子",
+      "aliases": [
+        "佐藤愛子",
+        "佐藤 愛子",
+        "さとうあいこ",
+        "ぽいずん♡やみ",
+        "ぽいずん♥やみ",
+        "毒药暗",
+        "Poison Yami",
+        "Poison♡黑暗",
+        "Satō Aiko",
+        "Aiko Sato"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/佐藤爱子.md",
+      "seasons": [],
+      "group": "音乐媒体及 Stray Beat｜原作与外传",
+      "note": "以「ぽいずん♡やみ」署名的音乐撰稿人。",
+      "works": [
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0019",
+      "name": "长谷川哈欠",
+      "aliases": [
+        "長谷川あくび",
+        "長谷川 あくび",
+        "はせがわあくび",
+        "Akubi Hasegawa",
+        "Hasegawa Akubi",
+        "あくび",
+        "はーちゃん"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/长谷川哈欠.md",
+      "seasons": [],
+      "group": "SIDEROS｜原作",
+      "note": "SIDEROS 鼓手；「哈欠」暂为检索译名。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0020",
+      "name": "本城枫子",
+      "aliases": [
+        "本城楓子",
+        "本城 楓子",
+        "ほんじょうふうこ",
+        "Fūko Honjō",
+        "Fuko Honjo",
+        "楓子"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/本城枫子.md",
+      "seasons": [],
+      "group": "SIDEROS｜原作",
+      "note": "SIDEROS 吉他手。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0021",
+      "name": "内田幽幽",
+      "aliases": [
+        "内田幽々",
+        "内田 幽々",
+        "うちだゆゆ",
+        "Yuyu Uchida",
+        "Uchida Yuyu",
+        "幽々"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/内田幽幽.md",
+      "seasons": [],
+      "group": "SIDEROS｜原作",
+      "note": "SIDEROS 贝斯手。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0022",
+      "name": "佐佐木次子",
+      "aliases": [
+        "佐々木次子",
+        "佐々木 次子",
+        "ささきつぐこ",
+        "Tsuguko Sasaki",
+        "Sasaki Tsuguko",
+        "さっつー"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/佐佐木次子.md",
+      "seasons": [],
+      "group": "秀华高中｜原作",
+      "note": "喜多旧同学，漫画升高二后与喜多和一里同班。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0023",
+      "name": "大山猫猫",
+      "aliases": [
+        "大山猫々",
+        "大山 猫々",
+        "おおやまねね",
+        "おおやまねこねこ",
+        "Nene Ōyama",
+        "Oyama Nene",
+        "猫々"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/大山猫猫.md",
+      "seasons": [],
+      "group": "STARRY｜原作",
+      "note": "秀华后辈、STARRY 后加入的工读生，学吉他。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0024",
+      "name": "日向惠恋奈",
+      "aliases": [
+        "日向恵恋奈",
+        "日向 恵恋奈",
+        "ひなたえれな",
+        "Elena Hinata",
+        "Hinata Erena",
+        "ラファエル",
+        "拉斐尔"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/日向惠恋奈.md",
+      "seasons": [],
+      "group": "STARRY｜原作",
+      "note": "曾做地下偶像，后在 STARRY 工读，尤其关注山田凉。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0025",
+      "name": "司马都",
+      "aliases": [
+        "司馬都",
+        "司馬 都",
+        "しばみやこ",
+        "Miyako Shiba",
+        "Shiba Miyako",
+        "都さん"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/司马都.md",
+      "seasons": [],
+      "group": "Stray Beat｜原作",
+      "note": "Stray Beat 的乐队经纪与运营工作人员。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0026",
+      "name": "Ame",
+      "aliases": [
+        "Ame",
+        "AME",
+        "アメ",
+        "クリムトの夜のAme"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/Ame.md",
+      "seasons": [],
+      "group": "克林姆之夜｜原作",
+      "note": "「クリムトの夜」作曲担当，与结束乐队同厂牌。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0027",
+      "name": "蕨",
+      "aliases": [
+        "ワラビ",
+        "Warabi",
+        "わらび",
+        "克林姆之夜的蕨"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/次要角色/蕨.md",
+      "seasons": [],
+      "group": "克林姆之夜｜原作",
+      "note": "「クリムトの夜」主唱；「蕨」为暂译。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0028",
+      "name": "伊地知姐妹的母亲",
+      "aliases": [
+        "伊地知家の母",
+        "伊地知姉妹の母",
+        "星歌の母",
+        "虹夏の母",
+        "虹夏妈妈"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/伊地知姐妹的母亲.md",
+      "seasons": [],
+      "group": "伊地知家｜电视提及、原作前史",
+      "note": "虹夏与星歌的母亲；电视回忆由虹夏谈及。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0029",
+      "name": "伊地知姐妹的父亲",
+      "aliases": [
+        "伊地知姉妹の父",
+        "虹夏の父",
+        "星歌の父",
+        "伊地知家の父",
+        "虹夏爸爸"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/伊地知姐妹的父亲.md",
+      "seasons": [],
+      "group": "伊地知家｜电视提及、原作前史",
+      "note": "虹夏与星歌的父亲；电视回忆与漫画特别篇。",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0030",
+      "name": "喜多久留代",
+      "aliases": [
+        "喜多 久留代",
+        "きたくるよ",
+        "Kita Kuruyo",
+        "Kuruyo Kita",
+        "喜多郁代的母亲",
+        "喜多母"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/喜多久留代.md",
+      "seasons": [],
+      "group": "喜多家｜原作",
+      "note": "喜多郁代的母亲，在卷 6 进路冲突中出场。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0031",
+      "name": "喜多实",
+      "aliases": [
+        "喜多実",
+        "喜多 実",
+        "きたみのる",
+        "Minoru Kita",
+        "Kita Minoru",
+        "喜多郁代的父亲",
+        "喜多父"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/喜多实.md",
+      "seasons": [],
+      "group": "喜多家｜原作",
+      "note": "喜多郁代的父亲，卷 6 后段与妻子同去看演出。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0032",
+      "name": "山田恭一",
+      "aliases": [
+        "山田 恭一",
+        "やまだきょういち",
+        "Kyōichi Yamada",
+        "山田凉的父亲",
+        "リョウの父"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/山田恭一.md",
+      "seasons": [],
+      "group": "山田家｜原作",
+      "note": "山田凉的父亲。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0033",
+      "name": "山田京香",
+      "aliases": [
+        "山田 京香",
+        "やまだきょうか",
+        "Kyōka Yamada",
+        "山田凉的母亲",
+        "リョウの母"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/山田京香.md",
+      "seasons": [],
+      "group": "山田家｜原作",
+      "note": "山田凉的母亲。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0034",
+      "name": "向井豹子",
+      "aliases": [
+        "向井 豹子",
+        "むかいひょうこ",
+        "Hyōko Mukai",
+        "Mukai Hyoko",
+        "向井"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/向井豹子.md",
+      "seasons": [],
+      "group": "なんばガールズ｜原作",
+      "note": "大阪 なんばガールズ 主唱，见原作卷 8。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0035",
+      "name": "莉娜",
+      "aliases": [
+        "リナ",
+        "星歌の元バンドのドラマー",
+        "Rina",
+        "里奈"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/莉娜.md",
+      "seasons": [],
+      "group": "星歌旧乐队｜原作",
+      "note": "星歌以前的乐队鼓手，教过虹夏打鼓。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0036",
+      "name": "HAL",
+      "aliases": [
+        "HAL",
+        "ハル",
+        "HAL監督",
+        "映像監督HAL"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/HAL.md",
+      "seasons": [],
+      "group": "影像制作｜原作",
+      "note": "结束乐队发片期间接触的 MV 导演。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0037",
+      "name": "上村",
+      "aliases": [
+        "上村さん",
+        "うえむら",
+        "Uemura",
+        "上村录音师"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/上村.md",
+      "seasons": [],
+      "group": "录音制作｜原作",
+      "note": "原作录音阶段的工程师。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0038",
+      "name": "臼井",
+      "aliases": [
+        "臼井さん",
+        "うすい",
+        "Usui"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/臼井.md",
+      "seasons": [],
+      "group": "合演音乐人｜原作与外传",
+      "note": "原作与结束乐队同场过的弹唱乐手，在外传再出现。",
+      "works": [
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0039",
+      "name": "后藤家祖母",
+      "aliases": [
+        "後藤家の祖母",
+        "ひとりのおばあちゃん",
+        "一里的祖母"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/后藤家祖母.md",
+      "seasons": [],
+      "group": "后藤家｜原作",
+      "note": "原作卷 5 封面相关材料出现的家人。",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0040",
+      "name": "秀华高中学生会长",
+      "aliases": [
+        "生徒会長",
+        "秀華高校生徒会長",
+        "学生会长"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/秀华高中学生会长.md",
+      "seasons": [],
+      "group": "秀华高中｜电视",
+      "note": "电视第 10 话文化祭筹备中的学生会长。",
+      "works": [
+        "BTR-WORK-0001"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0041",
+      "name": "乐器店店长",
+      "aliases": [
+        "楽器店の店長",
+        "楽器店店長",
+        "イシバシ楽器の店長"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/乐器店店长.md",
+      "seasons": [],
+      "group": "乐器店｜电视",
+      "note": "电视第 12 话买琴尾声中的店长。",
+      "works": [
+        "BTR-WORK-0001"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0042",
+      "name": "乐器店店员",
+      "aliases": [
+        "楽器店の店員",
+        "楽器店店員"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/乐器店店员.md",
+      "seasons": [],
+      "group": "乐器店｜电视",
+      "note": "电视第 12 话买琴尾声中的店员。",
+      "works": [
+        "BTR-WORK-0001"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0043",
+      "name": "吉他男",
+      "aliases": [
+        "ギタ男",
+        "ギター男",
+        "ぎたお",
+        "Gitao"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/吉他男.md",
+      "seasons": [],
+      "group": "一里的想象｜电视",
+      "note": "后藤一里的想象对象，舞台版另有配役。",
+      "works": [
+        "BTR-WORK-0001"
+      ]
+    },
+    {
+      "id": "BTR-CHAR-0044",
+      "name": "世纪末男子",
+      "aliases": [
+        "世紀末男子",
+        "せいきまつだんし"
+      ],
+      "main": "05_孤独摇滚_BTR/02_角色/其他角色/世纪末男子.md",
+      "seasons": [],
+      "group": "秀华高中｜电视",
+      "note": "电视第 11 话文化祭中的喜剧配角称谓。",
+      "works": [
+        "BTR-WORK-0001"
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "target": "BTR-CHAR-0001",
+      "note": "日文连续音节与昵称用法可查。具体口头称谓、校内名牌及父亲旧琴的出厂年份需查原片或设定集。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0002",
+      "note": "卷 5 和 TV 第 8 话披露层次不同。出生年份、具体学年转换及 2027 新电影未公布情节先留空。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0003",
+      "note": "浅色贝斯为外观判读，具体出厂版本未核。父母职业分工及卷 8 独居时点待查原页。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0004",
+      "note": "主舞台吉他的具体年份及改装配置待核。全名玩笑、对一里改称名字要看对应媒介和场次。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0005",
+      "note": "22 年电视、卷 5 回忆及外传的年龄与披露时点分别登记，2027 前传新细节待公布。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0006",
+      "note": "PA 名下身份线索的披露与他人掌握情况见外传；剧中真实本名公开材料未查到。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0011",
+      "note": "电视配役及表演职务已核，英国生活、来日年龄及琴型号按漫画和外传分别复查。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0013",
+      "note": "电视第 6 话称一里的粉丝，漫画较后阶段称结束乐队的粉丝；本名待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0014",
+      "note": "待核卷 3 中的具体专业及两人的分工；本名待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0016",
+      "note": "网络反馈把电视第 12 话短暂入镜的侧影认作她。未见出场名单以本名为该镜头背书。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0019",
+      "note": "「哈欠」为按假名词义的检索译名，东立人物页或书页译名待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0022",
+      "note": "漫画回顾所说连任同班的年数待原页；首次和一里同班的学年按升高二记。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0023",
+      "note": "猫々读法二手有ねこねこ和ねね两说，须找原刊带振假名页。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0027",
+      "note": "ワラビ暂译蕨，本名及官方中文内页译名待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0031",
+      "note": "姓名和读音有两个日文资料来源。具体在哪一页公布，以及父女对白待回查原作。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0032",
+      "note": "山田家资料为家庭层级，父亲职业的精确分工及独居章节页码待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0033",
+      "note": "山田家资料为家庭层级，母亲职业的精确分工及独居章节页码待核。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0034",
+      "note": "向井豹子的全名与主唱位置见日文角色报道。待回查全名首次出处及其后来上台场次。",
+      "status": "open"
+    },
+    {
+      "target": "BTR-CHAR-0037",
+      "note": "录音师上村的名字用字、读法与更详细的职业经历待原页。",
+      "status": "open"
+    }
+  ],
+  "unassigned": [
+    {
+      "path": "05_孤独摇滚_BTR/02_角色/其他角色/后藤家吉米亨.md",
+      "reason": "后藤家养犬，保留独立动物档案，依人物表现行规则不分人物编号。"
+    }
+  ]
+}

@@ -1,0 +1,2110 @@
+{
+  "version": "1.0",
+  "worlds": [],
+  "works": [
+    {
+      "id": "BTR-WORK-0002",
+      "title": "孤独摇滚！原作漫画",
+      "medium": "manga",
+      "track": "BTR-MANGA",
+      "track_order": 100
+    },
+    {
+      "id": "BTR-WORK-0003",
+      "title": "广井菊里的深酒日记",
+      "medium": "manga",
+      "track": "BTR-SPIN",
+      "track_order": 100
+    }
+  ],
+  "entities": [],
+  "documents": [
+    {
+      "id": "DOC-011001",
+      "path": "05_孤独摇滚_BTR/05_漫画与外传/00_漫画索引.md",
+      "role": "index",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-011002",
+      "path": "05_孤独摇滚_BTR/05_漫画与外传/01_原作分卷与时间线.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "DOC-011003",
+      "path": "05_孤独摇滚_BTR/05_漫画与外传/02_电视改编对照.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0001",
+        "BTR-WORK-0002"
+      ]
+    },
+    {
+      "id": "DOC-011004",
+      "path": "05_孤独摇滚_BTR/05_漫画与外传/03_广井菊里的深酒日记.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0003"
+      ]
+    },
+    {
+      "id": "DOC-011005",
+      "path": "05_孤独摇滚_BTR/05_漫画与外传/04_合辑特典与新外传.md",
+      "role": "reference",
+      "stage": "expanded",
+      "works": [
+        "BTR-WORK-0002",
+        "BTR-WORK-0003"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-020001",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/4889/",
+      "locator": "第 1 卷出版梗概，虹夏率领纽带乐队，后藤加入",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020002",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5084/",
+      "locator": "第 2 卷出版梗概，文化祭出演",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020003",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5248/",
+      "locator": "第 3 卷出版梗概，纽带乐队将参加未确认 Riot 作为目标",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020004",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5519/",
+      "locator": "第 4 卷出版梗概，直播现场审查与 SIDEROS",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020005",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5581/",
+      "locator": "第 5 卷出版梗概，独立出道及一里初次编曲，伊地知姐妹特别篇",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020006",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5694/",
+      "locator": "第 6 卷出版梗概，进路、合作网络节目与店长生日演出",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020007",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5798/",
+      "locator": "第 7 卷出版梗概，出道、发片演出、Ame、入学考试与修学旅行",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020008",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/12759/",
+      "locator": "第 8 卷出版梗概，东名阪巡演筹备及首张迷你专辑发售",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020009",
+      "kind": "secondary",
+      "url": "https://www.famitsu.com/article/202601/62225?page=1",
+      "locator": "电视季终回顾，漫画第 2 卷宅录及原作第 3 卷 SIDEROS",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020010",
+      "kind": "secondary",
+      "url": "https://r20115.hatenablog.com/entry/2022/12/02/%E3%80%8E%E3%81%BC%E3%81%A3%E3%81%A1%E3%83%BB%E3%81%96%E3%83%BB%E3%82%8D%E3%81%A3%E3%81%8F%EF%BC%81%E3%80%8F%E5%8E%9F%E4%BD%9C1%E5%B7%BB%EF%BD%9E4%E5%B7%BB%E5%86%85%E5%AE%B9%E3%81%BE%E3%81%A8%E3%82%81",
+      "locator": "读后复述，未确认 Riot 败退、后藤的首次编曲和伊地知姐妹特别篇",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020011",
+      "kind": "secondary",
+      "url": "https://ciatr.jp/topics/323280",
+      "locator": "第 4 卷分卷报道，未确认 Riot 东京现场审查败退；独立厂牌性质以芳文社梗概为准",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020012",
+      "kind": "interview",
+      "url": "https://discovery.shonenjumpplus.com/interview/yoshida/",
+      "locator": "吉田惠里香谈漫画和电视虹夏认出吉他英雄及回复演出后的托付",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020013",
+      "kind": "official",
+      "url": "https://yenpress.com/titles/9781975378066-bocchi-the-rock-vol-4",
+      "locator": "授权英译第 4 卷梗概，乐队通过赛事前一道审查",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020014",
+      "kind": "official",
+      "url": "https://yenpress.com/titles/9798855409321-bocchi-the-rock-vol-6",
+      "locator": "授权英译第 6 卷梗概，STARRY 工作人员筹办星歌生日演出",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020015",
+      "kind": "official",
+      "url": "https://yenpress.com/titles/9798855419580-bocchi-the-rock-vol-7",
+      "locator": "授权英译第 7 卷梗概，Stray Beat、毕业与发片演出",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020016",
+      "kind": "secondary",
+      "url": "https://nononsensesnonsense.blog.fc2.com/blog-entry-5012.html",
+      "locator": "第 6 卷读后资料，喜多进路问题与家庭沟通",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020017",
+      "kind": "secondary",
+      "url": "https://kasoti.hatenablog.jp/entry/2023/12/16/101524",
+      "locator": "读后目录，卷内片段与本刊后续的场景定位",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020018",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara-max/2027/02/13927/",
+      "locator": "《きららMAX》2027 年 2 月号目录，2026-12-18 发售及同话试读入口",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020019",
+      "kind": "secondary",
+      "url": "https://saitamawhitecat.seesaa.net/article/522315098.html",
+      "locator": "2027 年 2 月号读后记录，一里与打工后辈同班及 Ame",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020020",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/viewer/40104",
+      "locator": "第 5 卷伊地知姐妹特别篇的正版单话入口",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020021",
+      "kind": "secondary",
+      "url": "https://www.famitsu.com/news/202305/29304180.html",
+      "locator": "确认姐妹特别篇中文所对应的日文篇名、卷次和年龄差",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020022",
+      "kind": "official",
+      "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=71600",
+      "locator": "新作电影《星のあしあと》2027 年上映公告",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020023",
+      "kind": "interview",
+      "url": "https://mannavi.net/19238/",
+      "locator": "原作者谈如何安排配角关系，如日向惠恋奈对山田凉",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020024",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara-max/2018/02/10780/",
+      "locator": "2018 年 2 月号客串首话及实际发售日",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020025",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara-max/2018/05/10783/",
+      "locator": "2018 年 5 月号新连载及 STARRY 打工",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020101",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?current=2&p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "FUZ Comics 书目，第 1–3 卷的出版简介和书号",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020102",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "FUZ Comics 书目，第 4–8 卷的出版简介和书号",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020103",
+      "kind": "interview",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/3371948/amp/",
+      "locator": "原作与外传作者谈 SICK HACK 结成和 PA 小姐与清水伊莱莎的游戏关系",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020104",
+      "kind": "interview",
+      "url": "https://nlab.itmedia.co.jp/cont/articles/3371948/2/",
+      "locator": "外传作者确认首话对应一里与菊理相遇前；作者复述江之岛与素面",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020105",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/3354",
+      "locator": "外传连载及菊理人物生活背景",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020106",
+      "kind": "official",
+      "url": "https://www.youtube.com/watch?v=THoIVdWh-XU",
+      "locator": "COMIC FUZ 遛狗声漫介绍，第 37 话与菊理的大学学姐星歌",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020107",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/viewer/82665",
+      "locator": "第 8 卷特典入口的连载书目，番外 33 与第 68 话",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020108",
+      "kind": "secondary",
+      "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784832206212",
+      "locator": "国立国会图书馆书目，第 7 卷及志麻离团危机梗概",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020109",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara-forward/2027/02/13935/",
+      "locator": "官方下期预告，SIDEROS 外传作者及起刊",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020110",
+      "kind": "official",
+      "url": "https://comic-fuz.com/book/26654",
+      "locator": "官方合辑日文第 1–6 卷发行记录",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020111",
+      "kind": "secondary",
+      "url": "https://fanmetry.jp/news/R9918/",
+      "locator": "《きたぬいが来た！》官方 X 连载首发报道",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020112",
+      "kind": "secondary",
+      "url": "https://www.books.com.tw/products/0011057383",
+      "locator": "东立繁体原作第 8 卷普通版书目",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-020113",
+      "kind": "official",
+      "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65449",
+      "locator": "后篇总集篇来场特典《エピグラフ2》",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-021001",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-01",
+      "cue": "后藤一里加入虹夏率领的纽带乐队"
+    },
+    {
+      "id": "SRC-021002",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-02",
+      "cue": "秀华祭是第 2 卷中段的演出"
+    },
+    {
+      "id": "SRC-021003",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-03",
+      "cue": "纽带乐队以十代音乐节未确认 Riot 为目标"
+    },
+    {
+      "id": "SRC-021004",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-04",
+      "cue": "纽带乐队进入未确认 Riot 的现场审查"
+    },
+    {
+      "id": "SRC-021005",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-05",
+      "cue": "一里初次尝试为纽带乐队编曲"
+    },
+    {
+      "id": "SRC-021006",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-special",
+      "cue": "卷末特别篇回到虹夏与星歌的童年和青年时期"
+    },
+    {
+      "id": "SRC-021007",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-06",
+      "cue": "一里和大槻悠悠子合作进行网上节目"
+    },
+    {
+      "id": "SRC-021008",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-07",
+      "cue": "一里认识同厂牌作曲人 Ame"
+    },
+    {
+      "id": "SRC-021009",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-08",
+      "cue": "纽带乐队为东名阪巡演添置器材车"
+    },
+    {
+      "id": "SRC-021010",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "magazine",
+      "cue": "后者于 2026 年 12 月 18 日发售"
+    },
+    {
+      "id": "SRC-021101",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-01",
+      "cue": "外传首话接在菊理遇见一里之前"
+    },
+    {
+      "id": "SRC-021102",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-02",
+      "cue": "外传写到纽带乐队的秀华祭与圣诞演出的侧面"
+    },
+    {
+      "id": "SRC-021103",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-03",
+      "cue": "菊理到志麻老家过新年"
+    },
+    {
+      "id": "SRC-021104",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-04",
+      "cue": "外传在第 4 卷回顾 SICK HACK 的组团过去"
+    },
+    {
+      "id": "SRC-021105",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-05",
+      "cue": "菊理接受佐藤爱子的采访，也和山田凉采集野草"
+    },
+    {
+      "id": "SRC-021106",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-06",
+      "cue": "菊理给晚辈提供人生建议"
+    },
+    {
+      "id": "SRC-021107",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-07",
+      "cue": "菊理担任小酒馆一日店长"
+    },
+    {
+      "id": "SRC-021108",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-08",
+      "cue": "菊理与星歌的日常新增了尾随片段"
+    },
+    {
+      "id": "SRC-021109",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-serial",
+      "cue": "2026 年 12 月 27 日的第 68 话"
+    },
+    {
+      "id": "SRC-024002",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-01",
+      "cue": "虹夏认出吉他英雄的事实"
+    },
+    {
+      "id": "SRC-024004",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-02",
+      "cue": "虹夏来看看一里作为「吉他英雄」录视频的过程"
+    },
+    {
+      "id": "SRC-024007",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-04",
+      "cue": "纽带乐队未能进入决赛"
+    },
+    {
+      "id": "SRC-024009",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-special",
+      "cue": "带她看乐队演出"
+    },
+    {
+      "id": "SRC-024011",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-06",
+      "cue": "纽带乐队参与筹办星歌的生日纪念演出"
+    },
+    {
+      "id": "SRC-024012",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-06",
+      "cue": "喜多的离家与当面沟通"
+    },
+    {
+      "id": "SRC-024014",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-07",
+      "cue": "一里和喜多参加修学旅行"
+    },
+    {
+      "id": "SRC-024015",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-07",
+      "cue": "厂牌安排发行纪念演出"
+    },
+    {
+      "id": "SRC-024017",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "manga-08",
+      "cue": "首张迷你专辑迎来正式发售"
+    },
+    {
+      "id": "SRC-024018",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "magazine",
+      "cue": "一里与打工后辈大山猫猫、日向惠恋奈排到同一班次"
+    },
+    {
+      "id": "SRC-024104",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-05",
+      "cue": "菊理接受佐藤爱子的采访"
+    },
+    {
+      "id": "SRC-024105",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-05",
+      "cue": "菊理与星歌一同遛大型犬"
+    },
+    {
+      "id": "SRC-024108",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-07",
+      "cue": "SICK HACK 遭遇志麻离团风波"
+    },
+    {
+      "id": "SRC-024109",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "spin-08",
+      "cue": "卷中收录日本盛酒厂的取材篇"
+    }
+  ],
+  "units": [
+    {
+      "id": "BTR-UNIT-1001",
+      "work": "BTR-WORK-0002",
+      "seq": 10,
+      "label": "原作第 1 卷",
+      "source": "SRC-021001"
+    },
+    {
+      "id": "BTR-UNIT-1002",
+      "work": "BTR-WORK-0002",
+      "seq": 20,
+      "label": "原作第 2 卷",
+      "source": "SRC-021002"
+    },
+    {
+      "id": "BTR-UNIT-1003",
+      "work": "BTR-WORK-0002",
+      "seq": 30,
+      "label": "原作第 3 卷",
+      "source": "SRC-021003"
+    },
+    {
+      "id": "BTR-UNIT-1004",
+      "work": "BTR-WORK-0002",
+      "seq": 40,
+      "label": "原作第 4 卷",
+      "source": "SRC-021004"
+    },
+    {
+      "id": "BTR-UNIT-1005",
+      "work": "BTR-WORK-0002",
+      "seq": 50,
+      "label": "原作第 5 卷",
+      "source": "SRC-021005"
+    },
+    {
+      "id": "BTR-UNIT-1006",
+      "work": "BTR-WORK-0002",
+      "seq": 55,
+      "label": "原作第 5 卷特别篇｜星に手向けるあいの花",
+      "source": "SRC-021006"
+    },
+    {
+      "id": "BTR-UNIT-1007",
+      "work": "BTR-WORK-0002",
+      "seq": 60,
+      "label": "原作第 6 卷",
+      "source": "SRC-021007"
+    },
+    {
+      "id": "BTR-UNIT-1008",
+      "work": "BTR-WORK-0002",
+      "seq": 70,
+      "label": "原作第 7 卷",
+      "source": "SRC-021008"
+    },
+    {
+      "id": "BTR-UNIT-1009",
+      "work": "BTR-WORK-0002",
+      "seq": 80,
+      "label": "原作第 8 卷",
+      "source": "SRC-021009"
+    },
+    {
+      "id": "BTR-UNIT-1010",
+      "work": "BTR-WORK-0002",
+      "seq": 90,
+      "label": "单行本后连载｜截至《きららMAX》2027 年 2 月号",
+      "source": "SRC-021010"
+    },
+    {
+      "id": "BTR-UNIT-1101",
+      "work": "BTR-WORK-0003",
+      "seq": 10,
+      "label": "深酒日记第 1 卷",
+      "source": "SRC-021101"
+    },
+    {
+      "id": "BTR-UNIT-1102",
+      "work": "BTR-WORK-0003",
+      "seq": 20,
+      "label": "深酒日记第 2 卷",
+      "source": "SRC-021102"
+    },
+    {
+      "id": "BTR-UNIT-1103",
+      "work": "BTR-WORK-0003",
+      "seq": 30,
+      "label": "深酒日记第 3 卷",
+      "source": "SRC-021103"
+    },
+    {
+      "id": "BTR-UNIT-1104",
+      "work": "BTR-WORK-0003",
+      "seq": 40,
+      "label": "深酒日记第 4 卷",
+      "source": "SRC-021104"
+    },
+    {
+      "id": "BTR-UNIT-1105",
+      "work": "BTR-WORK-0003",
+      "seq": 50,
+      "label": "深酒日记第 5 卷",
+      "source": "SRC-021105"
+    },
+    {
+      "id": "BTR-UNIT-1106",
+      "work": "BTR-WORK-0003",
+      "seq": 60,
+      "label": "深酒日记第 6 卷",
+      "source": "SRC-021106"
+    },
+    {
+      "id": "BTR-UNIT-1107",
+      "work": "BTR-WORK-0003",
+      "seq": 70,
+      "label": "深酒日记第 7 卷",
+      "source": "SRC-021107"
+    },
+    {
+      "id": "BTR-UNIT-1108",
+      "work": "BTR-WORK-0003",
+      "seq": 80,
+      "label": "深酒日记第 8 卷",
+      "source": "SRC-021108"
+    },
+    {
+      "id": "BTR-UNIT-1109",
+      "work": "BTR-WORK-0003",
+      "seq": 90,
+      "label": "深酒日记连载｜截至 2026 年 12 月 27 日",
+      "source": "SRC-021109"
+    }
+  ],
+  "events": [
+    {
+      "id": "BTR-EVT-1001",
+      "name": "一里加入虹夏率领的纽带乐队",
+      "unit": "BTR-UNIT-1001",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-021001",
+        "SRC-020001",
+        "SRC-020025"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1002",
+      "name": "台风公演后虹夏认出吉他英雄",
+      "unit": "BTR-UNIT-1001",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024002",
+        "SRC-020012"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1001"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1003",
+      "name": "纽带乐队在秀华祭演出",
+      "unit": "BTR-UNIT-1002",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-021002",
+        "SRC-020002",
+        "SRC-020009"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1002"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1004",
+      "name": "虹夏来到一里宅录现场",
+      "unit": "BTR-UNIT-1002",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024004",
+        "SRC-020009"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BTR-EVT-1003"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1005",
+      "name": "纽带乐队将未确认 Riot 当作目标",
+      "unit": "BTR-UNIT-1003",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021003",
+        "SRC-020003"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1004"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1006",
+      "name": "纽带乐队进入未确认 Riot 现场审查",
+      "unit": "BTR-UNIT-1004",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-021004",
+        "SRC-020004",
+        "SRC-020013"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1005"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1007",
+      "name": "未确认 Riot 现场审查后无缘决赛",
+      "unit": "BTR-UNIT-1004",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024007",
+        "SRC-020010",
+        "SRC-020011"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BTR-EVT-1006"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1008",
+      "name": "一里初次承担专辑编曲",
+      "unit": "BTR-UNIT-1005",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021005",
+        "SRC-020005"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1007"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1009",
+      "name": "星歌带年幼虹夏去看现场演出",
+      "unit": "BTR-UNIT-1006",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0005",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "audience"
+        }
+      ],
+      "sources": [
+        "SRC-024009",
+        "SRC-020010",
+        "SRC-020020",
+        "SRC-020021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-1010",
+      "name": "一里和大槻合做网络节目",
+      "unit": "BTR-UNIT-1007",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0016",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-021007",
+        "SRC-020006"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1008"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1011",
+      "name": "筹办星歌的生日纪念演出",
+      "unit": "BTR-UNIT-1007",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-024011",
+        "SRC-020006",
+        "SRC-020014"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1010"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1012",
+      "name": "喜多和家人沟通进路",
+      "unit": "BTR-UNIT-1007",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024012",
+        "SRC-020016",
+        "SRC-020017"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BTR-EVT-1011"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1013",
+      "name": "一里认识同厂牌的 Ame",
+      "unit": "BTR-UNIT-1008",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0026",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021008",
+        "SRC-020007",
+        "SRC-020015"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1012"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1014",
+      "name": "秀华高中安排一里与喜多参加修学旅行",
+      "unit": "BTR-UNIT-1008",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024014",
+        "SRC-020007"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1012"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1015",
+      "name": "独立厂牌安排发行纪念演出",
+      "unit": "BTR-UNIT-1008",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-024015",
+        "SRC-020007",
+        "SRC-020015"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1013"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1016",
+      "name": "乐队为东名阪巡演准备车和周边",
+      "unit": "BTR-UNIT-1009",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021009",
+        "SRC-020008"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1015"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1017",
+      "name": "纽带乐队的首张迷你专辑正式发售",
+      "unit": "BTR-UNIT-1009",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024017",
+        "SRC-020008"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1015"
+      ],
+      "bands": [
+        "BTR-BAND-0001"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1018",
+      "name": "一里与大山、日向排到同一班",
+      "unit": "BTR-UNIT-1010",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0023",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0024",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024018",
+        "SRC-020018",
+        "SRC-020019"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BTR-EVT-1016",
+        "BTR-EVT-1017"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1101",
+      "name": "菊理的一天走到和一里相遇",
+      "unit": "BTR-UNIT-1101",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021101",
+        "SRC-020104"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-1102",
+      "name": "菊理拜访志麻家过新年",
+      "unit": "BTR-UNIT-1103",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0012",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021103",
+        "SRC-020101"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BTR-EVT-1101"
+      ],
+      "bands": [
+        "BTR-BAND-0002"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1103",
+      "name": "外传回顾 SICK HACK 的结成",
+      "unit": "BTR-UNIT-1104",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0011",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0012",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021104",
+        "SRC-020102",
+        "SRC-020103"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BTR-BAND-0002"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1104",
+      "name": "佐藤爱子采访菊理",
+      "unit": "BTR-UNIT-1105",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "receiver"
+        },
+        {
+          "person": "BTR-CHAR-0018",
+          "role": "caller"
+        }
+      ],
+      "sources": [
+        "SRC-024104",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-1105",
+      "name": "菊理和星歌一起遛大型犬",
+      "unit": "BTR-UNIT-1105",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024105",
+        "SRC-020102",
+        "SRC-020106"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-1106",
+      "name": "菊理给晚辈做人生咨询",
+      "unit": "BTR-UNIT-1106",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021106",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-1107",
+      "name": "菊理在小酒馆做一日店长",
+      "unit": "BTR-UNIT-1107",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-021107",
+        "SRC-020102",
+        "SRC-020108"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-EVT-1108",
+      "name": "SICK HACK 遭遇志麻离团风波",
+      "unit": "BTR-UNIT-1107",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BTR-CHAR-0012",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024108",
+        "SRC-020102",
+        "SRC-020108"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BTR-BAND-0002"
+      ]
+    },
+    {
+      "id": "BTR-EVT-1109",
+      "name": "菊理前往日本盛取材",
+      "unit": "BTR-UNIT-1108",
+      "participants": [
+        {
+          "person": "BTR-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-024109",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BTR-CLAIM-1001",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "虹夏率领的纽带乐队接纳了一里。",
+      "event": "BTR-EVT-1001",
+      "revealed_in": "BTR-UNIT-1001",
+      "sources": [
+        "SRC-021001",
+        "SRC-020001",
+        "SRC-020025"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "加入其发起的乐队",
+        "target": "BTR-CHAR-0002"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1002",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "台风公演后虹夏认出一里就是吉他英雄。",
+      "event": "BTR-EVT-1002",
+      "revealed_in": "BTR-UNIT-1001",
+      "sources": [
+        "SRC-024002",
+        "SRC-020012"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "辨认吉他英雄身份",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1003",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里与纽带乐队其他三人在秀华祭登台演出。",
+      "event": "BTR-EVT-1003",
+      "revealed_in": "BTR-UNIT-1002",
+      "sources": [
+        "SRC-021002",
+        "SRC-020002",
+        "SRC-020009"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "同台演出",
+        "target": "BTR-CHAR-0004"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1004",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏在一里换琴后看她录制吉他英雄的演奏视频。",
+      "event": "BTR-EVT-1004",
+      "revealed_in": "BTR-UNIT-1002",
+      "sources": [
+        "SRC-024004",
+        "SRC-020009"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "观察宅录",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1005",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "纽带乐队开始为参加十代音乐节未确认 Riot 做准备。",
+      "event": "BTR-EVT-1005",
+      "revealed_in": "BTR-UNIT-1003",
+      "sources": [
+        "SRC-021003",
+        "SRC-020003"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1006",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "来到现场审查时，纽带乐队面对包括 SIDEROS 在内的强劲对手。",
+      "event": "BTR-EVT-1006",
+      "revealed_in": "BTR-UNIT-1004",
+      "sources": [
+        "SRC-021004",
+        "SRC-020004",
+        "SRC-020013"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1007",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "纽带乐队在未确认 Riot 的现场审查阶段止步。",
+      "event": "BTR-EVT-1007",
+      "revealed_in": "BTR-UNIT-1004",
+      "sources": [
+        "SRC-024007",
+        "SRC-020010",
+        "SRC-020011"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1008",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "为首张迷你专辑做准备时，一里首次承担编曲。",
+      "event": "BTR-EVT-1008",
+      "revealed_in": "BTR-UNIT-1005",
+      "sources": [
+        "SRC-021005",
+        "SRC-020005"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1009",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "伊地知姐妹的前日谭中，星歌带虹夏看乐队演出。",
+      "event": "BTR-EVT-1009",
+      "revealed_in": "BTR-UNIT-1006",
+      "sources": [
+        "SRC-024009",
+        "SRC-020010",
+        "SRC-020020",
+        "SRC-020021"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "由姐姐带去看演出",
+        "target": "BTR-CHAR-0005"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1010",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "大槻悠悠子和一里合作为网络平台做节目。",
+      "event": "BTR-EVT-1010",
+      "revealed_in": "BTR-UNIT-1007",
+      "sources": [
+        "SRC-021007",
+        "SRC-020006"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "合作节目",
+        "target": "BTR-CHAR-0016"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1011",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "纽带乐队参与筹办星歌生日纪念演出。",
+      "event": "BTR-EVT-1011",
+      "revealed_in": "BTR-UNIT-1007",
+      "sources": [
+        "SRC-024011",
+        "SRC-020006",
+        "SRC-020014"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "筹办生日演出",
+        "target": "BTR-CHAR-0005"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1012",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "志愿发生冲突后，喜多和家人面对面商量，一里也一同前往喜多家。",
+      "event": "BTR-EVT-1012",
+      "revealed_in": "BTR-UNIT-1007",
+      "sources": [
+        "SRC-024012",
+        "SRC-020016",
+        "SRC-020017"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "一同前往喜多家",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1013",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里因和同厂牌作曲人 Ame 同样内向而感到亲近。",
+      "event": "BTR-EVT-1013",
+      "revealed_in": "BTR-UNIT-1008",
+      "sources": [
+        "SRC-021008",
+        "SRC-020007",
+        "SRC-020015"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "认识同厂牌同行",
+        "target": "BTR-CHAR-0026"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1014",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里和喜多在同一学年参加了学校的修学旅行。",
+      "event": "BTR-EVT-1014",
+      "revealed_in": "BTR-UNIT-1008",
+      "sources": [
+        "SRC-024014",
+        "SRC-020007"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "一同修学旅行",
+        "target": "BTR-CHAR-0004"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1015",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "独立厂牌为纽带乐队安排了发行纪念演出，与她们同台的还有克林姆之夜。",
+      "event": "BTR-EVT-1015",
+      "revealed_in": "BTR-UNIT-1008",
+      "sources": [
+        "SRC-024015",
+        "SRC-020007",
+        "SRC-020015"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1016",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "东名阪巡演之前，纽带乐队要买器材车、制作周边并做广播宣传。",
+      "event": "BTR-EVT-1016",
+      "revealed_in": "BTR-UNIT-1009",
+      "sources": [
+        "SRC-021009",
+        "SRC-020008"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1017",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "纽带乐队的首张迷你专辑在巡演准备阶段正式发售。",
+      "event": "BTR-EVT-1017",
+      "revealed_in": "BTR-UNIT-1009",
+      "sources": [
+        "SRC-024017",
+        "SRC-020008"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1018",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "后藤一里和打工后辈大山猫猫、日向惠恋奈排在同一班次。",
+      "event": "BTR-EVT-1018",
+      "revealed_in": "BTR-UNIT-1010",
+      "sources": [
+        "SRC-024018",
+        "SRC-020018",
+        "SRC-020019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1101",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "外传第一话从菊理的行程出发，交代她与一里相遇前发生的事。",
+      "event": "BTR-EVT-1101",
+      "revealed_in": "BTR-UNIT-1101",
+      "sources": [
+        "SRC-021101",
+        "SRC-020104"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "其首遇过程在外传展开",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1102",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "新年期间，菊理到志麻的老家喝酒。",
+      "event": "BTR-EVT-1102",
+      "revealed_in": "BTR-UNIT-1103",
+      "sources": [
+        "SRC-021103",
+        "SRC-020101"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "到其家乡过年",
+        "target": "BTR-CHAR-0012"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1103",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "SICK HACK 的组团往事在外传第 4 卷得到展开。",
+      "event": "BTR-EVT-1103",
+      "revealed_in": "BTR-UNIT-1104",
+      "sources": [
+        "SRC-021104",
+        "SRC-020102",
+        "SRC-020103"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1104",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "菊理接受以ぽいずん♡やみ名义活动的佐藤爱子采访。",
+      "event": "BTR-EVT-1104",
+      "revealed_in": "BTR-UNIT-1105",
+      "sources": [
+        "SRC-024104",
+        "SRC-020102"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "接受采访",
+        "target": "BTR-CHAR-0018"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1105",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "菊理和大学学姐伊地知星歌一起遛大型犬。",
+      "event": "BTR-EVT-1105",
+      "revealed_in": "BTR-UNIT-1105",
+      "sources": [
+        "SRC-024105",
+        "SRC-020102",
+        "SRC-020106"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "与学姐同路遛狗",
+        "target": "BTR-CHAR-0005"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1106",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "菊理在外传中给晚辈提供人生建议。",
+      "event": "BTR-EVT-1106",
+      "revealed_in": "BTR-UNIT-1106",
+      "sources": [
+        "SRC-021106",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1107",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "菊理以一日店长的身份在小酒馆接待顾客。",
+      "event": "BTR-EVT-1107",
+      "revealed_in": "BTR-UNIT-1107",
+      "sources": [
+        "SRC-021107",
+        "SRC-020102",
+        "SRC-020108"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-1108",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "SICK HACK 遇到一段围绕志麻可能离团的风波。",
+      "event": "BTR-EVT-1108",
+      "revealed_in": "BTR-UNIT-1107",
+      "sources": [
+        "SRC-024108",
+        "SRC-020102",
+        "SRC-020108"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "同团遇到离团风波",
+        "target": "BTR-CHAR-0012"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-1109",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "菊理的日常故事有一段去日本盛酒厂取材的外出。",
+      "event": "BTR-EVT-1109",
+      "revealed_in": "BTR-UNIT-1108",
+      "sources": [
+        "SRC-024109",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1001",
+      "at": "BTR-EVT-1001",
+      "revealed_in": "BTR-UNIT-1001",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021001",
+        "SRC-020001",
+        "SRC-020025"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-1001",
+      "at": "BTR-EVT-1001",
+      "revealed_in": "BTR-UNIT-1001",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021001",
+        "SRC-020001",
+        "SRC-020025"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1002",
+      "at": "BTR-EVT-1002",
+      "revealed_in": "BTR-UNIT-1001",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-024002",
+        "SRC-020012"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1003",
+      "at": "BTR-EVT-1003",
+      "revealed_in": "BTR-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021002",
+        "SRC-020002",
+        "SRC-020009"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-1003",
+      "at": "BTR-EVT-1003",
+      "revealed_in": "BTR-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021002",
+        "SRC-020002",
+        "SRC-020009"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-1004",
+      "at": "BTR-EVT-1004",
+      "revealed_in": "BTR-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-024004",
+        "SRC-020009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1008",
+      "at": "BTR-EVT-1008",
+      "revealed_in": "BTR-UNIT-1005",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021005",
+        "SRC-020005"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1010",
+      "at": "BTR-EVT-1010",
+      "revealed_in": "BTR-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021007",
+        "SRC-020006"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0016",
+      "claim": "BTR-CLAIM-1010",
+      "at": "BTR-EVT-1010",
+      "revealed_in": "BTR-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021007",
+        "SRC-020006"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-1012",
+      "at": "BTR-EVT-1012",
+      "revealed_in": "BTR-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-024012",
+        "SRC-020016",
+        "SRC-020017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0007",
+      "claim": "BTR-CLAIM-1102",
+      "at": "BTR-EVT-1102",
+      "revealed_in": "BTR-UNIT-1103",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-021103",
+        "SRC-020101"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0007",
+      "claim": "BTR-CLAIM-1104",
+      "at": "BTR-EVT-1104",
+      "revealed_in": "BTR-UNIT-1105",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-024104",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0018",
+      "claim": "BTR-CLAIM-1104",
+      "at": "BTR-EVT-1104",
+      "revealed_in": "BTR-UNIT-1105",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-024104",
+        "SRC-020102"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0007",
+      "claim": "BTR-CLAIM-1105",
+      "at": "BTR-EVT-1105",
+      "revealed_in": "BTR-UNIT-1105",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-024105",
+        "SRC-020102",
+        "SRC-020106"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0005",
+      "claim": "BTR-CLAIM-1105",
+      "at": "BTR-EVT-1105",
+      "revealed_in": "BTR-UNIT-1105",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-024105",
+        "SRC-020102",
+        "SRC-020106"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-020001",
+      "target": "DOC-011003",
+      "note": "电视与漫画已按场景对应，未逐页核对各印本、COMIC FUZ 分段及杂志话次的累计编号。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020002",
+      "target": "BTR-EVT-1007",
+      "note": "决赛参赛名单、名次与公布方式来自读后资料，仍需查第 4 卷正式书页。现有登记只确认纽带乐队止步。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020003",
+      "target": "BTR-UNIT-1006",
+      "note": "特别篇的逐页回忆框架、母亲去世原因及出场年龄待原刊或正式单行本核验。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020004",
+      "target": "BTR-UNIT-1010",
+      "note": "第 8 卷后的杂志段落未逐期阅读全文，数字章次和单行本收录划分待核。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020005",
+      "target": "BTR-UNIT-1106",
+      "note": "深酒日记第 6 卷芳文社简介标菊理 26 岁，初期与 COMIC FUZ 通用简介为 25 岁。生日所在话与准确时间线待查。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020006",
+      "target": "BTR-EVT-1108",
+      "note": "出版社只公开志麻离团的危机表述，原话全文及各人何时知情待核。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020007",
+      "target": "DOC-011005",
+      "note": "剧场到场特典已核出版名称与作者，尚无可核对全文的正版阅览记录。",
+      "status": "deferred"
+    },
+    {
+      "id": "ISS-020008",
+      "target": "DOC-011005",
+      "note": "SIDEROS RISING 已有起刊预告，首话内容及与原作时间线的衔接要等正式发售后核对。",
+      "status": "deferred"
+    },
+    {
+      "id": "ISS-020009",
+      "target": "BTR-UNIT-1009",
+      "note": "卷内先行配信、演出发片和各载体正式发售的细目及时间宜检查原作连续页。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-020010",
+      "target": "BTR-UNIT-1109",
+      "note": "COMIC FUZ 的先读、通常公开及特典分别更新。第 68 话目前可核到标示日期，之后即时更新要从连载入口核对。",
+      "status": "open"
+    }
+  ]
+}

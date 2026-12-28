@@ -1,0 +1,965 @@
+{
+  "worlds": [
+    {
+      "id": "KON",
+      "name": "轻音少女"
+    },
+    {
+      "id": "GBC",
+      "name": "哭泣少女乐队"
+    }
+  ],
+  "works": [
+    {
+      "id": "KON-WORK-0001",
+      "title": "轻音少女 第一期",
+      "medium": "tv",
+      "track": "KON-TV",
+      "track_order": 1
+    },
+    {
+      "id": "KON-WORK-0002",
+      "title": "轻音少女 第二期",
+      "medium": "tv",
+      "track": "KON-TV",
+      "track_order": 2
+    },
+    {
+      "id": "KON-WORK-0003",
+      "title": "电影 轻音少女",
+      "medium": "film",
+      "track": "KON-FILM",
+      "track_order": 1
+    },
+    {
+      "id": "GBC-WORK-0001",
+      "title": "哭泣少女乐队",
+      "medium": "tv",
+      "track": "GBC-TV",
+      "track_order": 1
+    },
+    {
+      "id": "GBC-WORK-0002",
+      "title": "Girls Band Cry 游戏",
+      "medium": "game",
+      "track": "GBC-GAME",
+      "track_order": 1
+    },
+    {
+      "id": "BD-WORK-0003",
+      "title": "BanG Dream! 少女乐团派对！",
+      "medium": "game",
+      "track": "BD-GAME",
+      "track_order": 1
+    },
+    {
+      "id": "BD-WORK-0004",
+      "title": "MyGO!!!!! 剧场版前篇",
+      "medium": "film",
+      "track": "BD-FILM",
+      "track_order": 1
+    },
+    {
+      "id": "BD-WORK-0005",
+      "title": "MyGO!!!!! 剧场版后篇",
+      "track": "BD-FILM",
+      "track_order": 2,
+      "medium": "film"
+    },
+    {
+      "id": "BD-WORK-0006",
+      "title": "Ave Mujica prima aurora",
+      "track": "BD-FILM",
+      "track_order": 3,
+      "medium": "film"
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-000010",
+      "path": "BanG Dream!/05_游戏剧情补充/02_MyGO与旧团的两次重逢.md",
+      "role": "topic",
+      "works": [
+        "BD-WORK-0003"
+      ],
+      "stage": "expanded"
+    },
+    {
+      "id": "DOC-000011",
+      "path": "BanG Dream!/04_动画剧情详解/07_两团剧场版与电视版.md",
+      "role": "topic",
+      "works": [
+        "BD-WORK-0004",
+        "BD-WORK-0005",
+        "BD-WORK-0006"
+      ],
+      "stage": "expanded"
+    }
+  ],
+  "units": [
+    {
+      "id": "BD-UNIT-0801",
+      "work": "BD-WORK-0003",
+      "seq": 235,
+      "label": "活动 235",
+      "source": "SRC-010801"
+    },
+    {
+      "id": "BD-UNIT-0802",
+      "work": "BD-WORK-0003",
+      "seq": 240,
+      "label": "活动 240",
+      "source": "SRC-010802"
+    },
+    {
+      "id": "BD-UNIT-0803",
+      "work": "BD-WORK-0003",
+      "seq": 250,
+      "label": "活动 250",
+      "source": "SRC-010803"
+    },
+    {
+      "id": "BD-UNIT-0804",
+      "work": "BD-WORK-0003",
+      "seq": 253,
+      "label": "活动 253",
+      "source": "SRC-010804"
+    },
+    {
+      "id": "BD-UNIT-0805",
+      "work": "BD-WORK-0003",
+      "seq": 277,
+      "label": "活动 277",
+      "source": "SRC-010805"
+    },
+    {
+      "id": "BD-UNIT-0806",
+      "work": "BD-WORK-0003",
+      "seq": 286,
+      "label": "活动 286",
+      "source": "SRC-010806"
+    },
+    {
+      "id": "BD-UNIT-0807",
+      "work": "BD-WORK-0003",
+      "seq": 297,
+      "label": "活动 297",
+      "source": "SRC-010807"
+    },
+    {
+      "id": "BD-UNIT-0808",
+      "work": "BD-WORK-0003",
+      "seq": 307,
+      "label": "活动 307",
+      "source": "SRC-010808"
+    },
+    {
+      "id": "BD-UNIT-0821",
+      "work": "BD-WORK-0004",
+      "seq": 1,
+      "label": "前篇",
+      "source": "SRC-010821"
+    },
+    {
+      "id": "BD-UNIT-0822",
+      "work": "BD-WORK-0005",
+      "seq": 1,
+      "label": "后篇",
+      "source": "SRC-010822"
+    },
+    {
+      "id": "BD-UNIT-0823",
+      "work": "BD-WORK-0006",
+      "seq": 1,
+      "label": "映后谈及的场景",
+      "source": "SRC-010823"
+    },
+    {
+      "id": "KON-UNIT-0831",
+      "work": "KON-WORK-0001",
+      "seq": 1,
+      "label": "第1话",
+      "source": "SRC-010831"
+    },
+    {
+      "id": "GBC-UNIT-0841",
+      "work": "GBC-WORK-0001",
+      "seq": 1,
+      "label": "第1话",
+      "source": "SRC-010841"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-0801",
+      "unit": "BD-UNIT-0801",
+      "name": "爱音与灯决定继续",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010801"
+      ]
+    },
+    {
+      "id": "BD-EVT-0802",
+      "unit": "BD-UNIT-0802",
+      "name": "停车场谈起 SPACE",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010802"
+      ]
+    },
+    {
+      "id": "BD-EVT-0803",
+      "unit": "BD-UNIT-0803",
+      "name": "雨天在爽世家避雨",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010803"
+      ]
+    },
+    {
+      "id": "BD-EVT-0804",
+      "unit": "BD-UNIT-0804",
+      "name": "赏花会上的五人合照",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010804"
+      ]
+    },
+    {
+      "id": "BD-EVT-0805",
+      "unit": "BD-UNIT-0805",
+      "name": "立希到羽泽咖啡店帮忙",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010805"
+      ]
+    },
+    {
+      "id": "BD-EVT-0806",
+      "unit": "BD-UNIT-0806",
+      "name": "乐奈主动要求演出",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010806"
+      ]
+    },
+    {
+      "id": "BD-EVT-0807",
+      "unit": "BD-UNIT-0807",
+      "name": "揭面后爽世离场",
+      "participants": [
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010807"
+      ]
+    },
+    {
+      "id": "BD-EVT-0808",
+      "unit": "BD-UNIT-0808",
+      "name": "爱音劝灯重新写歌",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010808"
+      ],
+      "after": [
+        "BD-EVT-0807"
+      ]
+    },
+    {
+      "id": "BD-EVT-0821",
+      "unit": "BD-UNIT-0821",
+      "name": "前篇补充乐奈的童年",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010821"
+      ]
+    },
+    {
+      "id": "BD-EVT-0822",
+      "unit": "BD-UNIT-0822",
+      "name": "后篇回到五人分裂之后",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010822"
+      ]
+    },
+    {
+      "id": "BD-EVT-0823",
+      "unit": "BD-UNIT-0823",
+      "name": "家中，初华向祥子发问",
+      "participants": [
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010823"
+      ]
+    },
+    {
+      "id": "KON-EVT-0831",
+      "unit": "KON-UNIT-0831",
+      "name": "三人为唯合奏",
+      "participants": [
+        {
+          "person": "KON-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "KON-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "KON-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "KON-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010831"
+      ]
+    },
+    {
+      "id": "GBC-EVT-0841",
+      "unit": "GBC-UNIT-0841",
+      "name": "仁菜在川崎站前听到《空の箱》",
+      "participants": [
+        {
+          "person": "GBC-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "review": "text_checked",
+      "sources": [
+        "SRC-010841"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-0801",
+      "event": "BD-EVT-0801",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "活动第 20 话，爱音和灯决定继续组团。",
+      "revealed_in": "BD-UNIT-0801",
+      "relation": {
+        "type": "决定继续组团",
+        "target": "BD-CHAR-0002"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010801"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0802",
+      "event": "BD-EVT-0802",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈告诉立希，小时候常在这里弹琴，SPACE 关店后她失去了栖身之所。",
+      "revealed_in": "BD-UNIT-0802",
+      "relation": {
+        "type": "谈起过去",
+        "target": "BD-CHAR-0006"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010802"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0803",
+      "event": "BD-EVT-0803",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世原本只让大家在公寓大厅避雨，灯打喷嚏后她才带大家上楼。",
+      "revealed_in": "BD-UNIT-0803",
+      "relation": {
+        "type": "邀请上楼",
+        "target": "BD-CHAR-0002"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010803"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0804",
+      "event": "BD-EVT-0804",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音叫住准备离开的爽世，五人合照后还建了群相册。",
+      "revealed_in": "BD-UNIT-0804",
+      "relation": {
+        "type": "留人合照",
+        "target": "BD-CHAR-0005"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010804"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0805",
+      "event": "BD-EVT-0805",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "周末店里忙不过来，立希主动离开厨房去接单。",
+      "revealed_in": "BD-UNIT-0805",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010805"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0806",
+      "event": "BD-EVT-0806",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈催大家办演出，立希向凛凛子询问场地档期。",
+      "revealed_in": "BD-UNIT-0806",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010806"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0807",
+      "event": "BD-EVT-0807",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世在假面舞会揭面时认出祥子，提前离开。",
+      "revealed_in": "BD-UNIT-0807",
+      "relation": {
+        "type": "认出",
+        "target": "BD-CHAR-0001"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010807"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0808",
+      "event": "BD-EVT-0808",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音请灯暂时放下原本用来劝说的词，另写一首歌送给已经作出选择的祥子和睦。",
+      "revealed_in": "BD-UNIT-0808",
+      "relation": {
+        "type": "建议重写",
+        "target": "BD-CHAR-0002"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010808"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0821",
+      "event": "BD-EVT-0821",
+      "subject": "BD-CHAR-0004",
+      "kind": "interpretation",
+      "text": "影评提到，幼年乐奈一度将祖母和吉他当作依靠。",
+      "revealed_in": "BD-UNIT-0821",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010821"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0822",
+      "event": "BD-EVT-0822",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "后篇承接首演后队伍的分裂，灯仍想站上舞台。",
+      "revealed_in": "BD-UNIT-0822",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010822"
+      ]
+    },
+    {
+      "id": "BD-CLAIM-0823",
+      "event": "BD-EVT-0823",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "初华在家中当面向祥子发问。映后报道没有给出完整谈话。",
+      "revealed_in": "BD-UNIT-0823",
+      "relation": {
+        "type": "当面询问",
+        "target": "BD-CHAR-0001"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010823"
+      ]
+    },
+    {
+      "id": "KON-CLAIM-0831",
+      "event": "KON-EVT-0831",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "唯本来想退部。听完律、澪和紬合奏《翼をください》，她当场决定加入。",
+      "revealed_in": "KON-UNIT-0831",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010831"
+      ]
+    },
+    {
+      "id": "GBC-CLAIM-0841",
+      "event": "GBC-EVT-0841",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "仁菜在川崎站前听到《空の箱》，认出演唱者是河原木桃香。",
+      "revealed_in": "GBC-UNIT-0841",
+      "relation": {
+        "type": "认出",
+        "target": "GBC-CHAR-0002"
+      },
+      "review": "text_checked",
+      "sources": [
+        "SRC-010841"
+      ]
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-0801",
+      "at": "BD-EVT-0801",
+      "revealed_in": "BD-UNIT-0801",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010801"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-0801",
+      "at": "BD-EVT-0801",
+      "revealed_in": "BD-UNIT-0801",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010801"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-0802",
+      "at": "BD-EVT-0802",
+      "revealed_in": "BD-UNIT-0802",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010802"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-0802",
+      "at": "BD-EVT-0802",
+      "revealed_in": "BD-UNIT-0802",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010802"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-0803",
+      "at": "BD-EVT-0803",
+      "revealed_in": "BD-UNIT-0803",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010803"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-0803",
+      "at": "BD-EVT-0803",
+      "revealed_in": "BD-UNIT-0803",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010803"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-0804",
+      "at": "BD-EVT-0804",
+      "revealed_in": "BD-UNIT-0804",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010804"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-0804",
+      "at": "BD-EVT-0804",
+      "revealed_in": "BD-UNIT-0804",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010804"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-0805",
+      "at": "BD-EVT-0805",
+      "revealed_in": "BD-UNIT-0805",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010805"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-0806",
+      "at": "BD-EVT-0806",
+      "revealed_in": "BD-UNIT-0806",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010806"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-0806",
+      "at": "BD-EVT-0806",
+      "revealed_in": "BD-UNIT-0806",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010806"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-0807",
+      "at": "BD-EVT-0807",
+      "revealed_in": "BD-UNIT-0807",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010807"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-0808",
+      "at": "BD-EVT-0808",
+      "revealed_in": "BD-UNIT-0808",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010808"
+      ]
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-0808",
+      "at": "BD-EVT-0808",
+      "revealed_in": "BD-UNIT-0808",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010808"
+      ]
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-0831",
+      "at": "KON-EVT-0831",
+      "revealed_in": "KON-UNIT-0831",
+      "state": "knows",
+      "via": "heard",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010831"
+      ]
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-0841",
+      "at": "GBC-EVT-0841",
+      "revealed_in": "GBC-UNIT-0841",
+      "state": "knows",
+      "via": "seen",
+      "review": "text_checked",
+      "sources": [
+        "SRC-010841"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-010801",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev235",
+      "cue": "第20话爱音与灯决定继续"
+    },
+    {
+      "id": "SRC-010802",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev240",
+      "cue": "立希在 SPACE 原址的投币停车场找到乐奈"
+    },
+    {
+      "id": "SRC-010803",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev250",
+      "cue": "灯打了喷嚏后才把众人带上楼"
+    },
+    {
+      "id": "SRC-010804",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev253",
+      "cue": "还专门建了群相册"
+    },
+    {
+      "id": "SRC-010805",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev277",
+      "cue": "主动从厨房出去接单"
+    },
+    {
+      "id": "SRC-010806",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev286",
+      "cue": "乐奈主动催大家办演出"
+    },
+    {
+      "id": "SRC-010807",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev297",
+      "cue": "爽世认出祥子，提前离开"
+    },
+    {
+      "id": "SRC-010808",
+      "kind": "internal",
+      "doc": "DOC-000010",
+      "anchor": "ev307",
+      "cue": "灯之后在鞋柜找到祥子的信"
+    },
+    {
+      "id": "SRC-010821",
+      "kind": "internal",
+      "doc": "DOC-000011",
+      "heading": "MyGO!!!!! 前篇《春の陽だまり、迷い猫》",
+      "cue": "幼年乐奈一度只把祖母和吉他当作依靠"
+    },
+    {
+      "id": "SRC-010822",
+      "kind": "internal",
+      "doc": "DOC-000011",
+      "heading": "MyGO!!!!! 后篇《うたう、僕らになれるうた & FILM LIVE》",
+      "cue": "后篇承接首演后的分裂"
+    },
+    {
+      "id": "SRC-010823",
+      "kind": "internal",
+      "doc": "DOC-000011",
+      "heading": "《BanG Dream! Ave Mujica prima aurora》",
+      "cue": "初华察觉祥子似乎隐瞒事情，直接当面发问"
+    },
+    {
+      "id": "SRC-010831",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep1",
+      "cue": "律、澪和紬用鼓、贝斯和键盘给她合奏"
+    },
+    {
+      "id": "SRC-010841",
+      "kind": "internal",
+      "doc": "DOC-000547",
+      "anchor": "ep1",
+      "cue": "仁菜在川崎站前听到熟悉的《空の箱》"
+    }
+  ]
+}

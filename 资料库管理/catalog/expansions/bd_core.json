@@ -1,0 +1,2275 @@
+{
+  "documents": [
+    {
+      "id": "DOC-022001",
+      "role": "index",
+      "stage": "expanded",
+      "path": "BanG Dream!/11_乐队写作资料/01_十人与旧团/00_十人与旧团.md",
+      "works": [
+        "BD-WORK-0001",
+        "BD-WORK-0002",
+        "BD-WORK-0004",
+        "BD-WORK-0005",
+        "BD-WORK-0006"
+      ],
+      "subjects": [
+        "BD-CHAR-0001",
+        "BD-CHAR-0002",
+        "BD-CHAR-0003",
+        "BD-CHAR-0004",
+        "BD-CHAR-0005",
+        "BD-CHAR-0006",
+        "BD-CHAR-0007",
+        "BD-CHAR-0008",
+        "BD-CHAR-0009",
+        "BD-CHAR-0010",
+        "BD-BAND-0001",
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0004"
+      ]
+    },
+    {
+      "id": "DOC-022002",
+      "role": "topic",
+      "stage": "expanded",
+      "path": "BanG Dream!/11_乐队写作资料/01_十人与旧团/01_学校家庭与时间.md",
+      "works": [
+        "BD-WORK-0001",
+        "BD-WORK-0002"
+      ],
+      "subjects": [
+        "BD-CHAR-0001",
+        "BD-CHAR-0002",
+        "BD-CHAR-0003",
+        "BD-CHAR-0004",
+        "BD-CHAR-0005",
+        "BD-CHAR-0006",
+        "BD-CHAR-0007",
+        "BD-CHAR-0008",
+        "BD-CHAR-0009",
+        "BD-CHAR-0010"
+      ]
+    },
+    {
+      "id": "DOC-022003",
+      "role": "topic",
+      "stage": "expanded",
+      "path": "BanG Dream!/11_乐队写作资料/01_十人与旧团/02_双人关系与语气.md",
+      "works": [
+        "BD-WORK-0001",
+        "BD-WORK-0002"
+      ],
+      "subjects": [
+        "BD-CHAR-0001",
+        "BD-CHAR-0002",
+        "BD-CHAR-0003",
+        "BD-CHAR-0004",
+        "BD-CHAR-0005",
+        "BD-CHAR-0006",
+        "BD-CHAR-0007",
+        "BD-CHAR-0008",
+        "BD-CHAR-0009",
+        "BD-CHAR-0010"
+      ]
+    },
+    {
+      "id": "DOC-022004",
+      "role": "topic",
+      "stage": "expanded",
+      "path": "BanG Dream!/11_乐队写作资料/01_十人与旧团/03_排练演出与消息流.md",
+      "works": [
+        "BD-WORK-0001",
+        "BD-WORK-0002"
+      ],
+      "subjects": [
+        "BD-CHAR-0001",
+        "BD-CHAR-0002",
+        "BD-CHAR-0003",
+        "BD-CHAR-0004",
+        "BD-CHAR-0005",
+        "BD-CHAR-0006",
+        "BD-CHAR-0007",
+        "BD-CHAR-0008",
+        "BD-CHAR-0009",
+        "BD-CHAR-0010"
+      ]
+    },
+    {
+      "id": "DOC-022005",
+      "role": "topic",
+      "stage": "expanded",
+      "path": "BanG Dream!/11_乐队写作资料/01_十人与旧团/04_旧团电影与续篇.md",
+      "works": [
+        "BD-WORK-0001",
+        "BD-WORK-0002",
+        "BD-WORK-0004",
+        "BD-WORK-0005",
+        "BD-WORK-0006"
+      ],
+      "subjects": [
+        "BD-CHAR-0001",
+        "BD-CHAR-0002",
+        "BD-CHAR-0003",
+        "BD-CHAR-0004",
+        "BD-CHAR-0005",
+        "BD-CHAR-0006",
+        "BD-CHAR-0007",
+        "BD-CHAR-0008",
+        "BD-CHAR-0009",
+        "BD-CHAR-0010",
+        "BD-BAND-0001",
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0004"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-060001",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/#episode-1",
+      "locator": "INTRODUCTION 迟入羽丘后为融入而寻找队友",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060002",
+      "kind": "interview",
+      "url": "https://febri.jp/topics/topics-bang-dream_mygo_6_2/",
+      "locator": "第3話的第一人称及后台照镜的问答",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060003",
+      "kind": "interview",
+      "url": "https://febri.jp/topics/topics-bang-dream_mygo_6_2/",
+      "locator": "第7話后台设想为多组固定机位的问答",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060004",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-5",
+      "locator": "第5話梗概，巡演途中解散及各归日常",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060005",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-8",
+      "locator": "第8話梗概，海鈴目睹旧团合奏后的嫉妒与复队愿望",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060006",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1741242390&p=3",
+      "locator": "八幡海鈴对信頼的恐惧，及观看 CRYCHIC 告别演出的问答",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060007",
+      "kind": "internal",
+      "cue": "黄金周前，千早爱音半途进入羽丘",
+      "doc": "DOC-000004",
+      "anchor": "ep1"
+    },
+    {
+      "id": "SRC-060008",
+      "kind": "internal",
+      "cue": "谈到正红的 sumimi",
+      "doc": "DOC-000004",
+      "anchor": "ep1"
+    },
+    {
+      "id": "SRC-060009",
+      "kind": "internal",
+      "cue": "在开放时段上手弹吉他",
+      "doc": "DOC-000004",
+      "anchor": "ep2"
+    },
+    {
+      "id": "SRC-060010",
+      "kind": "internal",
+      "cue": "灯始终弄不明白为什么自己不能在同一时刻流泪",
+      "doc": "DOC-000004",
+      "anchor": "ep3"
+    },
+    {
+      "id": "SRC-060011",
+      "kind": "internal",
+      "cue": "灯和祥子是第一次来",
+      "doc": "DOC-000004",
+      "anchor": "ep3"
+    },
+    {
+      "id": "SRC-060012",
+      "kind": "internal",
+      "cue": "爽世果真到羽丘门口等",
+      "doc": "DOC-000004",
+      "anchor": "ep4"
+    },
+    {
+      "id": "SRC-060013",
+      "kind": "internal",
+      "cue": "旁听的乐奈注意到灯把那句话说得很认真",
+      "doc": "DOC-000004",
+      "anchor": "ep4"
+    },
+    {
+      "id": "SRC-060014",
+      "kind": "internal",
+      "cue": "她一直把返校当作一件丢脸的事",
+      "doc": "DOC-000004",
+      "anchor": "ep5"
+    },
+    {
+      "id": "SRC-060015",
+      "kind": "internal",
+      "cue": "爱音得回头从基本和弦练起",
+      "doc": "DOC-000004",
+      "anchor": "ep6"
+    },
+    {
+      "id": "SRC-060016",
+      "kind": "internal",
+      "cue": "才确认这个平日穿便服来 RiNG",
+      "doc": "DOC-000004",
+      "anchor": "ep6"
+    },
+    {
+      "id": "SRC-060017",
+      "kind": "internal",
+      "cue": "后台爱音一紧张就喝水、跑洗手间",
+      "doc": "DOC-000004",
+      "anchor": "ep7"
+    },
+    {
+      "id": "SRC-060018",
+      "kind": "internal",
+      "cue": "她知道灯最怕重演一次演完就散掉的经历",
+      "doc": "DOC-000004",
+      "anchor": "ep7"
+    },
+    {
+      "id": "SRC-060019",
+      "kind": "internal",
+      "cue": "不同期待",
+      "doc": "DOC-000004",
+      "anchor": "ep7"
+    },
+    {
+      "id": "SRC-060020",
+      "kind": "internal",
+      "cue": "灯会拿自己喜欢的甲虫给她看",
+      "doc": "DOC-000008",
+      "anchor": "ep8"
+    },
+    {
+      "id": "SRC-060021",
+      "kind": "internal",
+      "cue": "便失了兴致，转身离开",
+      "doc": "DOC-000008",
+      "anchor": "ep8"
+    },
+    {
+      "id": "SRC-060022",
+      "kind": "internal",
+      "cue": "猜到自己很可能早被屏蔽了",
+      "doc": "DOC-000008",
+      "anchor": "ep8"
+    },
+    {
+      "id": "SRC-060023",
+      "kind": "internal",
+      "cue": "常忙得没有多少时间与她一起待在房里",
+      "doc": "DOC-000008",
+      "anchor": "ep9"
+    },
+    {
+      "id": "SRC-060024",
+      "kind": "internal",
+      "cue": "在月之森吹奏乐相关活动上等到爽世",
+      "doc": "DOC-000008",
+      "anchor": "ep9"
+    },
+    {
+      "id": "SRC-060025",
+      "kind": "internal",
+      "cue": "乐奈反而笑着继续弹",
+      "doc": "DOC-000008",
+      "anchor": "ep10"
+    },
+    {
+      "id": "SRC-060026",
+      "kind": "internal",
+      "cue": "之后她们转到爱音家加班",
+      "doc": "DOC-000008",
+      "anchor": "ep11"
+    },
+    {
+      "id": "SRC-060027",
+      "kind": "internal",
+      "cue": "乐奈拿剪刀按自己的方式动手",
+      "doc": "DOC-000008",
+      "anchor": "ep11"
+    },
+    {
+      "id": "SRC-060028",
+      "kind": "internal",
+      "cue": "海铃让她先想清楚再作决定",
+      "doc": "DOC-000008",
+      "anchor": "ep12"
+    },
+    {
+      "id": "SRC-060029",
+      "kind": "internal",
+      "cue": "若麦想用手机记录",
+      "doc": "DOC-000008",
+      "anchor": "ep13"
+    },
+    {
+      "id": "SRC-060030",
+      "kind": "internal",
+      "cue": "灯那一天并没有自我介绍",
+      "doc": "DOC-000008",
+      "anchor": "ep13"
+    },
+    {
+      "id": "SRC-060031",
+      "kind": "internal",
+      "cue": "警方通知她去领回因醉酒被带走的父亲清告",
+      "doc": "DOC-000005",
+      "anchor": "ep1"
+    },
+    {
+      "id": "SRC-060032",
+      "kind": "internal",
+      "cue": "逐个检查队友的头发、衣领和表情",
+      "doc": "DOC-000005",
+      "anchor": "ep1"
+    },
+    {
+      "id": "SRC-060033",
+      "kind": "internal",
+      "cue": "被同学用 Timoris 围着叫",
+      "doc": "DOC-000005",
+      "anchor": "ep2"
+    },
+    {
+      "id": "SRC-060034",
+      "kind": "internal",
+      "cue": "初华另有 sumimi 的日程",
+      "doc": "DOC-000005",
+      "anchor": "ep2"
+    },
+    {
+      "id": "SRC-060035",
+      "kind": "internal",
+      "cue": "散场后若麦和祥子的争执一路拖到车站",
+      "doc": "DOC-000005",
+      "anchor": "ep3"
+    },
+    {
+      "id": "SRC-060036",
+      "kind": "internal",
+      "cue": "有找立希抄笔记的片段",
+      "doc": "DOC-000005",
+      "anchor": "ep4"
+    },
+    {
+      "id": "SRC-060037",
+      "kind": "internal",
+      "cue": "重新去做呼叫中心的工作",
+      "doc": "DOC-000005",
+      "anchor": "ep5"
+    },
+    {
+      "id": "SRC-060038",
+      "kind": "internal",
+      "cue": "在 RiNG 吃抹茶芭菲",
+      "doc": "DOC-000005",
+      "anchor": "ep6"
+    },
+    {
+      "id": "SRC-060039",
+      "kind": "internal",
+      "cue": "即使下起雨，她还是往这个地方来",
+      "doc": "DOC-000005",
+      "anchor": "ep7"
+    },
+    {
+      "id": "SRC-060040",
+      "kind": "internal",
+      "cue": "让她看睦怎样拿琴、怎样移动手",
+      "doc": "DOC-000009",
+      "anchor": "ep8"
+    },
+    {
+      "id": "SRC-060041",
+      "kind": "internal",
+      "cue": "她原以为把事项一件件替大家安排好便是帮忙",
+      "doc": "DOC-000009",
+      "anchor": "ep8"
+    },
+    {
+      "id": "SRC-060042",
+      "kind": "internal",
+      "cue": "真奈在身边说话的时候",
+      "doc": "DOC-000009",
+      "anchor": "ep9"
+    },
+    {
+      "id": "SRC-060043",
+      "kind": "internal",
+      "cue": "之后又沿着 MyGO!!!!! 的动态找到爱音",
+      "doc": "DOC-000009",
+      "anchor": "ep9"
+    },
+    {
+      "id": "SRC-060044",
+      "kind": "internal",
+      "cue": "在学校趁海铃与立希在一起时",
+      "doc": "DOC-000009",
+      "anchor": "ep9"
+    },
+    {
+      "id": "SRC-060045",
+      "kind": "internal",
+      "cue": "在随后几天继续去看她",
+      "doc": "DOC-000009",
+      "anchor": "ep10"
+    },
+    {
+      "id": "SRC-060046",
+      "kind": "internal",
+      "cue": "抱着她用过的枕头写起词",
+      "doc": "DOC-000009",
+      "anchor": "ep10"
+    },
+    {
+      "id": "SRC-060047",
+      "kind": "internal",
+      "cue": "祥子从海铃那里得知那位队友没有来排练",
+      "doc": "DOC-000009",
+      "anchor": "ep11"
+    },
+    {
+      "id": "SRC-060048",
+      "kind": "internal",
+      "cue": "搭渡轮离岛，之后乘夜巴返回",
+      "doc": "DOC-000009",
+      "anchor": "ep12"
+    },
+    {
+      "id": "SRC-060049",
+      "kind": "internal",
+      "cue": "初音回校后用饮料向立希致谢",
+      "doc": "DOC-000009",
+      "anchor": "ep12"
+    },
+    {
+      "id": "SRC-060050",
+      "kind": "internal",
+      "cue": "走去原来所属的事务所请求支持",
+      "doc": "DOC-000009",
+      "anchor": "ep12"
+    },
+    {
+      "id": "SRC-060051",
+      "kind": "internal",
+      "cue": "演《顔》时睦向镜头眨眼",
+      "doc": "DOC-000009",
+      "anchor": "ep13"
+    },
+    {
+      "id": "SRC-060052",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1727679390&p=2",
+      "locator": "电影前篇，青木与林谈入学式中途退席和得到祖母用过的吉他",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060053",
+      "kind": "interview",
+      "url": "https://www.lisani.jp/0000320520/2/?show_more=1",
+      "locator": "第二页末，冈田谈日常先于公演，另见第二幕聚餐及入队往事",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060054",
+      "kind": "interview",
+      "url": "https://repotama.com/2026/10/205632/",
+      "locator": "公开纪念舞台问候，冈田谈 TV 没交代而电影增补的招募过程",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-060055",
+      "kind": "internal",
+      "cue": "海铃曾被反复邀请",
+      "doc": "DOC-000011",
+      "heading": "《BanG Dream! Ave Mujica prima aurora》"
+    },
+    {
+      "id": "SRC-060056",
+      "kind": "internal",
+      "cue": "海铃很享受公演，会主动回应台下观众",
+      "doc": "DOC-000011",
+      "heading": "《BanG Dream! Ave Mujica prima aurora》"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-1001",
+      "name": "爱音进入羽丘后发现同学普遍讨论乐队",
+      "unit": "BD-UNIT-0005",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060007",
+        "SRC-060001"
+      ],
+      "review": "primary_checked",
+      "place": "BD-PLACE-0002"
+    },
+    {
+      "id": "BD-EVT-1002",
+      "name": "乐奈在 RiNG 的开放时段弹吉他",
+      "unit": "BD-UNIT-0101",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "audience"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "audience"
+        }
+      ],
+      "sources": [
+        "SRC-060009"
+      ],
+      "review": "text_checked",
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-1003",
+      "name": "毕业时，灯望见同学拍照留字和哭泣",
+      "unit": "BD-UNIT-0003",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060010",
+        "SRC-060002"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-1004",
+      "name": "CRYCHIC 去卡拉 OK 练习",
+      "unit": "BD-UNIT-0003",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060011"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0109"
+      ],
+      "bands": [
+        "BD-BAND-0001"
+      ]
+    },
+    {
+      "id": "BD-EVT-1005",
+      "name": "爽世在羽丘校门等到祥子",
+      "unit": "BD-UNIT-0102",
+      "participants": [
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060012"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0111"
+      ],
+      "place": "BD-PLACE-0002"
+    },
+    {
+      "id": "BD-EVT-1006",
+      "name": "新曲试排暴露两把吉他的技术差距",
+      "unit": "BD-UNIT-0104",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060015"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0117"
+      ],
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-1007",
+      "name": "RiNG 首演当天，五人在后台等上场",
+      "unit": "BD-UNIT-0001",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060017"
+      ],
+      "review": "text_checked",
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-1008",
+      "name": "爱音到灯家，灯拿甲虫给她看",
+      "unit": "BD-UNIT-0105",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060020"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0001"
+      ]
+    },
+    {
+      "id": "BD-EVT-1009",
+      "name": "爽世缺席的练习中，乐奈到场后又离开",
+      "unit": "BD-UNIT-0105",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060021"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0001"
+      ],
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-1010",
+      "name": "爽世在家查看发给祥子的未读消息",
+      "unit": "BD-UNIT-0105",
+      "participants": [
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060022"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0001"
+      ],
+      "place": "BD-PLACE-0016"
+    },
+    {
+      "id": "BD-EVT-1011",
+      "name": "筹备下一场演出时，五人转到爱音家",
+      "unit": "BD-UNIT-0108",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060026"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0140"
+      ],
+      "place": "BD-PLACE-0017",
+      "bands": [
+        "BD-BAND-0002"
+      ]
+    },
+    {
+      "id": "BD-EVT-1012",
+      "name": "归还黄瓜后，海铃请睦先想清楚",
+      "unit": "BD-UNIT-0109",
+      "participants": [
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060028"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0146"
+      ]
+    },
+    {
+      "id": "BD-EVT-1013",
+      "name": "面具首演后台确认曝光约定",
+      "unit": "BD-UNIT-0110",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060029"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1014",
+      "name": "公演筹备期间，警方打给祥子",
+      "unit": "BD-UNIT-0004",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "receiver"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060031"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0203"
+      ]
+    },
+    {
+      "id": "BD-EVT-1015",
+      "name": "武道馆登台前，祥子逐人确认装束",
+      "unit": "BD-UNIT-0004",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060032"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0204"
+      ],
+      "place": "BD-PLACE-0009",
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1016",
+      "name": "揭面后的花咲川，同学称海铃 Timoris",
+      "unit": "BD-UNIT-0111",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060033"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0205"
+      ],
+      "place": "BD-PLACE-0004"
+    },
+    {
+      "id": "BD-EVT-1017",
+      "name": "仙台散场后，舞台争执延续到车站",
+      "unit": "BD-UNIT-0112",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060035"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0266"
+      ],
+      "place": "BD-PLACE-0010"
+    },
+    {
+      "id": "BD-EVT-1018",
+      "name": "花咲川里，海铃找立希抄笔记",
+      "unit": "BD-UNIT-0113",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060036"
+      ],
+      "review": "text_checked",
+      "place": "BD-PLACE-0004"
+    },
+    {
+      "id": "BD-EVT-1019",
+      "name": "乐奈和 Mortis 去 RiNG 吃抹茶芭菲",
+      "unit": "BD-UNIT-0115",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060038"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0223"
+      ],
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-1020",
+      "name": "祥子在栅栏外等睦回应",
+      "unit": "BD-UNIT-0002",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060039"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0231"
+      ],
+      "place": "BD-PLACE-0007"
+    },
+    {
+      "id": "BD-EVT-1021",
+      "name": "海铃让 Mortis 练习睦的持琴动作",
+      "unit": "BD-UNIT-0116",
+      "participants": [
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060040"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0238"
+      ]
+    },
+    {
+      "id": "BD-EVT-1022",
+      "name": "真奈说话时，初华仍在留意手机",
+      "unit": "BD-UNIT-0117",
+      "participants": [
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0114",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060042"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0240"
+      ]
+    },
+    {
+      "id": "BD-EVT-1023",
+      "name": "初华到花咲川向海铃说想回 Ave Mujica",
+      "unit": "BD-UNIT-0117",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060044"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0243"
+      ],
+      "place": "BD-PLACE-0004",
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1024",
+      "name": "海铃在 RiNG 争执后继续探望睦",
+      "unit": "BD-UNIT-0118",
+      "participants": [
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060045"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0246"
+      ],
+      "place": "BD-PLACE-0007"
+    },
+    {
+      "id": "BD-EVT-1025",
+      "name": "初华在阁楼写词",
+      "unit": "BD-UNIT-0118",
+      "participants": [
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060046"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0243"
+      ],
+      "place": "BD-PLACE-0015"
+    },
+    {
+      "id": "BD-EVT-1026",
+      "name": "海铃把初华缺席排练一事告诉祥子",
+      "unit": "BD-UNIT-0119",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060047"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0251"
+      ]
+    },
+    {
+      "id": "BD-EVT-1027",
+      "name": "祥子和初音一同乘渡轮与夜巴回东京",
+      "unit": "BD-UNIT-0120",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060048"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0259"
+      ]
+    },
+    {
+      "id": "BD-EVT-1028",
+      "name": "初华回学校后用饮料向立希道谢",
+      "unit": "BD-UNIT-0120",
+      "participants": [
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060049"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0260"
+      ],
+      "place": "BD-PLACE-0004"
+    },
+    {
+      "id": "BD-EVT-1029",
+      "name": "祥子向原事务所请求支持",
+      "unit": "BD-UNIT-0120",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060050"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0261"
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1030",
+      "name": "前篇新增，乐奈离开入学式去弹吉他",
+      "unit": "BD-UNIT-0821",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060052"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-EVT-1031",
+      "name": "第二幕回忆，祥子多次邀请海铃入队",
+      "unit": "BD-UNIT-0823",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060055",
+        "SRC-060054",
+        "SRC-060053"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1032",
+      "name": "第二幕中 Ave Mujica 五人同席吃饭",
+      "unit": "BD-UNIT-0823",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-060053"
+      ],
+      "review": "primary_checked",
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    },
+    {
+      "id": "BD-EVT-1033",
+      "name": "第一幕五人登台举行假面公演",
+      "unit": "BD-UNIT-0823",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-060056",
+        "SRC-060053"
+      ],
+      "review": "primary_checked",
+      "after": [
+        "BD-EVT-1032"
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-1001",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "千早爱音在高中一年级的春末进入羽丘。她见班上同学常谈乐队，便想尽快找人组队融入。",
+      "event": "BD-EVT-1001",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": [
+        "SRC-060007",
+        "SRC-060001"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1002",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "邀请灯组乐队时，爱音先在卡拉 OK 的点歌屏上选歌并谈到 sumimi。",
+      "event": "BD-EVT-0102",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": [
+        "SRC-060008"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1003",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "爱音和爽世在 RiNG 咖啡区谈话时，乐奈来到开放时段弹吉他。此时她还没有表示加入。",
+      "event": "BD-EVT-1002",
+      "revealed_in": "BD-UNIT-0101",
+      "sources": [
+        "SRC-060009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1004",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "第 3 话以灯的第一人称呈现往事，毕业时她没能和同学一同落泪。",
+      "event": "BD-EVT-1003",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": [
+        "SRC-060010",
+        "SRC-060002"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1005",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "旧团去卡拉 OK 练习时，睦家里有唱歌设备，她对店里的饮料机却不熟悉。",
+      "event": "BD-EVT-1004",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": [
+        "SRC-060011"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1006",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "从爱音那里得知祥子在羽丘后，爽世去羽丘校门找她，祥子见到她以后试图绕开。",
+      "event": "BD-EVT-1005",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": [
+        "SRC-060012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1007",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈听见灯认真地说想做一辈子乐队，对这一组人产生兴趣。",
+      "event": "BD-EVT-0112",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": [
+        "SRC-060013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1008",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "爱音说起留学中断时表露过往难以启齿。立希先前指出她在逃避，触到了这段经历带来的羞耻感。",
+      "event": "BD-EVT-0115",
+      "revealed_in": "BD-UNIT-0103",
+      "sources": [
+        "SRC-060014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1009",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "排新曲时立希依据乐奈的演奏调整安排，爱音得从基本和弦继续练。",
+      "event": "BD-EVT-1006",
+      "revealed_in": "BD-UNIT-0104",
+      "sources": [
+        "SRC-060015"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1010",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "爱音和灯到花咲川找立希，在校内碰见乐奈，才确认她在花咲川读初中。",
+      "event": "BD-EVT-0118",
+      "revealed_in": "BD-UNIT-0104",
+      "sources": [
+        "SRC-060016"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1011",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "第一次上台前，爱音在后台反复喝水和去洗手间。",
+      "event": "BD-EVT-1007",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": [
+        "SRC-060017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1012",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "首演前立希在后台坐到灯身旁，劝她当天能先往前走一点，再考虑一起继续做下去。",
+      "event": "BD-EVT-1007",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": [
+        "SRC-060018"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "劝说",
+        "target": "BD-CHAR-0002"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1013",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "编剧说明后台段落假定有数台定点摄像机，写作可以利用成员各自做的事。",
+      "event": "BD-EVT-1007",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": [
+        "SRC-060019",
+        "SRC-060003"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1014",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "首演后的日子里爱音到灯家，灯给她看自己喜欢的甲虫，爱音虽然害怕仍留在那里听灯说话。",
+      "event": "BD-EVT-1008",
+      "revealed_in": "BD-UNIT-0105",
+      "sources": [
+        "SRC-060020"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1015",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "爽世没有参加练习时，乐奈到场观察灯是否先作决定，后来转身离开。",
+      "event": "BD-EVT-1009",
+      "revealed_in": "BD-UNIT-0105",
+      "sources": [
+        "SRC-060021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1016",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "爽世见发给祥子的消息始终未读，猜测自己可能被屏蔽。手机画面没有确认屏蔽的设置。",
+      "event": "BD-EVT-1010",
+      "revealed_in": "BD-UNIT-0105",
+      "sources": [
+        "SRC-060022"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1017",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "按爽世的回忆，搬入高层公寓后母亲工作忙，母女一起待在家里的时间不多。",
+      "event": "BD-EVT-0127",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": [
+        "SRC-060023"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1018",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "爽世没有回消息时，立希到月之森吹奏乐相关活动等她，才有了当面对质。",
+      "event": "BD-EVT-0130",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": [
+        "SRC-060024"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1019",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "《詩超絆》的合奏中，乐奈笑着继续弹琴。",
+      "event": "BD-EVT-0139",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-060025"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1020",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "五人先在爽世家准备演出，当晚又转去爱音家继续赶衣服和曲子。",
+      "event": "BD-EVT-1011",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": [
+        "SRC-060026"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1021",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "在爱音家赶制演出服时，乐奈用剪刀自行处理衣服，剪过的那件还需再处理。",
+      "event": "BD-EVT-1011",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": [
+        "SRC-060027"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1022",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃单独见到睦时，让她想清楚再作决定。祥子的正式入队邀请在下一话。",
+      "event": "BD-EVT-1012",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": [
+        "SRC-060028"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "劝先考虑",
+        "target": "BD-CHAR-0007"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1023",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "面具首演前若麦想用手机记录，祥子要求按新团的曝光约定做。",
+      "event": "BD-EVT-1013",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": [
+        "SRC-060029"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "要求遵守曝光约定",
+        "target": "BD-CHAR-0010"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1024",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "灯道谢后，爱音想起初次在天文馆见面时灯没向初华自我介绍，于是对她似乎早就认识灯感到疑惑。",
+      "event": "BD-EVT-0151",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": [
+        "SRC-060030"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1025",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "武道馆公演筹备期间，祥子与初华说话时接到警方电话，要她去领因醉酒被带走的清告。",
+      "event": "BD-EVT-1014",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": [
+        "SRC-060031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1026",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在武道馆登台前，祥子检查队友的头发、衣领和表情。",
+      "event": "BD-EVT-1015",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": [
+        "SRC-060032"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1027",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "公开揭面之后，花咲川同学围着海铃用舞台名叫她，立希嫌吵，仍替她拿来了东西。",
+      "event": "BD-EVT-1016",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-060033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1028",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "Ave Mujica 接到巡演宣传工作时，初华同时有 sumimi 的日程，睦因此需要应对部分访问。",
+      "event": "BD-EVT-0208",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-060034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1029",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "仙台散场后祥子与若麦的争执延续到车站，睦就在旁边听见几个人谈能否继续。",
+      "event": "BD-EVT-1017",
+      "revealed_in": "BD-UNIT-0112",
+      "sources": [
+        "SRC-060035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1030",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "学校和演出交错的这段时间里，海铃向立希借课堂笔记。",
+      "event": "BD-EVT-1018",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": [
+        "SRC-060036"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "借课堂笔记",
+        "target": "BD-CHAR-0006"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1031",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "巡演中断后成员分归日常。祥子回到清告住处，重新到呼叫中心工作。",
+      "event": "BD-EVT-0219",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-060037",
+        "SRC-060004"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1032",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "在弹《迷星叫》之前，乐奈先和 Mortis 出去，到 RiNG 吃抹茶芭菲，Mortis 在旁看得高兴。",
+      "event": "BD-EVT-1019",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-060038"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1033",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在被 Mortis 挡住、不能见睦之后，祥子仍到若叶家的栅栏外等待。",
+      "event": "BD-EVT-1020",
+      "revealed_in": "BD-UNIT-0002",
+      "sources": [
+        "SRC-060039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1034",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃把 Mortis 带到自己的住处，让她看睦持琴、移动手的动作，并试着模仿。",
+      "event": "BD-EVT-1021",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": [
+        "SRC-060040"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1035",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "第 8 话把海铃看旧团告别后的嫉妒写成重组 Ave 的动力。柿本访谈进一步把这一改变与她想得到信任联系起来。",
+      "event": "BD-EVT-0236",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": [
+        "SRC-060041",
+        "SRC-060005",
+        "SRC-060006"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1036",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "真奈在身边说话时，初华的注意还停留在手机里的旧账号动态。真奈有没有看到屏幕另无依据。",
+      "event": "BD-EVT-1022",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-060042"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1037",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "看到旧团账号的照片后，初华另外从 MyGO!!!!! 的动态找到爱音并约见。",
+      "event": "BD-EVT-0242",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-060043"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "私下约见",
+        "target": "BD-CHAR-0003"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1038",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "向事务所请求重启未果之后，初华在学校向海铃表示自己想回来做 Ave Mujica，当时立希也在。",
+      "event": "BD-EVT-1023",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-060044"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "表示希望复队",
+        "target": "BD-CHAR-0009"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1039",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "立希把海铃拉进照看 Mortis 的事之后，海铃去了睦的房间，并在随后几天继续去看她。",
+      "event": "BD-EVT-1024",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": [
+        "SRC-060045"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1040",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "初华回到祥子借住过的阁楼，抱着祥子用过的枕头写词。",
+      "event": "BD-EVT-1025",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": [
+        "SRC-060046"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1041",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃告诉祥子，初华没有来排练。",
+      "event": "BD-EVT-1026",
+      "revealed_in": "BD-UNIT-0119",
+      "sources": [
+        "SRC-060047"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "告知缺席",
+        "target": "BD-CHAR-0001"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1042",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在岛上说开后，祥子与初音乘渡轮离岛，再换夜间巴士回东京。",
+      "event": "BD-EVT-1027",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-060048"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1043",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "校内再见时，以初华之名活动的队友用饮料向立希致谢，海铃也在并插话。",
+      "event": "BD-EVT-1028",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-060049"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "向同学致谢",
+        "target": "BD-CHAR-0006"
+      }
+    },
+    {
+      "id": "BD-CLAIM-1044",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "表示会负责演出和乐队运营后，祥子主动向原事务所请求支持。",
+      "event": "BD-EVT-1029",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-060050"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1045",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "第 13 话剧场公演《顔》期间，睦向镜头眨眼。所见动作无法单独确定当时由谁主导。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-060051"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-1046",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "电影前篇补充了乐奈从入学式离开去弹想弹的电吉他的段落。",
+      "event": "BD-EVT-1030",
+      "revealed_in": "BD-UNIT-0821",
+      "sources": [
+        "SRC-060052"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1047",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "演员谈到《prima aurora》补写祥子持续邀请海铃的经过。",
+      "event": "BD-EVT-1031",
+      "revealed_in": "BD-UNIT-0823",
+      "sources": [
+        "SRC-060055",
+        "SRC-060054",
+        "SRC-060053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1048",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "《prima aurora》第二幕里有五人吃饭、祥子接受邀请同去的段落。",
+      "event": "BD-EVT-1032",
+      "revealed_in": "BD-UNIT-0823",
+      "sources": [
+        "SRC-060053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1049",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "《prima aurora》的假面公演中，海铃主动回应台下观众。",
+      "event": "BD-EVT-1033",
+      "revealed_in": "BD-UNIT-0823",
+      "sources": [
+        "SRC-060056",
+        "SRC-060053"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-1050",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "冈田梦以说明，电影呈现时第一幕公演在前，剧情时间则先有第二幕日常，再有第一幕公演。",
+      "event": "BD-EVT-1033",
+      "revealed_in": "BD-UNIT-0823",
+      "sources": [
+        "SRC-060053"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-1001",
+      "at": "BD-EVT-1001",
+      "revealed_in": "BD-UNIT-0005",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060007",
+        "SRC-060001"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-1002",
+      "at": "BD-EVT-0102",
+      "revealed_in": "BD-UNIT-0005",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060008"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-1003",
+      "at": "BD-EVT-1002",
+      "revealed_in": "BD-UNIT-0101",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-1003",
+      "at": "BD-EVT-1002",
+      "revealed_in": "BD-UNIT-0101",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-1006",
+      "at": "BD-EVT-1005",
+      "revealed_in": "BD-UNIT-0102",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-060012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-1007",
+      "at": "BD-EVT-0112",
+      "revealed_in": "BD-UNIT-0102",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-1009",
+      "at": "BD-EVT-1006",
+      "revealed_in": "BD-UNIT-0104",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060015"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-1012",
+      "at": "BD-EVT-1007",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060018"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-1014",
+      "at": "BD-EVT-1008",
+      "revealed_in": "BD-UNIT-0105",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-060020"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-1018",
+      "at": "BD-EVT-0130",
+      "revealed_in": "BD-UNIT-0106",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-060024"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-1021",
+      "at": "BD-EVT-1011",
+      "revealed_in": "BD-UNIT-0108",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-060027"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-1022",
+      "at": "BD-EVT-1012",
+      "revealed_in": "BD-UNIT-0109",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060028"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-1023",
+      "at": "BD-EVT-1013",
+      "revealed_in": "BD-UNIT-0110",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060029"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-1025",
+      "at": "BD-EVT-1014",
+      "revealed_in": "BD-UNIT-0004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-1027",
+      "at": "BD-EVT-1016",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-1027",
+      "at": "BD-EVT-1016",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-1029",
+      "at": "BD-EVT-1017",
+      "revealed_in": "BD-UNIT-0112",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-1030",
+      "at": "BD-EVT-1018",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-1034",
+      "at": "BD-EVT-1021",
+      "revealed_in": "BD-UNIT-0116",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-060040"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-1038",
+      "at": "BD-EVT-1023",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060044"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-1041",
+      "at": "BD-EVT-1026",
+      "revealed_in": "BD-UNIT-0119",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-060047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-1043",
+      "at": "BD-EVT-1028",
+      "revealed_in": "BD-UNIT-0120",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-060049"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-060001",
+      "target": "BD-CLAIM-0006",
+      "note": "Anime Recorder 原页索引与中文转译已找到。转译中的导演解释可定位到第 7 话演出问答，日文原文或制作评论的确切段落仍待核。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-060002",
+      "target": "BD-EVT-0823",
+      "note": "可按声优访谈排序第二幕日常与第一幕公演。原始登记为整部电影的一个映后单元，戏中回忆、插叙和各段本人何时获知仍待用蓝光逐场核对。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-060003",
+      "target": "BD-CLAIM-0301",
+      "note": "终话镜中出现 Mortis。电影若叶睦的表情和活动状态目前没有支持长期由谁主导的直接出处。",
+      "status": "open"
+    }
+  ]
+}

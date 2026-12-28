@@ -1,0 +1,6618 @@
+[
+  {
+    "id": "BTR-MUSIC-00001",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-10-09",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。テレビアニメ片头曲。实体单曲 2022-10-12。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/5e/21/955e2119-0127-4210-d947-5739f7d1c742/mzaf_5734893486571999400.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318551",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/60nwK1iMgnFCznF6FiNfts",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片头",
+        "url": "https://www.youtube.com/watch?v=Yd8kUoB72xU",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00002",
+    "world": "BTR",
+    "title": "ひとりぼっち東京",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "孤身一人的东京"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-10-12",
+    "lyrics": "樋口愛",
+    "composer": "永井正道",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。首发单曲副曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/21/4d/31214d03-4b38-d263-45d9-43d0605c3870/mzaf_7626256341945862508.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318555",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1ZFnNl8O8zd4mef77SAd91",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00003",
+    "world": "BTR",
+    "title": "Distortion!!",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-10-09",
+    "lyrics": "谷口鮪",
+    "composer": "谷口鮪",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。TV 第 1–3 话片尾曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/57/52/315752e5-7985-e132-6228-443b5e4d0096/mzaf_12248143147077507975.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318564",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3l8rIBKJUDQFqQfKvcpQ1w",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片尾",
+        "url": "https://www.youtube.com/watch?v=Xy6lZxoJ4ts",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00004",
+    "world": "BTR",
+    "title": "ひみつ基地",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "秘密基地"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/27/38/57273855-b45d-1566-d207-6e38e48c16d4/mzaf_86025273103452167.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318570",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6P0RocRd21jJxs3E9vQoNH",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00005",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-11-06",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "akkin",
+    "note": "主唱 喜多郁代（長谷川育美）。TV 第 5 话试演、第 8 话 STARRY 演出。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/5c/99/d95c9928-7a84-80d8-f666-9e139bb55618/mzaf_3451712062174813596.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318765",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1rgncjmlpHMP3DBhpagyVb",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=B7BxrAAXl94",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00006",
+    "world": "BTR",
+    "title": "ラブソングが歌えない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "唱不出情歌"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "ZAQ",
+    "composer": "塚田耕平",
+    "arranger": "akkin",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/15/57/de/1557de36-ecad-2ee4-6cd5-a86e449fec0c/mzaf_12204809330958986952.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318775",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5e9Pocvg3lRkVAsAKeiNio",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00007",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-11-27",
+    "lyrics": "樋口愛",
+    "composer": "草野華余子",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。TV 第 6 话为路演器乐，第 8 话为 STARRY 演唱。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/14/ee/e614ee3e-a305-11a1-4fdf-8d269df33381/mzaf_9456356230410638930.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318780",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4Ji17AjAdjf83FsIDcXe0J",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=L2i0i9gWE00",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00008",
+    "world": "BTR",
+    "title": "カラカラ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-10-30",
+    "lyrics": "中嶋イッキュウ",
+    "composer": "中嶋イッキュウ",
+    "arranger": "三井律郎",
+    "note": "主唱 山田リョウ（水野朔）。TV 第 4–7 话片尾曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/e5/95/08e5955b-5e35-810a-af21-c5ea627b9e62/mzaf_14523279170137656585.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318783",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1ofAXq6xfHjn6ZUxdsY3YW",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片尾",
+        "url": "https://www.youtube.com/watch?v=MTPiaDzacSI",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00009",
+    "world": "BTR",
+    "title": "小さな海",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "小小的海"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/0f/47/490f47ea-7091-c05b-f00b-e1b182dc1f90/mzaf_15407234873314910124.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318876",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/54SWXjFN2XYo3G5YiNSCqd",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00010",
+    "world": "BTR",
+    "title": "なにが悪い",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-11-27",
+    "lyrics": "北澤ゆうほ",
+    "composer": "北澤ゆうほ",
+    "arranger": "三井律郎",
+    "note": "主唱 伊地知虹夏（鈴代紗弓）。TV 第 8–11 话片尾曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c6/7d/49/c67d49a9-b08b-d5c3-5a20-30770b32aeef/mzaf_1177679356616256059.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318881",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2Ifn0MXm7x9ddBQPUabV9a",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方无字幕片尾",
+        "url": "https://www.youtube.com/watch?v=3ijkvUYwJhU",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00011",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "休想忘记"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。TV 第 12 话秀华祭第一首。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/63/b0/ca63b000-b910-7717-278f-3e1885407ca8/mzaf_5319354686321300295.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318882",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5ISHFvPLUqKz2JfDRtwnb2",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=gX9m-rCtSqc",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00012",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "若能化作星座"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。TV 第 12 话秀华祭第二首。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/1d/2e/6c1d2e47-1a3d-ac8a-19d2-a5ab01a4fecf/mzaf_4077582503102929951.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318884",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1iNhNmEwrd2TP4XrV7pQBI",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=wSTbdqo-j74",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00013",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/a9/52/f5a95294-1723-eb2a-50e1-eee2472c6913/mzaf_4929718209793094683.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318889",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2qdPWFrknWyLXYIPpbtAgD",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00014",
+    "world": "BTR",
+    "title": "転がる岩、君に朝が降る",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [
+      "翻滚的岩石，清晨降临到你身边"
+    ],
+    "version": "",
+    "release": "結束バンド",
+    "date": "2022-12-25",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文",
+    "arranger": "三井律郎",
+    "note": "主唱 後藤ひとり（青山吉能）。TV 第 12 话片尾。翻唱 ASIAN KUNG-FU GENERATION。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/67/7b/94677b38-154d-9e8c-11dd-fec9b8419eeb/mzaf_15700298817702070953.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1657318890",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6wH2RsJUO8oypx8c5PG0bP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4812",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00015",
+    "world": "BTR",
+    "title": "光の中へ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "走进光中",
+      "向着光"
+    ],
+    "version": "",
+    "release": "光の中へ",
+    "date": "2023-05-22",
+    "lyrics": "藤森元生",
+    "composer": "藤森元生",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/de/e1/eb/dee1ebb9-6c0e-7913-2f6e-f14e5e95fc27/mzaf_17949252446728541488.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1685194940",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=62923",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=29t3pJd75XU",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00016",
+    "world": "BTR",
+    "title": "青い春と西の空",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青色春天与西边的天空"
+    ],
+    "version": "",
+    "release": "光の中へ",
+    "date": "2023-05-22",
+    "lyrics": "樋口愛",
+    "composer": "南田健吾",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/7f/c6/877fc65a-fbea-3550-c45a-0a349d6998af/mzaf_12243401199868210712.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1685194942",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=62923",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00017",
+    "world": "BTR",
+    "title": "月並みに輝け",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "平凡地闪耀吧"
+    ],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-06-09",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。剧场总集编前篇片头。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/70/5c/a6705c33-ebdf-78bd-ce10-5d54e807ed73/mzaf_10207518281308685421.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525329",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=anCp-VnUQtM",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00018",
+    "world": "BTR",
+    "title": "今、僕、アンダーグラウンドから",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-06-09",
+    "lyrics": "北澤ゆうほ",
+    "composer": "北澤ゆうほ",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。剧场总集编前篇片尾。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/78/c3/d1/78c3d164-1f3a-96d9-e555-6043776dc29e/mzaf_1716431183313068052.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525332",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00019",
+    "world": "BTR",
+    "title": "ドッペルゲンガー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "二重身"
+    ],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-08-11",
+    "lyrics": "樋口愛",
+    "composer": "飛内将大",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。剧场总集编后篇片头。后篇补出 STARRY 台风场第三首。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9a/19/67/9a196776-1042-e365-a5dd-1a5cabb65e5d/mzaf_8294460973162649945.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525333",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 Lyric Video",
+        "url": "https://www.youtube.com/watch?v=776pBhZ3oO0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00020",
+    "world": "BTR",
+    "title": "僕と三原色",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "我与三原色"
+    ],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-08-14",
+    "lyrics": "樋口愛",
+    "composer": "飛内将大",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。い・ろ・は・す联动曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b9/3e/93/b93e9351-5df9-b822-ae13-adc11f3d01ea/mzaf_8877883855655534641.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525334",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方「い・ろ・は・す」联动影片",
+        "url": "https://www.youtube.com/watch?v=H27Vs4kjyB0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00021",
+    "world": "BTR",
+    "title": "秒針少女",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "秒针少女"
+    ],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-08-14",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/9b/77/3c9b776e-4d58-66e5-e31f-d039f2220c97/mzaf_1076848941482724053.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525335",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00022",
+    "world": "BTR",
+    "title": "Re:Re:",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [],
+    "version": "",
+    "release": "Re:結束バンド",
+    "date": "2024-08-11",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文、山田貴洋",
+    "arranger": "三井律郎",
+    "note": "主唱 後藤ひとり（青山吉能）。剧场总集编后篇片尾。翻唱 ASIAN KUNG-FU GENERATION。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/40/88/93408813-fe4f-722a-89ad-0edab6392682/mzaf_7656634569888780862.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759525336",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=5121",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00023",
+    "world": "BTR",
+    "title": "milky way",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "We will",
+    "date": "2024-09-06",
+    "lyrics": "石原慎也（Saucy Dog）",
+    "composer": "石原慎也",
+    "arranger": "三井律郎",
+    "note": "主唱 喜多郁代（長谷川育美）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/58/12/035812b9-5a54-84d4-4e23-ceaf9d61e3a3/mzaf_11090048742127523948.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1765078732",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3lKpFtBHX0Q17ABO380mhv",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/news/detail/?id=66107",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 RELEASE MOVIE",
+        "url": "https://www.youtube.com/watch?v=oJWyMjjA3jE",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00024",
+    "world": "BTR",
+    "title": "惑う星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "迷惑之星"
+    ],
+    "version": "",
+    "release": "We will",
+    "date": "2024-09-06",
+    "lyrics": "大木伸夫（ACIDMAN）",
+    "composer": "大木伸夫",
+    "arranger": "三井律郎",
+    "note": "主唱 山田リョウ（水野朔）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/b6/f4/95b6f406-49f7-5eb1-a3c1-1fa8936f6c6c/mzaf_9959292543209172813.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1765078740",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4iWnWYDtg7ITUoNh6OjJUz",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/news/detail/?id=66107",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 RELEASE MOVIE",
+        "url": "https://www.youtube.com/watch?v=DIpPHFwKIFg",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00025",
+    "world": "BTR",
+    "title": "UNITE",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "",
+    "release": "We will",
+    "date": "2024-09-06",
+    "lyrics": "GEN",
+    "composer": "04 Limited Sazabys",
+    "arranger": "akkin",
+    "note": "主唱 伊地知虹夏（鈴代紗弓）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/78/3b/7b783b4a-835e-9dbc-1c60-6e7be8a161fb/mzaf_2558807199088609801.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1765078742",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1alnCCvoaTx5r0IhqXU3Ru",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/news/detail/?id=66107",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 RELEASE MOVIE",
+        "url": "https://www.youtube.com/watch?v=G7iXrb-nE-0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00026",
+    "world": "BTR",
+    "title": "夢を束ねて",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "把梦想束在一起"
+    ],
+    "version": "",
+    "release": "We will",
+    "date": "2024-09-06",
+    "lyrics": "佐藤千亜妃",
+    "composer": "佐藤千亜妃",
+    "arranger": "三井律郎",
+    "note": "主唱 後藤ひとり（青山吉能）。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/bf/4a/77bf4a88-8ed9-54de-71e7-b77023e4cef6/mzaf_15659035579816375698.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1765078744",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2Tc6Yq6HAjFU0OORD3b8w2",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/news/detail/?id=66107",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "官方 RELEASE MOVIE",
+        "url": "https://www.youtube.com/watch?v=wYsZlEsXP4E",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00027",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "Instrumental",
+    "release": "青春コンプレックス",
+    "date": "2022-10-12",
+    "lyrics": "",
+    "composer": "音羽-otoha-",
+    "arranger": "三井律郎",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/f0/93/14f0931a-4e8c-d3fe-10e9-17da51545659/mzaf_1256140103715025194.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1646020680",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4785",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00028",
+    "world": "BTR",
+    "title": "ひとりぼっち東京",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "孤身一人的东京"
+    ],
+    "version": "Instrumental",
+    "release": "青春コンプレックス",
+    "date": "2022-10-12",
+    "lyrics": "",
+    "composer": "永井正道",
+    "arranger": "三井律郎",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/99/87/ef/9987ef12-90e3-431a-d77a-40a9dabe4040/mzaf_6040210219750373470.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1646020681",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/products/detail/?id=4785",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00029",
+    "world": "BTR",
+    "title": "光の中へ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "走进光中",
+      "向着光"
+    ],
+    "version": "Instrumental",
+    "release": "光の中へ",
+    "date": "2023-05-22",
+    "lyrics": "",
+    "composer": "藤森元生",
+    "arranger": "三井律郎",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/9c/91/c49c912c-7573-c9b9-5d8d-b28f998dffc8/mzaf_8899508875266636192.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1685194946",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=62923",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00030",
+    "world": "BTR",
+    "title": "青い春と西の空",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青色春天与西边的天空"
+    ],
+    "version": "Instrumental",
+    "release": "光の中へ",
+    "date": "2023-05-22",
+    "lyrics": "",
+    "composer": "南田健吾",
+    "arranger": "三井律郎",
+    "note": "",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/52/c8/e052c820-e70e-ce82-52fe-8c2be9396648/mzaf_6630900662575125603.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1685194948",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=62923",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00031",
+    "world": "BTR",
+    "title": "Distortion!!",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.3 特典CD",
+    "date": "2023-02-22",
+    "lyrics": "",
+    "composer": "谷口鮪",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol3.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00032",
+    "world": "BTR",
+    "title": "カラカラ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.3 特典CD",
+    "date": "2023-02-22",
+    "lyrics": "",
+    "composer": "中嶋イッキュウ",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol3.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00033",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "Anime Ver.（第 5 话试演）",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.3 特典CD",
+    "date": "2023-02-22",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "akkin",
+    "note": "STARRY 试演影像。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol3.html",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 5 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=p010N38zFrA",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00034",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "路演 Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.3 特典CD",
+    "date": "2023-02-22",
+    "lyrics": "",
+    "composer": "草野華余子",
+    "arranger": "三井律郎",
+    "note": "第 6 话，广井菊理与后藤一里在金泽八景路演。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol3.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00035",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "Anime Ver.（第 8 话 STARRY）",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.4 特典CD",
+    "date": "2023-03-22",
+    "lyrics": "樋口愛",
+    "composer": "草野華余子",
+    "arranger": "三井律郎",
+    "note": "第 8 话。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol4.html",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 8 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=5tc14WHUoMw",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00036",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.4 特典CD",
+    "date": "2023-03-22",
+    "lyrics": "",
+    "composer": "草野華余子",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol4.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00037",
+    "world": "BTR",
+    "title": "なにが悪い",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.4 特典CD",
+    "date": "2023-03-22",
+    "lyrics": "",
+    "composer": "北澤ゆうほ",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol4.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00038",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "休想忘记"
+    ],
+    "version": "Anime Ver.（秀華祭）",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.6 特典CD",
+    "date": "2023-05-24",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "三井律郎",
+    "note": "第 12 话。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol6.html",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 12 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=f4i6Pi2KQh0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00039",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "若能化作星座"
+    ],
+    "version": "Anime Ver.（秀華祭）",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.6 特典CD",
+    "date": "2023-05-24",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "三井律郎",
+    "note": "第 12 话。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol6.html",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 12 话官方演出画面",
+        "url": "https://www.youtube.com/watch?v=fJh5UeiULZs",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00040",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "休想忘记"
+    ],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.6 特典CD",
+    "date": "2023-05-24",
+    "lyrics": "",
+    "composer": "吉岡大地",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol6.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00041",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "若能化作星座"
+    ],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.6 特典CD",
+    "date": "2023-05-24",
+    "lyrics": "",
+    "composer": "内藤英雅",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol6.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00042",
+    "world": "BTR",
+    "title": "転がる岩、君に朝が降る",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [
+      "翻滚的岩石，清晨降临到你身边"
+    ],
+    "version": "Instrumental",
+    "release": "ぼっち・ざ・ろっく！ Blu-ray/DVD Vol.6 特典CD",
+    "date": "2023-05-24",
+    "lyrics": "",
+    "composer": "後藤正文",
+    "arranger": "三井律郎",
+    "note": "电视碟片特典。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/bddvd/vol6.html",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00043",
+    "world": "BTR",
+    "title": "ワタシダケユウレイ",
+    "artist": "SICK HACK",
+    "category": "原创",
+    "aliases": [
+      "只有我是幽灵",
+      "只有我看得见的幽灵"
+    ],
+    "version": "",
+    "release": "ワタシダケユウレイ",
+    "date": "2023-04-26",
+    "lyrics": "西田圭稀",
+    "composer": "安谷屋光生",
+    "arranger": "akkin",
+    "note": "第 10 话，广井菊理（千本木彩花）。2023-04-26 首载第 5 卷特典 CD，2024-08-11 开放数字配信。",
+    "songIds": [
+      "BTR-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/55/2f/46552f3f-ba95-cf19-6755-b46d6a047344/mzaf_6806113776914181416.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759548187",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65945",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00044",
+    "world": "BTR",
+    "title": "ワタシダケユウレイ",
+    "artist": "SICK HACK",
+    "category": "原创",
+    "aliases": [
+      "只有我是幽灵",
+      "只有我看得见的幽灵"
+    ],
+    "version": "Instrumental",
+    "release": "ワタシダケユウレイ",
+    "date": "2023-04-26",
+    "lyrics": "",
+    "composer": "安谷屋光生",
+    "arranger": "akkin",
+    "note": "第 10 话，广井菊理（千本木彩花）。2023-04-26 首载第 5 卷特典 CD，2024-08-11 开放数字配信。",
+    "songIds": [
+      "BTR-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/47/e6/ca/47e6ca81-ff6a-d8f5-b7df-58749db1d813/mzaf_4059324483285653132.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1759548190",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65945",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00045",
+    "world": "BTR",
+    "title": "Cagayake!GIRLS",
+    "artist": "喜多郁代",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "Kirara Tribute 角色演唱",
+    "release": "きらら トリビュート コレクション「結束バンドの歌ってみた」",
+    "date": "2024-12-25",
+    "lyrics": "大森祥子",
+    "composer": "Tom-H@ck",
+    "arranger": "細見遼太郎",
+    "note": "喜多郁代（長谷川育美）翻唱《轻音少女》的片头曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/79/72/fb797287-2d01-2d16-b8cb-544ac728dfcc/mzaf_10202873885662039142.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1785804387",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/info/?article_id=66417",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00046",
+    "world": "BTR",
+    "title": "Daydream café",
+    "artist": "山田リョウ",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "Kirara Tribute 角色演唱",
+    "release": "きらら トリビュート コレクション「結束バンドの歌ってみた」",
+    "date": "2024-12-25",
+    "lyrics": "畑亜貴",
+    "composer": "大久保薫",
+    "arranger": "岡村大輔",
+    "note": "山田リョウ（水野朔）翻唱《请问您今天要来点兔子吗？》的片头曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/be/30/6abe30ec-3539-923d-87d0-1c3bd702ed68/mzaf_7770667457844319547.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1785804388",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/info/?article_id=66417",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00047",
+    "world": "BTR",
+    "title": "キルミーのベイベー！",
+    "artist": "後藤ひとり",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "Kirara Tribute 角色演唱",
+    "release": "きらら トリビュート コレクション「結束バンドの歌ってみた」",
+    "date": "2024-12-25",
+    "lyrics": "藤本功一",
+    "composer": "EXPO",
+    "arranger": "Pan",
+    "note": "後藤ひとり（青山吉能）翻唱《爱杀宝贝》的片头曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/00/fa/9e00fa65-9f05-4144-275c-7ec1138d552d/mzaf_3102475304562171567.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1785804389",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/info/?article_id=66417",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00048",
+    "world": "BTR",
+    "title": "SHINY DAYS",
+    "artist": "伊地知虹夏",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "Kirara Tribute 角色演唱",
+    "release": "きらら トリビュート コレクション「結束バンドの歌ってみた」",
+    "date": "2024-12-25",
+    "lyrics": "永塚健登",
+    "composer": "新田目翔",
+    "arranger": "秋田涼一",
+    "note": "伊地知虹夏（鈴代紗弓）翻唱《摇曳露营△》的片头曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/f9/ab/cdf9ab8d-7de2-ff02-d56a-428e38813d1b/mzaf_7600922932294757328.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1785804390",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/info/?article_id=66417",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00049",
+    "world": "BTR",
+    "title": "Won(*3*)Chu KissMe!",
+    "artist": "喜多郁代",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "Kirara Tribute 角色演唱",
+    "release": "きらら トリビュート コレクション「結束バンドの歌ってみた」",
+    "date": "2024-12-25",
+    "lyrics": "Funta3",
+    "composer": "Funta7",
+    "arranger": "赤山コウ",
+    "note": "喜多郁代（長谷川育美）翻唱《樱 Trick》的片头曲。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/6f/ee/a76feec9-20e0-11ab-36f8-74af16305e75/mzaf_13707734239318021492.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1785804391",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/info/?article_id=66417",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00050",
+    "world": "BTR",
+    "title": "ふらふら",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/be/f4/dbbef4d2-b88e-f922-7250-cfe3c1c68544/mzaf_327004442545270087.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836923",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2ni9SdP7HN6AFDaoJBMO4o",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00051",
+    "world": "BTR",
+    "title": "来世でがんばります",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/60/58/a2/6058a2c7-1b2a-52ae-eadf-df934b99d560/mzaf_13649307874372985676.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836927",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3o1KJqgLoPNKrzRbfXtq00",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00052",
+    "world": "BTR",
+    "title": "社会が怖い",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/e6/7d/e0e67d9b-6ab2-c923-5f85-9969127e431e/mzaf_440484765709184757.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836929",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/03rJ9SxJnko1mSp8RrxN9n",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00053",
+    "world": "BTR",
+    "title": "もうダメだ……",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/85/7d/b2/857db27f-d72b-991b-791f-a4567d11e562/mzaf_435395885121990313.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836930",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5Dvxr7rNVAHydNsMus1PjV",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00054",
+    "world": "BTR",
+    "title": "ぺっぺけぺー",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e3/63/a8/e363a86b-244c-6f81-ae5c-aee8d6c84aaf/mzaf_6202313642966807243.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836937",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5Smil76gJLpZCGAE2dD9qT",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00055",
+    "world": "BTR",
+    "title": "案外いけるかも!?",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/3d/11/8c3d1184-1596-785a-ec40-68d48615cb40/mzaf_17220828417374655068.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836940",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3mpNiGENfMjesZgHtlf3Bd",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00056",
+    "world": "BTR",
+    "title": "今日は帰ります",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/07/8c/43078c56-0b04-ec50-7569-51a9435238ae/mzaf_17054110359569275752.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836941",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/12SdN6w10651Sqj2SdkA1S",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00057",
+    "world": "BTR",
+    "title": "あ、あの……",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/eb/ad/f6ebade8-9795-0767-5132-f29603638289/mzaf_11410279494254409738.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836944",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0XtHNc4vdwZLgRHS9z9dMP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00058",
+    "world": "BTR",
+    "title": "魔境",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/ff/ec/eaffec3a-9754-adb6-bad7-62f593d046fe/mzaf_7044556283198111126.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747836947",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2uwckC3kbTPsUtbL32027f",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00059",
+    "world": "BTR",
+    "title": "炎のろっく「乙」",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ae/43/0a/ae430ae6-44d9-7d8c-00f7-901edd1bc36a/mzaf_7788955240457269692.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837099",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/17K6jRiic1uPrDRx0LQw9m",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00060",
+    "world": "BTR",
+    "title": "炎のろっく「突」",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/c3/c5/5dc3c557-4e35-2283-cbf3-43dc8921658f/mzaf_2975443747155389127.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837100",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2Ws2k3scrF80u5soAaCnQ7",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00061",
+    "world": "BTR",
+    "title": "だいじょうぶかな……?",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/24/99/982499b0-f159-10db-d79a-1a70b672152f/mzaf_6018202606066302696.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837101",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/02qjZmzf95Aez95YMglu76",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00062",
+    "world": "BTR",
+    "title": "無敵のギターヒーロー",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/3f/84/2a3f8450-8d30-38fd-38db-f65c098b2af2/mzaf_8134140556665922924.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837104",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3O4rEzIxgxg3ghuwDeYdPI",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00063",
+    "world": "BTR",
+    "title": "うんばっは!",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f4/21/68/f421681d-cc3f-1f34-e4ce-638d9117b34f/mzaf_17700779469699985929.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837107",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5DpTzGS31kAC9jucGHBDdv",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00064",
+    "world": "BTR",
+    "title": "き、きまずい……",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/f9/77/81f97727-406a-3125-f7dc-700912ca7212/mzaf_14329204447371165031.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837108",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2Bn6aMvmux6ZzJKkYiydEi",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00065",
+    "world": "BTR",
+    "title": "ノルマ",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/e9/6c/3fe96cae-9859-2118-761a-ed4f21d312c3/mzaf_4615432997250488062.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837112",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4btI3Heu8rad5OarNd5HDh",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00066",
+    "world": "BTR",
+    "title": "よくわからない",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/fc/3a/e8fc3a3a-5aef-5be5-e6ba-b1d83068aa6e/mzaf_4050638734509194885.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837115",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2kzxyMvAKmEazzzI7rJjp7",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00067",
+    "world": "BTR",
+    "title": "なんだかとても眠いんだ",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/28/aa/d028aa65-5c52-5a10-bb35-3f57a61bf722/mzaf_7268394354687328712.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837118",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4sp33mO3GmufAKsPpNym2Z",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00068",
+    "world": "BTR",
+    "title": "陰キャの果て",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/35/91/96359163-77a6-46cf-d515-8bb753476198/mzaf_3469580168267540440.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837119",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4GWRv50VqrJ0ffUrEloPvP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00069",
+    "world": "BTR",
+    "title": "努力はしました",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a1/27/7aa127f0-6fa9-ddb1-1b74-69a54902b0d8/mzaf_6613740342475746907.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837126",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7nXvLrd3xioSot3Az2HmkT",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00070",
+    "world": "BTR",
+    "title": "今日も勤労",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/0c/d5/c70cd592-5316-8e28-708e-08bec455cac8/mzaf_172919325572679114.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837128",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2QpI98ni7XCEQSuduHpmdI",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00071",
+    "world": "BTR",
+    "title": "逃げたい逃げたい",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/9a/b7/fb9ab703-3099-ced7-afca-ee8b19634a10/mzaf_13961195409600642206.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837429",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/302OCr5NZ4nikjXijQKLeM",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00072",
+    "world": "BTR",
+    "title": "嫌ぁああああ",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/93/35/89933516-f139-0d12-8f34-bf2140609176/mzaf_3775417234166178107.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837433",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0V9xC0QNghxoYlZHTaI7aJ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00073",
+    "world": "BTR",
+    "title": "殻",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "安谷屋光生",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/71/7e/4b717e72-f398-5718-17ad-06c295e54926/mzaf_13675184049875962352.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837441",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0CQ9JkrR5M9hh0aCM2rmAf",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00074",
+    "world": "BTR",
+    "title": "押入れより愛をこめて",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "はまじあき",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。第 1 话在壁橱独唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e1/68/9f/e1689ff4-e9b8-145a-745c-d85395b33a66/mzaf_6158316898350474586.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837442",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1PJr6r1W2IfYyK5OEgktGs",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      },
+      {
+        "kind": "MV",
+        "label": "第 1 话官方短片",
+        "url": "https://www.youtube.com/watch?v=PngBDlzOtlg",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00075",
+    "world": "BTR",
+    "title": "風邪ひけの唄",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。第 2 话打工前。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ca/4c/5c/ca4c5c28-1fea-2d6a-303c-bed1751ab135/mzaf_16223089204087823865.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837443",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2Q4CN1AQEQY2X2Gzj2JYGf",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00076",
+    "world": "BTR",
+    "title": "カクテルの唄",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "はまじあき",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。第 2 话。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/ae/12/ddae12ee-5c7f-a2ac-4216-19d600e4f63f/mzaf_2562596446578059669.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837445",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/20WX5WmbJDxPOlYBVbqd33",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00077",
+    "world": "BTR",
+    "title": "ダブル黒歴史ぼっち弾き語りversion",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "はまじあき",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。第 3 话在学校独唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/db/3f/63db3fd2-5ab0-90ea-b798-1665b8685246/mzaf_6359206326953509470.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837446",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5p9juO9ObmqcmoZHOKpLzH",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00078",
+    "world": "BTR",
+    "title": "その日入った新人より使えないダメバイトのエレジー",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。分话索引定位于第 3 话。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/da/08/40da081d-0787-0362-5c5c-db4c06ccd4b8/mzaf_17405043568413196410.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837448",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6OSaJzkkyMcFRvBzLpRkY4",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00079",
+    "world": "BTR",
+    "title": "ギターは友達",
+    "artist": "後藤ひとり",
+    "category": "角色歌",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2022-12-28",
+    "lyrics": "吉田恵里香",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.1。两卷合包于 2024-06-09 数字配信。青山吉能演唱。第 6 话开头回顾中的演出。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/6d/d2/306dd2df-6050-bf60-8685-a545e3c8f019/mzaf_11075723422738849925.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837449",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1ug8HmCg0VklCW8Fdri9CA",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00080",
+    "world": "BTR",
+    "title": "胞子の舞",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/5b/cc/6f5bcc8e-8141-8fc9-e574-b9cf9fa5677e/mzaf_14999240166867856273.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837450",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1jyxvRGTSq7b2geOX5RjVq",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00081",
+    "world": "BTR",
+    "title": "ギタ男のよくわかるひとり講座",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/88/5c/be885cbc-f4c5-73bc-34de-649143b41da5/mzaf_5536868963900792742.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837451",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3v3Fho6FUaSirnNy37YctC",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00082",
+    "world": "BTR",
+    "title": "トロピカルラブフォーエバー",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/7f/38/277f3853-405c-a5dd-d7ef-666522fdcb52/mzaf_5560284701410279881.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837452",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3tzYJ5k73zfbxJnqB2EUGx",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00083",
+    "world": "BTR",
+    "title": "ギタ男の前回までのあらすじ",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f7/c5/80/f7c58016-3e40-91f9-5e5b-c819c57b5e72/mzaf_3971373275601136670.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837453",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7o25aG4NpnnsYfDChvn9lx",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00084",
+    "world": "BTR",
+    "title": "うきうき現実世界",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/bf/04/29bf0403-82a2-09c2-e96d-40aa2af97712/mzaf_14356385210930490596.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837455",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6n3XXt3vDLHe5sElNolLBZ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00085",
+    "world": "BTR",
+    "title": "下北沢は良い所",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5d/cb/14/5dcb148a-30a2-c7af-3110-a7cfd07793a7/mzaf_12567001155710169642.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837699",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/15zDQLZxr4FfD3e8tJ5PON",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00086",
+    "world": "BTR",
+    "title": "ひとり好き",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/64/15/1c/64151c77-ef07-831b-e86b-75e3620b09fc/mzaf_2294505406543408091.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837701",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2qmcxcs6D86huVYwEweMbf",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00087",
+    "world": "BTR",
+    "title": "私なんか",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5f/fe/cd/5ffecdd1-9a49-58ea-e836-48e151ab8cde/mzaf_4040178125498816506.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837708",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4oHQ2J0PGjoUU0J6cOjK1N",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00088",
+    "world": "BTR",
+    "title": "あ、ありがとうございます",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7a/64/04/7a64049a-74d9-339f-645a-3dcbc4f9075a/mzaf_2140168239150963843.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837713",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6hnaJBZHsmVYC5B3bKrTGK",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00089",
+    "world": "BTR",
+    "title": "1000歩くらい前進",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/58/4e/34584e6b-e414-b00c-48cb-a147633c305e/mzaf_4151191045612987600.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837714",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6zFMvUZxO6HsZg19LG9lAS",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00090",
+    "world": "BTR",
+    "title": "江の島の思い出",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/4b/8e/c34b8e44-2453-c20d-3d5f-e2317bfbe183/mzaf_13131304851367502740.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837821",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4vmgJpOo9RDtx6pv5EHfdw",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00091",
+    "world": "BTR",
+    "title": "限界決壊",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a9/2e/72/a92e7218-5a2e-217b-22f1-f0566d6855ac/mzaf_14755893911215505292.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837830",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2OXWIgh4lDmMc5fU3q4DGP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00092",
+    "world": "BTR",
+    "title": "みんなとなら",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c4/ae/61/c4ae6169-e1cb-4eb3-8dec-44e4c61b1770/mzaf_11923800985496480775.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837835",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2qvhkgNQhNynK5kvyjiSYX",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00093",
+    "world": "BTR",
+    "title": "夢",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/6e/7d/936e7da8-8386-16fb-ca3b-e29daa0cf112/mzaf_10171350180499725987.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837838",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3CpmFdLfCK77SwCFvU4aGE",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00094",
+    "world": "BTR",
+    "title": "やさしいな……",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/ac/38/caac384d-3529-a20b-0772-0e0893bb9cf8/mzaf_9666126518627038854.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747837844",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/01RKY2dzm5Lz0n2PuUQEvC",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00095",
+    "world": "BTR",
+    "title": "憧れの",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/d5/39/dfd539a1-9182-a066-6f60-4038d165f82b/mzaf_8040960369995630789.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838029",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6BNfOYX4HQgfSIxnB8BbYx",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00096",
+    "world": "BTR",
+    "title": "陰キャでごめんなさい",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/a9/64/cba964ab-d4b5-d59a-4bfd-915557aea992/mzaf_4479720891057187865.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838030",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0wEScaf3ofwdOicDRkn8Uh",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00097",
+    "world": "BTR",
+    "title": "しっかり結束バンド",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/db/a1/21dba13b-8a0f-20ba-495d-204ea7883ab3/mzaf_1471703289714198879.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838034",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1LYbw804pbUzsyG1OvcD5Y",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00098",
+    "world": "BTR",
+    "title": "結束しないバンド",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bb/f7/c7/bbf7c793-4eef-2a2d-6318-49409a66d19b/mzaf_4096798199665301900.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838036",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/615TZBvxQpI7i3X5geK7Ci",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00099",
+    "world": "BTR",
+    "title": "ゆるめの結束バンド",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/bc/d5/ccbcd510-6908-2fc0-e573-3f666ce7efd2/mzaf_13781757977177744715.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838047",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7ljEV6BxwZDGzZvv7aHXvY",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00100",
+    "world": "BTR",
+    "title": "ほのぼの結束バンド",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5a/ef/a0/5aefa06c-33eb-3a80-9be8-38b3363233f6/mzaf_1518958296806018569.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838048",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1jkf6Fd5n7Ny8cot02OKPi",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00101",
+    "world": "BTR",
+    "title": "ガンガン結束バンド",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/e6/08/fbe608a0-cb35-7d6a-95b1-1421702a1378/mzaf_1615964503627339845.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838056",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/7qmzbt21ctMXUQPu7Hz5yr",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00102",
+    "world": "BTR",
+    "title": "見てください!",
+    "artist": "菊谷知樹",
+    "category": "原声",
+    "aliases": [],
+    "version": "",
+    "release": "TVアニメ「ぼっち・ざ・ろっく！」オリジナルサウンドトラック",
+    "date": "2023-01-25",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "电视动画原声 Vol.2。两卷合包于 2024-06-09 数字配信。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d6/dd/3d/d6dd3d97-afb9-4d6f-a643-6e19268cd5c5/mzaf_4156544527075911714.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1747838120",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/38VYxH4PuLmcx3o9for6hA",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=65515",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00103",
+    "world": "BTR",
+    "title": "ひとりぼっち東京",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "孤身一人的东京"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "樋口愛",
+    "composer": "永井正道",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/3b/67/773b67dd-7fa1-75f0-895f-5a7da872955e/mzaf_9200587215170680563.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006558",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00104",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/e8/7b/b3e87bc3-cf7c-2301-e38d-da6e6f8a355b/mzaf_1148285015274175168.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006559",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "恒星官方现场",
+        "url": "https://www.youtube.com/watch?v=kdG3b-Ofhyg",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00105",
+    "world": "BTR",
+    "title": "ラブソングが歌えない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "唱不出情歌"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "ZAQ",
+    "composer": "塚田耕平",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/a9/65/bea96537-e710-a6d2-8a5b-8ef3774870b5/mzaf_16433127694870568520.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006560",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00106",
+    "world": "BTR",
+    "title": "Distortion!!",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "谷口鮪",
+    "composer": "谷口鮪",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/95/11/47/951147e6-051c-44da-3536-782e10d4df96/mzaf_18149442233413474485.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006562",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00107",
+    "world": "BTR",
+    "title": "ひみつ基地",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "秘密基地"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f1/7f/e7/f17fe751-b6fb-f98e-8629-31c0e7109933/mzaf_713518471008682692.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006564",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00108",
+    "world": "BTR",
+    "title": "カラカラ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "中嶋イッキュウ",
+    "composer": "中嶋イッキュウ",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/ff/c7/c3ffc7b9-657d-6f72-0563-2b8b22bbd8a3/mzaf_1639426535429001508.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006565",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00109",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "樋口愛",
+    "composer": "草野華余子",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/4b/5e/7a4b5e9c-9f55-71ec-93c4-e2d9751165cc/mzaf_9579423232814218715.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006568",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00110",
+    "world": "BTR",
+    "title": "小さな海",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "小小的海"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/d6/d5/f9d6d581-1ab5-bd79-a940-82b186f5174d/mzaf_8810729689858016929.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006569",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00111",
+    "world": "BTR",
+    "title": "なにが悪い",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "北澤ゆうほ",
+    "composer": "北澤ゆうほ",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4b/78/4d/4b784d90-30d4-30f1-898d-1cf7c9d879a4/mzaf_114980496222989668.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006570",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00112",
+    "world": "BTR",
+    "title": "青い春と西の空",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青色春天与西边的天空"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "樋口愛",
+    "composer": "南田健吾",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c7/7c/27/c77c27fd-344d-780c-9770-71d25bc51aa4/mzaf_6051926334918137790.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006572",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00113",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "休想忘记"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/90/0c/f4900ce5-6a64-1227-25a8-b53db9fb034b/mzaf_13938889834752230980.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006573",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00114",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "若能化作星座"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/d0/74/d1d0746e-1c90-ef1c-c9c2-16d836e69df6/mzaf_15638938014084518237.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006574",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00115",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/ca/41/acca4124-076c-d81d-a888-aadeb7b001cf/mzaf_6067545903380393881.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006699",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00116",
+    "world": "BTR",
+    "title": "転がる岩、君に朝が降る",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [
+      "翻滚的岩石，清晨降临到你身边"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1c/e1/c2/1ce1c218-14c0-6375-8d5e-30040c5ce9cb/mzaf_5874474276162524816.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006703",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00117",
+    "world": "BTR",
+    "title": "光の中へ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "走进光中",
+      "向着光"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "藤森元生",
+    "composer": "藤森元生",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/2a/1c/222a1c69-3f30-7fde-0a5a-9c3cd742a81a/mzaf_17333557983208868081.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006704",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00118",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "恒星 Live",
+    "release": "結束バンドLIVE-恒星- at Zepp Haneda（TOKYO）",
+    "date": "2024-01-18",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2023-05-21 东京 Zepp Haneda。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/bf/b4/aabfb489-812a-a85a-afcc-95f779d8d25d/mzaf_6757458630280481552.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1723006705",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/discography/?article_id=kessoku_live_kousei",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00119",
+    "world": "BTR",
+    "title": "私なんか",
+    "artist": "結束バンド",
+    "category": "原声",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "",
+    "composer": "菊谷知樹",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/93/df/cd93df9c-7539-e1e6-dac2-e0b5acd656b5/mzaf_4259453850573836099.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837117743",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0F3FAV7WT4owJsAsnvHnQF",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00120",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/ea/19/7cea19f7-0439-8b90-2fac-a88d11c97c72/mzaf_10479417211835455014.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837117744",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1AVPkWVCIMB7cjHVUjoMgc",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00121",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/85/04/7f85042c-e054-b8e7-af8a-74035031b8ed/mzaf_10229713271753555925.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837117745",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0H72DAKVofbN14fL7c6dYx",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00122",
+    "world": "BTR",
+    "title": "ひとりぼっち東京",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "孤身一人的东京"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "永井正道",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ee/5a/d4/ee5ad4a6-e6be-8011-e861-545663009cf1/mzaf_3535935235548373832.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837117746",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/65Nfm9dNhuQDFYExqNCOaP",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00123",
+    "world": "BTR",
+    "title": "カラカラ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "中嶋イッキュウ",
+    "composer": "中嶋イッキュウ",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/bd/c8/1dbdc8ec-5ad0-009d-9da4-5f587c1991e6/mzaf_17635631162569537715.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118047",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2TeeUxAD3AhHaHmMoIFkDB",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00124",
+    "world": "BTR",
+    "title": "惑う星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "迷惑之星"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "大木伸夫（ACIDMAN）",
+    "composer": "大木伸夫",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/0c/f7/e60cf7dd-3ed0-05fa-085f-4c24074dae93/mzaf_17899910685975738439.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118048",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6sbzdTd7hLv5ULaZY8DuUJ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00125",
+    "world": "BTR",
+    "title": "Distortion!!",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "谷口鮪",
+    "composer": "谷口鮪",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/50/39/f650399f-18c4-92b2-073e-e9ad0a04e2f1/mzaf_8628572769864159797.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118049",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0ORJXsM1d3q7JHotDJSSJS",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00126",
+    "world": "BTR",
+    "title": "僕と三原色",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "我与三原色"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "飛内将大",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7b/9d/cb/7b9dcb12-46c4-de23-319c-bfdc3b065b40/mzaf_4834158272422538697.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118050",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3RWtwi3NyAIqPAhZn0o2Hr",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00127",
+    "world": "BTR",
+    "title": "milky way",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "石原慎也（Saucy Dog）",
+    "composer": "石原慎也",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/03/57/c50357ca-39c0-9fa2-fccd-f6cf8b079a8d/mzaf_6784797999534704743.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118051",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0tHIaKhfrgqTtPfyk2HhcR",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00128",
+    "world": "BTR",
+    "title": "夢を束ねて",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "把梦想束在一起"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "佐藤千亜妃",
+    "composer": "佐藤千亜妃",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dc/9f/4c/dc9f4c4e-baa4-03e2-8563-ffe37c2abadd/mzaf_4004205025762336357.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118053",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/4U2zx1W4lxtUetjVJLpxlb",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00129",
+    "world": "BTR",
+    "title": "秒針少女",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "秒针少女"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/3b/50/ed3b50bf-7699-cba7-fec3-1942f6b779ba/mzaf_9473323042954169664.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118055",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/62l5clumqCXQSAieQqkSgQ",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00130",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "那个乐队"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "草野華余子",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a8/b2/d0/a8b2d0b3-a3a8-7ada-5e87-6a926d843da1/mzaf_7079691618632768906.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118056",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6gsQSBxFiKYI33VI4Kt6RA",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00131",
+    "world": "BTR",
+    "title": "ドッペルゲンガー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "二重身"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "飛内将大",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/61/62/656162aa-4d8b-64f9-c70b-f2f7d771af75/mzaf_7611583118908132359.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118057",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/6fo4Eh5UmitP9bf81SqqLs",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00132",
+    "world": "BTR",
+    "title": "なにが悪い",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "北澤ゆうほ",
+    "composer": "北澤ゆうほ",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a5/71/a7/a571a7e5-ae1f-f677-feb5-3aee5f30ee9b/mzaf_7305579855954836633.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118059",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/5sP8kfWLWr4RNHFJYvFds4",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00133",
+    "world": "BTR",
+    "title": "UNITE",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "GEN",
+    "composer": "04 Limited Sazabys",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/0d/16/970d1618-4e96-912f-734b-a97ed7daf4a4/mzaf_2232900779358334754.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118062",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/11bl4N428WmxNlvxorzyVq",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00134",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "休想忘记"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/5d/9e/9f5d9ec9-4df5-619c-5e6a-d6846fdb0e48/mzaf_3010097809028300418.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118063",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/0znb5PcZLGeHzLLjhF3aTg",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00135",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "若能化作星座"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/55/09/63550904-f6ab-e80f-ca02-25b5c9034fa2/mzaf_3852715505701033174.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118064",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/05FLjHg93uElDdRpXX5ckx",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00136",
+    "world": "BTR",
+    "title": "月並みに輝け",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "平凡地闪耀吧"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2b/fb/ac/2bfbaca2-ee34-0db5-fc8a-41aa948cadff/mzaf_5205938866695279398.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118065",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/3P9zEnkNMHjMpjUqDk2XZN",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00137",
+    "world": "BTR",
+    "title": "Re:Re:",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文、山田貴洋",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/1c/81/561c81e6-d6cc-7751-312b-f71d25675b1e/mzaf_6189532533264468512.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118066",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/55LRv5Mbnrvq1xyceiVbTM",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00138",
+    "world": "BTR",
+    "title": "転がる岩、君に朝が降る",
+    "artist": "結束バンド",
+    "category": "翻唱",
+    "aliases": [
+      "翻滚的岩石，清晨降临到你身边"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/11/62/95/11629553-9230-1a42-b6d8-c5df8149335d/mzaf_6784231766499601813.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118067",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/1kiTF6bRb8uUCDI2Gh0xMf",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00139",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。四位角色声优共同现场演奏。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/97/4b/4c974b6d-3692-b5da-b5be-27c81153cc53/mzaf_10308896315193245540.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118068",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/17VKzpq2Wx0XfeIlBJdvDg",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "四位声优版官方现场",
+        "url": "https://www.youtube.com/watch?v=A7nKFqPHPLw",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00140",
+    "world": "BTR",
+    "title": "今、僕、アンダーグラウンドから",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "北澤ゆうほ",
+    "composer": "北澤ゆうほ",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/07/66/820766cd-fd32-1439-aec6-f30600986a92/mzaf_18416732148233153568.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118069",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/61I8ZOqFqodbzlL23spQsc",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00141",
+    "world": "BTR",
+    "title": "光の中へ",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "走进光中",
+      "向着光"
+    ],
+    "version": "We will B Live",
+    "release": "結束バンド TOUR “We will B”",
+    "date": "2025-10-08",
+    "lyrics": "藤森元生",
+    "composer": "藤森元生",
+    "arranger": "",
+    "note": "2025-02-15 武藏野之森综合体育广场公演。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/8c/60/3b8c60e4-4ffb-e64a-7802-f107a2235c7e/mzaf_12863874006580530572.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1837118070",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Spotify 单曲",
+        "url": "https://open.spotify.com/track/2cw3KTBHv1VTZl5iLLqP1o",
+        "official": true
+      },
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.aniplex.co.jp/lineup/bocchi_re/products/detail/?id=5308",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00142",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "SPECIAL STUDIO LIVE",
+    "release": "SPECIAL STUDIO LIVE",
+    "date": "2023-03-18",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "長谷川育美演唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/movie/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "SPECIAL STUDIO LIVE 官方录影",
+        "url": "https://www.youtube.com/watch?v=n1K5BDHnr7c",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00143",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [],
+    "version": "SPECIAL STUDIO LIVE",
+    "release": "SPECIAL STUDIO LIVE",
+    "date": "2023-04-29",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "長谷川育美演唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/kessokuband/movie/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "SPECIAL STUDIO LIVE 官方录影",
+        "url": "https://www.youtube.com/watch?v=YzoNZ-ozS3o",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00144",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "THE FIRST TAKE",
+    "release": "THE FIRST TAKE",
+    "date": "2024-06-07",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "長谷川育美演唱。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.thefirsttimes.jp/the-first-take/0000435361/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "THE FIRST TAKE 官方录影",
+        "url": "https://www.youtube.com/watch?v=B3akM3m_tz0",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00145",
+    "world": "BTR",
+    "title": "月並みに輝け",
+    "artist": "結束バンド",
+    "category": "原创",
+    "aliases": [
+      "平凡地闪耀吧"
+    ],
+    "version": "THE FIRST TAKE",
+    "release": "THE FIRST TAKE",
+    "date": "2024-06-19",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "長谷川育美演唱。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://www.thefirsttimes.jp/the-first-take/0000440776/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "THE FIRST TAKE 官方录影",
+        "url": "https://www.youtube.com/watch?v=WGAEIKRdSsE",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00146",
+    "world": "BTR",
+    "title": "ワタシダケユウレイ",
+    "artist": "舞台版 SICK HACK",
+    "category": "原创",
+    "aliases": [
+      "SICK HACK",
+      "只有我是幽灵",
+      "只有我看得见的幽灵"
+    ],
+    "version": "2024 舞台现场",
+    "release": "LIVE STAGE 2024 PARTⅡ 秀華祭",
+    "date": "2025-03-26",
+    "lyrics": "西田圭稀",
+    "composer": "安谷屋光生",
+    "arranger": "",
+    "note": "舞台版角色演员现场演奏。月川玲、未結奈、斉藤瑞季。",
+    "songIds": [
+      "BTR-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2024/bddvd/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "Aniplex 舞台版官方现场",
+        "url": "https://www.youtube.com/watch?v=fFmwkbzVFrI",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00147",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "若能化作星座"
+    ],
+    "version": "2024 舞台现场",
+    "release": "LIVE STAGE 2024 PARTⅡ 秀華祭",
+    "date": "2025-03-26",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "",
+    "note": "舞台版角色演员现场演奏。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2024/bddvd/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "Aniplex 舞台版官方现场",
+        "url": "https://www.youtube.com/watch?v=ovlu2RxUkUQ",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00148",
+    "world": "BTR",
+    "title": "青春コンプレックス",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "青春症候群",
+      "青春综合征"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "樋口愛",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00149",
+    "world": "BTR",
+    "title": "ひとりぼっち東京",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "孤身一人的东京"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "樋口愛",
+    "composer": "永井正道",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00150",
+    "world": "BTR",
+    "title": "Distortion!!",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "谷口鮪",
+    "composer": "谷口鮪",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00151",
+    "world": "BTR",
+    "title": "ひみつ基地",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "秘密基地"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00152",
+    "world": "BTR",
+    "title": "ギターと孤独と蒼い惑星",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "吉他、孤独与蓝色星球"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "ZAQ",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0001"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00153",
+    "world": "BTR",
+    "title": "ラブソングが歌えない",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "唱不出情歌"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "ZAQ",
+    "composer": "塚田耕平",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      },
+      {
+        "kind": "现场",
+        "label": "Aniplex 舞台版官方现场",
+        "url": "https://www.youtube.com/watch?v=K2qtdvT85fQ",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00154",
+    "world": "BTR",
+    "title": "あのバンド",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "那个乐队"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "樋口愛",
+    "composer": "草野華余子",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0002"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00155",
+    "world": "BTR",
+    "title": "ワタシダケユウレイ",
+    "artist": "舞台版 SICK HACK",
+    "category": "原创",
+    "aliases": [
+      "SICK HACK",
+      "只有我是幽灵",
+      "只有我看得见的幽灵"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "西田圭稀",
+    "composer": "安谷屋光生",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。月川玲、未結奈、斉藤瑞季。",
+    "songIds": [
+      "BTR-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00156",
+    "world": "BTR",
+    "title": "小さな海",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "小小的海"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00157",
+    "world": "BTR",
+    "title": "忘れてやらない",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "休想忘记"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0004"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00158",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "若能化作星座"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00159",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00160",
+    "world": "BTR",
+    "title": "転がる岩、君に朝が降る",
+    "artist": "舞台版 結束バンド",
+    "category": "翻唱",
+    "aliases": [
+      "結束バンド",
+      "翻滚的岩石，清晨降临到你身边"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "後藤正文",
+    "composer": "後藤正文",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00161",
+    "world": "BTR",
+    "title": "ドッペルゲンガー",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "二重身"
+    ],
+    "version": "2025 舞台现场",
+    "release": "LIVE STAGE at Zepp Namba（OSAKA）",
+    "date": "2025-11-26",
+    "lyrics": "樋口愛",
+    "composer": "飛内将大",
+    "arranger": "",
+    "note": "2025-06-30 大阪公演。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/2025/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00162",
+    "world": "BTR",
+    "title": "ワタシダケユウレイ",
+    "artist": "舞台版 SICK HACK",
+    "category": "原创",
+    "aliases": [
+      "SICK HACK",
+      "只有我是幽灵",
+      "只有我看得见的幽灵"
+    ],
+    "version": "2026 舞台现场",
+    "release": "LIVE STAGE 2026 RE:boot",
+    "date": "2026-08-26",
+    "lyrics": "西田圭稀",
+    "composer": "安谷屋光生",
+    "arranger": "",
+    "note": "舞台版公演，发行页明确列出多机位版本。月川玲、未結奈、斉藤瑞季。",
+    "songIds": [
+      "BTR-SONG-0003"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00163",
+    "world": "BTR",
+    "title": "星座になれたら",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "若能化作星座"
+    ],
+    "version": "2026 舞台现场",
+    "release": "LIVE STAGE 2026 RE:boot",
+    "date": "2026-08-26",
+    "lyrics": "樋口愛",
+    "composer": "内藤英雅",
+    "arranger": "",
+    "note": "舞台版公演，发行页明确列出多机位版本。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [
+      "BTR-SONG-0005"
+    ],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00164",
+    "world": "BTR",
+    "title": "フラッシュバッカー",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド"
+    ],
+    "version": "2026 舞台现场",
+    "release": "LIVE STAGE 2026 RE:boot",
+    "date": "2026-08-26",
+    "lyrics": "音羽-otoha-",
+    "composer": "音羽-otoha-",
+    "arranger": "",
+    "note": "舞台版公演，发行页明确列出多机位版本。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00165",
+    "world": "BTR",
+    "title": "ひみつ基地",
+    "artist": "舞台版 結束バンド",
+    "category": "原创",
+    "aliases": [
+      "結束バンド",
+      "秘密基地"
+    ],
+    "version": "2026 舞台现场",
+    "release": "LIVE STAGE 2026 RE:boot",
+    "date": "2026-08-26",
+    "lyrics": "ZAQ",
+    "composer": "吉岡大地",
+    "arranger": "",
+    "note": "舞台版公演，发行页明确列出多机位版本。守乃まも、大竹美希、小山内花凜、大森未来衣。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "发行",
+        "label": "官方发行",
+        "url": "https://bocchi.rocks/stage/bddvd/",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00166",
+    "world": "BTR",
+    "title": "光の中へ",
+    "artist": "SAKANAMON",
+    "category": "翻唱",
+    "aliases": [],
+    "version": "feat. 田辺由明（マカロニえんぴつ）",
+    "release": "光の中へ feat. 田辺由明（マカロニえんぴつ）",
+    "date": "2023-07-09",
+    "lyrics": "藤森元生",
+    "composer": "藤森元生",
+    "arranger": "",
+    "note": "曲作者藤森元生所属乐队自翻。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/04/30/020430db-84d7-26d1-2a08-359864eb3807/mzaf_15555558237116925269.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 中国大陆区单曲",
+        "url": "https://music.apple.com/cn/song/1693765282",
+        "official": true
+      },
+      {
+        "kind": "资料",
+        "label": "ぴあ音乐报道",
+        "url": "https://lp.p.pia.jp/article/news/282545/index.html",
+        "official": false
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00167",
+    "world": "BTR",
+    "title": "8月を指折り数える君と町で出逢える確率について",
+    "artist": "ファジーロジック",
+    "category": "其他",
+    "aliases": [
+      "アレキサンディズム"
+    ],
+    "version": "",
+    "release": "ROMANCE",
+    "date": "2015-12-09",
+    "lyrics": "",
+    "composer": "西田圭稀",
+    "arranger": "",
+    "note": "第 2 话借用旧录音，剧中署为アレキサンディズム。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "试听",
+        "label": "Apple Music 官方试听",
+        "url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/73/d8/eb/73d8eb2e-cd2a-b0f2-2005-9d123936fc7e/mzaf_4910793096694063120.plus.aac.p.m4a",
+        "official": true
+      },
+      {
+        "kind": "播放",
+        "label": "Apple Music 日本区单曲",
+        "url": "https://music.apple.com/jp/album/8%E6%9C%88%E3%82%92%E6%8C%87%E6%8A%98%E3%82%8A%E6%95%B0%E3%81%88%E3%82%8B%E5%90%9B%E3%81%A8%E7%94%BA%E3%81%A7%E5%87%BA%E9%80%A2%E3%81%88%E3%82%8B%E7%A2%BA%E7%8E%87%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6/1566349564?i=1566349933",
+        "official": true
+      }
+    ]
+  },
+  {
+    "id": "BTR-MUSIC-00168",
+    "world": "BTR",
+    "title": "引き金",
+    "artist": "ファジーロジック",
+    "category": "其他",
+    "aliases": [
+      "インストームス"
+    ],
+    "version": "TV 节目片段",
+    "release": "",
+    "date": "",
+    "lyrics": "",
+    "composer": "",
+    "arranger": "",
+    "note": "第 1 话剧中电视节目播报的曲名。原队名与播报身份据制作访谈和分话资料。",
+    "songIds": [],
+    "links": [
+      {
+        "kind": "资料",
+        "label": "分话歌曲考据",
+        "url": "https://cinegroove.net/2023/01/06/bocchi/",
+        "official": false
+      }
+    ]
+  }
+]

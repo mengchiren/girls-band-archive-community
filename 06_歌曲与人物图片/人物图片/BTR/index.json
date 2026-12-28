@@ -1,0 +1,650 @@
+[
+  {
+    "id": "BTR-CHAR-0001",
+    "name": "后藤一里",
+    "images": [
+      {
+        "file": "BTR-CHAR-0001-01.jpg",
+        "source": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=63988",
+        "url": "https://www.aniplex.co.jp/SYS/CONTENTS/24e07032-5f55-429d-9dc5-2cccd021be19/w728",
+        "credit": "Aniplex 官方动画新闻／けろりら",
+        "kind": "立绘",
+        "official": true,
+        "note": "剧场总集篇主角单人预告插画。",
+        "width": 728,
+        "height": 1031,
+        "sha256": "fbebf0d3cb7992ac25a5fa61c4c878c1190e156f00118080ec462f4da999f2df"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0002",
+    "name": "伊地知虹夏",
+    "images": [
+      {
+        "file": "BTR-CHAR-0002-01.png",
+        "source": "https://www.aniplex.co.jp/lineup/bocchi_re/news/detail/?id=59724",
+        "url": "https://www.aniplex.co.jp/SYS/CONTENTS/a9df1076-7185-4338-bc9e-ad98b5efc7f5/w776",
+        "credit": "Aniplex 官方动画新闻／けろりら",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画公布配音时同步释出的单人角色插画。",
+        "width": 776,
+        "height": 1096,
+        "sha256": "857067714508bdd4243b31a191a24414218292c7644e9402e75949bc54b33c9e"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0003",
+    "name": "山田凉",
+    "images": [
+      {
+        "file": "BTR-CHAR-0003-01.jpg",
+        "source": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=60001",
+        "url": "https://www.aniplex.co.jp/SYS/CONTENTS/13de88c9-d170-471a-8ade-dc125f5c81dd/w709",
+        "credit": "Aniplex 官方动画新闻／けろりら",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画公布配音时同步释出的单人角色插画。",
+        "width": 709,
+        "height": 1003,
+        "sha256": "59acd4be0361aedfb26548fab385f3814bad4796d7d5dff8b32258af9fce0f83"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0004",
+    "name": "喜多郁代",
+    "images": [
+      {
+        "file": "BTR-CHAR-0004-01.png",
+        "source": "https://www.aniplex.co.jp/news/detail/?id=60203",
+        "url": "https://www.aniplex.co.jp/SYS/CONTENTS/9b05d24d-ccfb-4f53-9da5-d5170bb1874f/w776",
+        "credit": "Aniplex 官方动画新闻／けろりら",
+        "kind": "立绘",
+        "official": true,
+        "note": "电视动画公布配音时同步释出的单人角色插画。",
+        "width": 776,
+        "height": 1098,
+        "sha256": "e31ddd410bef49cc989bcd3618e6ecd703c9bfc9e0023627cbfe1ae723bc0cc2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0005",
+    "name": "伊地知星歌",
+    "images": [
+      {
+        "file": "BTR-CHAR-0005-01.png",
+        "source": "https://anilist.org/characters/289054-seika-ijichi",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b289054-UnScwd5RkqBk.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Seika Ijichi。",
+        "width": 230,
+        "height": 345,
+        "sha256": "6504cca962bd93c4d4b6dc21382c844bc9e768796bd5df1045422cd2543ac5b0"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0006",
+    "name": "PA小姐",
+    "images": [
+      {
+        "file": "BTR-CHAR-0006-01.jpg",
+        "source": "https://anilist.org/characters/289055-pa-san",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b289055-khOP70WdXl2V.jpg",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 PA-san。",
+        "width": 230,
+        "height": 345,
+        "sha256": "343fbd05b24368bc59c847812e9fad191d0f9b52b12b542df5e3d89fed361c4c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0007",
+    "name": "广井菊理",
+    "images": [
+      {
+        "file": "BTR-CHAR-0007-01.png",
+        "source": "https://anilist.org/characters/291639-kikuri-hiroi",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b291639-VYrixXvuwLqx.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Kikuri Hiroi。",
+        "width": 230,
+        "height": 345,
+        "sha256": "c5737cdcc49a381e3becc6ed55fd0b9bf5b469d63da86206812296bec8d380f1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0008",
+    "name": "后藤二里",
+    "images": [
+      {
+        "file": "BTR-CHAR-0008-01.png",
+        "source": "https://anilist.org/characters/289059-futari-gotou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b289059-AbMjfO2YoThz.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Futari Gotou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "e8127276316a27ded75773efa117c69be966264ac0a38fe5992a1ba341097df2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0009",
+    "name": "后藤直树",
+    "images": [
+      {
+        "file": "BTR-CHAR-0009-01.png",
+        "source": "https://anilist.org/characters/289057-naoki-gotou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b289057-kxpKjfUu0KDi.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Naoki Gotou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "af10b4116c78a9f31be98d501ad72223433d2ec398471557d9924fb8eab2e3e6"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0010",
+    "name": "后藤美智代",
+    "images": [
+      {
+        "file": "BTR-CHAR-0010-01.png",
+        "source": "https://anilist.org/characters/289058-michiyo-gotou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b289058-5RE0lhteKG3P.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Michiyo Gotou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "05e49e85a7ae192cbe008a0598a46ede3fbea8fa04a70a1b4db365347b8c448a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0011",
+    "name": "清水伊莱莎",
+    "images": [
+      {
+        "file": "BTR-CHAR-0011-01.png",
+        "source": "https://anilist.org/characters/293862-eliza-shimizu",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b293862-sMo65ZZ69lC5.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Eliza Shimizu。",
+        "width": 230,
+        "height": 345,
+        "sha256": "04aba73e20b66a28d576c0862cb1d2647684c11843a9e4c9d7d1a9e84a1f4df7"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0012",
+    "name": "岩下志麻",
+    "images": [
+      {
+        "file": "BTR-CHAR-0012-01.png",
+        "source": "https://anilist.org/characters/293861-shima-iwashita",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b293861-9JlcvpPnUblL.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Shima Iwashita。",
+        "width": 230,
+        "height": 345,
+        "sha256": "33a4db9a9b91bef83c6c6172f4256207bdd3ce19787c9a0f5092b7e515c79ce1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0013",
+    "name": "粉丝1号",
+    "images": [
+      {
+        "file": "BTR-CHAR-0013-01.png",
+        "source": "https://anilist.org/characters/291640-hitori-no-fan-1-gou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b291640-Xr48HmvalScG.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Hitori no Fan 1-gou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "719cc4f5a70e313a39cfa087feba41f8f6798ba8d0be1acaafb763cc8a6e57ec"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0014",
+    "name": "粉丝2号",
+    "images": [
+      {
+        "file": "BTR-CHAR-0014-01.png",
+        "source": "https://anilist.org/characters/291641-hitori-no-fan-2-gou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b291641-dfxBEtM7tiBA.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Hitori no Fan 2-gou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "332c69329fddee515f27df21f497bd9a34d5c31b1cc85bba1f53b8babdc251ef"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0015",
+    "name": "吉田银次郎",
+    "images": [
+      {
+        "file": "BTR-CHAR-0015-01.png",
+        "source": "https://anilist.org/characters/293863-ginjirou-yoshida",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b293863-Q8ct4HoAcnGm.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Ginjirou Yoshida。",
+        "width": 230,
+        "height": 345,
+        "sha256": "38a6c286488e3204ee9f4470d16d3e102cd2f49223692be8609f52d88d6b3f1b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0016",
+    "name": "大槻悠悠子",
+    "images": [
+      {
+        "file": "BTR-CHAR-0016-01.png",
+        "source": "https://anilist.org/characters/293877-yoyoko-ootsuki",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b293877-qzpgrc6BeaDY.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Yoyoko Ootsuki。",
+        "width": 230,
+        "height": 345,
+        "sha256": "3554536541607cfde63fa1298ff11a75673c110e1a101d3a42ac52efee29c5d1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0018",
+    "name": "佐藤爱子",
+    "images": [
+      {
+        "file": "BTR-CHAR-0018-01.png",
+        "source": "https://mudae.net/character/9075654/Poison%E2%99%A1Yami",
+        "url": "https://mudae.net/uploads/9075654/RJQGVk9~yd5ce5aapo4.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作角色署名「ぽいずん♡やみ」，具名条目标明本名佐藤愛子。",
+        "width": 225,
+        "height": 350,
+        "sha256": "dcb0980f6672244d0d1d6ef73481b12c1a2bf151035c71e61462c940285035ab"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0019",
+    "name": "长谷川哈欠",
+    "images": [
+      {
+        "file": "BTR-CHAR-0019-01.png",
+        "source": "https://mudae.net/character/7483278/Akubi%20Hasegawa",
+        "url": "https://mudae.net/uploads/7483278/2Ldy2Ze~fx3G6SZFR.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作 SIDEROS 鼓手長谷川あくび，图鉴具名并注明漫画作者。",
+        "width": 225,
+        "height": 350,
+        "sha256": "86165acdee2a8b8575c73aca99e2805ad93bc3fb258dcc0b6604491b22dbcb09"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0020",
+    "name": "本城枫子",
+    "images": [
+      {
+        "file": "BTR-CHAR-0020-01.png",
+        "source": "https://mudae.net/character/5717520/Fuuko%20Honjou",
+        "url": "https://mudae.net/uploads/5717520/IlApkLq~4ic2UPu.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作 SIDEROS 吉他手本城楓子，图鉴以 Fuuko Honjou 具名并注明漫画作者。",
+        "width": 225,
+        "height": 350,
+        "sha256": "c4574e1f7ad9317589eb6339f0746209786722b1544081cd90851293722596bc"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0021",
+    "name": "内田幽幽",
+    "images": [
+      {
+        "file": "BTR-CHAR-0021-01.png",
+        "source": "https://mudae.net/character/8933669/Yuyu%20Uchida",
+        "url": "https://mudae.net/uploads/8933669/Ha61iPh~pyq9cv6w634.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作 SIDEROS 贝斯手内田幽々，图鉴标为 Yuyu Uchida 并注明漫画画格。",
+        "width": 225,
+        "height": 350,
+        "sha256": "410b2cb8744374e8def1d24fe5c3517a3c6ea5a075e0360c8e4d66849bbf284b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0022",
+    "name": "佐佐木次子",
+    "images": [
+      {
+        "file": "BTR-CHAR-0022-01.png",
+        "source": "https://anilist.co/character/304728",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b304728-Vrxo42dCN81m.png",
+        "credit": "AniList 原作漫画角色图鉴",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作漫画角色头像，图鉴资料确认该人物为喜多的旧识兼同学佐々木次子。",
+        "width": 230,
+        "height": 346,
+        "sha256": "7a347c3c2f6b2c1cc637d2b623de5b29e8a6ad8d22f7a21fed8bf98a509240b4"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0023",
+    "name": "大山猫猫",
+    "images": [
+      {
+        "file": "BTR-CHAR-0023-01.png",
+        "source": "https://mudae.net/character/8851030/Nene%20Ohyama",
+        "url": "https://mudae.net/uploads/8851030/5o6yP1q~7bwck6e6mq7.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作 STARRY 工读生大山猫々，角色页标注同名。",
+        "width": 225,
+        "height": 350,
+        "sha256": "52a0e97faec3a66f6e016a16b1949c48053c753f80a94711c5a71bd5fc587b02"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0024",
+    "name": "日向惠恋奈",
+    "images": [
+      {
+        "file": "BTR-CHAR-0024-01.png",
+        "source": "https://mudae.net/character/8694548/Elena%20Hinata",
+        "url": "https://mudae.net/uploads/8694548/EeAuu2K~yq9c3kl96d4.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "日向恵恋奈（Raphael），图鉴具名并注明作者。",
+        "width": 225,
+        "height": 350,
+        "sha256": "d966fd9a2c0d45c0850ecea70105e9c89dcd7765bb58f49517dae78e19a9bb98"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0025",
+    "name": "司马都",
+    "images": [
+      {
+        "file": "BTR-CHAR-0025-01.png",
+        "source": "https://mudae.net/character/3852618/Miyako%20Shiba",
+        "url": "https://mudae.net/uploads/3852618/zpNWzdJ~mMFUaMe.png",
+        "credit": "Mudae 角色资料／《孤独摇滚！》原作",
+        "kind": "漫画",
+        "official": false,
+        "note": "Stray Beat 工作人员司馬都的原作角色图，图鉴标注 Miyako Shiba。",
+        "width": 225,
+        "height": 350,
+        "sha256": "c76c3a96a2ed1698a13322db42d83e9ab9d54cb37d99a823243fce6d188caabe"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0026",
+    "name": "Ame",
+    "images": [
+      {
+        "file": "BTR-CHAR-0026-01.png",
+        "source": "https://anilist.co/character/377914",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b377914-k5HEApMjFOjr.png",
+        "credit": "AniList 原作漫画角色图鉴",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作漫画角色头像，图鉴资料确认该人物为「クリムトの夜」的作曲者 Ame，本名堀江照。",
+        "width": 230,
+        "height": 345,
+        "sha256": "df30bdff4914975f4ca30decf8e82803125e7c1ef0cc7318ec0dc252b49d2bf0"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0027",
+    "name": "蕨",
+    "images": [
+      {
+        "file": "BTR-CHAR-0027-01.jpg",
+        "source": "https://bgm.tv/character/185336",
+        "url": "https://lain.bgm.tv/pic/crt/m/04/46/185336_crt_O6eDf.jpg",
+        "credit": "Bangumi 番组计划原作人物条目",
+        "kind": "漫画",
+        "official": false,
+        "note": "画像挂在「ワラビ」条目，资料注明她是「クリムトの夜」主唱。",
+        "width": 211,
+        "height": 229,
+        "sha256": "3c792b155b9ebf1dc183c36eb2c8e575fa30fd3ddf7a76b51fd0360182f7cf26"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0028",
+    "name": "伊地知姐妹的母亲",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0029",
+    "name": "伊地知姐妹的父亲",
+    "images": [],
+    "note": "动画角色图鉴及原作和前传公开介绍未找到能认出伊地知姐妹父亲的图。"
+  },
+  {
+    "id": "BTR-CHAR-0030",
+    "name": "喜多久留代",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0031",
+    "name": "喜多实",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0032",
+    "name": "山田恭一",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0033",
+    "name": "山田京香",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0034",
+    "name": "向井豹子",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0035",
+    "name": "莉娜",
+    "images": [
+      {
+        "file": "BTR-CHAR-0035-01.png",
+        "source": "https://anilist.co/character/313625",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b313625-vDZmgYR4sRj5.png",
+        "credit": "AniList 原作漫画角色图鉴",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作漫画角色头像，图鉴资料确认该人物为伊地知星歌原乐队的鼓手リナ。",
+        "width": 230,
+        "height": 345,
+        "sha256": "46043538730535b7b3741f3e8a10bfde413499348a0bb664c5bd521d860f1dc5"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0036",
+    "name": "HAL",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0037",
+    "name": "上村",
+    "images": [
+      {
+        "file": "BTR-CHAR-0037-01.png",
+        "source": "https://anilist.co/character/313118",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b313118-TRF3H0w91X7d.png",
+        "credit": "AniList 原作漫画角色图鉴",
+        "kind": "漫画",
+        "official": false,
+        "note": "原作漫画角色头像，图鉴资料确认该人物为负责结束乐队录音的录音工程师上村。",
+        "width": 230,
+        "height": 345,
+        "sha256": "6e9a5e0e118b997440d8dff949a83cee61a3079ef3e303273476fc8e3eb6bc8b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0038",
+    "name": "臼井",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0039",
+    "name": "后藤家祖母",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0040",
+    "name": "秀华高中学生会长",
+    "images": [],
+    "note": "AniList 动画角色图鉴只有 Seito Kaichou 默认占位图。第10话评论图把学生会室门口角色认作会长的判断仍是推测。"
+  },
+  {
+    "id": "BTR-CHAR-0041",
+    "name": "乐器店店长",
+    "images": [
+      {
+        "file": "BTR-CHAR-0041-01.png",
+        "source": "https://anilist.org/characters/295148-gakki-ten-no-tenchou",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b295148-iEVZKZ68alkT.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Gakki-ten no Tenchou。",
+        "width": 230,
+        "height": 345,
+        "sha256": "c2edd51666a1742bc1fda89b354c9e1cb9b62776ce487c874bf2933a8373136a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0042",
+    "name": "乐器店店员",
+    "images": [
+      {
+        "file": "BTR-CHAR-0042-01.png",
+        "source": "https://anilist.org/characters/295149-gakki-ten-no-tennin",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b295149-8LyuvWH43x9M.png",
+        "credit": "AniList 动画角色图鉴",
+        "kind": "头像",
+        "official": false,
+        "note": "电视动画角色图鉴的同名肖像，角色卡标注为 Gakki-ten no Tennin。",
+        "width": 230,
+        "height": 345,
+        "sha256": "bc6cb48a67dcf2e01f73a161230162a7311d3e607828bbb8d68a2d2af25fcec7"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BTR-CHAR-0043",
+    "name": "吉他男",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BTR-CHAR-0044",
+    "name": "世纪末男子",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  }
+]

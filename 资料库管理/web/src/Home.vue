@@ -1,0 +1,114 @@
+<script setup>
+import { ref, computed } from 'vue'
+import { ArrowUpRight, ArrowRight, ArrowLeft, Headphones, Disc3, UsersRound, PencilLine, X, Network, BookOpen, TextSearch, Route } from 'lucide-vue-next'
+import { lib, by, people, collections, btrFolder, routeTo, pathLink, docLink, recent, save, folderName, writingPaths } from './library'
+import { covers } from './covers'
+import tomori from './covers/tomori.jpg'
+import azusa from './covers/azusa.jpg'
+import nina from './covers/nina.jpg'
+import hitori from './covers/hitori.jpg'
+
+const selected = ref(0)
+const spots = computed(() => [
+  {
+    id: 'spring', image: tomori, alt: '高松灯与 MyGO!!!!! 在舞台上演出',
+    title: '三次奏响《春日影》', tag: 'MyGO!!!!! × Ave Mujica',
+    intro: '同一段前奏响起，祥子却站在了观众席。\n从 CRYCHIC 初演，读到五个人在 RiNG 重聚。',
+    btn: '查看演出时间线', url: routeTo('timeline', { q: '春日影', order: 'story' }), song: '春日影'
+  },
+  {
+    id: 'letter', image: azusa, alt: '冬天的中野梓抱着礼物',
+    title: '四个人的秘密', tag: '电影《轻音少女》',
+    intro: '毕业前，唯她们想给梓留下一份礼物。从伦敦的出租车到樱丘的部室，这首歌是怎么写成的？',
+    btn: '阅读电影剧情', url: pathLink('01_轻音少女/04_剧情详解/04_电影.md'), song: '天使にふれたよ'
+  },
+  {
+    id: 'choice', image: nina, alt: '井芹仁菜在乐器店里',
+    title: '五个人，各自的选择', tag: '哭泣少女乐队',
+    intro: '仁菜在川崎站前听到了熟悉的旋律。沿着十三话里的相遇和争吵，看五个人为什么留了下来。',
+    btn: '阅读人物指南', url: pathLink('04_哭泣少女乐队_GBC/04_剧情详解/05_人物阅读指南.md'), song: '空の箱'
+  },
+  {
+    id: 'starry', image: hitori, alt: '抱着吉他的后藤一里',
+    title: '从房间到 STARRY', tag: '孤独摇滚！',
+    intro: '在房间里练了三年吉他，一里第一次上台，却躲进了纸箱。那天，她认识了纽带乐队。',
+    btn: '打开作品入口', url: pathLink(btrFolder+'/00_索引.md') && routeTo('works', {folder: btrFolder}), song: 'ギターと孤独と蒼い惑星'
+  }
+].filter(x=>x.url))
+const spot = computed(() => spots.value[selected.value])
+const dirs = computed(() => collections.value.map(c=>({...c, n:lib.value.documents.filter(d=>d.folder===c.folder).length, cover:covers[c.folder]})).filter(x=>x.n))
+const picks = computed(()=>[
+  ['从前辈乐队走进两团','BanG Dream!/00_总索引/02_全系列阅读地图.md','邦多利'],
+  ['两季信息差与回收','BanG Dream!/08_伏笔与剧情考据/02_两季信息差与回收.md','MyGO!!!!! × Ave Mujica'],
+  ['从毕业到电影，顺着时间读轻音','01_轻音少女/04_剧情详解/00_剧情导航.md','轻音少女'],
+  ['无刺有刺的世界与人际关系','04_哭泣少女乐队_GBC/04_剧情详解/04_世界观与人物关系.md','哭泣少女乐队'],
+  ['十个人的家庭、学校与排练','BanG Dream!/11_乐队写作资料/01_十人与旧团/00_十人与旧团.md','MyGO!!!!! × Ave Mujica'],
+  ['纽带乐队和同行们','05_孤独摇滚_BTR/06_乐队写作资料/00_纽带乐队与同行.md','孤独摇滚！']
+].map(([title,path,group])=>({title,path,group,url:pathLink(path)})).filter(item=>item.url))
+const history = computed(()=>recent.value.filter(r=>by(r.id)))
+const writingGuide = computed(()=>pathLink(writingPaths.guide))
+function clear(){recent.value=[];save('reading',[])}
+function turn(step){ selected.value = (selected.value + spots.value.length + step) % spots.value.length }
+</script>
+
+<template>
+<section v-if="spot" class="feature" :class="'feature-'+spot.id" aria-label="专题选读" aria-roledescription="轮播">
+  <img class="feature-photo" :key="spot.id" :src="spot.image" :alt="spot.alt" fetchpriority="high"/>
+  <div class="copy" aria-live="polite" aria-atomic="true">
+    <div class="feature-label"><span>专题选读</span>{{spot.tag}}</div>
+    <h1>{{spot.title}}</h1>
+    <p>{{spot.intro}}</p>
+    <div class="feature-actions">
+      <a :href="spot.url" class="btn">{{spot.btn}}<ArrowRight :size="17"/></a>
+      <a class="listen-link" :href="routeTo('music',{q:spot.song})"><Headphones :size="17"/>去曲库听歌</a>
+    </div>
+  </div>
+  <div class="feature-switch" v-if="spots.length>1">
+    <button aria-label="上一个专题" @click="turn(-1)"><ArrowLeft :size="18"/></button>
+    <div class="feature-marks">
+      <button v-for="(s,i) in spots" :key="s.id" :aria-label="'切换至'+s.title" :aria-pressed="i===selected" @click="selected=i"></button>
+    </div>
+    <button aria-label="下一个专题" @click="turn(1)"><ArrowRight :size="18"/></button>
+  </div>
+</section>
+
+<section class="shelf" aria-labelledby="shelf-title">
+  <div class="shelf-top">
+    <h2 id="shelf-title">作品索引</h2>
+    <div class="collection-notes">
+      <a v-if="writingGuide" class="writing-entry" :href="writingGuide" aria-label="少女乐队写作总导航"><PencilLine :size="14"/>写作总导航</a>
+      <a v-for="c in dirs.filter(c=>c.reference)" :class="{'narrow-grid-link':c.cover}" :key="c.folder" :href="routeTo('works',{folder:c.folder})">{{c.title}}<ArrowUpRight :size="14"/></a>
+    </div>
+  </div>
+  <div class="cardgrid">
+    <a v-for="c in dirs.filter(c=>!c.reference||c.cover)" class="tape" :class="{'reference-tile':c.reference}" :href="routeTo('works',{folder:c.folder})" :key="c.folder">
+      <div v-if="c.cover" :class="['jacket',c.cover.slug]"><img :src="c.cover.image" alt="" :style="{objectPosition:c.cover.focus}"/></div>
+      <div class="spine"><strong>{{c.title}}</strong><span>{{c.n}} 篇</span></div>
+    </a>
+  </div>
+</section>
+
+<div class="home-bottom">
+  <section class="home-reading">
+    <div class="title-row"><h2>阅读专题</h2><a href="#/works" class="more">全部 {{lib.documents.length}} 篇资料 <ArrowRight :size="15"/></a></div>
+    <div class="lines">
+      <a v-for="p in picks" :href="p.url" :key="p.path"><span>{{p.title}}</span><small>{{p.group}}</small><ArrowUpRight :size="16"/></a>
+    </div>
+  </section>
+  <section class="home-shortcuts">
+    <div class="title-row"><h2>常用入口</h2></div>
+    <div class="lines">
+      <a class="media-entry" href="#/music" aria-label="曲库 官方试听、MV 与播放入口"><Disc3/><span>曲库</span><small>试听、MV 与现场</small><ArrowRight :size="16"/></a>
+      <a class="media-entry" href="#/people" aria-label="人物图鉴 人物图片、造型与出处"><UsersRound/><span>人物图鉴</span><small>{{people.length}} 位人物</small><ArrowRight :size="16"/></a>
+      <a href="#/timeline"><Route/><span>剧情时间线</span><small>场景与演出</small><ArrowRight :size="16"/></a>
+      <a href="#/graph"><Network/><span>人物关系</span><small>互动与共同场景</small><ArrowRight :size="16"/></a>
+      <a href="#/sources"><BookOpen/><span>资料来源</span><small>原文与引用</small><ArrowRight :size="16"/></a>
+      <a href="#/context"><TextSearch/><span>创作检索</span><small>限定人物和剧情进度</small><ArrowRight :size="16"/></a>
+    </div>
+  </section>
+  <section class="home-history" v-if="history.length">
+    <div class="title-row"><h2>最近阅读</h2><button @click="clear" class="more">清空记录 <X :size="14"/></button></div>
+    <div class="lines"><a v-for="r in history.slice(0,4)" :href="docLink(r.id,r.anchor)" :key="r.id"><span class="ellipsis">{{by(r.id).title}}</span><small>{{folderName(by(r.id).folder)}}</small></a></div>
+  </section>
+</div>
+</template>

@@ -1,0 +1,6950 @@
+{
+  "works": [
+    {
+      "id": "BD-WORK-0041",
+      "title": "BanG Dream! Our Notes（交织的乐章）",
+      "track": "BD-NOTES",
+      "track_order": 100,
+      "medium": "game"
+    }
+  ],
+  "entities": [
+    {
+      "id": "BD-BAND-5001",
+      "name": "millsage",
+      "aliases": [
+        "ミルサージュ"
+      ]
+    },
+    {
+      "id": "BD-BAND-5002",
+      "name": "一家Dumb Rock!",
+      "aliases": [
+        "一家 Dumb Rock!",
+          "家团",
+        "家団",
+        "いっかだんらん",
+        "Ikka Dumb Rock!"
+      ]
+    },
+    {
+      "id": "BD-PLACE-5001",
+      "name": "Roarin' Nest",
+      "aliases": [
+        "Nest",
+        "Roarin’ Nest"
+      ]
+    },
+    {
+      "id": "BD-PLACE-5002",
+      "name": "ピースミカ",
+      "aliases": [
+        "学生寮ピースミカ"
+      ]
+    },
+    {
+      "id": "BD-PLACE-5003",
+      "name": "エメラルド・シンフォニー号",
+      "aliases": [
+        "Emerald Symphony"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5001",
+      "name": "汐见萤",
+      "aliases": [
+        "汐見 蛍",
+        "汐見蛍",
+        "Hotaru Shiomi",
+        "Shiomi Hotaru",
+        "しおみ ほたる",
+        "しおみほたる",
+        "楽壇の天使",
+        "乐坛的天使"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5002",
+      "name": "伊泽枣",
+      "aliases": [
+        "伊沢 なつめ",
+        "伊沢なつめ",
+        "Natsume Izawa",
+        "Izawa Natsume",
+        "いざわ なつめ",
+        "いざわなつめ",
+        "なつめちゃん",
+        "なつめ先輩"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5003",
+      "name": "琴平凪",
+      "aliases": [
+        "琴平 凪",
+        "Nagi Kotohira",
+        "Kotohira Nagi",
+        "ことひら なぎ",
+        "ことひらなぎ",
+        "凪ちゃん"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5004",
+      "name": "滨崎茉幌",
+      "aliases": [
+        "浜崎 まほろ",
+        "浜崎まほろ",
+        "Mahoro Hamasaki",
+        "Hamasaki Mahoro",
+        "はまさき まほろ",
+        "はまさきまほろ",
+        "まほろちゃん",
+        "まほろさん",
+        "濱崎茉幌"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5005",
+      "name": "和泉朋花",
+      "aliases": [
+        "和泉 朋花",
+        "Houka Izumi",
+        "Izumi Houka",
+        "いずみ ほうか",
+        "いずみほうか",
+        "朋花ちゃん",
+        "朋花さん"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5006",
+      "name": "须贺蕾叶",
+      "aliases": [
+        "須賀 蕾叶",
+        "須賀蕾叶",
+        "Raika Suga",
+        "Suga Raika",
+        "すが らいか",
+        "すがらいか",
+        "蕾叶ちゃん",
+        "蕾叶さん",
+        "ファミリーバカ"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5007",
+      "name": "马桥心玖",
+      "aliases": [
+        "馬橋 心玖",
+        "馬橋心玖",
+        "Miku Mahashi",
+        "Mahashi Miku",
+        "まはし みく",
+        "まはしみく",
+        "心玖ちゃん",
+        "みくちゃん"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5008",
+      "name": "矢仓蓬咲",
+      "aliases": [
+        "矢倉 蓬咲",
+        "矢倉蓬咲",
+        "Yomogi Yakura",
+        "Yakura Yomogi",
+        "やくら よもぎ",
+        "やくらよもぎ",
+        "蓬咲さん"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5009",
+      "name": "梅里千樱梨",
+      "aliases": [
+        "梅里 ちえり",
+        "梅里ちえり",
+        "Chieri Umezato",
+        "Umezato Chieri",
+        "うめざと ちえり",
+        "うめざとちえり",
+        "チェリ",
+        "エリ",
+        "梅里千櫻梨"
+      ]
+    },
+    {
+      "id": "BD-CHAR-5010",
+      "name": "四宫宁月",
+      "aliases": [
+        "四宮 寧月",
+        "四宮寧月",
+        "Shizuku Shinomiya",
+        "Shinomiya Shizuku",
+        "しのみや しずく",
+        "しのみやしずく",
+        "寧月ちゃん",
+        "寧月さん"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-026021",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/11_汐见萤.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5001"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026022",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/12_伊泽枣.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5002"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026023",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/13_琴平凪.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5003"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026024",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/14_滨崎茉幌.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5004"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026025",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/15_和泉朋花.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5005"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026031",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/21_须贺蕾叶.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5006"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026032",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/22_马桥心玖.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5007"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026033",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/23_矢仓蓬咲.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5008"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026034",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/24_梅里千樱梨.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5009"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026035",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/25_四宫宁月.md",
+      "role": "main",
+      "stage": "expanded",
+      "subjects": [
+        "BD-CHAR-5010"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026001",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/00_Our_Notes.md",
+      "role": "index",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-5001",
+        "BD-BAND-5002",
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0018"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026002",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/01_millsage主线.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-5001"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026003",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/02_家团主线.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-5002"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026004",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/03_旧三团续篇.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0018"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026005",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/04_活动羁绊与交集.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-5001",
+        "BD-BAND-5002",
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0018"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    },
+    {
+      "id": "DOC-026006",
+      "path": "BanG Dream!/11_乐队写作资料/05_Our_Notes/05_版本发行与演出.md",
+      "role": "topic",
+      "stage": "expanded",
+      "subjects": [
+        "BD-BAND-5001",
+        "BD-BAND-5002",
+        "BD-BAND-0002",
+        "BD-BAND-0003",
+        "BD-BAND-0018"
+      ],
+      "works": [
+        "BD-WORK-0041"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-100001",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/millsage/shiomi-hotaru/",
+      "locator": "汐見 蛍 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100002",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/millsage/izawa-natsume/",
+      "locator": "伊沢 なつめ · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100003",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/millsage/kotohira-nagi/",
+      "locator": "琴平 凪 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100004",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/millsage/hamasaki-mahoro/",
+      "locator": "浜崎 まほろ · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100005",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/millsage/izumi-houka/",
+      "locator": "和泉 朋花 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100006",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/suga-raika/",
+      "locator": "須賀 蕾叶 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100007",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/mahashi-miku/",
+      "locator": "馬橋 心玖 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100008",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/yakura-yomogi/",
+      "locator": "矢倉 蓬咲 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100009",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/umezato-chieri/",
+      "locator": "梅里 ちえり · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100010",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/shinomiya-shizuku/",
+      "locator": "四宮 寧月 · 官方角色介绍中姓名、CV、所属、班级、生日、偏好",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100011",
+      "kind": "official",
+      "url": "https://www.fromtyo.jp/news/20260924",
+      "locator": "世界同步上线公告，游戏概要及各团新旧故事说明",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100012",
+      "kind": "official",
+      "url": "https://bang-dream-on.bushimo.jp/news/post-20",
+      "locator": "12 月 26 日节目纪要，跨团正月活动与全团故事公开日期",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100013",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1791455566&p=4",
+      "locator": "药师寺谈萤首话回望旁白、凉泉谈心玖三个发声状态",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100014",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/43f2cb0695bb3e78#page=2",
+      "locator": "主办方公演战报第 2 页，millsage「極夜」支持乐手与曲目",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100015",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/0fff146cad430d5b#page=2",
+      "locator": "主办方公演战报第 2 页，家团初次单独公演支持乐手与曲目",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100016",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-101",
+      "cue": "萤在街头钢琴旁遇见主动加入演奏的沢海奏多，随后请求她教自己音乐。"
+    },
+    {
+      "id": "SRC-100017",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10060",
+      "locator": "millsage · 主线 01 · 街头钢琴第一次合奏；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100018",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-102",
+      "cue": "奏多向萤讲起和两位幼驯染组团，又有两个人后来加入。"
+    },
+    {
+      "id": "SRC-100019",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10061",
+      "locator": "millsage · 主线 02 · 两人谈起乐队与家庭约定；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100020",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-103",
+      "cue": "茉幌在演出后的后台告诉萤，奏多半年前因病去世。"
+    },
+    {
+      "id": "SRC-100021",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10062",
+      "locator": "millsage · 主线 03 · 后台第一次听见奏多死讯；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100022",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-104",
+      "cue": "茉幌回忆原团由奏多、凪和自己开始，后来吸纳枣和朋花。"
+    },
+    {
+      "id": "SRC-100023",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10063",
+      "locator": "millsage · 主线 04 · 茉幌回忆原团怎样扩充；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100024",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-105",
+      "cue": "凪向萤说明枣在奏多葬礼后没有再来练习，三个人已决定解散。"
+    },
+    {
+      "id": "SRC-100025",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10064",
+      "locator": "millsage · 主线 05 · 三人说明解散决定；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100026",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-106",
+      "cue": "萤在 Live House 前台当面请求朋花和队友别解散乐队。"
+    },
+    {
+      "id": "SRC-100027",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10065",
+      "locator": "millsage · 主线 06 · 萤在前台劝阻解散；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100028",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-107",
+      "cue": "朋花说仅有键盘支援不够，缺席的枣原先负责作曲，旧曲又按奏多的声音来写。"
+    },
+    {
+      "id": "SRC-100029",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10066",
+      "locator": "millsage · 主线 07 · 朋花说明键盘支援的局限；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100030",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-108",
+      "cue": "枣认为换掉原成员的乐队已经不同，并与萤约定以演奏较量。"
+    },
+    {
+      "id": "SRC-100031",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10067",
+      "locator": "millsage · 主线 08 · 车库提出通过音乐比一场；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100032",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-109",
+      "cue": "合奏后枣执意要求下一次再比，回家后独自反复否认自己输了。"
+    },
+    {
+      "id": "SRC-100033",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10068",
+      "locator": "millsage · 主线 09 · 首次较量使枣动摇；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100034",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-110",
+      "cue": "重复比试以后，枣先开口承认自己输了，萤劝她不要因而离开乐队。"
+    },
+    {
+      "id": "SRC-100035",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10069",
+      "locator": "millsage · 主线 10 · 枣当面对萤认输；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100036",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-111",
+      "cue": "枣回归后提出由她送 demo，萤根据 demo 负责编曲。"
+    },
+    {
+      "id": "SRC-100037",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10070",
+      "locator": "millsage · 主线 11 · 重整作曲工作并收到演出邀请；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100038",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-112",
+      "cue": "萤在海边散步时向茉幌讲述，自己害怕再见到演奏时的虹色。"
+    },
+    {
+      "id": "SRC-100039",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10071",
+      "locator": "millsage · 主线 12 · 萤对茉幌讲出虹色；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100040",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-113",
+      "cue": "凪当面问茉幌为何连歌词也接下，萤第一次听明白茉幌的负担没有减少。"
+    },
+    {
+      "id": "SRC-100041",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10072",
+      "locator": "millsage · 主线 13 · 凪发现茉幌还要接作词；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100042",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-114",
+      "cue": "凪提到萤加入之后茉幌本可以减负，茉幌回答自己不满足于仅免于解散。"
+    },
+    {
+      "id": "SRC-100043",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10073",
+      "locator": "millsage · 主线 14 · 凪和茉幌谈减负；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100044",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-115",
+      "cue": "演出前一天，凪私下注意到茉幌的负担已经较先前减少。"
+    },
+    {
+      "id": "SRC-100045",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10074",
+      "locator": "millsage · 主线 15 · 演出前凪确认茉幌状态；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100046",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-116",
+      "cue": "复团后首场演出中，茉幌没能顺利唱下去，萤在台上接唱。"
+    },
+    {
+      "id": "SRC-100047",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10075",
+      "locator": "millsage · 主线 16 · 复团后首演，萤开口接唱；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100048",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-117",
+      "cue": "茉幌演出后质问朋花是不是从开始就想把事情推到这一步。"
+    },
+    {
+      "id": "SRC-100049",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10076",
+      "locator": "millsage · 主线 17 · 演出后茉幌向朋花发问；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100050",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-118",
+      "cue": "茉幌与凪单独谈时说，自己既不甘心输给萤，也不甘心承认了那场失败。"
+    },
+    {
+      "id": "SRC-100051",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10077",
+      "locator": "millsage · 主线 18 · 茉幌向凪承认想成为主角；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100052",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-119",
+      "cue": "茉幌在排练场宣布，millsage 将以彗星 Rising 决赛乃至夺冠为目标。"
+    },
+    {
+      "id": "SRC-100053",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10078",
+      "locator": "millsage · 主线 19 · 宣布挑战彗星 Rising；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100054",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-120",
+      "cue": "演出上台前后，萤私自读到奏多对余命、乐队要不要继续和个人幸福的数位记录。"
+    },
+    {
+      "id": "SRC-100055",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10079",
+      "locator": "millsage · 主线 20 · 萤私下读奏多的记录；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100056",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-201",
+      "cue": "房产中介按心玖要求找到带家具家电、可自主生活的学生寮ピースミカ。"
+    },
+    {
+      "id": "SRC-100057",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10080",
+      "locator": "家团 · 主线 01 · 心玖看房时选中学生寮；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100058",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-202",
+      "cue": "心玖来领钥匙，蕾叶看见她背的旧吉他，与她第一次搭话。"
+    },
+    {
+      "id": "SRC-100059",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10081",
+      "locator": "家团 · 主线 02 · 等领钥匙时初遇蕾叶；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100060",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-203",
+      "cue": "到寮之后蕾叶才当面告诉心玖，入寮要在 Live House 打工，还要一起组乐队。"
+    },
+    {
+      "id": "SRC-100061",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10082",
+      "locator": "家团 · 主线 03 · 蕾叶说明住进寮的条件；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100062",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-204",
+      "cue": "蕾叶说寮和 Live House 原属外婆，自己从小与外婆及她的乐队同住。"
+    },
+    {
+      "id": "SRC-100063",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10083",
+      "locator": "家团 · 主线 04 · 一顿饭上说出外婆的旧家；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100064",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-205",
+      "cue": "心玖说吉他只是装饰，千樱梨后来亲耳听到她私下弹奏。"
+    },
+    {
+      "id": "SRC-100065",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10084",
+      "locator": "家团 · 主线 05 · 千樱梨发现心玖会弹吉他；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100066",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-206",
+      "cue": "宁月吃过粥后说，是ばあや把她送到陌生街区，姐姐留过信。"
+    },
+    {
+      "id": "SRC-100067",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10085",
+      "locator": "家团 · 主线 06 · 寮里照料倒下的宁月；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100068",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-207",
+      "cue": "鈴木说公司想把 Nest 改成偶像项目工作室，蕾叶邀请她去看第二天的定期演出。"
+    },
+    {
+      "id": "SRC-100069",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10086",
+      "locator": "家团 · 主线 07 · 蕾叶请鈴木来看 Nest 的定期演出；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100070",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-208",
+      "cue": "为了要不要以 Family 身份出演，其他几人向蕾叶表达了不同意见。"
+    },
+    {
+      "id": "SRC-100071",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10087",
+      "locator": "家团 · 主线 08 · 四人各给 Family 一个回答；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100072",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-209",
+      "cue": "第一次五人上台，心玖以激烈吉他与蕾叶的演奏较劲。"
+    },
+    {
+      "id": "SRC-100073",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10088",
+      "locator": "家团 · 主线 09 · 五人首次定期演出；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100074",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-210",
+      "cue": "蕾叶对鈴木许诺下一场卖完票，鈴木说若做不到便要取走场馆。"
+    },
+    {
+      "id": "SRC-100075",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10089",
+      "locator": "家团 · 主线 10 · 蕾叶立下下周卖完票的赌约；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100076",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-211",
+      "cue": "寮里几人与商店街联动促销，发折扣传单时也邀请路人买演出票。"
+    },
+    {
+      "id": "SRC-100077",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10090",
+      "locator": "家团 · 主线 11 · 用商店街特卖帮忙卖票；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100078",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-212",
+      "cue": "回家前心玖提醒大家，牙膏补了，洗手液、纸巾和洗衣用品也得留意。"
+    },
+    {
+      "id": "SRC-100079",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10091",
+      "locator": "家团 · 主线 12 · 心玖核对日用品余量；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100080",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-213",
+      "cue": "千樱梨发现心玖用吉他在创作，心玖想到给不同队友写适配的乐句。"
+    },
+    {
+      "id": "SRC-100081",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10092",
+      "locator": "家团 · 主线 13 · 队友听见心玖悄悄写曲；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100082",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-214",
+      "cue": "演出后鈴木说，Nest 的交易交涉会延至夏天。"
+    },
+    {
+      "id": "SRC-100083",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10093",
+      "locator": "家团 · 主线 14 · 未售罄的演出换来缓期；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100084",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-215",
+      "cue": "清晨离开时心玖当面对蕾叶说，她已厌烦以 Family 为由被卷进共同生活。"
+    },
+    {
+      "id": "SRC-100085",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10094",
+      "locator": "家团 · 主线 15 · 心玖退寮时拒绝继续扮家人；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100086",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-216",
+      "cue": "宁月播放心玖离开前交托的曲子，并说明每个人的声部如何展示其长处。"
+    },
+    {
+      "id": "SRC-100087",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10095",
+      "locator": "家团 · 主线 16 · 宁月播放心玖托付的 demo；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100088",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-217",
+      "cue": "外婆通过电话转述鈴木的话，众人才知道心玖以接受偶像邀请为条件争取暂缓场馆交易。"
+    },
+    {
+      "id": "SRC-100089",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10096",
+      "locator": "家团 · 主线 17 · 外婆转述心玖所做的交易；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100090",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-218",
+      "cue": "蕾叶向外婆表示，愿把 Nest 交给鈴木一方以便带回心玖。"
+    },
+    {
+      "id": "SRC-100091",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10097",
+      "locator": "家团 · 主线 18 · 蕾叶决定以放手场馆换队友回来；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100092",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-219",
+      "cue": "社内公演上，心玖当面请蕾叶带自己回ピースミカ。"
+    },
+    {
+      "id": "SRC-100093",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10098",
+      "locator": "家团 · 主线 19 · 心玖请求蕾叶带她回寮；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100094",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-220",
+      "cue": "Nest 已转交出去，心玖向寮友提议以后把场馆夺回来。"
+    },
+    {
+      "id": "SRC-100095",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10099",
+      "locator": "家团 · 主线 20 · 场馆转让后心玖提议夺回 Nest；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100096",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-121",
+      "cue": "庆功时茉幌把萤称作当晚的主角，萤向众人确认是全队一起做出的演出。"
+    },
+    {
+      "id": "SRC-100097",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10449",
+      "locator": "millsage另视点 · Another 01 · 萤在海边庆功时推掉奖励；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100098",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-122",
+      "cue": "有后辈请枣停止弹吉他以便排舞，枣顶回去，继续维护自己在屋顶的演奏。"
+    },
+    {
+      "id": "SRC-100099",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10450",
+      "locator": "millsage另视点 · Another 02 · 枣在屋顶仍护着自己的吉他；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100100",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-123",
+      "cue": "凪陪茉幌回家时，茉幌说再去争取彗星 Rising 也是为了自己。"
+    },
+    {
+      "id": "SRC-100101",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10451",
+      "locator": "millsage另视点 · Another 03 · 茉幌说参赛也为了自己；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100102",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-124",
+      "cue": "茉幌收到枣的新曲却写不出词，最后决定再读一次奏多以前写的歌词。"
+    },
+    {
+      "id": "SRC-100103",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10452",
+      "locator": "millsage另视点 · Another 04 · 茉幌翻回奏多的旧词；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100104",
+      "kind": "internal",
+      "doc": "DOC-026002",
+      "anchor": "notes-125",
+      "cue": "朋花承认自己考虑不周并道歉，茉幌接受，仍打算以后让朋花刮目相看。"
+    },
+    {
+      "id": "SRC-100105",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10453",
+      "locator": "millsage另视点 · Another 05 · 朋花当面给萤和茉幌道歉；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100106",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-221",
+      "cue": "蕾叶送行时，外婆告诉她 Nest 招牌下周就会撤掉，并劝她可把失落说给家人。"
+    },
+    {
+      "id": "SRC-100107",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10454",
+      "locator": "家团另视点 · Another 01 · 外婆临行前告诉蕾叶可以分担难过；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100108",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-222",
+      "cue": "母亲追问回家和报平安的事，继父发消息说将汇生活费，请心玖联系母亲。"
+    },
+    {
+      "id": "SRC-100109",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10455",
+      "locator": "家团另视点 · Another 02 · 心玖回复母亲的追问；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100110",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-223",
+      "cue": "演出当天，蓬咲在寮里因没能顺利外出售票自责，再翻起最喜欢的不良漫画。"
+    },
+    {
+      "id": "SRC-100111",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10456",
+      "locator": "家团另视点 · Another 03 · 蓬咲在演出当日用漫画缓解紧张；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100112",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-224",
+      "cue": "心玖在饭后表扬千樱梨会做家务，还转述蕾叶说她曾为心玖出头。"
+    },
+    {
+      "id": "SRC-100113",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10457",
+      "locator": "家团另视点 · Another 04 · 心玖肯定千樱梨照料寮友；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100114",
+      "kind": "internal",
+      "doc": "DOC-026003",
+      "anchor": "notes-225",
+      "cue": "宁月入寮翌日第一次参加打扫，蕾叶和千樱梨一步步教她。"
+    },
+    {
+      "id": "SRC-100115",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10458",
+      "locator": "家团另视点 · Another 05 · 宁月第一次学寮里清扫；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100116",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-301",
+      "cue": "爱音把队友留到排练结束，在 RiNG 咖啡厅宣布要办结成 111 日派对。"
+    },
+    {
+      "id": "SRC-100117",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10100",
+      "locator": "MyGO续篇 · Extra 21 · 爱音在 RiNG 宣布 111 日纪念；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100118",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-302",
+      "cue": "爱音用狗叫解释 111 的谐音，还设想加入猫叫就移为 112。"
+    },
+    {
+      "id": "SRC-100119",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10101",
+      "locator": "MyGO续篇 · Extra 22 · 由狗叫谐音决定纪念日；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100120",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-303",
+      "cue": "预订的店已经歇业，五人改到家庭餐厅，围绕找不同的两张图谈怎样判断正误。"
+    },
+    {
+      "id": "SRC-100121",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10102",
+      "locator": "MyGO续篇 · Extra 23 · 派对计划落空后改去家庭餐厅；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100122",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-311",
+      "cue": "祥子在事务所会议上说，想让丰川集团船上宴的所有来宾戴面具。"
+    },
+    {
+      "id": "SRC-100123",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10103",
+      "locator": "Ave续篇 · Extra 21 · 祥子开会提议宾客戴面具；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100124",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-312",
+      "cue": "客轮上，一位无名少女叫祥子姐姐并和她跳舞，还提到过去钢琴房里的练习。"
+    },
+    {
+      "id": "SRC-100125",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10104",
+      "locator": "Ave续篇 · Extra 22 · 客轮上无名少女与祥子跳舞；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100126",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-313",
+      "cue": "祥子面对一个以灯外貌出现的形象，明确指出对方并不是灯。"
+    },
+    {
+      "id": "SRC-100127",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10105",
+      "locator": "Ave续篇 · Extra 23 · 祥子识破幻象，演出后再面对丰川；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100128",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-321",
+      "cue": "律准备秋叶原演出后的打上兼休息远足，点出都子和由乃工作太忙。"
+    },
+    {
+      "id": "SRC-100129",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10106",
+      "locator": "梦限大续篇 · Extra 21 · 律带队去休整远足；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100130",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-322",
+      "cue": "律在水族馆把总在游动的金枪鱼类比都子和由乃，因她们也常同时做许多事。"
+    },
+    {
+      "id": "SRC-100131",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10107",
+      "locator": "梦限大续篇 · Extra 22 · 水族馆的鱼与午饭；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100132",
+      "kind": "internal",
+      "doc": "DOC-026004",
+      "anchor": "notes-323",
+      "cue": "远足末尾，律以肺活量、体力和增加高强度曲目为理由提出跑步。"
+    },
+    {
+      "id": "SRC-100133",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10108",
+      "locator": "梦限大续篇 · Extra 23 · 从观览车讨论体能与曲单；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100134",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-401",
+      "cue": "由乃把迟迟写不出的巡演新曲带到 VR Floor，并当场提交。"
+    },
+    {
+      "id": "SRC-100135",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10952",
+      "locator": "活动 · 活动选段 01 · 由乃在 VR Floor 交巡演曲；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100136",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-402",
+      "cue": "凪回想大四岁的琴平樹曾是篮球队主力，升中学后最终决定停止打球。"
+    },
+    {
+      "id": "SRC-100137",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10957",
+      "locator": "活动 · 活动选段 02 · 凪回忆姐姐停打篮球；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100138",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-403",
+      "cue": "宁月叫蓬咲师匠，蓬咲和千樱梨陪她到电器店尝试找喜欢的东西。"
+    },
+    {
+      "id": "SRC-100139",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10966",
+      "locator": "活动 · 活动选段 03 · 宁月跟蓬咲和千樱梨逛电器店；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100140",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-404",
+      "cue": "宁月说母亲曾用暗号让她在外配合，又要求给出符合经典音乐家女儿身份的喜好。"
+    },
+    {
+      "id": "SRC-100141",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10969",
+      "locator": "活动 · 活动选段 04 · 宁月讲母亲怎样规定答案；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100142",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-405",
+      "cue": "蓬咲向宁月讲起住在家里时受到的注视，一度累及自家餐馆收到闹鬼评价。"
+    },
+    {
+      "id": "SRC-100143",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10970",
+      "locator": "活动 · 活动选段 05 · 蓬咲讲漫画与外出困难；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100144",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-406",
+      "cue": "Ave 活动以森中古城的公主为题，三位骑士与侍从看到她不同的一面。"
+    },
+    {
+      "id": "SRC-100145",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10976",
+      "locator": "活动 · 活动选段 06 · 仮面舞会写出多重面貌的姬君；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100146",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-407",
+      "cue": "新舞会结束后，祥子向睦道谢；睦说自己只做了连接。"
+    },
+    {
+      "id": "SRC-100147",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10979",
+      "locator": "活动 · 活动选段 07 · 祥子在剧场向睦道谢；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100148",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-408",
+      "cue": "合宿中，都子向律讲起儿时将丸君视为可以替自己说不敢说的话的朋友。"
+    },
+    {
+      "id": "SRC-100149",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10987",
+      "locator": "活动 · 活动选段 08 · 都子向律说出丸君的来源；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100150",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-409",
+      "cue": "朋花回想从小随父母接触许多一流表演；她当过主唱，被褒奖也感到错位。"
+    },
+    {
+      "id": "SRC-100151",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10993",
+      "locator": "活动 · 活动选段 09 · 朋花回想自己如何确信奏多的光；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100152",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-410",
+      "cue": "茉幌在车库向队友朗读通知，millsage 已通过彗星 Rising 的第一轮审查。"
+    },
+    {
+      "id": "SRC-100153",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/10997",
+      "locator": "活动 · 活动选段 10 · millsage 确认通过彗星 Rising 一次审查；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100154",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-411",
+      "cue": "灯在派对次日带来新词，队友接受她对圣诞节的个人观察。"
+    },
+    {
+      "id": "SRC-100155",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/11014",
+      "locator": "活动 · 活动选段 11 · 灯用自己的感受写成圣诞歌；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100156",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-412",
+      "cue": "千樱梨听蕾叶说鼓不必改，把它当作对方要自己停止进步，当场说以后不打鼓。"
+    },
+    {
+      "id": "SRC-100157",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/11001",
+      "locator": "活动 · 活动选段 12 · 千樱梨因为一句夸奖要停鼓；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100158",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-413",
+      "cue": "千樱梨向蕾叶谈起父母都是老师，自己听见他们放低期待，哥哥姐姐仍得到明确督促。"
+    },
+    {
+      "id": "SRC-100159",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/11005",
+      "locator": "活动 · 活动选段 13 · 千樱梨讲父母与她的落差；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    },
+    {
+      "id": "SRC-100160",
+      "kind": "internal",
+      "doc": "DOC-026005",
+      "anchor": "notes-414",
+      "cue": "千樱梨认可蕾叶为此拿出的认真劲，在合奏后亲口决定继续打鼓。"
+    },
+    {
+      "id": "SRC-100161",
+      "kind": "secondary",
+      "url": "https://bdon.moe/ja/story/11006",
+      "locator": "活动 · 活动选段 14 · 千樱梨恢复负责家团鼓组；日服游戏已上线对白的同人镜像",
+      "checked_on": "2026-12-27"
+    }
+  ],
+  "units": [
+    {
+      "id": "BD-UNIT-5101",
+      "work": "BD-WORK-0041",
+      "seq": 101,
+      "source": "SRC-100016",
+      "label": "millsage · 主线 01 · 街头钢琴第一次合奏"
+    },
+    {
+      "id": "BD-UNIT-5102",
+      "work": "BD-WORK-0041",
+      "seq": 102,
+      "source": "SRC-100018",
+      "label": "millsage · 主线 02 · 两人谈起乐队与家庭约定"
+    },
+    {
+      "id": "BD-UNIT-5103",
+      "work": "BD-WORK-0041",
+      "seq": 103,
+      "source": "SRC-100020",
+      "label": "millsage · 主线 03 · 后台第一次听见奏多死讯"
+    },
+    {
+      "id": "BD-UNIT-5104",
+      "work": "BD-WORK-0041",
+      "seq": 104,
+      "source": "SRC-100022",
+      "label": "millsage · 主线 04 · 茉幌回忆原团怎样扩充"
+    },
+    {
+      "id": "BD-UNIT-5105",
+      "work": "BD-WORK-0041",
+      "seq": 105,
+      "source": "SRC-100024",
+      "label": "millsage · 主线 05 · 三人说明解散决定"
+    },
+    {
+      "id": "BD-UNIT-5106",
+      "work": "BD-WORK-0041",
+      "seq": 106,
+      "source": "SRC-100026",
+      "label": "millsage · 主线 06 · 萤在前台劝阻解散"
+    },
+    {
+      "id": "BD-UNIT-5107",
+      "work": "BD-WORK-0041",
+      "seq": 107,
+      "source": "SRC-100028",
+      "label": "millsage · 主线 07 · 朋花说明键盘支援的局限"
+    },
+    {
+      "id": "BD-UNIT-5108",
+      "work": "BD-WORK-0041",
+      "seq": 108,
+      "source": "SRC-100030",
+      "label": "millsage · 主线 08 · 车库提出通过音乐比一场"
+    },
+    {
+      "id": "BD-UNIT-5109",
+      "work": "BD-WORK-0041",
+      "seq": 109,
+      "source": "SRC-100032",
+      "label": "millsage · 主线 09 · 首次较量使枣动摇"
+    },
+    {
+      "id": "BD-UNIT-5110",
+      "work": "BD-WORK-0041",
+      "seq": 110,
+      "source": "SRC-100034",
+      "label": "millsage · 主线 10 · 枣当面对萤认输"
+    },
+    {
+      "id": "BD-UNIT-5111",
+      "work": "BD-WORK-0041",
+      "seq": 111,
+      "source": "SRC-100036",
+      "label": "millsage · 主线 11 · 重整作曲工作并收到演出邀请"
+    },
+    {
+      "id": "BD-UNIT-5112",
+      "work": "BD-WORK-0041",
+      "seq": 112,
+      "source": "SRC-100038",
+      "label": "millsage · 主线 12 · 萤对茉幌讲出虹色"
+    },
+    {
+      "id": "BD-UNIT-5113",
+      "work": "BD-WORK-0041",
+      "seq": 113,
+      "source": "SRC-100040",
+      "label": "millsage · 主线 13 · 凪发现茉幌还要接作词"
+    },
+    {
+      "id": "BD-UNIT-5114",
+      "work": "BD-WORK-0041",
+      "seq": 114,
+      "source": "SRC-100042",
+      "label": "millsage · 主线 14 · 凪和茉幌谈减负"
+    },
+    {
+      "id": "BD-UNIT-5115",
+      "work": "BD-WORK-0041",
+      "seq": 115,
+      "source": "SRC-100044",
+      "label": "millsage · 主线 15 · 演出前凪确认茉幌状态"
+    },
+    {
+      "id": "BD-UNIT-5116",
+      "work": "BD-WORK-0041",
+      "seq": 116,
+      "source": "SRC-100046",
+      "label": "millsage · 主线 16 · 复团后首演，萤开口接唱"
+    },
+    {
+      "id": "BD-UNIT-5117",
+      "work": "BD-WORK-0041",
+      "seq": 117,
+      "source": "SRC-100048",
+      "label": "millsage · 主线 17 · 演出后茉幌向朋花发问"
+    },
+    {
+      "id": "BD-UNIT-5118",
+      "work": "BD-WORK-0041",
+      "seq": 118,
+      "source": "SRC-100050",
+      "label": "millsage · 主线 18 · 茉幌向凪承认想成为主角"
+    },
+    {
+      "id": "BD-UNIT-5119",
+      "work": "BD-WORK-0041",
+      "seq": 119,
+      "source": "SRC-100052",
+      "label": "millsage · 主线 19 · 宣布挑战彗星 Rising"
+    },
+    {
+      "id": "BD-UNIT-5120",
+      "work": "BD-WORK-0041",
+      "seq": 120,
+      "source": "SRC-100054",
+      "label": "millsage · 主线 20 · 萤私下读奏多的记录"
+    },
+    {
+      "id": "BD-UNIT-5201",
+      "work": "BD-WORK-0041",
+      "seq": 201,
+      "source": "SRC-100056",
+      "label": "家团 · 主线 01 · 心玖看房时选中学生寮"
+    },
+    {
+      "id": "BD-UNIT-5202",
+      "work": "BD-WORK-0041",
+      "seq": 202,
+      "source": "SRC-100058",
+      "label": "家团 · 主线 02 · 等领钥匙时初遇蕾叶"
+    },
+    {
+      "id": "BD-UNIT-5203",
+      "work": "BD-WORK-0041",
+      "seq": 203,
+      "source": "SRC-100060",
+      "label": "家团 · 主线 03 · 蕾叶说明住进寮的条件"
+    },
+    {
+      "id": "BD-UNIT-5204",
+      "work": "BD-WORK-0041",
+      "seq": 204,
+      "source": "SRC-100062",
+      "label": "家团 · 主线 04 · 一顿饭上说出外婆的旧家"
+    },
+    {
+      "id": "BD-UNIT-5205",
+      "work": "BD-WORK-0041",
+      "seq": 205,
+      "source": "SRC-100064",
+      "label": "家团 · 主线 05 · 千樱梨发现心玖会弹吉他"
+    },
+    {
+      "id": "BD-UNIT-5206",
+      "work": "BD-WORK-0041",
+      "seq": 206,
+      "source": "SRC-100066",
+      "label": "家团 · 主线 06 · 寮里照料倒下的宁月"
+    },
+    {
+      "id": "BD-UNIT-5207",
+      "work": "BD-WORK-0041",
+      "seq": 207,
+      "source": "SRC-100068",
+      "label": "家团 · 主线 07 · 蕾叶请鈴木来看 Nest 的定期演出"
+    },
+    {
+      "id": "BD-UNIT-5208",
+      "work": "BD-WORK-0041",
+      "seq": 208,
+      "source": "SRC-100070",
+      "label": "家团 · 主线 08 · 四人各给 Family 一个回答"
+    },
+    {
+      "id": "BD-UNIT-5209",
+      "work": "BD-WORK-0041",
+      "seq": 209,
+      "source": "SRC-100072",
+      "label": "家团 · 主线 09 · 五人首次定期演出"
+    },
+    {
+      "id": "BD-UNIT-5210",
+      "work": "BD-WORK-0041",
+      "seq": 210,
+      "source": "SRC-100074",
+      "label": "家团 · 主线 10 · 蕾叶立下下周卖完票的赌约"
+    },
+    {
+      "id": "BD-UNIT-5211",
+      "work": "BD-WORK-0041",
+      "seq": 211,
+      "source": "SRC-100076",
+      "label": "家团 · 主线 11 · 用商店街特卖帮忙卖票"
+    },
+    {
+      "id": "BD-UNIT-5212",
+      "work": "BD-WORK-0041",
+      "seq": 212,
+      "source": "SRC-100078",
+      "label": "家团 · 主线 12 · 心玖核对日用品余量"
+    },
+    {
+      "id": "BD-UNIT-5213",
+      "work": "BD-WORK-0041",
+      "seq": 213,
+      "source": "SRC-100080",
+      "label": "家团 · 主线 13 · 队友听见心玖悄悄写曲"
+    },
+    {
+      "id": "BD-UNIT-5214",
+      "work": "BD-WORK-0041",
+      "seq": 214,
+      "source": "SRC-100082",
+      "label": "家团 · 主线 14 · 未售罄的演出换来缓期"
+    },
+    {
+      "id": "BD-UNIT-5215",
+      "work": "BD-WORK-0041",
+      "seq": 215,
+      "source": "SRC-100084",
+      "label": "家团 · 主线 15 · 心玖退寮时拒绝继续扮家人"
+    },
+    {
+      "id": "BD-UNIT-5216",
+      "work": "BD-WORK-0041",
+      "seq": 216,
+      "source": "SRC-100086",
+      "label": "家团 · 主线 16 · 宁月播放心玖托付的 demo"
+    },
+    {
+      "id": "BD-UNIT-5217",
+      "work": "BD-WORK-0041",
+      "seq": 217,
+      "source": "SRC-100088",
+      "label": "家团 · 主线 17 · 外婆转述心玖所做的交易"
+    },
+    {
+      "id": "BD-UNIT-5218",
+      "work": "BD-WORK-0041",
+      "seq": 218,
+      "source": "SRC-100090",
+      "label": "家团 · 主线 18 · 蕾叶决定以放手场馆换队友回来"
+    },
+    {
+      "id": "BD-UNIT-5219",
+      "work": "BD-WORK-0041",
+      "seq": 219,
+      "source": "SRC-100092",
+      "label": "家团 · 主线 19 · 心玖请求蕾叶带她回寮"
+    },
+    {
+      "id": "BD-UNIT-5220",
+      "work": "BD-WORK-0041",
+      "seq": 220,
+      "source": "SRC-100094",
+      "label": "家团 · 主线 20 · 场馆转让后心玖提议夺回 Nest"
+    },
+    {
+      "id": "BD-UNIT-5121",
+      "work": "BD-WORK-0041",
+      "seq": 121,
+      "source": "SRC-100096",
+      "label": "millsage另视点 · Another 01 · 萤在海边庆功时推掉奖励"
+    },
+    {
+      "id": "BD-UNIT-5122",
+      "work": "BD-WORK-0041",
+      "seq": 122,
+      "source": "SRC-100098",
+      "label": "millsage另视点 · Another 02 · 枣在屋顶仍护着自己的吉他"
+    },
+    {
+      "id": "BD-UNIT-5123",
+      "work": "BD-WORK-0041",
+      "seq": 123,
+      "source": "SRC-100100",
+      "label": "millsage另视点 · Another 03 · 茉幌说参赛也为了自己"
+    },
+    {
+      "id": "BD-UNIT-5124",
+      "work": "BD-WORK-0041",
+      "seq": 124,
+      "source": "SRC-100102",
+      "label": "millsage另视点 · Another 04 · 茉幌翻回奏多的旧词"
+    },
+    {
+      "id": "BD-UNIT-5125",
+      "work": "BD-WORK-0041",
+      "seq": 125,
+      "source": "SRC-100104",
+      "label": "millsage另视点 · Another 05 · 朋花当面给萤和茉幌道歉"
+    },
+    {
+      "id": "BD-UNIT-5221",
+      "work": "BD-WORK-0041",
+      "seq": 221,
+      "source": "SRC-100106",
+      "label": "家团另视点 · Another 01 · 外婆临行前告诉蕾叶可以分担难过"
+    },
+    {
+      "id": "BD-UNIT-5222",
+      "work": "BD-WORK-0041",
+      "seq": 222,
+      "source": "SRC-100108",
+      "label": "家团另视点 · Another 02 · 心玖回复母亲的追问"
+    },
+    {
+      "id": "BD-UNIT-5223",
+      "work": "BD-WORK-0041",
+      "seq": 223,
+      "source": "SRC-100110",
+      "label": "家团另视点 · Another 03 · 蓬咲在演出当日用漫画缓解紧张"
+    },
+    {
+      "id": "BD-UNIT-5224",
+      "work": "BD-WORK-0041",
+      "seq": 224,
+      "source": "SRC-100112",
+      "label": "家团另视点 · Another 04 · 心玖肯定千樱梨照料寮友"
+    },
+    {
+      "id": "BD-UNIT-5225",
+      "work": "BD-WORK-0041",
+      "seq": 225,
+      "source": "SRC-100114",
+      "label": "家团另视点 · Another 05 · 宁月第一次学寮里清扫"
+    },
+    {
+      "id": "BD-UNIT-5001",
+      "work": "BD-WORK-0041",
+      "seq": 301,
+      "source": "SRC-100116",
+      "label": "MyGO续篇 · Extra 21 · 爱音在 RiNG 宣布 111 日纪念"
+    },
+    {
+      "id": "BD-UNIT-5002",
+      "work": "BD-WORK-0041",
+      "seq": 302,
+      "source": "SRC-100118",
+      "label": "MyGO续篇 · Extra 22 · 由狗叫谐音决定纪念日"
+    },
+    {
+      "id": "BD-UNIT-5003",
+      "work": "BD-WORK-0041",
+      "seq": 303,
+      "source": "SRC-100120",
+      "label": "MyGO续篇 · Extra 23 · 派对计划落空后改去家庭餐厅"
+    },
+    {
+      "id": "BD-UNIT-5011",
+      "work": "BD-WORK-0041",
+      "seq": 311,
+      "source": "SRC-100122",
+      "label": "Ave续篇 · Extra 21 · 祥子开会提议宾客戴面具"
+    },
+    {
+      "id": "BD-UNIT-5012",
+      "work": "BD-WORK-0041",
+      "seq": 312,
+      "source": "SRC-100124",
+      "label": "Ave续篇 · Extra 22 · 客轮上无名少女与祥子跳舞"
+    },
+    {
+      "id": "BD-UNIT-5013",
+      "work": "BD-WORK-0041",
+      "seq": 313,
+      "source": "SRC-100126",
+      "label": "Ave续篇 · Extra 23 · 祥子识破幻象，演出后再面对丰川"
+    },
+    {
+      "id": "BD-UNIT-5021",
+      "work": "BD-WORK-0041",
+      "seq": 321,
+      "source": "SRC-100128",
+      "label": "梦限大续篇 · Extra 21 · 律带队去休整远足"
+    },
+    {
+      "id": "BD-UNIT-5022",
+      "work": "BD-WORK-0041",
+      "seq": 322,
+      "source": "SRC-100130",
+      "label": "梦限大续篇 · Extra 22 · 水族馆的鱼与午饭"
+    },
+    {
+      "id": "BD-UNIT-5023",
+      "work": "BD-WORK-0041",
+      "seq": 323,
+      "source": "SRC-100132",
+      "label": "梦限大续篇 · Extra 23 · 从观览车讨论体能与曲单"
+    },
+    {
+      "id": "BD-UNIT-5401",
+      "work": "BD-WORK-0041",
+      "seq": 401,
+      "source": "SRC-100134",
+      "label": "活动 · 活动选段 01 · 由乃在 VR Floor 交巡演曲"
+    },
+    {
+      "id": "BD-UNIT-5402",
+      "work": "BD-WORK-0041",
+      "seq": 402,
+      "source": "SRC-100136",
+      "label": "活动 · 活动选段 02 · 凪回忆姐姐停打篮球"
+    },
+    {
+      "id": "BD-UNIT-5403",
+      "work": "BD-WORK-0041",
+      "seq": 403,
+      "source": "SRC-100138",
+      "label": "活动 · 活动选段 03 · 宁月跟蓬咲和千樱梨逛电器店"
+    },
+    {
+      "id": "BD-UNIT-5404",
+      "work": "BD-WORK-0041",
+      "seq": 404,
+      "source": "SRC-100140",
+      "label": "活动 · 活动选段 04 · 宁月讲母亲怎样规定答案"
+    },
+    {
+      "id": "BD-UNIT-5405",
+      "work": "BD-WORK-0041",
+      "seq": 405,
+      "source": "SRC-100142",
+      "label": "活动 · 活动选段 05 · 蓬咲讲漫画与外出困难"
+    },
+    {
+      "id": "BD-UNIT-5406",
+      "work": "BD-WORK-0041",
+      "seq": 406,
+      "source": "SRC-100144",
+      "label": "活动 · 活动选段 06 · 仮面舞会写出多重面貌的姬君"
+    },
+    {
+      "id": "BD-UNIT-5407",
+      "work": "BD-WORK-0041",
+      "seq": 407,
+      "source": "SRC-100146",
+      "label": "活动 · 活动选段 07 · 祥子在剧场向睦道谢"
+    },
+    {
+      "id": "BD-UNIT-5408",
+      "work": "BD-WORK-0041",
+      "seq": 408,
+      "source": "SRC-100148",
+      "label": "活动 · 活动选段 08 · 都子向律说出丸君的来源"
+    },
+    {
+      "id": "BD-UNIT-5409",
+      "work": "BD-WORK-0041",
+      "seq": 409,
+      "source": "SRC-100150",
+      "label": "活动 · 活动选段 09 · 朋花回想自己如何确信奏多的光"
+    },
+    {
+      "id": "BD-UNIT-5410",
+      "work": "BD-WORK-0041",
+      "seq": 410,
+      "source": "SRC-100152",
+      "label": "活动 · 活动选段 10 · millsage 确认通过彗星 Rising 一次审查"
+    },
+    {
+      "id": "BD-UNIT-5411",
+      "work": "BD-WORK-0041",
+      "seq": 411,
+      "source": "SRC-100154",
+      "label": "活动 · 活动选段 11 · 灯用自己的感受写成圣诞歌"
+    },
+    {
+      "id": "BD-UNIT-5412",
+      "work": "BD-WORK-0041",
+      "seq": 412,
+      "source": "SRC-100156",
+      "label": "活动 · 活动选段 12 · 千樱梨因为一句夸奖要停鼓"
+    },
+    {
+      "id": "BD-UNIT-5413",
+      "work": "BD-WORK-0041",
+      "seq": 413,
+      "source": "SRC-100158",
+      "label": "活动 · 活动选段 13 · 千樱梨讲父母与她的落差"
+    },
+    {
+      "id": "BD-UNIT-5414",
+      "work": "BD-WORK-0041",
+      "seq": 414,
+      "source": "SRC-100160",
+      "label": "活动 · 活动选段 14 · 千樱梨恢复负责家团鼓组"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-5101",
+      "unit": "BD-UNIT-5101",
+      "name": "街头钢琴第一次合奏",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100016",
+        "SRC-100017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5102",
+      "unit": "BD-UNIT-5102",
+      "name": "两人谈起乐队与家庭约定",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100018",
+        "SRC-100019"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5101"
+      ]
+    },
+    {
+      "id": "BD-EVT-5103",
+      "unit": "BD-UNIT-5103",
+      "name": "后台第一次听见奏多死讯",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100020",
+        "SRC-100021"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5102"
+      ]
+    },
+    {
+      "id": "BD-EVT-5104",
+      "unit": "BD-UNIT-5104",
+      "name": "茉幌回忆原团怎样扩充",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100022",
+        "SRC-100023"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5103"
+      ]
+    },
+    {
+      "id": "BD-EVT-5105",
+      "unit": "BD-UNIT-5105",
+      "name": "三人说明解散决定",
+      "participants": [
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100024",
+        "SRC-100025"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5104"
+      ]
+    },
+    {
+      "id": "BD-EVT-5106",
+      "unit": "BD-UNIT-5106",
+      "name": "萤在前台劝阻解散",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100026",
+        "SRC-100027"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5105"
+      ]
+    },
+    {
+      "id": "BD-EVT-5107",
+      "unit": "BD-UNIT-5107",
+      "name": "朋花说明键盘支援的局限",
+      "participants": [
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100028",
+        "SRC-100029"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5106"
+      ]
+    },
+    {
+      "id": "BD-EVT-5108",
+      "unit": "BD-UNIT-5108",
+      "name": "车库提出通过音乐比一场",
+      "participants": [
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100030",
+        "SRC-100031"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5107"
+      ]
+    },
+    {
+      "id": "BD-EVT-5109",
+      "unit": "BD-UNIT-5109",
+      "name": "首次较量使枣动摇",
+      "participants": [
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100032",
+        "SRC-100033"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5108"
+      ]
+    },
+    {
+      "id": "BD-EVT-5110",
+      "unit": "BD-UNIT-5110",
+      "name": "枣当面对萤认输",
+      "participants": [
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100034",
+        "SRC-100035"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5109"
+      ]
+    },
+    {
+      "id": "BD-EVT-5111",
+      "unit": "BD-UNIT-5111",
+      "name": "重整作曲工作并收到演出邀请",
+      "participants": [
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100036",
+        "SRC-100037"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5110"
+      ]
+    },
+    {
+      "id": "BD-EVT-5112",
+      "unit": "BD-UNIT-5112",
+      "name": "萤对茉幌讲出虹色",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100038",
+        "SRC-100039"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5111"
+      ]
+    },
+    {
+      "id": "BD-EVT-5113",
+      "unit": "BD-UNIT-5113",
+      "name": "凪发现茉幌还要接作词",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100040",
+        "SRC-100041"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5112"
+      ]
+    },
+    {
+      "id": "BD-EVT-5114",
+      "unit": "BD-UNIT-5114",
+      "name": "凪和茉幌谈减负",
+      "participants": [
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100042",
+        "SRC-100043"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5113"
+      ]
+    },
+    {
+      "id": "BD-EVT-5115",
+      "unit": "BD-UNIT-5115",
+      "name": "演出前凪确认茉幌状态",
+      "participants": [
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100044",
+        "SRC-100045"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5114"
+      ]
+    },
+    {
+      "id": "BD-EVT-5116",
+      "unit": "BD-UNIT-5116",
+      "name": "复团后首演，萤开口接唱",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5004",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5002",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "performer"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5115"
+      ]
+    },
+    {
+      "id": "BD-EVT-5117",
+      "unit": "BD-UNIT-5117",
+      "name": "演出后茉幌向朋花发问",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100048",
+        "SRC-100049"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5116"
+      ]
+    },
+    {
+      "id": "BD-EVT-5118",
+      "unit": "BD-UNIT-5118",
+      "name": "茉幌向凪承认想成为主角",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100050",
+        "SRC-100051"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5117"
+      ]
+    },
+    {
+      "id": "BD-EVT-5119",
+      "unit": "BD-UNIT-5119",
+      "name": "宣布挑战彗星 Rising",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5118"
+      ]
+    },
+    {
+      "id": "BD-EVT-5120",
+      "unit": "BD-UNIT-5120",
+      "name": "萤私下读奏多的记录",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100054",
+        "SRC-100055"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5119"
+      ]
+    },
+    {
+      "id": "BD-EVT-5201",
+      "unit": "BD-UNIT-5201",
+      "name": "心玖看房时选中学生寮",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100056",
+        "SRC-100057"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5202",
+      "unit": "BD-UNIT-5202",
+      "name": "等领钥匙时初遇蕾叶",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100058",
+        "SRC-100059"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5201"
+      ]
+    },
+    {
+      "id": "BD-EVT-5203",
+      "unit": "BD-UNIT-5203",
+      "name": "蕾叶说明住进寮的条件",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100060",
+        "SRC-100061"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5202"
+      ],
+      "place": "BD-PLACE-5002"
+    },
+    {
+      "id": "BD-EVT-5204",
+      "unit": "BD-UNIT-5204",
+      "name": "一顿饭上说出外婆的旧家",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100062",
+        "SRC-100063"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5203"
+      ],
+      "place": "BD-PLACE-5002"
+    },
+    {
+      "id": "BD-EVT-5205",
+      "unit": "BD-UNIT-5205",
+      "name": "千樱梨发现心玖会弹吉他",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100064",
+        "SRC-100065"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5204"
+      ]
+    },
+    {
+      "id": "BD-EVT-5206",
+      "unit": "BD-UNIT-5206",
+      "name": "寮里照料倒下的宁月",
+      "participants": [
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5205"
+      ],
+      "place": "BD-PLACE-5002"
+    },
+    {
+      "id": "BD-EVT-5207",
+      "unit": "BD-UNIT-5207",
+      "name": "蕾叶请鈴木来看 Nest 的定期演出",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100068",
+        "SRC-100069"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5206"
+      ]
+    },
+    {
+      "id": "BD-EVT-5208",
+      "unit": "BD-UNIT-5208",
+      "name": "四人各给 Family 一个回答",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5207"
+      ]
+    },
+    {
+      "id": "BD-EVT-5209",
+      "unit": "BD-UNIT-5209",
+      "name": "五人首次定期演出",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "performer"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5208"
+      ]
+    },
+    {
+      "id": "BD-EVT-5210",
+      "unit": "BD-UNIT-5210",
+      "name": "蕾叶立下下周卖完票的赌约",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5209"
+      ]
+    },
+    {
+      "id": "BD-EVT-5211",
+      "unit": "BD-UNIT-5211",
+      "name": "用商店街特卖帮忙卖票",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100076",
+        "SRC-100077"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5210"
+      ]
+    },
+    {
+      "id": "BD-EVT-5212",
+      "unit": "BD-UNIT-5212",
+      "name": "心玖核对日用品余量",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100078",
+        "SRC-100079"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5211"
+      ]
+    },
+    {
+      "id": "BD-EVT-5213",
+      "unit": "BD-UNIT-5213",
+      "name": "队友听见心玖悄悄写曲",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100080",
+        "SRC-100081"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5212"
+      ]
+    },
+    {
+      "id": "BD-EVT-5214",
+      "unit": "BD-UNIT-5214",
+      "name": "未售罄的演出换来缓期",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100082",
+        "SRC-100083"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5213"
+      ]
+    },
+    {
+      "id": "BD-EVT-5215",
+      "unit": "BD-UNIT-5215",
+      "name": "心玖退寮时拒绝继续扮家人",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100084",
+        "SRC-100085"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5214"
+      ]
+    },
+    {
+      "id": "BD-EVT-5216",
+      "unit": "BD-UNIT-5216",
+      "name": "宁月播放心玖托付的 demo",
+      "participants": [
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100086",
+        "SRC-100087"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5215"
+      ]
+    },
+    {
+      "id": "BD-EVT-5217",
+      "unit": "BD-UNIT-5217",
+      "name": "外婆转述心玖所做的交易",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "receiver"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5216"
+      ]
+    },
+    {
+      "id": "BD-EVT-5218",
+      "unit": "BD-UNIT-5218",
+      "name": "蕾叶决定以放手场馆换队友回来",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100090",
+        "SRC-100091"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5217"
+      ]
+    },
+    {
+      "id": "BD-EVT-5219",
+      "unit": "BD-UNIT-5219",
+      "name": "心玖请求蕾叶带她回寮",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5218"
+      ]
+    },
+    {
+      "id": "BD-EVT-5220",
+      "unit": "BD-UNIT-5220",
+      "name": "场馆转让后心玖提议夺回 Nest",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5219"
+      ],
+      "place": "BD-PLACE-5002"
+    },
+    {
+      "id": "BD-EVT-5121",
+      "unit": "BD-UNIT-5121",
+      "name": "萤在海边庆功时推掉奖励",
+      "participants": [
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100096",
+        "SRC-100097"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5120"
+      ]
+    },
+    {
+      "id": "BD-EVT-5122",
+      "unit": "BD-UNIT-5122",
+      "name": "枣在屋顶仍护着自己的吉他",
+      "participants": [
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100098",
+        "SRC-100099"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5120"
+      ]
+    },
+    {
+      "id": "BD-EVT-5123",
+      "unit": "BD-UNIT-5123",
+      "name": "茉幌说参赛也为了自己",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100100",
+        "SRC-100101"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5119"
+      ]
+    },
+    {
+      "id": "BD-EVT-5124",
+      "unit": "BD-UNIT-5124",
+      "name": "茉幌翻回奏多的旧词",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100102",
+        "SRC-100103"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5120"
+      ]
+    },
+    {
+      "id": "BD-EVT-5125",
+      "unit": "BD-UNIT-5125",
+      "name": "朋花当面给萤和茉幌道歉",
+      "participants": [
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5119"
+      ]
+    },
+    {
+      "id": "BD-EVT-5221",
+      "unit": "BD-UNIT-5221",
+      "name": "外婆临行前告诉蕾叶可以分担难过",
+      "participants": [
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100106",
+        "SRC-100107"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5220"
+      ]
+    },
+    {
+      "id": "BD-EVT-5222",
+      "unit": "BD-UNIT-5222",
+      "name": "心玖回复母亲的追问",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100108",
+        "SRC-100109"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5220"
+      ]
+    },
+    {
+      "id": "BD-EVT-5223",
+      "unit": "BD-UNIT-5223",
+      "name": "蓬咲在演出当日用漫画缓解紧张",
+      "participants": [
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100110",
+        "SRC-100111"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5213"
+      ]
+    },
+    {
+      "id": "BD-EVT-5224",
+      "unit": "BD-UNIT-5224",
+      "name": "心玖肯定千樱梨照料寮友",
+      "participants": [
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100112",
+        "SRC-100113"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5220"
+      ]
+    },
+    {
+      "id": "BD-EVT-5225",
+      "unit": "BD-UNIT-5225",
+      "name": "宁月第一次学寮里清扫",
+      "participants": [
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100114",
+        "SRC-100115"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5207"
+      ],
+      "place": "BD-PLACE-5002"
+    },
+    {
+      "id": "BD-EVT-5001",
+      "unit": "BD-UNIT-5001",
+      "name": "爱音在 RiNG 宣布 111 日纪念",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0002"
+      ],
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked",
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-5002",
+      "unit": "BD-UNIT-5002",
+      "name": "由狗叫谐音决定纪念日",
+      "participants": [
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0002"
+      ],
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5001"
+      ]
+    },
+    {
+      "id": "BD-EVT-5003",
+      "unit": "BD-UNIT-5003",
+      "name": "派对计划落空后改去家庭餐厅",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0002"
+      ],
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5002"
+      ]
+    },
+    {
+      "id": "BD-EVT-5011",
+      "unit": "BD-UNIT-5011",
+      "name": "祥子开会提议宾客戴面具",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5012",
+      "unit": "BD-UNIT-5012",
+      "name": "客轮上无名少女与祥子跳舞",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-100124",
+        "SRC-100125"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5011"
+      ],
+      "place": "BD-PLACE-5003"
+    },
+    {
+      "id": "BD-EVT-5013",
+      "unit": "BD-UNIT-5013",
+      "name": "祥子识破幻象，演出后再面对丰川",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-100126",
+        "SRC-100127"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5012"
+      ],
+      "place": "BD-PLACE-5003"
+    },
+    {
+      "id": "BD-EVT-5021",
+      "unit": "BD-UNIT-5021",
+      "name": "律带队去休整远足",
+      "participants": [
+        {
+          "person": "BD-CHAR-0158",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0159",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0160",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0157",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0156",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0018"
+      ],
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5022",
+      "unit": "BD-UNIT-5022",
+      "name": "水族馆的鱼与午饭",
+      "participants": [
+        {
+          "person": "BD-CHAR-0158",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0159",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0160",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0018"
+      ],
+      "sources": [
+        "SRC-100130",
+        "SRC-100131"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5021"
+      ]
+    },
+    {
+      "id": "BD-EVT-5023",
+      "unit": "BD-UNIT-5023",
+      "name": "从观览车讨论体能与曲单",
+      "participants": [
+        {
+          "person": "BD-CHAR-0158",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0159",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0160",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0157",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0156",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0018"
+      ],
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5022"
+      ]
+    },
+    {
+      "id": "BD-EVT-5401",
+      "unit": "BD-UNIT-5401",
+      "name": "由乃在 VR Floor 交巡演曲",
+      "participants": [
+        {
+          "person": "BD-CHAR-0160",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0159",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0158",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0157",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0156",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0018"
+      ],
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5402",
+      "unit": "BD-UNIT-5402",
+      "name": "凪回忆姐姐停打篮球",
+      "participants": [
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100136",
+        "SRC-100137"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5119"
+      ]
+    },
+    {
+      "id": "BD-EVT-5403",
+      "unit": "BD-UNIT-5403",
+      "name": "宁月跟蓬咲和千樱梨逛电器店",
+      "participants": [
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100138",
+        "SRC-100139"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5220"
+      ]
+    },
+    {
+      "id": "BD-EVT-5404",
+      "unit": "BD-UNIT-5404",
+      "name": "宁月讲母亲怎样规定答案",
+      "participants": [
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5403"
+      ]
+    },
+    {
+      "id": "BD-EVT-5405",
+      "unit": "BD-UNIT-5405",
+      "name": "蓬咲讲漫画与外出困难",
+      "participants": [
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100142",
+        "SRC-100143"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5404"
+      ]
+    },
+    {
+      "id": "BD-EVT-5406",
+      "unit": "BD-UNIT-5406",
+      "name": "仮面舞会写出多重面貌的姬君",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-100144",
+        "SRC-100145"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5407",
+      "unit": "BD-UNIT-5407",
+      "name": "祥子在剧场向睦道谢",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-100146",
+        "SRC-100147"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5406"
+      ]
+    },
+    {
+      "id": "BD-EVT-5408",
+      "unit": "BD-UNIT-5408",
+      "name": "都子向律说出丸君的来源",
+      "participants": [
+        {
+          "person": "BD-CHAR-0159",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0158",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0018"
+      ],
+      "sources": [
+        "SRC-100148",
+        "SRC-100149"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5409",
+      "unit": "BD-UNIT-5409",
+      "name": "朋花回想自己如何确信奏多的光",
+      "participants": [
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100150",
+        "SRC-100151"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5120"
+      ]
+    },
+    {
+      "id": "BD-EVT-5410",
+      "unit": "BD-UNIT-5410",
+      "name": "millsage 确认通过彗星 Rising 一次审查",
+      "participants": [
+        {
+          "person": "BD-CHAR-5004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5001"
+      ],
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5409"
+      ]
+    },
+    {
+      "id": "BD-EVT-5411",
+      "unit": "BD-UNIT-5411",
+      "name": "灯用自己的感受写成圣诞歌",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0002"
+      ],
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-5412",
+      "unit": "BD-UNIT-5412",
+      "name": "千樱梨因为一句夸奖要停鼓",
+      "participants": [
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5008",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100156",
+        "SRC-100157"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5220"
+      ]
+    },
+    {
+      "id": "BD-EVT-5413",
+      "unit": "BD-UNIT-5413",
+      "name": "千樱梨讲父母与她的落差",
+      "participants": [
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100158",
+        "SRC-100159"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5412"
+      ]
+    },
+    {
+      "id": "BD-EVT-5414",
+      "unit": "BD-UNIT-5414",
+      "name": "千樱梨恢复负责家团鼓组",
+      "participants": [
+        {
+          "person": "BD-CHAR-5009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-5006",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-5002"
+      ],
+      "sources": [
+        "SRC-100160",
+        "SRC-100161"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-5413"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-5101",
+      "event": "BD-EVT-5101",
+      "revealed_in": "BD-UNIT-5101",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "萤在街头钢琴旁遇见主动加入演奏的沢海奏多，随后请求她教自己音乐。",
+      "sources": [
+        "SRC-100016",
+        "SRC-100017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5102",
+      "event": "BD-EVT-5102",
+      "revealed_in": "BD-UNIT-5102",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "奏多向萤讲起和两位幼驯染组团，又有两个人后来加入。",
+      "sources": [
+        "SRC-100018",
+        "SRC-100019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5103",
+      "event": "BD-EVT-5103",
+      "revealed_in": "BD-UNIT-5103",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "茉幌在演出后的后台告诉萤，奏多半年前因病去世。",
+      "sources": [
+        "SRC-100020",
+        "SRC-100021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5104",
+      "event": "BD-EVT-5104",
+      "revealed_in": "BD-UNIT-5104",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌回忆原团由奏多、凪和自己开始，后来吸纳枣和朋花。",
+      "sources": [
+        "SRC-100022",
+        "SRC-100023"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5105",
+      "event": "BD-EVT-5105",
+      "revealed_in": "BD-UNIT-5105",
+      "kind": "fact",
+      "subject": "BD-CHAR-5003",
+      "text": "凪向萤说明枣在奏多葬礼后没有再来练习，三个人已决定解散。",
+      "sources": [
+        "SRC-100024",
+        "SRC-100025"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5106",
+      "event": "BD-EVT-5106",
+      "revealed_in": "BD-UNIT-5106",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "萤在 Live House 前台当面请求朋花和队友别解散乐队。",
+      "sources": [
+        "SRC-100026",
+        "SRC-100027"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5107",
+      "event": "BD-EVT-5107",
+      "revealed_in": "BD-UNIT-5107",
+      "kind": "fact",
+      "subject": "BD-CHAR-5005",
+      "text": "朋花说仅有键盘支援不够，缺席的枣原先负责作曲，旧曲又按奏多的声音来写。",
+      "sources": [
+        "SRC-100028",
+        "SRC-100029"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5108",
+      "event": "BD-EVT-5108",
+      "revealed_in": "BD-UNIT-5108",
+      "kind": "fact",
+      "subject": "BD-CHAR-5002",
+      "text": "枣认为换掉原成员的乐队已经不同，并与萤约定以演奏较量。",
+      "sources": [
+        "SRC-100030",
+        "SRC-100031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5109",
+      "event": "BD-EVT-5109",
+      "revealed_in": "BD-UNIT-5109",
+      "kind": "fact",
+      "subject": "BD-CHAR-5002",
+      "text": "合奏后枣执意要求下一次再比，回家后独自反复否认自己输了。",
+      "sources": [
+        "SRC-100032",
+        "SRC-100033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5110",
+      "event": "BD-EVT-5110",
+      "revealed_in": "BD-UNIT-5110",
+      "kind": "fact",
+      "subject": "BD-CHAR-5002",
+      "text": "重复比试以后，枣先开口承认自己输了，萤劝她不要因而离开乐队。",
+      "sources": [
+        "SRC-100034",
+        "SRC-100035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5111",
+      "event": "BD-EVT-5111",
+      "revealed_in": "BD-UNIT-5111",
+      "kind": "fact",
+      "subject": "BD-CHAR-5002",
+      "text": "枣回归后提出由她送 demo，萤根据 demo 负责编曲。",
+      "sources": [
+        "SRC-100036",
+        "SRC-100037"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5112",
+      "event": "BD-EVT-5112",
+      "revealed_in": "BD-UNIT-5112",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "萤在海边散步时向茉幌讲述，自己害怕再见到演奏时的虹色。",
+      "sources": [
+        "SRC-100038",
+        "SRC-100039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5113",
+      "event": "BD-EVT-5113",
+      "revealed_in": "BD-UNIT-5113",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "凪当面问茉幌为何连歌词也接下，萤第一次听明白茉幌的负担没有减少。",
+      "sources": [
+        "SRC-100040",
+        "SRC-100041"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5114",
+      "event": "BD-EVT-5114",
+      "revealed_in": "BD-UNIT-5114",
+      "kind": "fact",
+      "subject": "BD-CHAR-5003",
+      "text": "凪提到萤加入之后茉幌本可以减负，茉幌回答自己不满足于仅免于解散。",
+      "sources": [
+        "SRC-100042",
+        "SRC-100043"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5115",
+      "event": "BD-EVT-5115",
+      "revealed_in": "BD-UNIT-5115",
+      "kind": "fact",
+      "subject": "BD-CHAR-5003",
+      "text": "演出前一天，凪私下注意到茉幌的负担已经较先前减少。",
+      "sources": [
+        "SRC-100044",
+        "SRC-100045"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5116",
+      "event": "BD-EVT-5116",
+      "revealed_in": "BD-UNIT-5116",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "复团后首场演出中，茉幌没能顺利唱下去，萤在台上接唱。",
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5117",
+      "event": "BD-EVT-5117",
+      "revealed_in": "BD-UNIT-5117",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌演出后质问朋花是不是从开始就想把事情推到这一步。",
+      "sources": [
+        "SRC-100048",
+        "SRC-100049"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5118",
+      "event": "BD-EVT-5118",
+      "revealed_in": "BD-UNIT-5118",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌与凪单独谈时说，自己既不甘心输给萤，也不甘心承认了那场失败。",
+      "sources": [
+        "SRC-100050",
+        "SRC-100051"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5119",
+      "event": "BD-EVT-5119",
+      "revealed_in": "BD-UNIT-5119",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌在排练场宣布，millsage 将以彗星 Rising 决赛乃至夺冠为目标。",
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5120",
+      "event": "BD-EVT-5120",
+      "revealed_in": "BD-UNIT-5120",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "演出上台前后，萤私自读到奏多对余命、乐队要不要继续和个人幸福的数位记录。",
+      "sources": [
+        "SRC-100054",
+        "SRC-100055"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5201",
+      "event": "BD-EVT-5201",
+      "revealed_in": "BD-UNIT-5201",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "房产中介按心玖要求找到带家具家电、可自主生活的学生寮ピースミカ。",
+      "sources": [
+        "SRC-100056",
+        "SRC-100057"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5202",
+      "event": "BD-EVT-5202",
+      "revealed_in": "BD-UNIT-5202",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "心玖来领钥匙，蕾叶看见她背的旧吉他，与她第一次搭话。",
+      "sources": [
+        "SRC-100058",
+        "SRC-100059"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5203",
+      "event": "BD-EVT-5203",
+      "revealed_in": "BD-UNIT-5203",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "到寮之后蕾叶才当面告诉心玖，入寮要在 Live House 打工，还要一起组乐队。",
+      "sources": [
+        "SRC-100060",
+        "SRC-100061"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5204",
+      "event": "BD-EVT-5204",
+      "revealed_in": "BD-UNIT-5204",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "蕾叶说寮和 Live House 原属外婆，自己从小与外婆及她的乐队同住。",
+      "sources": [
+        "SRC-100062",
+        "SRC-100063"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5205",
+      "event": "BD-EVT-5205",
+      "revealed_in": "BD-UNIT-5205",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "心玖说吉他只是装饰，千樱梨后来亲耳听到她私下弹奏。",
+      "sources": [
+        "SRC-100064",
+        "SRC-100065"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5206",
+      "event": "BD-EVT-5206",
+      "revealed_in": "BD-UNIT-5206",
+      "kind": "fact",
+      "subject": "BD-CHAR-5010",
+      "text": "宁月吃过粥后说，是ばあや把她送到陌生街区，姐姐留过信。",
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5207",
+      "event": "BD-EVT-5207",
+      "revealed_in": "BD-UNIT-5207",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "鈴木说公司想把 Nest 改成偶像项目工作室，蕾叶邀请她去看第二天的定期演出。",
+      "sources": [
+        "SRC-100068",
+        "SRC-100069"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5208",
+      "event": "BD-EVT-5208",
+      "revealed_in": "BD-UNIT-5208",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "为了要不要以 Family 身份出演，其他几人向蕾叶表达了不同意见。",
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5209",
+      "event": "BD-EVT-5209",
+      "revealed_in": "BD-UNIT-5209",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "第一次五人上台，心玖以激烈吉他与蕾叶的演奏较劲。",
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5210",
+      "event": "BD-EVT-5210",
+      "revealed_in": "BD-UNIT-5210",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "蕾叶对鈴木许诺下一场卖完票，鈴木说若做不到便要取走场馆。",
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5211",
+      "event": "BD-EVT-5211",
+      "revealed_in": "BD-UNIT-5211",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "寮里几人与商店街联动促销，发折扣传单时也邀请路人买演出票。",
+      "sources": [
+        "SRC-100076",
+        "SRC-100077"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5212",
+      "event": "BD-EVT-5212",
+      "revealed_in": "BD-UNIT-5212",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "回家前心玖提醒大家，牙膏补了，洗手液、纸巾和洗衣用品也得留意。",
+      "sources": [
+        "SRC-100078",
+        "SRC-100079"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5213",
+      "event": "BD-EVT-5213",
+      "revealed_in": "BD-UNIT-5213",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "千樱梨发现心玖用吉他在创作，心玖想到给不同队友写适配的乐句。",
+      "sources": [
+        "SRC-100080",
+        "SRC-100081"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5214",
+      "event": "BD-EVT-5214",
+      "revealed_in": "BD-UNIT-5214",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "演出后鈴木说，Nest 的交易交涉会延至夏天。",
+      "sources": [
+        "SRC-100082",
+        "SRC-100083"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5215",
+      "event": "BD-EVT-5215",
+      "revealed_in": "BD-UNIT-5215",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "清晨离开时心玖当面对蕾叶说，她已厌烦以 Family 为由被卷进共同生活。",
+      "sources": [
+        "SRC-100084",
+        "SRC-100085"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5216",
+      "event": "BD-EVT-5216",
+      "revealed_in": "BD-UNIT-5216",
+      "kind": "fact",
+      "subject": "BD-CHAR-5010",
+      "text": "宁月播放心玖离开前交托的曲子，并说明每个人的声部如何展示其长处。",
+      "sources": [
+        "SRC-100086",
+        "SRC-100087"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5217",
+      "event": "BD-EVT-5217",
+      "revealed_in": "BD-UNIT-5217",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "外婆通过电话转述鈴木的话，众人才知道心玖以接受偶像邀请为条件争取暂缓场馆交易。",
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5218",
+      "event": "BD-EVT-5218",
+      "revealed_in": "BD-UNIT-5218",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "蕾叶向外婆表示，愿把 Nest 交给鈴木一方以便带回心玖。",
+      "sources": [
+        "SRC-100090",
+        "SRC-100091"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5219",
+      "event": "BD-EVT-5219",
+      "revealed_in": "BD-UNIT-5219",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "社内公演上，心玖当面请蕾叶带自己回ピースミカ。",
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5220",
+      "event": "BD-EVT-5220",
+      "revealed_in": "BD-UNIT-5220",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "Nest 已转交出去，心玖向寮友提议以后把场馆夺回来。",
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5121",
+      "event": "BD-EVT-5121",
+      "revealed_in": "BD-UNIT-5121",
+      "kind": "fact",
+      "subject": "BD-CHAR-5001",
+      "text": "庆功时茉幌把萤称作当晚的主角，萤向众人确认是全队一起做出的演出。",
+      "sources": [
+        "SRC-100096",
+        "SRC-100097"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5122",
+      "event": "BD-EVT-5122",
+      "revealed_in": "BD-UNIT-5122",
+      "kind": "fact",
+      "subject": "BD-CHAR-5002",
+      "text": "有后辈请枣停止弹吉他以便排舞，枣顶回去，继续维护自己在屋顶的演奏。",
+      "sources": [
+        "SRC-100098",
+        "SRC-100099"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5123",
+      "event": "BD-EVT-5123",
+      "revealed_in": "BD-UNIT-5123",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "凪陪茉幌回家时，茉幌说再去争取彗星 Rising 也是为了自己。",
+      "sources": [
+        "SRC-100100",
+        "SRC-100101"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5124",
+      "event": "BD-EVT-5124",
+      "revealed_in": "BD-UNIT-5124",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌收到枣的新曲却写不出词，最后决定再读一次奏多以前写的歌词。",
+      "sources": [
+        "SRC-100102",
+        "SRC-100103"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5125",
+      "event": "BD-EVT-5125",
+      "revealed_in": "BD-UNIT-5125",
+      "kind": "fact",
+      "subject": "BD-CHAR-5005",
+      "text": "朋花承认自己考虑不周并道歉，茉幌接受，仍打算以后让朋花刮目相看。",
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5221",
+      "event": "BD-EVT-5221",
+      "revealed_in": "BD-UNIT-5221",
+      "kind": "fact",
+      "subject": "BD-CHAR-5006",
+      "text": "蕾叶送行时，外婆告诉她 Nest 招牌下周就会撤掉，并劝她可把失落说给家人。",
+      "sources": [
+        "SRC-100106",
+        "SRC-100107"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5222",
+      "event": "BD-EVT-5222",
+      "revealed_in": "BD-UNIT-5222",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "母亲追问回家和报平安的事，继父发消息说将汇生活费，请心玖联系母亲。",
+      "sources": [
+        "SRC-100108",
+        "SRC-100109"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5223",
+      "event": "BD-EVT-5223",
+      "revealed_in": "BD-UNIT-5223",
+      "kind": "fact",
+      "subject": "BD-CHAR-5008",
+      "text": "演出当天，蓬咲在寮里因没能顺利外出售票自责，再翻起最喜欢的不良漫画。",
+      "sources": [
+        "SRC-100110",
+        "SRC-100111"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5224",
+      "event": "BD-EVT-5224",
+      "revealed_in": "BD-UNIT-5224",
+      "kind": "fact",
+      "subject": "BD-CHAR-5007",
+      "text": "心玖在饭后表扬千樱梨会做家务，还转述蕾叶说她曾为心玖出头。",
+      "sources": [
+        "SRC-100112",
+        "SRC-100113"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5225",
+      "event": "BD-EVT-5225",
+      "revealed_in": "BD-UNIT-5225",
+      "kind": "fact",
+      "subject": "BD-CHAR-5010",
+      "text": "宁月入寮翌日第一次参加打扫，蕾叶和千樱梨一步步教她。",
+      "sources": [
+        "SRC-100114",
+        "SRC-100115"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5001",
+      "event": "BD-EVT-5001",
+      "revealed_in": "BD-UNIT-5001",
+      "kind": "fact",
+      "subject": "BD-CHAR-0003",
+      "text": "爱音把队友留到排练结束，在 RiNG 咖啡厅宣布要办结成 111 日派对。",
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5002",
+      "event": "BD-EVT-5002",
+      "revealed_in": "BD-UNIT-5002",
+      "kind": "fact",
+      "subject": "BD-CHAR-0003",
+      "text": "爱音用狗叫解释 111 的谐音，还设想加入猫叫就移为 112。",
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5003",
+      "event": "BD-EVT-5003",
+      "revealed_in": "BD-UNIT-5003",
+      "kind": "fact",
+      "subject": "BD-CHAR-0002",
+      "text": "预订的店已经歇业，五人改到家庭餐厅，围绕找不同的两张图谈怎样判断正误。",
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5011",
+      "event": "BD-EVT-5011",
+      "revealed_in": "BD-UNIT-5011",
+      "kind": "fact",
+      "subject": "BD-CHAR-0001",
+      "text": "祥子在事务所会议上说，想让丰川集团船上宴的所有来宾戴面具。",
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5012",
+      "event": "BD-EVT-5012",
+      "revealed_in": "BD-UNIT-5012",
+      "kind": "fact",
+      "subject": "BD-CHAR-0001",
+      "text": "客轮上，一位无名少女叫祥子姐姐并和她跳舞，还提到过去钢琴房里的练习。",
+      "sources": [
+        "SRC-100124",
+        "SRC-100125"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5013",
+      "event": "BD-EVT-5013",
+      "revealed_in": "BD-UNIT-5013",
+      "kind": "fact",
+      "subject": "BD-CHAR-0001",
+      "text": "祥子面对一个以灯外貌出现的形象，明确指出对方并不是灯。",
+      "sources": [
+        "SRC-100126",
+        "SRC-100127"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5021",
+      "event": "BD-EVT-5021",
+      "revealed_in": "BD-UNIT-5021",
+      "kind": "fact",
+      "subject": "BD-CHAR-0158",
+      "text": "律准备秋叶原演出后的打上兼休息远足，点出都子和由乃工作太忙。",
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5022",
+      "event": "BD-EVT-5022",
+      "revealed_in": "BD-UNIT-5022",
+      "kind": "fact",
+      "subject": "BD-CHAR-0158",
+      "text": "律在水族馆把总在游动的金枪鱼类比都子和由乃，因她们也常同时做许多事。",
+      "sources": [
+        "SRC-100130",
+        "SRC-100131"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5023",
+      "event": "BD-EVT-5023",
+      "revealed_in": "BD-UNIT-5023",
+      "kind": "fact",
+      "subject": "BD-CHAR-0158",
+      "text": "远足末尾，律以肺活量、体力和增加高强度曲目为理由提出跑步。",
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5401",
+      "event": "BD-EVT-5401",
+      "revealed_in": "BD-UNIT-5401",
+      "kind": "fact",
+      "subject": "BD-CHAR-0160",
+      "text": "由乃把迟迟写不出的巡演新曲带到 VR Floor，并当场提交。",
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5402",
+      "event": "BD-EVT-5402",
+      "revealed_in": "BD-UNIT-5402",
+      "kind": "fact",
+      "subject": "BD-CHAR-5003",
+      "text": "凪回想大四岁的琴平樹曾是篮球队主力，升中学后最终决定停止打球。",
+      "sources": [
+        "SRC-100136",
+        "SRC-100137"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5403",
+      "event": "BD-EVT-5403",
+      "revealed_in": "BD-UNIT-5403",
+      "kind": "fact",
+      "subject": "BD-CHAR-5010",
+      "text": "宁月叫蓬咲师匠，蓬咲和千樱梨陪她到电器店尝试找喜欢的东西。",
+      "sources": [
+        "SRC-100138",
+        "SRC-100139"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5404",
+      "event": "BD-EVT-5404",
+      "revealed_in": "BD-UNIT-5404",
+      "kind": "fact",
+      "subject": "BD-CHAR-5010",
+      "text": "宁月说母亲曾用暗号让她在外配合，又要求给出符合经典音乐家女儿身份的喜好。",
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5405",
+      "event": "BD-EVT-5405",
+      "revealed_in": "BD-UNIT-5405",
+      "kind": "fact",
+      "subject": "BD-CHAR-5008",
+      "text": "蓬咲向宁月讲起住在家里时受到的注视，一度累及自家餐馆收到闹鬼评价。",
+      "sources": [
+        "SRC-100142",
+        "SRC-100143"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5406",
+      "event": "BD-EVT-5406",
+      "revealed_in": "BD-UNIT-5406",
+      "kind": "fact",
+      "subject": "BD-CHAR-0001",
+      "text": "Ave 活动以森中古城的公主为题，三位骑士与侍从看到她不同的一面。",
+      "sources": [
+        "SRC-100144",
+        "SRC-100145"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5407",
+      "event": "BD-EVT-5407",
+      "revealed_in": "BD-UNIT-5407",
+      "kind": "fact",
+      "subject": "BD-CHAR-0001",
+      "text": "新舞会结束后，祥子向睦道谢；睦说自己只做了连接。",
+      "sources": [
+        "SRC-100146",
+        "SRC-100147"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5408",
+      "event": "BD-EVT-5408",
+      "revealed_in": "BD-UNIT-5408",
+      "kind": "fact",
+      "subject": "BD-CHAR-0159",
+      "text": "合宿中，都子向律讲起儿时将丸君视为可以替自己说不敢说的话的朋友。",
+      "sources": [
+        "SRC-100148",
+        "SRC-100149"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5409",
+      "event": "BD-EVT-5409",
+      "revealed_in": "BD-UNIT-5409",
+      "kind": "fact",
+      "subject": "BD-CHAR-5005",
+      "text": "朋花回想从小随父母接触许多一流表演；她当过主唱，被褒奖也感到错位。",
+      "sources": [
+        "SRC-100150",
+        "SRC-100151"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5410",
+      "event": "BD-EVT-5410",
+      "revealed_in": "BD-UNIT-5410",
+      "kind": "fact",
+      "subject": "BD-CHAR-5004",
+      "text": "茉幌在车库向队友朗读通知，millsage 已通过彗星 Rising 的第一轮审查。",
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5411",
+      "event": "BD-EVT-5411",
+      "revealed_in": "BD-UNIT-5411",
+      "kind": "fact",
+      "subject": "BD-CHAR-0002",
+      "text": "灯在派对次日带来新词，队友接受她对圣诞节的个人观察。",
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5412",
+      "event": "BD-EVT-5412",
+      "revealed_in": "BD-UNIT-5412",
+      "kind": "fact",
+      "subject": "BD-CHAR-5009",
+      "text": "千樱梨听蕾叶说鼓不必改，把它当作对方要自己停止进步，当场说以后不打鼓。",
+      "sources": [
+        "SRC-100156",
+        "SRC-100157"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5413",
+      "event": "BD-EVT-5413",
+      "revealed_in": "BD-UNIT-5413",
+      "kind": "fact",
+      "subject": "BD-CHAR-5009",
+      "text": "千樱梨向蕾叶谈起父母都是老师，自己听见他们放低期待，哥哥姐姐仍得到明确督促。",
+      "sources": [
+        "SRC-100158",
+        "SRC-100159"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-5414",
+      "event": "BD-EVT-5414",
+      "revealed_in": "BD-UNIT-5414",
+      "kind": "fact",
+      "subject": "BD-CHAR-5009",
+      "text": "千樱梨认可蕾叶为此拿出的认真劲，在合奏后亲口决定继续打鼓。",
+      "sources": [
+        "SRC-100160",
+        "SRC-100161"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5101",
+      "at": "BD-EVT-5101",
+      "revealed_in": "BD-UNIT-5101",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100016",
+        "SRC-100017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5102",
+      "at": "BD-EVT-5102",
+      "revealed_in": "BD-UNIT-5102",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100018",
+        "SRC-100019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5103",
+      "at": "BD-EVT-5103",
+      "revealed_in": "BD-UNIT-5103",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100020",
+        "SRC-100021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5105",
+      "at": "BD-EVT-5105",
+      "revealed_in": "BD-UNIT-5105",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100024",
+        "SRC-100025"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5106",
+      "at": "BD-EVT-5106",
+      "revealed_in": "BD-UNIT-5106",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100026",
+        "SRC-100027"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5107",
+      "at": "BD-EVT-5107",
+      "revealed_in": "BD-UNIT-5107",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100028",
+        "SRC-100029"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5108",
+      "at": "BD-EVT-5108",
+      "revealed_in": "BD-UNIT-5108",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100030",
+        "SRC-100031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5110",
+      "at": "BD-EVT-5110",
+      "revealed_in": "BD-UNIT-5110",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100034",
+        "SRC-100035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5111",
+      "at": "BD-EVT-5111",
+      "revealed_in": "BD-UNIT-5111",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100036",
+        "SRC-100037"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5004",
+      "claim": "BD-CLAIM-5112",
+      "at": "BD-EVT-5112",
+      "revealed_in": "BD-UNIT-5112",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100038",
+        "SRC-100039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5113",
+      "at": "BD-EVT-5113",
+      "revealed_in": "BD-UNIT-5113",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100040",
+        "SRC-100041"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5113",
+      "at": "BD-EVT-5113",
+      "revealed_in": "BD-UNIT-5113",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100040",
+        "SRC-100041"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5004",
+      "claim": "BD-CLAIM-5114",
+      "at": "BD-EVT-5114",
+      "revealed_in": "BD-UNIT-5114",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100042",
+        "SRC-100043"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5004",
+      "claim": "BD-CLAIM-5116",
+      "at": "BD-EVT-5116",
+      "revealed_in": "BD-UNIT-5116",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5116",
+      "at": "BD-EVT-5116",
+      "revealed_in": "BD-UNIT-5116",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5002",
+      "claim": "BD-CLAIM-5116",
+      "at": "BD-EVT-5116",
+      "revealed_in": "BD-UNIT-5116",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5116",
+      "at": "BD-EVT-5116",
+      "revealed_in": "BD-UNIT-5116",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100046",
+        "SRC-100047"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5117",
+      "at": "BD-EVT-5117",
+      "revealed_in": "BD-UNIT-5117",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100048",
+        "SRC-100049"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5118",
+      "at": "BD-EVT-5118",
+      "revealed_in": "BD-UNIT-5118",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100050",
+        "SRC-100051"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5119",
+      "at": "BD-EVT-5119",
+      "revealed_in": "BD-UNIT-5119",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5119",
+      "at": "BD-EVT-5119",
+      "revealed_in": "BD-UNIT-5119",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5002",
+      "claim": "BD-CLAIM-5119",
+      "at": "BD-EVT-5119",
+      "revealed_in": "BD-UNIT-5119",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5119",
+      "at": "BD-EVT-5119",
+      "revealed_in": "BD-UNIT-5119",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100052",
+        "SRC-100053"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5120",
+      "at": "BD-EVT-5120",
+      "revealed_in": "BD-UNIT-5120",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100054",
+        "SRC-100055"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5201",
+      "at": "BD-EVT-5201",
+      "revealed_in": "BD-UNIT-5201",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100056",
+        "SRC-100057"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5202",
+      "at": "BD-EVT-5202",
+      "revealed_in": "BD-UNIT-5202",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100058",
+        "SRC-100059"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5202",
+      "at": "BD-EVT-5202",
+      "revealed_in": "BD-UNIT-5202",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100058",
+        "SRC-100059"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5203",
+      "at": "BD-EVT-5203",
+      "revealed_in": "BD-UNIT-5203",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100060",
+        "SRC-100061"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5203",
+      "at": "BD-EVT-5203",
+      "revealed_in": "BD-UNIT-5203",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100060",
+        "SRC-100061"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5203",
+      "at": "BD-EVT-5203",
+      "revealed_in": "BD-UNIT-5203",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100060",
+        "SRC-100061"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5204",
+      "at": "BD-EVT-5204",
+      "revealed_in": "BD-UNIT-5204",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100062",
+        "SRC-100063"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5204",
+      "at": "BD-EVT-5204",
+      "revealed_in": "BD-UNIT-5204",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100062",
+        "SRC-100063"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5204",
+      "at": "BD-EVT-5204",
+      "revealed_in": "BD-UNIT-5204",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100062",
+        "SRC-100063"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5205",
+      "at": "BD-EVT-5205",
+      "revealed_in": "BD-UNIT-5205",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100064",
+        "SRC-100065"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5206",
+      "at": "BD-EVT-5206",
+      "revealed_in": "BD-UNIT-5206",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5206",
+      "at": "BD-EVT-5206",
+      "revealed_in": "BD-UNIT-5206",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5206",
+      "at": "BD-EVT-5206",
+      "revealed_in": "BD-UNIT-5206",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5206",
+      "at": "BD-EVT-5206",
+      "revealed_in": "BD-UNIT-5206",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100066",
+        "SRC-100067"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5207",
+      "at": "BD-EVT-5207",
+      "revealed_in": "BD-UNIT-5207",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100068",
+        "SRC-100069"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5208",
+      "at": "BD-EVT-5208",
+      "revealed_in": "BD-UNIT-5208",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5208",
+      "at": "BD-EVT-5208",
+      "revealed_in": "BD-UNIT-5208",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5208",
+      "at": "BD-EVT-5208",
+      "revealed_in": "BD-UNIT-5208",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5208",
+      "at": "BD-EVT-5208",
+      "revealed_in": "BD-UNIT-5208",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100070",
+        "SRC-100071"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5209",
+      "at": "BD-EVT-5209",
+      "revealed_in": "BD-UNIT-5209",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5209",
+      "at": "BD-EVT-5209",
+      "revealed_in": "BD-UNIT-5209",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5209",
+      "at": "BD-EVT-5209",
+      "revealed_in": "BD-UNIT-5209",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5209",
+      "at": "BD-EVT-5209",
+      "revealed_in": "BD-UNIT-5209",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100072",
+        "SRC-100073"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5210",
+      "at": "BD-EVT-5210",
+      "revealed_in": "BD-UNIT-5210",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5210",
+      "at": "BD-EVT-5210",
+      "revealed_in": "BD-UNIT-5210",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5210",
+      "at": "BD-EVT-5210",
+      "revealed_in": "BD-UNIT-5210",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5210",
+      "at": "BD-EVT-5210",
+      "revealed_in": "BD-UNIT-5210",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100074",
+        "SRC-100075"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5211",
+      "at": "BD-EVT-5211",
+      "revealed_in": "BD-UNIT-5211",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100076",
+        "SRC-100077"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5211",
+      "at": "BD-EVT-5211",
+      "revealed_in": "BD-UNIT-5211",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100076",
+        "SRC-100077"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5211",
+      "at": "BD-EVT-5211",
+      "revealed_in": "BD-UNIT-5211",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100076",
+        "SRC-100077"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5212",
+      "at": "BD-EVT-5212",
+      "revealed_in": "BD-UNIT-5212",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100078",
+        "SRC-100079"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5213",
+      "at": "BD-EVT-5213",
+      "revealed_in": "BD-UNIT-5213",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100080",
+        "SRC-100081"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5214",
+      "at": "BD-EVT-5214",
+      "revealed_in": "BD-UNIT-5214",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100082",
+        "SRC-100083"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5214",
+      "at": "BD-EVT-5214",
+      "revealed_in": "BD-UNIT-5214",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100082",
+        "SRC-100083"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5215",
+      "at": "BD-EVT-5215",
+      "revealed_in": "BD-UNIT-5215",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100084",
+        "SRC-100085"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5216",
+      "at": "BD-EVT-5216",
+      "revealed_in": "BD-UNIT-5216",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100086",
+        "SRC-100087"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5216",
+      "at": "BD-EVT-5216",
+      "revealed_in": "BD-UNIT-5216",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100086",
+        "SRC-100087"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5216",
+      "at": "BD-EVT-5216",
+      "revealed_in": "BD-UNIT-5216",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100086",
+        "SRC-100087"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5217",
+      "at": "BD-EVT-5217",
+      "revealed_in": "BD-UNIT-5217",
+      "via": "told",
+      "state": "knows",
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5217",
+      "at": "BD-EVT-5217",
+      "revealed_in": "BD-UNIT-5217",
+      "via": "told",
+      "state": "knows",
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5217",
+      "at": "BD-EVT-5217",
+      "revealed_in": "BD-UNIT-5217",
+      "via": "told",
+      "state": "knows",
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5217",
+      "at": "BD-EVT-5217",
+      "revealed_in": "BD-UNIT-5217",
+      "via": "told",
+      "state": "knows",
+      "sources": [
+        "SRC-100088",
+        "SRC-100089"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5219",
+      "at": "BD-EVT-5219",
+      "revealed_in": "BD-UNIT-5219",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5219",
+      "at": "BD-EVT-5219",
+      "revealed_in": "BD-UNIT-5219",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5219",
+      "at": "BD-EVT-5219",
+      "revealed_in": "BD-UNIT-5219",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5219",
+      "at": "BD-EVT-5219",
+      "revealed_in": "BD-UNIT-5219",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100092",
+        "SRC-100093"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5220",
+      "at": "BD-EVT-5220",
+      "revealed_in": "BD-UNIT-5220",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5220",
+      "at": "BD-EVT-5220",
+      "revealed_in": "BD-UNIT-5220",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5220",
+      "at": "BD-EVT-5220",
+      "revealed_in": "BD-UNIT-5220",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5220",
+      "at": "BD-EVT-5220",
+      "revealed_in": "BD-UNIT-5220",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100094",
+        "SRC-100095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5004",
+      "claim": "BD-CLAIM-5121",
+      "at": "BD-EVT-5121",
+      "revealed_in": "BD-UNIT-5121",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100096",
+        "SRC-100097"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5121",
+      "at": "BD-EVT-5121",
+      "revealed_in": "BD-UNIT-5121",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100096",
+        "SRC-100097"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5123",
+      "at": "BD-EVT-5123",
+      "revealed_in": "BD-UNIT-5123",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100100",
+        "SRC-100101"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5125",
+      "at": "BD-EVT-5125",
+      "revealed_in": "BD-UNIT-5125",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5004",
+      "claim": "BD-CLAIM-5125",
+      "at": "BD-EVT-5125",
+      "revealed_in": "BD-UNIT-5125",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5002",
+      "claim": "BD-CLAIM-5125",
+      "at": "BD-EVT-5125",
+      "revealed_in": "BD-UNIT-5125",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5125",
+      "at": "BD-EVT-5125",
+      "revealed_in": "BD-UNIT-5125",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100104",
+        "SRC-100105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5221",
+      "at": "BD-EVT-5221",
+      "revealed_in": "BD-UNIT-5221",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100106",
+        "SRC-100107"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5222",
+      "at": "BD-EVT-5222",
+      "revealed_in": "BD-UNIT-5222",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100108",
+        "SRC-100109"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5224",
+      "at": "BD-EVT-5224",
+      "revealed_in": "BD-UNIT-5224",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100112",
+        "SRC-100113"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5225",
+      "at": "BD-EVT-5225",
+      "revealed_in": "BD-UNIT-5225",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100114",
+        "SRC-100115"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5225",
+      "at": "BD-EVT-5225",
+      "revealed_in": "BD-UNIT-5225",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100114",
+        "SRC-100115"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-5001",
+      "at": "BD-EVT-5001",
+      "revealed_in": "BD-UNIT-5001",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-5001",
+      "at": "BD-EVT-5001",
+      "revealed_in": "BD-UNIT-5001",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-5001",
+      "at": "BD-EVT-5001",
+      "revealed_in": "BD-UNIT-5001",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-5001",
+      "at": "BD-EVT-5001",
+      "revealed_in": "BD-UNIT-5001",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100116",
+        "SRC-100117"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-5002",
+      "at": "BD-EVT-5002",
+      "revealed_in": "BD-UNIT-5002",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-5002",
+      "at": "BD-EVT-5002",
+      "revealed_in": "BD-UNIT-5002",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-5002",
+      "at": "BD-EVT-5002",
+      "revealed_in": "BD-UNIT-5002",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-5002",
+      "at": "BD-EVT-5002",
+      "revealed_in": "BD-UNIT-5002",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100118",
+        "SRC-100119"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-5003",
+      "at": "BD-EVT-5003",
+      "revealed_in": "BD-UNIT-5003",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-5003",
+      "at": "BD-EVT-5003",
+      "revealed_in": "BD-UNIT-5003",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-5003",
+      "at": "BD-EVT-5003",
+      "revealed_in": "BD-UNIT-5003",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-5003",
+      "at": "BD-EVT-5003",
+      "revealed_in": "BD-UNIT-5003",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100120",
+        "SRC-100121"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-5011",
+      "at": "BD-EVT-5011",
+      "revealed_in": "BD-UNIT-5011",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-5011",
+      "at": "BD-EVT-5011",
+      "revealed_in": "BD-UNIT-5011",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-5011",
+      "at": "BD-EVT-5011",
+      "revealed_in": "BD-UNIT-5011",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-5011",
+      "at": "BD-EVT-5011",
+      "revealed_in": "BD-UNIT-5011",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100122",
+        "SRC-100123"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-5012",
+      "at": "BD-EVT-5012",
+      "revealed_in": "BD-UNIT-5012",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100124",
+        "SRC-100125"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-5013",
+      "at": "BD-EVT-5013",
+      "revealed_in": "BD-UNIT-5013",
+      "via": "seen",
+      "state": "knows",
+      "sources": [
+        "SRC-100126",
+        "SRC-100127"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0159",
+      "claim": "BD-CLAIM-5021",
+      "at": "BD-EVT-5021",
+      "revealed_in": "BD-UNIT-5021",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0160",
+      "claim": "BD-CLAIM-5021",
+      "at": "BD-EVT-5021",
+      "revealed_in": "BD-UNIT-5021",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0157",
+      "claim": "BD-CLAIM-5021",
+      "at": "BD-EVT-5021",
+      "revealed_in": "BD-UNIT-5021",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0156",
+      "claim": "BD-CLAIM-5021",
+      "at": "BD-EVT-5021",
+      "revealed_in": "BD-UNIT-5021",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100128",
+        "SRC-100129"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0159",
+      "claim": "BD-CLAIM-5022",
+      "at": "BD-EVT-5022",
+      "revealed_in": "BD-UNIT-5022",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100130",
+        "SRC-100131"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0160",
+      "claim": "BD-CLAIM-5022",
+      "at": "BD-EVT-5022",
+      "revealed_in": "BD-UNIT-5022",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100130",
+        "SRC-100131"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0159",
+      "claim": "BD-CLAIM-5023",
+      "at": "BD-EVT-5023",
+      "revealed_in": "BD-UNIT-5023",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0160",
+      "claim": "BD-CLAIM-5023",
+      "at": "BD-EVT-5023",
+      "revealed_in": "BD-UNIT-5023",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0157",
+      "claim": "BD-CLAIM-5023",
+      "at": "BD-EVT-5023",
+      "revealed_in": "BD-UNIT-5023",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0156",
+      "claim": "BD-CLAIM-5023",
+      "at": "BD-EVT-5023",
+      "revealed_in": "BD-UNIT-5023",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100132",
+        "SRC-100133"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0159",
+      "claim": "BD-CLAIM-5401",
+      "at": "BD-EVT-5401",
+      "revealed_in": "BD-UNIT-5401",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0158",
+      "claim": "BD-CLAIM-5401",
+      "at": "BD-EVT-5401",
+      "revealed_in": "BD-UNIT-5401",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0157",
+      "claim": "BD-CLAIM-5401",
+      "at": "BD-EVT-5401",
+      "revealed_in": "BD-UNIT-5401",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0156",
+      "claim": "BD-CLAIM-5401",
+      "at": "BD-EVT-5401",
+      "revealed_in": "BD-UNIT-5401",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100134",
+        "SRC-100135"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5403",
+      "at": "BD-EVT-5403",
+      "revealed_in": "BD-UNIT-5403",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100138",
+        "SRC-100139"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5403",
+      "at": "BD-EVT-5403",
+      "revealed_in": "BD-UNIT-5403",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100138",
+        "SRC-100139"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5007",
+      "claim": "BD-CLAIM-5404",
+      "at": "BD-EVT-5404",
+      "revealed_in": "BD-UNIT-5404",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5404",
+      "at": "BD-EVT-5404",
+      "revealed_in": "BD-UNIT-5404",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5404",
+      "at": "BD-EVT-5404",
+      "revealed_in": "BD-UNIT-5404",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5009",
+      "claim": "BD-CLAIM-5404",
+      "at": "BD-EVT-5404",
+      "revealed_in": "BD-UNIT-5404",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100140",
+        "SRC-100141"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5010",
+      "claim": "BD-CLAIM-5405",
+      "at": "BD-EVT-5405",
+      "revealed_in": "BD-UNIT-5405",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100142",
+        "SRC-100143"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-5407",
+      "at": "BD-EVT-5407",
+      "revealed_in": "BD-UNIT-5407",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100146",
+        "SRC-100147"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0158",
+      "claim": "BD-CLAIM-5408",
+      "at": "BD-EVT-5408",
+      "revealed_in": "BD-UNIT-5408",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100148",
+        "SRC-100149"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5001",
+      "claim": "BD-CLAIM-5410",
+      "at": "BD-EVT-5410",
+      "revealed_in": "BD-UNIT-5410",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5003",
+      "claim": "BD-CLAIM-5410",
+      "at": "BD-EVT-5410",
+      "revealed_in": "BD-UNIT-5410",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5002",
+      "claim": "BD-CLAIM-5410",
+      "at": "BD-EVT-5410",
+      "revealed_in": "BD-UNIT-5410",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5005",
+      "claim": "BD-CLAIM-5410",
+      "at": "BD-EVT-5410",
+      "revealed_in": "BD-UNIT-5410",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100152",
+        "SRC-100153"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-5411",
+      "at": "BD-EVT-5411",
+      "revealed_in": "BD-UNIT-5411",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-5411",
+      "at": "BD-EVT-5411",
+      "revealed_in": "BD-UNIT-5411",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-5411",
+      "at": "BD-EVT-5411",
+      "revealed_in": "BD-UNIT-5411",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-5411",
+      "at": "BD-EVT-5411",
+      "revealed_in": "BD-UNIT-5411",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100154",
+        "SRC-100155"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5412",
+      "at": "BD-EVT-5412",
+      "revealed_in": "BD-UNIT-5412",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100156",
+        "SRC-100157"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5008",
+      "claim": "BD-CLAIM-5412",
+      "at": "BD-EVT-5412",
+      "revealed_in": "BD-UNIT-5412",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100156",
+        "SRC-100157"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5413",
+      "at": "BD-EVT-5413",
+      "revealed_in": "BD-UNIT-5413",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100158",
+        "SRC-100159"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-5006",
+      "claim": "BD-CLAIM-5414",
+      "at": "BD-EVT-5414",
+      "revealed_in": "BD-UNIT-5414",
+      "via": "heard",
+      "state": "knows",
+      "sources": [
+        "SRC-100160",
+        "SRC-100161"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-100001",
+      "target": "BD-WORK-0041",
+      "note": "旧团游戏主线 1–20 仍待与三部电视版分集做文字及镜头差异复核。已发布的完整游戏剧情与年末年初官方公开视频排期应分别查。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100002",
+      "target": "BD-WORK-0041",
+      "note": "五团同时段关系以有场景为限。12 月 29 日混合活动在本批核对日未上线，仅保留官方预告；不能推导五团互相认识。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100003",
+      "target": "BD-CHAR-5001",
+      "note": "虹色是萤主观的演奏经验，其客观性质与因果仍待正文进一步披露。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100004",
+      "target": "BD-CHAR-5002",
+      "note": "本批未核到伊泽家的家庭成员及明确岁数。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100005",
+      "target": "BD-CHAR-5010",
+      "note": "母亲和姐姐的姓名、发生于家中的争执具体缘由、是否确有另一个保护安排仍待更多原文。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100006",
+      "target": "BD-PLACE-5001",
+      "note": "家团主线结尾 Nest 已交给鈴木一方，此后的所有权及是否重新开放待后续原文。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100007",
+      "target": "BD-EVT-5120",
+      "note": "奏多的笔记只有萤在这一幕看到，后续四人是否接触笔记待核。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-100008",
+      "target": "BD-EVT-5012",
+      "note": "客轮无名少女的身份未揭示，祥子在续篇第三话也只对所见提出猜测。",
+      "status": "open"
+    }
+  ]
+}
+

@@ -1,0 +1,1908 @@
+[
+  {
+    "id": "BD-CHAR-0001",
+    "name": "丰川祥子",
+    "images": [
+      {
+        "file": "BD-CHAR-0001-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/togawa-sakiko/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_togawa-sakiko.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "dc79971e329f36c868f37d81d18950129cf428ff34f86179a36b82e9066abd14"
+      },
+      {
+        "file": "BD-CHAR-0001-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/togawa-sakiko/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_togawa-sakiko_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "76ffdba49f17d4922ce8abee3ff3047f4f5163910fdc0f36a57c9d56b19345b4"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0002",
+    "name": "高松灯",
+    "images": [
+      {
+        "file": "BD-CHAR-0002-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/mygo/takamatsu-tomori/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_takamatsu-tomori_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的高松 燈单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "5a81c53cf705e62087c705471bdaee0843376c2142986a81b5f622a991156921"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0003",
+    "name": "千早爱音",
+    "images": [
+      {
+        "file": "BD-CHAR-0003-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/mygo/chihaya-anon/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_chihaya-anon_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的千早 愛音单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "71e6c2b5e2806bdf90bde4ebbb55958eb7b93668bc30375fdbddac1ebff3a94e"
+      },
+      {
+        "file": "BD-CHAR-0003-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/chihaya-anon/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_chihaya-anon.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "f33d8445778a5d01c29fcccfdd3f14a9a30826de2e914802d8352b38c9f37f24"
+      },
+      {
+        "file": "BD-CHAR-0003-03.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/chihaya-anon/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_chihaya-anon_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "8e489b1422a0c2fb929243094ef6411fe86c897cbcbbdba7a2daf4ea030e6081"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0004",
+    "name": "要乐奈",
+    "images": [
+      {
+        "file": "BD-CHAR-0004-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/mygo/kaname-rana/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_kaname-rana_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的要 楽奈单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "b1ec4a14b16ec92a9603defce854812b6a53c5004c6c69bd2f372db26bd253b1"
+      },
+      {
+        "file": "BD-CHAR-0004-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/kaname-rana/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_kaname-rana.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "f99809fb5111a611a2f0eacd69cdbe2816a9bc28cf0322e510b3022751aae239"
+      },
+      {
+        "file": "BD-CHAR-0004-03.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/kaname-rana/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_kaname-rana_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "85e8f9e911e88e9b883d05ebae46ca8b91532dfd0c3a300702053d3577df5d48"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0005",
+    "name": "长崎爽世",
+    "images": [
+      {
+        "file": "BD-CHAR-0005-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/mygo/nagasaki-soyo/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_nagasaki-soyo_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的長崎 そよ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "c6d6904c90c513677fe08b402b0cf48678cc992978b53416d244c5074a5cb560"
+      },
+      {
+        "file": "BD-CHAR-0005-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/nagasaki-soyo/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_nagasaki-soyo.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "4dfd7ac6a538403ce1f503f928fef6a94e648c69eb836e02b9f2d41ae8f29b64"
+      },
+      {
+        "file": "BD-CHAR-0005-03.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/nagasaki-soyo/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_nagasaki-soyo_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "1b3922a02fc1be3eb3ff5b5d05210957bbf4b2a5abaf33544835c36cdd257a43"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0006",
+    "name": "椎名立希",
+    "images": [
+      {
+        "file": "BD-CHAR-0006-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/mygo/shiina-taki/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/mygo/s3/img_shiina-taki_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的椎名 立希单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "745c10efe89cb3c04e297410f7ac49905385964cc7264f9813a84f0e6728d4dc"
+      },
+      {
+        "file": "BD-CHAR-0006-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/shiina-taki/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_shiina-taki.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "8da24c0b1237b7a1e67da33e261c14bbe16af8378895cae91cbbc31df6f200e9"
+      },
+      {
+        "file": "BD-CHAR-0006-03.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/mygo/shiina-taki/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_shiina-taki_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "0c9143420718261aab77fb39086f02b3ada8bfee51411b33e5c93722ad7b6a66"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0007",
+    "name": "若叶睦",
+    "images": [
+      {
+        "file": "BD-CHAR-0007-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/wakaba-mutsumi/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_wakaba-mutsumi.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "e7d238f39b1593125bd9a1689d25803e5cd10d12be505074a9bc2ae6e379362c"
+      },
+      {
+        "file": "BD-CHAR-0007-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/wakaba-mutsumi/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_wakaba-mutsumi_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "7fe7322bcd7ed21237a63be976fe40082d6c8ac50241d7f2b0df78724a233eb2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0008",
+    "name": "三角初华",
+    "images": [
+      {
+        "file": "BD-CHAR-0008-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/misumi-uika/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_misumi-uika.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。此处三角初华为以该名义活动的姐姐 Doloris。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "0f619f4ada8c1479d860959c8ee553bac2f60c0665e0ae38de0e24ba505541dd"
+      },
+      {
+        "file": "BD-CHAR-0008-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/misumi-uika/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_misumi-uika_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。此处三角初华为以该名义活动的姐姐 Doloris。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "3a42891c9aeedabe3597bf9674f2f4dc8ef3cf6a946e81cfa49d927203ce5275"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0009",
+    "name": "八幡海铃",
+    "images": [
+      {
+        "file": "BD-CHAR-0009-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/yahata-umiri/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_yahata-umiri.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "c318f63bf78692f02e296986e954c7e953cc8ae72adb3c684e666b5d66845f00"
+      },
+      {
+        "file": "BD-CHAR-0009-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/yahata-umiri/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_yahata-umiri_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "5fe1db0787ae42a15353f44f60dd99c8b8ebbdb016df3047771922a36abfd4e8"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0010",
+    "name": "祐天寺若麦",
+    "images": [
+      {
+        "file": "BD-CHAR-0010-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/yutenji-nyamu/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_yutenji-nyamu.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "d69590242d100cf331fe804ae24efd029985e583d0e8185fd675f25ffa589544"
+      },
+      {
+        "file": "BD-CHAR-0010-02.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/avemujica/yutenji-nyamu/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_yutenji-nyamu_2.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "同一角色页的另一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "290a8ef09855bf13bb946c9fb2bb6f313d1aebded4cbe925572cec9a5e87b06d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0101",
+    "name": "三角初华（妹妹）",
+    "images": [
+      {
+        "file": "BD-CHAR-0101-01.jpg",
+        "source": "https://bgm.tv/character/172820",
+        "url": "https://lain.bgm.tv/pic/crt/l/6b/3c/172820_crt_8RpH0.jpg?r=1741881023",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "第11话回忆以剪影呈现的妹妹，对应条目 172820。以三角初华名义活动的姐姐在同一作品中是独立条目 132479。",
+        "width": 1078,
+        "height": 802,
+        "sha256": "0fb5a3b07fe974c13cfbc4591810dab68f999a6386898449fa23d05941aefced"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0102",
+    "name": "丰川定治",
+    "images": [
+      {
+        "file": "BD-CHAR-0102-01.jpg",
+        "source": "https://bgm.tv/character/169275",
+        "url": "https://lain.bgm.tv/pic/crt/l/b1/e1/169275_crt_q1TL0.jpg?r=1735830724",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》配角页所标的祥子外祖父。",
+        "width": 621,
+        "height": 662,
+        "sha256": "32c94d705bf23317912f0c2905ce63d04c7f8d2cc6a40483df2d513dc799b791"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0103",
+    "name": "丰川清告",
+    "images": [
+      {
+        "file": "BD-CHAR-0103-01.jpg",
+        "source": "https://bgm.tv/character/169273",
+        "url": "https://lain.bgm.tv/pic/crt/l/f1/04/169273_crt_FJeAc.jpg?r=1735830572",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》配角页所标的祥子父亲。",
+        "width": 637,
+        "height": 591,
+        "sha256": "5fb126dd02f9ac54e24201108733c7eb37063ab5957f32f83e7bf65db3991009"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0104",
+    "name": "丰川瑞穗",
+    "images": [
+      {
+        "file": "BD-CHAR-0104-01.jpg",
+        "source": "https://bgm.tv/character/169274",
+        "url": "https://lain.bgm.tv/pic/crt/l/af/e3/169274_crt_sZ227.jpg?r=1735830588",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》配角页所标的祥子母亲。",
+        "width": 941,
+        "height": 1077,
+        "sha256": "03a2b4faac94c8126fd6ca5dbc38797af382f00e05d204bf6667c4f07dabbc1a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0105",
+    "name": "千早爱音的母亲",
+    "images": [
+      {
+        "file": "BD-CHAR-0105-01.jpg",
+        "source": "https://bgm.tv/character/168486",
+        "url": "https://lain.bgm.tv/pic/crt/l/d9/3f/168486_crt_AjOol.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》母亲条目，演职员表写作愛音の母。",
+        "width": 423,
+        "height": 810,
+        "sha256": "99eb7ea0c50be9aa75b128e829a89c384ca95c91e879d6fac87d3bfe0f0d4f38"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0106",
+    "name": "山田えみ",
+    "images": [
+      {
+        "file": "BD-CHAR-0106-01.jpg",
+        "source": "https://www.behindthevoiceactors.com/tv-shows/BanG-Dream-Ave-Mujica/Emi-Yamada/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/emi-yamada-bang-dream-ave-mujica-45.5_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》中以山田さん出现的若叶家工作人员。图鉴以 Emi Yamada 对应《It’s MyGO!!!!!》的山田えみ。",
+        "width": 130,
+        "height": 149,
+        "sha256": "07922894d6bf7388d7da3e8cb794a85634e833b096aab897fce59928a61a5be2"
+      },
+      {
+        "file": "BD-CHAR-0106-02.jpg",
+        "source": "https://www.behindthevoiceactors.com/tv-shows/BanG-Dream-Its-MyGo/Emi-Yamada/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/emi-yamada-bang-dream-its-mygo-9.64_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》角色图鉴所标的若叶家工作人员山田。",
+        "width": 130,
+        "height": 148,
+        "sha256": "8361b1a09be9a1388e4ef1cfd81f8724e0a00c5ab0a53224e9947a7b8ded7767"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0107",
+    "name": "希艾拉",
+    "images": [
+      {
+        "file": "BD-CHAR-0107-01.jpg",
+        "source": "https://www.behindthevoiceactors.com/tv-shows/BanG-Dream-Ave-Mujica/Sierra/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/sierra-bang-dream-ave-mujica-9.58_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》角色图鉴所标的 DISRUPTION 鼓手，亦见第8话乐队练习段落。",
+        "width": 130,
+        "height": 149,
+        "sha256": "56d5f82b9a0aad256130c497cc938449147eea3377c44df26734a85071de8ed8"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0108",
+    "name": "末广",
+    "images": [],
+    "note": "《Ave Mujica》第9话演职员资料可核验末广由山田美铃配音。Bangumi 与 Behind The Voice Actors 的末广条目只有占位图。第9话公开图文未找到足以独立辨认末广的画面。"
+  },
+  {
+    "id": "BD-CHAR-0109",
+    "name": "校长",
+    "images": [
+      {
+        "file": "BD-CHAR-0109-01.jpg",
+        "source": "https://www.behindthevoiceactors.com/tv-shows/BanG-Dream-Its-MyGo/Tsukinomori-Principal/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/tsukinomori-principal-bang-dream-its-mygo-54.1_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》第9话的月之森校长。公开图鉴提供的是远景小图。",
+        "width": 130,
+        "height": 148,
+        "sha256": "9335cf94f6a47980fa594a20418ec4f6eec7f7dc9db19515fe1e32b1c1535684"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0110",
+    "name": "森美奈美",
+    "images": [
+      {
+        "file": "BD-CHAR-0110-01.jpg",
+        "source": "https://bgm.tv/character/169532",
+        "url": "https://lain.bgm.tv/pic/crt/l/56/d1/169532_crt_ny21P.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》配角页所标的演员、若叶睦母亲。",
+        "width": 1317,
+        "height": 1247,
+        "sha256": "f333cba8f57612aa02a91706aae7f11e6c9eac44d9cd33557dd4d8abde5cca8b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0111",
+    "name": "椎名真希",
+    "images": [],
+    "note": "《It’s MyGO!!!!!》动画角色页和《少女乐团派对！》活动《君の隣で息をする》中的对话均可确认立希的姐姐。已查到的活动公开图片只有他人提及她的文字，画面未呈现真希本人。"
+  },
+  {
+    "id": "BD-CHAR-0112",
+    "name": "瑟娜",
+    "images": [
+      {
+        "file": "BD-CHAR-0112-01.jpg",
+        "source": "https://www.behindthevoiceactors.com/tv-shows/BanG-Dream-Ave-Mujica/Sena/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/sena-bang-dream-ave-mujica-1.57_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》角色图鉴所标的 DISRUPTION 主唱兼吉他手，亦见第8话乐队练习段落。",
+        "width": 130,
+        "height": 149,
+        "sha256": "b50c633993418f541da3babcbaa10fb7bc84fe587f322186132ee966fe6c4439"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0113",
+    "name": "真次凛凛子",
+    "images": [
+      {
+        "file": "BD-CHAR-0113-01.jpg",
+        "source": "https://bgm.tv/character/52005",
+        "url": "https://lain.bgm.tv/pic/crt/l/b9/9e/52005_crt_05J57.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "角色图鉴对应的 SPACE、RiNG 工作人员。",
+        "width": 210,
+        "height": 500,
+        "sha256": "4787a8210b626544e92acded4db2970ebc09cba4e1248ca06c1a12b55d7dee9b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0114",
+    "name": "纯田真奈",
+    "images": [
+      {
+        "file": "BD-CHAR-0114-01.jpg",
+        "source": "https://bgm.tv/character/132481",
+        "url": "https://lain.bgm.tv/pic/crt/l/d4/d7/132481_crt_97kW7.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《MyGO!!!!!》《Ave Mujica》中 sumimi 的纯田真奈。",
+        "width": 425,
+        "height": 964,
+        "sha256": "b8a3ae894ac3cf66373d4d5e986c6667195dca01d199f1011cae587d38c21f2e"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0115",
+    "name": "胜浦",
+    "images": [
+      {
+        "file": "BD-CHAR-0115-01.jpg",
+        "source": "https://bgm.tv/character/172084",
+        "url": "https://lain.bgm.tv/pic/crt/l/f4/16/172084_crt_MtFM1.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Ave Mujica》配角页所标的胜浦，配音为原えりこ。",
+        "width": 601,
+        "height": 903,
+        "sha256": "9c5da4737249c5da325bcbfac5c0b3de3c50dd6c11b6180b659881f1f507a53b"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0116",
+    "name": "若叶隆文",
+    "images": [],
+    "note": "公开版暂未收录该人物的更多参考配图，人物出场情况与相关出处可参阅人物正文资料。"
+  },
+  {
+    "id": "BD-CHAR-0117",
+    "name": "都筑诗船",
+    "images": [
+      {
+        "file": "BD-CHAR-0117-01.jpg",
+        "source": "https://bgm.tv/character/52004",
+        "url": "https://lain.bgm.tv/pic/crt/l/e7/42/52004_crt_BjntA.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "SPACE 前负责人，要乐奈的外祖母。",
+        "width": 220,
+        "height": 500,
+        "sha256": "1cce1e142ed3222846d05d7e1a28fbb231a4c4ef6aa461faa74af6bbe7627222"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0118",
+    "name": "长崎爽世的母亲",
+    "images": [
+      {
+        "file": "BD-CHAR-0118-01.jpg",
+        "source": "https://bgm.tv/character/168560",
+        "url": "https://lain.bgm.tv/pic/crt/l/bc/f8/168560_crt_7R6ZZ.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》图鉴标记为そよの母。",
+        "width": 759,
+        "height": 997,
+        "sha256": "4423e421739e5b37c7dc1a94bc78f38df082b36de723f1b724051003c806d27a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0119",
+    "name": "高松光",
+    "images": [
+      {
+        "file": "BD-CHAR-0119-01.jpg",
+        "source": "https://bgm.tv/character/168483",
+        "url": "https://lain.bgm.tv/pic/crt/l/65/d1/168483_crt_6m7Im.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》角色条目所标的高松灯母亲。",
+        "width": 1026,
+        "height": 1026,
+        "sha256": "74a5b2a891fddf6f43dd878d5efbd64d5ffee39649eae7b633e06fb72f35b293"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0120",
+    "name": "高松由司",
+    "images": [
+      {
+        "file": "BD-CHAR-0120-01.jpg",
+        "source": "https://bgm.tv/character/168491",
+        "url": "https://lain.bgm.tv/pic/crt/l/e4/a1/168491_crt_yGp1Y.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《It’s MyGO!!!!!》角色条目所标的高松灯父亲。",
+        "width": 1065,
+        "height": 1065,
+        "sha256": "2e24ac83edaafe0433841be8b36c7e0931c7b24944711c42d2daf5673a5eca76"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0121",
+    "name": "户山香澄",
+    "images": [
+      {
+        "file": "BD-CHAR-0121-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/poppinparty/toyama-kasumi/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/poppinparty/s3/img_toyama-kasumi_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的戸山 香澄单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "eee39dd9bd0921b3a7cd9119b6e1acb4257a7d68383e318c1567af2b238412c2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0122",
+    "name": "花园多惠",
+    "images": [
+      {
+        "file": "BD-CHAR-0122-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/poppinparty/hanazono-tae/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/poppinparty/s3/img_hanazono-tae_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的花園 たえ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "57b668433908cdc453e5da656a6cb58bd0b01df204451b74c370dfd8f80659ba"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0123",
+    "name": "牛込里美",
+    "images": [
+      {
+        "file": "BD-CHAR-0123-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/poppinparty/ushigome-rimi/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/poppinparty/s3/img_ushigome-rimi_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的牛込 りみ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "56cb7f23892d8536941bc79f2391431074622540638baecfabd9cd51b675b499"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0124",
+    "name": "山吹沙绫",
+    "images": [
+      {
+        "file": "BD-CHAR-0124-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/poppinparty/yamabuki-saya/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/poppinparty/s3/img_yamabuki-saya_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的山吹 沙綾单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "908a74d0dfac81613cc766970f86e94cd697e0e0f5895215fca351d6381bb246"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0125",
+    "name": "市谷有咲",
+    "images": [
+      {
+        "file": "BD-CHAR-0125-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/poppinparty/ichigaya-arisa/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/poppinparty/s3/img_ichigaya-arisa_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的市ヶ谷 有咲单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "ba9407e1c126a145096453b1b082e9db321b329538b4ecd56efb8c2f308bb33c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0126",
+    "name": "美竹兰",
+    "images": [
+      {
+        "file": "BD-CHAR-0126-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/afterglow/mitake-ran/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/afterglow/s3/img_mitake-ran_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的美竹 蘭单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "c82a29a2ded789d7727a6fa7c4bbd6a36f3ee93c7546da2c534d6828c712e1ea"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0127",
+    "name": "青叶摩卡",
+    "images": [
+      {
+        "file": "BD-CHAR-0127-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/afterglow/aoba-moca/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/afterglow/s3/img_aoba-moca_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的青葉 モカ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "47036f37f2330fe15dfbcc99639390ea0d3fe5b8e2ff25718e2d1ac7f1f56496"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0128",
+    "name": "上原绯玛丽",
+    "images": [
+      {
+        "file": "BD-CHAR-0128-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/afterglow/uehara-himari/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/afterglow/s3/img_uehara-himari_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的上原 ひまり单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "943c72adf7a97431008be42ff47ccd46b87ca39071b08533b24e2527b0b22b12"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0129",
+    "name": "宇田川巴",
+    "images": [
+      {
+        "file": "BD-CHAR-0129-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/afterglow/udagawa-tomoe/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/afterglow/s3/img_udagawa-tomoe_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的宇田川 巴单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "43115a832b4e77f9e612874dcd29a78c29afc240249bee2bbdb0f0b35d808f63"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0130",
+    "name": "羽泽鸫",
+    "images": [
+      {
+        "file": "BD-CHAR-0130-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/afterglow/hazawa-tsugumi/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/afterglow/s3/img_hazawa-tsugumi_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的羽沢 つぐみ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "d991be96c85050f6add10bae47a1d1299030ec9c5ac127591461076ca9bbe573"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0131",
+    "name": "丸山彩",
+    "images": [
+      {
+        "file": "BD-CHAR-0131-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/pastel-palettes/maruyama-aya/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/pastel-palettes/s3/img_maruyama-aya_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的丸山 彩单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "3cca6be7828eac7890f287a7d27d835c144113b2ccb3e81379cf6ba13e0d3bfd"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0132",
+    "name": "冰川日菜",
+    "images": [
+      {
+        "file": "BD-CHAR-0132-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/pastel-palettes/hikawa-hina/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/pastel-palettes/s3/img_hikawa-hina_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的氷川 日菜单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "6f8afe9dc33247d39dbb6f167e41ceed80385a91d6f203ca36918f952b3e9940"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0133",
+    "name": "白鹭千圣",
+    "images": [
+      {
+        "file": "BD-CHAR-0133-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/pastel-palettes/shirasagi-chisato/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/pastel-palettes/s3/img_shirasagi-chisato_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的白鷺 千聖单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "c0870023e893ffd00460eedfff84443e0b4e6c5496259618af2a1008808ed23c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0134",
+    "name": "大和麻弥",
+    "images": [
+      {
+        "file": "BD-CHAR-0134-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/pastel-palettes/yamato-maya/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/pastel-palettes/s3/img_yamato-maya_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的大和 麻弥单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "1d4df3096346a16b99f61fcd1013998ffba8f7a9c944874823f938eb0d2b8f92"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0135",
+    "name": "若宫伊芙",
+    "images": [
+      {
+        "file": "BD-CHAR-0135-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/pastel-palettes/wakamiya-eve/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/pastel-palettes/s3/img_wakamiya-eve_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的若宮 イヴ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "c515323d73692bbaac9f338686d70da2e2361a2aa3c870676fddffdad07b373f"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0136",
+    "name": "凑友希那",
+    "images": [
+      {
+        "file": "BD-CHAR-0136-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/roselia/minato-yukina/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/roselia/s3/img_minato-yukina_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的湊 友希那单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "96709469879159f50e5a6a63671aea485bff2ca2e9e04f062102756e06aa3695"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0137",
+    "name": "冰川纱夜",
+    "images": [
+      {
+        "file": "BD-CHAR-0137-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/roselia/hikawa-sayo/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/roselia/s3/img_hikawa-sayo_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的氷川 紗夜单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "2f7a2abf3dc7e45944e28b1f319c1a1ffb5b0b2a7c8ec6b3d9b4ebf7596bd2ca"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0138",
+    "name": "今井莉莎",
+    "images": [
+      {
+        "file": "BD-CHAR-0138-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/roselia/imai-lisa/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/roselia/s3/img_imai-lisa_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的今井 リサ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "733f4ef3e4cc88ecad55d74bd61191bbaa267a6cfde14e127583c796fda04768"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0139",
+    "name": "宇田川亚子",
+    "images": [
+      {
+        "file": "BD-CHAR-0139-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/roselia/udagawa-ako/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/roselia/s3/img_udagawa-ako_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的宇田川 あこ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "9f1bc184dbd3142f3bbdf360dcab7f04b4048ec92b62b789ba46eb32b0e441d8"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0140",
+    "name": "白金燐子",
+    "images": [
+      {
+        "file": "BD-CHAR-0140-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/roselia/shirokane-rinko/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/roselia/s3/img_shirokane-rinko_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的白金 燐子单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "fe5e20f43c90513ecc4749a924ee4a914126cfff9b40bfd019b0eb23b4bd3eb3"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0141",
+    "name": "弦卷心",
+    "images": [
+      {
+        "file": "BD-CHAR-0141-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/tsurumaki-kokoro/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_tsurumaki-kokoro_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的弦巻 こころ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "fcc0af221e31d9c7162b0441d1f7c881e351e59d1b713d6c9f436e7112e86e41"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0142",
+    "name": "濑田薰",
+    "images": [
+      {
+        "file": "BD-CHAR-0142-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/seta-kaoru/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_seta-kaoru_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的瀬田 薫单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "e683860deb9919baaf56179b2db98cad6b7815a6566eddb49f0c1c2e716e4253"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0143",
+    "name": "北泽育美",
+    "images": [
+      {
+        "file": "BD-CHAR-0143-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/kitazawa-hagumi/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_kitazawa-hagumi_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的北沢 はぐみ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "92b9f744f954ce47902f435963bb641405b9b6bb86ee1092546a5eeb8eb79b3d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0144",
+    "name": "松原花音",
+    "images": [
+      {
+        "file": "BD-CHAR-0144-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/matsubara-kanon/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_matsubara-kanon_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的松原 花音单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "faec12384daec24034155330dea664b7411d826327393c4bf28e3afecca6ecdb"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0145",
+    "name": "奥泽美咲",
+    "images": [
+      {
+        "file": "BD-CHAR-0145-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/okusawa-misaki/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_okusawa-misaki_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的奥沢 美咲单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "7b98f61254cbc00d84bc567d68512d327ad621827c7cf8b31dc0bec68bf663a3"
+      },
+      {
+        "file": "BD-CHAR-0145-02.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/michelle/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s2/img_michelle_3.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的ミッシェル单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "5052459d01bbcaff2b8b87f5f93fbfba565525443b5c9cf0cbf960d7547da2bd"
+      },
+      {
+        "file": "BD-CHAR-0145-03.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/michelle/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s2/img_michelle_2.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的ミッシェル单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "987a4d83d3fed180e57df4ab4962a54f61160de851c943e0ef51fe0e5d0568e5"
+      },
+      {
+        "file": "BD-CHAR-0145-04.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/michelle/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s2/img_michelle_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的ミッシェル单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "354ca08d320c764c610a700ac34d44cee5ff060848eb20cd3e9d62411e28547c"
+      },
+      {
+        "file": "BD-CHAR-0145-05.png",
+        "source": "https://bang-dream.bushimo.jp/character/hello-happy-world/michelle/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/hello-happy-world/s3/img_michelle_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的ミッシェル单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "b9f867723c02e6cbefba86d3efc8316608d1203f57c3f9bd9f6cfa58b88174eb"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0146",
+    "name": "和奏瑞依",
+    "images": [
+      {
+        "file": "BD-CHAR-0146-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/raise-a-suilen/layer/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/raise-a-suilen/s3/img_layer_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的レイヤ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "afcf27be4ec4885a503011b3c2115be5ff9e5e86035af6c89a97bcf1aa10993c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0147",
+    "name": "朝日六花",
+    "images": [
+      {
+        "file": "BD-CHAR-0147-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/raise-a-suilen/lock/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/raise-a-suilen/s3/img_lock_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的ロック单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "2c07068e3f84981d52e548f401434bbbaec8fc128c2e1308a983b8e5bf191e50"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0148",
+    "name": "佐藤增姬",
+    "images": [
+      {
+        "file": "BD-CHAR-0148-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/raise-a-suilen/masking/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/raise-a-suilen/s3/img_masking_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的マスキング单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "42939d82e29f3042580aa2b5855bc6bb294e3bf719733e5397d5a383c7406f88"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0149",
+    "name": "鳰原令王那",
+    "images": [
+      {
+        "file": "BD-CHAR-0149-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/raise-a-suilen/pareo/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/raise-a-suilen/s3/img_pareo_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的パレオ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "132accb7007a0182e7b101d1bbb632335f1709d6506932cd8ae36ac63d72e222"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0150",
+    "name": "珠手知由",
+    "images": [
+      {
+        "file": "BD-CHAR-0150-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/raise-a-suilen/chu2/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/raise-a-suilen/s3/img_chu2_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的チュチュ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "0447b5e9983e0911652510a81e52d4ecb90cd7d2f98e0a2180f18d0d261d6d68"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0151",
+    "name": "仓田真白",
+    "images": [
+      {
+        "file": "BD-CHAR-0151-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/morfonica/kurata-mashiro/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/morfonica/s3/img_kurata-mashiro_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的倉田 ましろ单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "2ed359dd67e505cc529be66b05157e9d498eb0c11653b6931493618c200e05fd"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0152",
+    "name": "桐谷透子",
+    "images": [
+      {
+        "file": "BD-CHAR-0152-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/morfonica/kirigaya-toko/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/morfonica/s3/img_kirigaya-toko_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的桐ヶ谷 透子单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "21a539fe0d14e87479ba20bb526070a1d659878df1400ab62d9d8fc1b029dbeb"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0153",
+    "name": "广町七深",
+    "images": [
+      {
+        "file": "BD-CHAR-0153-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/morfonica/hiromachi-nanami/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/morfonica/s3/img_hiromachi-nanami_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的広町 七深单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "3fc376990f57a897ea87f459be55a674c5a0758c635180e9cd7819312b8d2f4a"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0154",
+    "name": "二叶筑紫",
+    "images": [
+      {
+        "file": "BD-CHAR-0154-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/morfonica/futaba-tsukushi/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/morfonica/s3/img_futaba-tsukushi_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的二葉 つくし单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "412728acf9d3dc000a9599a1237c3b2f768ad10266311cfa6f6b1519509d4e17"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0155",
+    "name": "八潮瑠唯",
+    "images": [
+      {
+        "file": "BD-CHAR-0155-01.png",
+        "source": "https://bang-dream.bushimo.jp/character/morfonica/yashio-rui/",
+        "url": "https://bang-dream.bushimo.jp/wordpress/wp-content/themes/bang-dream_gbp_v2/assets/images/common/character/morfonica/s3/img_yashio-rui_1.png",
+        "credit": "《BanG Dream! 少女乐团派对！》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "官方角色页中的八潮 瑠唯单人造型。",
+        "width": 1100,
+        "height": 1400,
+        "sha256": "bbcadf2b52529ba615a5807e8d0f1a25210a4685262d47e1278b968952558426"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0156",
+    "name": "仲町あられ",
+    "images": [
+      {
+        "file": "BD-CHAR-0156-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/yumemita/nakamachi-arale/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_nakamachi-arale.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "c3241d66246c4e8b1561c9ca4291c66a1af48d1074e459385d0aaca2afb09135"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0157",
+    "name": "宫永ののか",
+    "images": [
+      {
+        "file": "BD-CHAR-0157-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/yumemita/miyanaga-nonoka/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_miyanaga-nonoka.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "fd9796cf3605f80f178bfa767045cf8457e7206bfd420e72a554c2e41f5712ca"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0158",
+    "name": "峰月律",
+    "images": [
+      {
+        "file": "BD-CHAR-0158-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/yumemita/minetsuki-ritsu/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_minetsuki-ritsu.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "00a259cbd92e35c1e8be903ac8ef5e5f6759f1d41beb23d476e172c9c9fb2fa1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0159",
+    "name": "藤都子",
+    "images": [
+      {
+        "file": "BD-CHAR-0159-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/yumemita/fuji-miyako/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_fuji-miyako.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "632d1800bd3dc091464fb6e3d26365f7976adf79959a451a789f276f98df1a86"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-0160",
+    "name": "千石ユノ",
+    "images": [
+      {
+        "file": "BD-CHAR-0160-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/yumemita/sengoku-yuno/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_sengoku-yuno.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "3d92e9bedd193c3a33501454027a692b6c849f269c3bc9aeeda6c70477504257"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2001",
+    "name": "牛込百合",
+    "images": [
+      {
+        "file": "BD-CHAR-2001-01.jpg",
+        "source": "https://bgm.tv/character/51998",
+        "url": "https://lain.bgm.tv/pic/crt/l/58/8b/51998_crt_rnvHE.jpg?r=1547551837",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "角色图鉴对应的 Glitter*Green 主唱及吉他手。",
+        "width": 250,
+        "height": 500,
+        "sha256": "1dde30c37f71fd929e8dcb5bd51e28b7405a7e48080637f88e6b4e554d706985"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2002",
+    "name": "户山明日香",
+    "images": [
+      {
+        "file": "BD-CHAR-2002-01.jpg",
+        "source": "https://bgm.tv/character/52002",
+        "url": "https://lain.bgm.tv/pic/crt/l/76/fe/52002_crt_3hN01.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "角色图鉴对应的户山香澄妹妹。",
+        "width": 240,
+        "height": 500,
+        "sha256": "12daa9e0196ccb83a7b6e1b9845932e7dfd6fea34455ff5403f27c28f8f9a0e3"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2003",
+    "name": "海野夏希",
+    "images": [
+      {
+        "file": "BD-CHAR-2003-01.jpg",
+        "source": "https://bgm.tv/character/168492",
+        "url": "https://lain.bgm.tv/pic/crt/l/c3/f4/168492_crt_MZ2oL.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "角色档案所标的 CHiSPA 主唱兼吉他手，花咲川校服造型。",
+        "width": 225,
+        "height": 541,
+        "sha256": "1b39ae19c9a4f74199cb75c9d81540f958fd2289c8c9aedcdd9b354835f4d2fc"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2004",
+    "name": "月岛麻里奈",
+    "images": [
+      {
+        "file": "BD-CHAR-2004-01.jpg",
+        "source": "https://bgm.tv/character/71793",
+        "url": "https://lain.bgm.tv/pic/crt/l/33/28/71793_crt_RzFgN.jpg?r=1584985096",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《CiRCLE THANKS PARTY！》条目的 CiRCLE 工作人员月岛麻里奈。",
+        "width": 674,
+        "height": 1200,
+        "sha256": "0bc43d95ad8567cb850f81f66f81e1f0e35c546f399b9d8ae99855d02400378d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2005",
+    "name": "宇崎空",
+    "images": [
+      {
+        "file": "BD-CHAR-2005-01.jpg",
+        "source": "https://www.behindthevoiceactors.com/movies/BanG-Dream-Poppin-Dream/Sora-Uzaki/",
+        "url": "https://www.behindthevoiceactors.com/_img/chars/thumbs/sora-uzaki-bang-dream-poppindream-40.3_thumb.jpg",
+        "credit": "Behind The Voice Actors 角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《Poppin’Dream!》向乐队发出关岛演出邀约的宇崎空。",
+        "width": 130,
+        "height": 149,
+        "sha256": "06c42bca8be2ab8d78b0355dc8c78215394a584abcc35dfbd16338a39fbb7dab"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-2006",
+    "name": "山吹千纮",
+    "images": [
+      {
+        "file": "BD-CHAR-2006-01.png",
+        "source": "https://mosworld.kr/wiki/character/327282",
+        "url": "https://s4.anilist.co/file/anilistcdn/character/large/b152359-kR4aImiQWdQJ.png",
+        "credit": "KONI 角色图鉴，图片托管于 AniList",
+        "kind": "剧照",
+        "official": false,
+        "note": "角色页所标的《BanG Dream!》第一季山吹千纮，山吹沙绫的母亲。",
+        "width": 230,
+        "height": 345,
+        "sha256": "488241948092e908fbbd65c8ab0e87f9d5450e0e6e7139dd94dc62e46a68dfe1"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-4001",
+    "name": "经纪人",
+    "images": [
+      {
+        "file": "BD-CHAR-4001-01.jpg",
+        "source": "https://bgm.tv/character/215476",
+        "url": "https://lain.bgm.tv/pic/crt/l/e6/dd/215476_crt_Pvcvw.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《ゆめ∞みた》角色图鉴所标的经纪人，图中是其蓝发方块虚拟形象。",
+        "width": 587,
+        "height": 881,
+        "sha256": "205fac176c67b0f0511a92a0e9fa4b3d0ab1f6f2d1f0acceb1988918974ab5b2"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-4002",
+    "name": "ビオラ",
+    "images": [
+      {
+        "file": "BD-CHAR-4002-01.jpg",
+        "source": "https://bgm.tv/character/215472",
+        "url": "https://lain.bgm.tv/pic/crt/l/4f/f6/215472_crt_z9ulf.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《ゆめ∞みた》角色图鉴的フェアリィブゥケ成员。",
+        "width": 696,
+        "height": 1948,
+        "sha256": "fb13418723f6726b5ebf6d71d77929ad1718789389c3112820ae93ddb281b189"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-4003",
+    "name": "ベル",
+    "images": [
+      {
+        "file": "BD-CHAR-4003-01.jpg",
+        "source": "https://bgm.tv/character/215474",
+        "url": "https://lain.bgm.tv/pic/crt/l/03/46/215474_crt_XRlPp.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《ゆめ∞みた》角色图鉴的フェアリィブゥケ成员。",
+        "width": 788,
+        "height": 2012,
+        "sha256": "dc59baaf722b4a8970e920780dc1202d46ced1ac91800fa4cd3bb6956007055e"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-4004",
+    "name": "ポポ",
+    "images": [
+      {
+        "file": "BD-CHAR-4004-01.jpg",
+        "source": "https://bgm.tv/character/215475",
+        "url": "https://lain.bgm.tv/pic/crt/l/f7/a1/215475_crt_7XNk0.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "立绘",
+        "official": false,
+        "note": "《ゆめ∞みた》角色图鉴的フェアリィブゥケ成员。",
+        "width": 675,
+        "height": 2074,
+        "sha256": "30d6dcce46427c57cb8a5f77454e4d7aace79faeaf7747c61171b303d6e69e1c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-4005",
+    "name": "コハル",
+    "images": [
+      {
+        "file": "BD-CHAR-4005-01.jpg",
+        "source": "https://bgm.tv/character/220336",
+        "url": "https://lain.bgm.tv/pic/crt/l/93/b4/220336_crt_ZXFp6.jpg",
+        "credit": "Bangumi 番组计划角色图鉴",
+        "kind": "剧照",
+        "official": false,
+        "note": "《ゆめ∞みた》第11话中ユノ所属旧乐队的成员。",
+        "width": 573,
+        "height": 839,
+        "sha256": "326c5f893b2a9ef35e11b421f3beb24de170699ca1ec61ee5ec3cb5ec0e9f1f4"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5001",
+    "name": "汐见萤",
+    "images": [
+      {
+        "file": "BD-CHAR-5001-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/millsage/shiomi-hotaru/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_shiomi-hotaru.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "1ed18190602b6da85c55b01464becb77c28a480390c24af6bf2650cb68cb577d"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5002",
+    "name": "伊泽枣",
+    "images": [
+      {
+        "file": "BD-CHAR-5002-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/millsage/izawa-natsume/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_izawa-natsume.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "eb51ee4e7466c1c7b32a6f4f0bbc29beaa6fff6f090c2abe09bb6e2459012b6c"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5003",
+    "name": "琴平凪",
+    "images": [
+      {
+        "file": "BD-CHAR-5003-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/millsage/kotohira-nagi/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_kotohira-nagi.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "9cfc0541a9067df88ae6ba4155d95eacf281ab532ec97b591cbe22172b9d9f5e"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5004",
+    "name": "滨崎茉幌",
+    "images": [
+      {
+        "file": "BD-CHAR-5004-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/millsage/hamasaki-mahoro/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_hamasaki-mahoro.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "0a881a9273d8773e0f227ee41a293beedefb8d8694d50d2904ee1c940c6d5172"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5005",
+    "name": "和泉朋花",
+    "images": [
+      {
+        "file": "BD-CHAR-5005-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/millsage/izumi-houka/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_izumi-houka.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "682f3652a998b5a83de779ceb3a1913430979f7178a4d549d00eb10a2e060802"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5006",
+    "name": "须贺蕾叶",
+    "images": [
+      {
+        "file": "BD-CHAR-5006-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/suga-raika/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_suga-raika.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "4e5b68dc4e042d4c6bcce8b4e20acb9ee69f71145141437525abd413974ba1da"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5007",
+    "name": "马桥心玖",
+    "images": [
+      {
+        "file": "BD-CHAR-5007-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/mahashi-miku/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_mahashi-miku.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "f8dbdcedf2df0abe2dbc7f6fab0410c20fc94ee2c274c4355c3e15749effee63"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5008",
+    "name": "矢仓蓬咲",
+    "images": [
+      {
+        "file": "BD-CHAR-5008-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/yakura-yomogi/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_yakura-yomogi.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "0827b3ebbb9282dc3bece77bdace53707a62896f060e31e51583d9943cbc5c11"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5009",
+    "name": "梅里千樱梨",
+    "images": [
+      {
+        "file": "BD-CHAR-5009-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/umezato-chieri/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_umezato-chieri.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "e1dd0451a583a8f05899b0bac4fbf7e4c0897c5d8e12bd69c4b6e110adef6157"
+      }
+    ],
+    "note": ""
+  },
+  {
+    "id": "BD-CHAR-5010",
+    "name": "四宫宁月",
+    "images": [
+      {
+        "file": "BD-CHAR-5010-01.webp",
+        "source": "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/shinomiya-shizuku/",
+        "url": "https://bang-dream-on.bushimo.jp/wordpress/wp-content/themes/bang-dream-on_prod/assets/images/common/character/img_shinomiya-shizuku.webp",
+        "credit": "《BanG Dream! Our Notes》官方角色档案",
+        "kind": "立绘",
+        "official": true,
+        "note": "角色页第一套造型。",
+        "width": 1800,
+        "height": 2160,
+        "sha256": "6469a6b478f72fb2d84d7d5fde25f883b55cf699efa7a200d25cb68f84297ceb"
+      }
+    ],
+    "note": ""
+  }
+]

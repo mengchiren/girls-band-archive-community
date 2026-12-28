@@ -1,71 +1,62 @@
-<div align="center">
+# 少女乐队资料库（完整开源版）
 
-# 少女乐队资料库 · 社区版
+收录《轻音少女》《BanG Dream!》系列（含 MyGO!!!!!、Ave Mujica、Our Notes 与各团手游内容）《哭泣少女乐队》（GBC）《孤独摇滚！》五组少女乐队题材的剧情分话、人物档案、音乐作品、演出活动与跨作品对照资料。
 
-**一首《春日影》，三次演奏。谁在台上，谁在台下，谁只接到了一通电话？**
+这是一个非官方爱好者整理库。资料由公开网页、百科与二手整理整理而来，各篇文末附有来源，正文中标有「⚠️存疑」的位置表示来源互相矛盾或暂无法确认，请以原作出处为准。本库不是官方设定集。
 
-[在线体验](https://mengchiren.github.io/girls-band-archive-community/)　·　[下载离线版](https://github.com/mengchiren/girls-band-archive-community/releases/latest/download/girls-band-archive-community.zip)　·　[提交纠错](https://github.com/mengchiren/girls-band-archive-community/issues/new/choose)　·　[参与贡献](CONTRIBUTING.md)
+## 在线阅读与离线阅读
 
-[![检查](https://github.com/mengchiren/girls-band-archive-community/actions/workflows/check.yml/badge.svg)](https://github.com/mengchiren/girls-band-archive-community/actions/workflows/check.yml)
-[![Release](https://img.shields.io/github/v/release/mengchiren/girls-band-archive-community?color=bd3c2e)](https://github.com/mengchiren/girls-band-archive-community/releases)
-[![Code MIT](https://img.shields.io/badge/code-MIT-24324a)](LICENSE)
+- **在线站（推荐）**：<https://mengchiren.github.io/girls-band-archive-community/>  
+  包含全文检索、人物图鉴、曲库、剧情时间线、关系图、资料来源与按角色视角/观看进度筛选的「创作检索」。
+- **下载离线包直接双击**：通过 GitHub `Code → Download ZIP`（或 Release 源码包）下载并**完整解压**后，双击打开 `docs/index.html`。  
+  无需联网、无需安装 Python 或 Node.js。全部正文与检索数据已内置在 `docs/bundle.js`，人物图和唱片封面在 `docs/media/` 与 `docs/assets/`。请保持 `docs/` 内文件和子目录一起移动，不要只单独拷出 `index.html`。
+- **本机 Python 服务（含完整后端接口）**：进入 `资料库管理/` 目录，先按 [资料库管理说明](资料库管理/README.md) 创建虚拟环境、安装依赖并执行一次 `python -B -X utf8 app/main.py build` 生成索引，之后双击 `资料库管理/打开资料库.cmd` 或运行 `python -B -X utf8 app/main.py serve`，浏览器访问 `http://127.0.0.1:8765/`。
 
-</div>
+## 收录规模
 
-[![打开社区版，查看三次奏响春日影](screenshots/home.png)](https://mengchiren.github.io/girls-band-archive-community/)
+- 正式索引正文：**860 篇 Markdown**，按七个资料目录组织（跨作品关联、轻音少女、MyGO!!!!!、Ave Mujica、哭泣少女乐队、孤独摇滚、BanG Dream! 统一库）。
+- 结构化数据：4 个世界、46 个作品版本、253 位登记人物（主档与分季档分开）、323 个观看/进度单元、907 个场景、1,117 条判断、1,996 条人物知情记录、1,870 条结构化出处。
+- 曲库：2,330 个曲目版本，含官方试听、播放、MV、现场或发行资料链接；曲库与人物图鉴数据保存在 `06_歌曲与人物图片/`。
+- 人物图片：公开版收录 **221 张**配图，逐张标注来源页面、原图地址、类别与版权署名（见各 `人物图片/{世界}/index.json`）。另有部分配图未随公开仓库分发原图文件，可在人物条目中查看来源说明。唱片封面使用 Apple Music 官方封面图（397 张）用于作品识别。
 
-## 从一个问题开始
+## 目录说明
 
-| 你想查什么 | 试一试 |
-| --- | --- |
-| 同一首歌由谁演过？ | [《春日影》的三场演出](https://mengchiren.github.io/girls-band-archive-community/#/timeline?q=春日影&order=story) · [录音与现场版本](https://mengchiren.github.io/girls-band-archive-community/#/music?q=春日影) |
-| 一个人在这个时点知道什么？ | [台上的爽世](https://mengchiren.github.io/girls-band-archive-community/#/context?person=BD-CHAR-0005&unit=BD-UNIT-0001&at=BD-EVT-0001) · [接电话的初华](https://mengchiren.github.io/girls-band-archive-community/#/context?person=BD-CHAR-0008&unit=BD-UNIT-0001&at=BD-EVT-0002) |
-| 想核对两个人的关系？ | [从丰川祥子出发](https://mengchiren.github.io/girls-band-archive-community/#/graph?person=BD-CHAR-0001)，点周围的人名，再点「回到场景」。 |
-| 继续写同人时，怎样避开后来的情报？ | [按进度查证](https://mengchiren.github.io/girls-band-archive-community/#/works?guide=1)，先选媒介与观看进度，再选人物和具体场景。 |
+| 路径 | 内容 |
+|---|---|
+| `docs/` | 可直接打开或部署到 GitHub Pages 的完整阅读站（同源静态打包，无需后端） |
+| `00_跨作品关联/` | 作品对照、时间线与乐队写作导航 |
+| `01_轻音少女/`、`02_MyGO!!!!!/`、`03_AveMujica/`、`04_哭泣少女乐队_GBC/`、`05_孤独摇滚_BTR/` | 各作品独立世界观、角色、音乐、影像、剧情详解与写作专题 |
+| `BanG Dream!/` | 邦多利统一世界观、动画、手游剧情、跨团人物与乐队写作资料 |
+| `06_歌曲与人物图片/` | 曲目版本 JSON、来源说明、人物图登记索引与随公开版收录的图片文件 |
+| `资料库管理/` | Python FastAPI 本地后端、SQLite 索引构建工具、`catalog/` 人工核对登记表、前端源码与测试 |
 
-普通搜索、人物页、关系图和场景详情包含剧透。**人物所知**只显示已登记且有知情依据的记录。未命中也可能是资料还没补齐。
+## 本地开发与验证
 
-## 打开方式
+### 前端 / 静态站（Node.js 24）
 
-- **浏览器**　[打开在线版](https://mengchiren.github.io/girls-band-archive-community/)，按 Ctrl K 或 ⌘ K 搜索。
-- **离线使用**　[下载 ZIP](https://github.com/mengchiren/girls-band-archive-community/releases/latest/download/girls-band-archive-community.zip)，解压后双击 `docs/index.html`。也可以[只下载单页](https://github.com/mengchiren/girls-band-archive-community/releases/latest/download/index.html)。建议使用新版 Edge、Chrome、Firefox 或 Safari。
-- **Windows 一键启动**　解压后双击 `start.cmd`。想长期使用，可双击 `install.cmd`，将离线页安装到当前用户目录并创建桌面快捷方式，无需管理员权限。更新时用新版覆盖安装。卸载时删除桌面上的 Girls Band Archive Community 快捷方式和 `%LOCALAPPDATA%\GirlsBandArchiveCommunity` 目录即可。
+```bash
+npm ci --ignore-scripts --no-audit --no-fund
+npm test
+npm run build
+```
 
-页面内含程序和索引。搜索、筛选和关系图可以离线使用。访问官方资料、MV 和音乐平台需要网络，部分链接受地区或账号限制。
+`npm run build` 从 `资料库管理/web/src` 源码构建单文件应用脚本并刷新 `docs/index.html`。`docs/bundle.js` 与图片数据由维护方的导出流程生成。
 
-## 收录范围
+### 本机后端与测试（Python 3.13）
 
-| 系列 | 人物 | 曲目版本 |
-| --- | ---: | ---: |
-| BanG Dream!（含 MyGO!!!!!、Ave Mujica、夢限大、Our Notes） | 91 | 1,450 |
-| 轻音少女 | 80 | 548 |
-| 哭泣少女乐队 | 39 | 164 |
-| 孤独摇滚！ | 43 | 168 |
+```bash
+cd 资料库管理
+python -m venv .venv
+./.venv/Scripts/python.exe -m pip install -r requirements.txt -r requirements-test.txt
+./.venv/Scripts/python.exe -B -X utf8 app/main.py build
+./.venv/Scripts/python.exe -B -X utf8 -m unittest discover -s tests
+./.venv/Scripts/python.exe -B -X utf8 tools/check_media.py
+```
 
-首版有 46 个作品与版本条目、323 个进度单元、907 个场景和 1,996 条知情记录。曲库的 2,330 项按录音、演出和剪辑版本计，1,788 项有官方或授权平台的试听、播放、MV 或现场入口。部分作品只登记了版本。97 位人物附官方页面链接。
+（Linux / macOS 下把 `.venv/Scripts/python.exe` 换成 `.venv/bin/python`。`tests/test_static_query.py` 额外调用本机 `node`，用于验证纯静态查询层与 Python 后端的检索及创作视角结果完全一致。）
 
-## 实际页面
+## 许可与版权边界
 
-### 角色视角
-
-[![按观看进度和场景查询长崎爽世](screenshots/context.png)](https://mengchiren.github.io/girls-band-archive-community/#/context)
-
-### 人物关系图
-
-[![丰川祥子的关系与事件依据](screenshots/graph.png)](https://mengchiren.github.io/girls-band-archive-community/#/graph)
-
-<details>
-<summary>查看剧情时间线和曲库截图</summary>
-
-![演出时间线](screenshots/timeline.png)
-![同名曲的不同演出版本](screenshots/music.png)
-
-</details>
-
-## 一起来补资料
-
-不需要写代码也能参与。欢迎[指出一处错误、补充一条出处或报告界面问题](https://github.com/mengchiren/girls-band-archive-community/issues/new/choose)。请在标题里避免剧透，正文注明版本、话数或日期。提交数据和代码前请读[贡献指南](CONTRIBUTING.md)和[数据说明](DATA.md)。
-
-项目由爱好者整理，部分内容经 AI 辅助归纳，可能有译名差异或事实错误。角色、作品和音乐的相关权利归各自权利人。社区版发布简短的中文整理、索引和页面链接，未打包官方立绘、漫画图、专辑封面、整曲或歌词。请以正式发行内容为准。
-
-[版本记录](CHANGELOG.md) · [代码许可 MIT](LICENSE) · [内容和权利说明](NOTICE.md) · [依赖许可](THIRD_PARTY_LICENSES.txt) · [社区公约](CODE_OF_CONDUCT.md)
+- 程序代码与构建脚本采用 [MIT 许可](LICENSE)；可识别的原创整理文字在贡献者有权授权范围内采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.zh-hans)。
+- 第三方作品的角色名、商标、插画、立绘、剧照、漫画格和唱片封面的权利归各原作者、出版社、动画制作委员会、唱片公司与游戏运营方所有，**不适用上述开源许可**。详见 [NOTICE.md](NOTICE.md)。
+- 权利问题反馈：请通过 [Issues 权利反馈表单](https://github.com/mengchiren/girls-band-archive-community/issues/new?template=rights.yml) 提交对应页面或编号，核实后我们会及时更正或移除相关内容。
