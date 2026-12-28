@@ -1,0 +1,4399 @@
+[
+  {
+    "id": "BD-CHAR-0001",
+    "name": "丰川祥子",
+    "aliases": [
+      "Oblivionis",
+      "Sakiko Togawa",
+      "Togawa Sakiko",
+      "さき",
+      "さきちゃん",
+      "とがわ さきこ",
+      "とがわさきこ",
+      "オブリビオニス",
+      "大祥老师",
+      "祥子",
+      "豊川 祥子",
+      "豊川祥子"
+    ],
+    "group": "Ave Mujica",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/avemujica/togawa-sakiko/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0002",
+    "name": "高松灯",
+    "aliases": [
+      "Takamatsu Tomori",
+      "Tomori",
+      "Tomori Takamatsu",
+      "たかまつ ともり",
+      "たかまつともり",
+      "ともりん",
+      "燈",
+      "高松 燈",
+      "高松燈"
+    ],
+    "group": "MyGO!!!!!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/mygo/takamatsu-tomori/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0003",
+    "name": "千早爱音",
+    "aliases": [
+      "Anon",
+      "Anon Chihaya",
+      "Chihaya Anon",
+      "あのちゃん",
+      "ちはや あのん",
+      "ちはやあのん",
+      "千早 愛音",
+      "千早愛音",
+      "爱音",
+      "阿农"
+    ],
+    "group": "MyGO!!!!!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/mygo/chihaya-anon/",
+      "https://bang-dream-on.bushimo.jp/character/mygo/chihaya-anon/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0004",
+    "name": "要乐奈",
+    "aliases": [
+      "Kaname Raana",
+      "Kaname Rana",
+      "Kaname Rāna",
+      "Raana",
+      "Raana Kaname",
+      "Rana Kaname",
+      "Rāna",
+      "Rāna Kaname",
+      "かなめ らーな",
+      "かなめらーな",
+      "乐奈",
+      "要 楽奈",
+      "要楽奈",
+      "野良猫"
+    ],
+    "group": "MyGO!!!!!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/mygo/kaname-rana/",
+      "https://bang-dream-on.bushimo.jp/character/mygo/kaname-rana/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0005",
+    "name": "长崎爽世",
+    "aliases": [
+      "Ichinose Soyo",
+      "Nagasaki Soyo",
+      "Soyo",
+      "Soyo Nagasaki",
+      "そよちゃん",
+      "そよりん",
+      "ながさき そよ",
+      "ながさきそよ",
+      "一ノ瀬 そよ",
+      "一ノ瀬そよ",
+      "爽世",
+      "長崎 そよ",
+      "長崎そよ",
+      "长崎素世"
+    ],
+    "group": "MyGO!!!!!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/mygo/nagasaki-soyo/",
+      "https://bang-dream-on.bushimo.jp/character/mygo/nagasaki-soyo/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0006",
+    "name": "椎名立希",
+    "aliases": [
+      "Shiina Taki",
+      "Taki",
+      "Taki Shiina",
+      "しいな たき",
+      "しいなたき",
+      "りっきー",
+      "椎名 立希",
+      "立希"
+    ],
+    "group": "MyGO!!!!!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/mygo/shiina-taki/",
+      "https://bang-dream-on.bushimo.jp/character/mygo/shiina-taki/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0007",
+    "name": "若叶睦",
+    "aliases": [
+      "Mortis",
+      "Mutsumi Wakaba",
+      "Wakaba Mutsumi",
+      "わかば むつみ",
+      "わかばむつみ",
+      "ムーコ",
+      "モーティス",
+      "墨缇丝",
+      "睦",
+      "睦子米",
+      "若葉 睦",
+      "若葉睦"
+    ],
+    "group": "Ave Mujica",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/avemujica/wakaba-mutsumi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0008",
+    "name": "三角初华",
+    "aliases": [
+      "Doloris",
+      "Hatsune Misumi",
+      "Misumi Hatsune",
+      "Misumi Uika",
+      "Uika",
+      "Uika Misumi",
+      "ういちゃん",
+      "みすみ ういか",
+      "みすみ はつね",
+      "みすみういか",
+      "みすみはつね",
+      "ドロリス",
+      "三角 初華",
+      "三角 初音",
+      "三角初華",
+      "三角初音",
+      "初华",
+      "初華"
+    ],
+    "group": "Ave Mujica",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/avemujica/misumi-uika/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0009",
+    "name": "八幡海铃",
+    "aliases": [
+      "Timoris",
+      "Umiri",
+      "Umiri Yahata",
+      "Yahata Umiri",
+      "やはた うみり",
+      "やはたうみり",
+      "ウミコ",
+      "ティモリス",
+      "八幡 海鈴",
+      "八幡海鈴",
+      "海铃"
+    ],
+    "group": "Ave Mujica",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/avemujica/yahata-umiri/"
+    ]
+  },
+  {
+    "id": "BD-BAND-0001",
+    "name": "CRYCHIC"
+  },
+  {
+    "id": "BD-SONG-0001",
+    "name": "春日影"
+  },
+  {
+    "id": "BD-PLACE-0001",
+    "name": "RiNG"
+  },
+  {
+    "id": "BD-CHAR-0010",
+    "name": "祐天寺若麦",
+    "aliases": [
+      "Amoris",
+      "Nyamu",
+      "Nyamu Yutenji",
+      "Nyamu Yūtenji",
+      "Yutenji Nyamu",
+      "Yūtenji Nyamu",
+      "にゃむち",
+      "ゆうてんじ にゃむ",
+      "ゆうてんじにゃむ",
+      "アモーリス",
+      "喵姆亲",
+      "祐天寺 にゃむ",
+      "祐天寺にゃむ",
+      "祐天寺喵梦",
+      "若麦"
+    ],
+    "group": "Ave Mujica",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/avemujica/yutenji-nyamu/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0101",
+    "name": "三角初华（妹妹）",
+    "aliases": [
+      "Misumi Uika",
+      "Uika",
+      "Uika Misumi",
+      "みすみ ういか",
+      "みすみういか",
+      "三角 初華",
+      "三角初华",
+      "三角初華",
+      "三角初華（妹妹）"
+    ],
+    "group": "三角家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0102",
+    "name": "丰川定治",
+    "aliases": [
+      "Sadaharu Togawa",
+      "Togawa Sadaharu",
+      "とがわ さだはる",
+      "とがわさだはる",
+      "豊川 定治",
+      "豊川定治"
+    ],
+    "group": "丰川家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0103",
+    "name": "丰川清告",
+    "aliases": [
+      "Kiyotsugu Togawa",
+      "Togawa Kiyotsugu",
+      "とがわ きよつぐ",
+      "とがわきよつぐ",
+      "豊川 清告",
+      "豊川清告"
+    ],
+    "group": "丰川家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0104",
+    "name": "丰川瑞穗",
+    "aliases": [
+      "Mizuho Togawa",
+      "Togawa Mizuho",
+      "とがわ みずほ",
+      "とがわみずほ",
+      "豊川 瑞穂",
+      "豊川瑞穂"
+    ],
+    "group": "丰川家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0110",
+    "name": "森美奈美",
+    "aliases": [
+      "Minami Mori",
+      "Mori Minami",
+      "みなみちゃん",
+      "もり みなみ",
+      "もりみなみ",
+      "森 みなみ",
+      "森みなみ",
+      "森南"
+    ],
+    "group": "若叶家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0114",
+    "name": "纯田真奈",
+    "aliases": [
+      "Mana",
+      "Mana Sumita",
+      "Sumita Mana",
+      "すみた まな",
+      "すみたまな",
+      "まな",
+      "純田 まな",
+      "純田まな",
+      "纯田まな"
+    ],
+    "group": "sumimi",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0117",
+    "name": "都筑诗船",
+    "aliases": [
+      "Shifune Tsuzuki",
+      "Tsuzuki Shifune",
+      "つづき しふね",
+      "つづきしふね",
+      "オーナー",
+      "都築 詩船",
+      "都築詩船"
+    ],
+    "group": "SPACE",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0118",
+    "name": "长崎爽世的母亲",
+    "aliases": [
+      "そよの母",
+      "爽世妈妈",
+      "爽世母亲"
+    ],
+    "group": "长崎家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0121",
+    "name": "户山香澄",
+    "aliases": [
+      "Kasumi Toyama",
+      "Toyama Kasumi",
+      "とやま かすみ",
+      "とやまかすみ",
+      "戸山 香澄",
+      "戸山香澄"
+    ],
+    "group": "Poppin’Party",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/poppinparty/toyama-kasumi/"
+    ]
+  },
+  {
+    "id": "BD-BAND-0002",
+    "name": "MyGO!!!!!"
+  },
+  {
+    "id": "BD-BAND-0003",
+    "name": "Ave Mujica"
+  },
+  {
+    "id": "BD-BAND-0004",
+    "name": "sumimi"
+  },
+  {
+    "id": "BD-PLACE-0002",
+    "name": "羽丘女子学园"
+  },
+  {
+    "id": "BD-PLACE-0003",
+    "name": "月之森女子学园"
+  },
+  {
+    "id": "BD-PLACE-0004",
+    "name": "花咲川女子学园"
+  },
+  {
+    "id": "BD-PLACE-0005",
+    "name": "水族馆"
+  },
+  {
+    "id": "BD-PLACE-0006",
+    "name": "天文馆"
+  },
+  {
+    "id": "BD-PLACE-0007",
+    "name": "若叶家"
+  },
+  {
+    "id": "BD-PLACE-0008",
+    "name": "丰川宅"
+  },
+  {
+    "id": "BD-PLACE-0009",
+    "name": "日本武道馆"
+  },
+  {
+    "id": "BD-PLACE-0010",
+    "name": "仙台"
+  },
+  {
+    "id": "BD-PLACE-0011",
+    "name": "福冈"
+  },
+  {
+    "id": "BD-PLACE-0012",
+    "name": "羽泽咖啡店"
+  },
+  {
+    "id": "BD-PLACE-0013",
+    "name": "清告的公寓"
+  },
+  {
+    "id": "BD-PLACE-0014",
+    "name": "岛上的别墅"
+  },
+  {
+    "id": "BD-PLACE-0015",
+    "name": "初华的住处"
+  },
+  {
+    "id": "BD-PLACE-0016",
+    "name": "爽世家"
+  },
+  {
+    "id": "BD-PLACE-0017",
+    "name": "爱音家"
+  },
+  {
+    "id": "BD-SONG-0002",
+    "name": "人間になりたいうた"
+  },
+  {
+    "id": "BD-SONG-0003",
+    "name": "碧天伴走"
+  },
+  {
+    "id": "BD-SONG-0004",
+    "name": "詩超絆"
+  },
+  {
+    "id": "BD-SONG-0005",
+    "name": "迷星叫"
+  },
+  {
+    "id": "BD-SONG-0006",
+    "name": "迷路日々"
+  },
+  {
+    "id": "BD-SONG-0007",
+    "name": "Ave Mujica"
+  },
+  {
+    "id": "BD-SONG-0008",
+    "name": "人間になりたいうたⅡ"
+  },
+  {
+    "id": "BD-SONG-0009",
+    "name": "Imprisoned XII"
+  },
+  {
+    "id": "BD-SONG-0010",
+    "name": "Crucifix X"
+  },
+  {
+    "id": "BD-SONG-0011",
+    "name": "聿日箋秋"
+  },
+  {
+    "id": "BD-SONG-0012",
+    "name": "焚音打"
+  },
+  {
+    "id": "BD-SONG-0013",
+    "name": "八芒星ダンス"
+  },
+  {
+    "id": "BD-SONG-0014",
+    "name": "顔"
+  },
+  {
+    "id": "BD-SONG-0015",
+    "name": "天球（そら）のMúsica"
+  },
+  {
+    "id": "BTR-CHAR-0001",
+    "name": "后藤一里",
+    "aliases": [
+      "Gotō Hitori",
+      "Hitori Goto",
+      "guitarhero",
+      "ごとうひとり",
+      "ぼっち",
+      "ぼっちちゃん",
+      "ギターヒーロー",
+      "后藤独",
+      "小孤独",
+      "小孤獨",
+      "小波奇",
+      "後藤 ひとり",
+      "後藤ひとり",
+      "後藤一里",
+      "後藤獨",
+      "波奇酱"
+    ],
+    "group": "結束バンド",
+    "pages": [
+      "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=63988"
+    ]
+  },
+  {
+    "id": "BTR-CHAR-0002",
+    "name": "伊地知虹夏",
+    "aliases": [
+      "Ijichi Nijika",
+      "Nijika Ijichi",
+      "いじちにじか",
+      "伊地知 虹夏",
+      "虹夏"
+    ],
+    "group": "結束バンド",
+    "pages": [
+      "https://www.aniplex.co.jp/lineup/bocchi_re/news/detail/?id=59724"
+    ]
+  },
+  {
+    "id": "BTR-CHAR-0003",
+    "name": "山田凉",
+    "aliases": [
+      "Ryo Yamada",
+      "Ryō Yamada",
+      "やまだりょう",
+      "凉",
+      "山田 リョウ",
+      "山田リョウ",
+      "山田涼"
+    ],
+    "group": "結束バンド",
+    "pages": [
+      "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=60001"
+    ]
+  },
+  {
+    "id": "BTR-CHAR-0004",
+    "name": "喜多郁代",
+    "aliases": [
+      "Ikuyo Kita",
+      "Kita Ikuyo",
+      "きたいくよ",
+      "喜多",
+      "喜多 郁代",
+      "喜多ちゃん"
+    ],
+    "group": "結束バンド",
+    "pages": [
+      "https://www.aniplex.co.jp/news/detail/?id=60203"
+    ]
+  },
+  {
+    "id": "BTR-CHAR-0005",
+    "name": "伊地知星歌",
+    "aliases": [
+      "Ijichi Seika",
+      "Seika Ijichi",
+      "いじちせいか",
+      "伊地知 星歌",
+      "星歌"
+    ],
+    "group": "STARRY",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0006",
+    "name": "PA小姐",
+    "aliases": [
+      "PA 小姐",
+      "PA-san",
+      "PAさん",
+      "PA姐",
+      "PA桑",
+      "ＰＡさん"
+    ],
+    "group": "STARRY",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0007",
+    "name": "广井菊理",
+    "aliases": [
+      "Hiroi Kikuri",
+      "Kikuri Hiroi",
+      "ひろいきくり",
+      "广井菊里",
+      "広井きくり",
+      "廣井 きくり",
+      "廣井きくり",
+      "廣井菊理",
+      "廣井菊里",
+      "菊理"
+    ],
+    "group": "SICK HACK",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0008",
+    "name": "后藤二里",
+    "aliases": [
+      "Futari Goto",
+      "Gotō Futari",
+      "ごとうふたり",
+      "二里",
+      "后藤二人",
+      "後藤 ふたり",
+      "後藤ふたり",
+      "後藤二里"
+    ],
+    "group": "后藤家",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0009",
+    "name": "后藤直树",
+    "aliases": [
+      "Gotō Naoki",
+      "Naoki Goto",
+      "ごとうなおき",
+      "后藤爸爸",
+      "後藤 直樹",
+      "後藤直樹",
+      "直树"
+    ],
+    "group": "后藤家",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0010",
+    "name": "后藤美智代",
+    "aliases": [
+      "Gotō Michiyo",
+      "Michiyo Goto",
+      "ごとうみちよ",
+      "后藤妈妈",
+      "後藤 美智代",
+      "後藤美智代",
+      "美智代"
+    ],
+    "group": "后藤家",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0011",
+    "name": "清水伊莱莎",
+    "aliases": [
+      "Eliza Shimizu",
+      "Shimizu Eliza",
+      "しみずいらいざ",
+      "イライザ",
+      "清水 イライザ",
+      "清水イライザ",
+      "清水伊莱扎",
+      "清水伊萊莎",
+      "清水艾莉莎"
+    ],
+    "group": "SICK HACK",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0012",
+    "name": "岩下志麻",
+    "aliases": [
+      "Iwashita Shima",
+      "Shima Iwashita",
+      "いわしたしま",
+      "岩下 志麻",
+      "志麻",
+      "志麻さま"
+    ],
+    "group": "SICK HACK",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0013",
+    "name": "粉丝1号",
+    "aliases": [
+      "Fan No.1",
+      "ひとりのファン1号",
+      "ひとりのファン１号",
+      "ファン１号",
+      "一里粉丝1号",
+      "粉丝一号",
+      "結束バンドのファン1号"
+    ],
+    "group": "观众与粉丝",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0014",
+    "name": "粉丝2号",
+    "aliases": [
+      "Fan No.2",
+      "ひとりのファン2号",
+      "ひとりのファン２号",
+      "ファン２号",
+      "一里粉丝2号",
+      "粉丝二号",
+      "結束バンドのファン2号"
+    ],
+    "group": "观众与粉丝",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0015",
+    "name": "吉田银次郎",
+    "aliases": [
+      "Ginjirō Yoshida",
+      "Yoshida Ginjiro",
+      "よしだぎんじろう",
+      "吉田 銀次郎",
+      "吉田銀次郎",
+      "银次郎"
+    ],
+    "group": "FOLT",
+    "pages": []
+  },
+  {
+    "id": "BTR-BAND-0001",
+    "name": "纽带乐队",
+    "aliases": [
+      "結束バンド",
+      "Kessoku Band",
+      "结束乐队"
+    ]
+  },
+  {
+    "id": "BTR-BAND-0002",
+    "name": "SICK HACK"
+  },
+  {
+    "id": "BTR-PLACE-0001",
+    "name": "STARRY"
+  },
+  {
+    "id": "BTR-PLACE-0002",
+    "name": "金泽八景",
+    "aliases": [
+      "金沢八景"
+    ]
+  },
+  {
+    "id": "BTR-PLACE-0003",
+    "name": "后藤家"
+  },
+  {
+    "id": "BTR-PLACE-0004",
+    "name": "秀华高中",
+    "aliases": [
+      "秀華高校"
+    ]
+  },
+  {
+    "id": "BTR-PLACE-0005",
+    "name": "江之岛",
+    "aliases": [
+      "江ノ島",
+      "江の島"
+    ]
+  },
+  {
+    "id": "BTR-PLACE-0006",
+    "name": "新宿FOLT",
+    "aliases": [
+      "FOLT"
+    ]
+  },
+  {
+    "id": "BTR-PLACE-0007",
+    "name": "御茶之水",
+    "aliases": [
+      "御茶ノ水"
+    ]
+  },
+  {
+    "id": "BTR-SONG-0001",
+    "name": "ギターと孤独と蒼い惑星",
+    "aliases": [
+      "吉他、孤独与蓝色星球"
+    ]
+  },
+  {
+    "id": "BTR-SONG-0002",
+    "name": "あのバンド",
+    "aliases": [
+      "那个乐队"
+    ]
+  },
+  {
+    "id": "BTR-SONG-0003",
+    "name": "ワタシダケユウレイ",
+    "aliases": [
+      "只有我看得见的幽灵"
+    ]
+  },
+  {
+    "id": "BTR-SONG-0004",
+    "name": "忘れてやらない",
+    "aliases": [
+      "休想忘记"
+    ]
+  },
+  {
+    "id": "BTR-SONG-0005",
+    "name": "星座になれたら",
+    "aliases": [
+      "若能化作星座"
+    ]
+  },
+  {
+    "id": "BD-BAND-5001",
+    "name": "millsage",
+    "aliases": [
+      "ミルサージュ"
+    ]
+  },
+  {
+    "id": "BD-BAND-5002",
+    "name": "一家Dumb Rock!",
+    "aliases": [
+      "一家 Dumb Rock!",
+      "家团",
+      "家団",
+      "いっかだんらん",
+      "Ikka Dumb Rock!"
+    ]
+  },
+  {
+    "id": "BD-PLACE-5001",
+    "name": "Roarin' Nest",
+    "aliases": [
+      "Nest",
+      "Roarin’ Nest"
+    ]
+  },
+  {
+    "id": "BD-PLACE-5002",
+    "name": "ピースミカ",
+    "aliases": [
+      "学生寮ピースミカ"
+    ]
+  },
+  {
+    "id": "BD-PLACE-5003",
+    "name": "エメラルド・シンフォニー号",
+    "aliases": [
+      "Emerald Symphony"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5001",
+    "name": "汐见萤",
+    "aliases": [
+      "汐見 蛍",
+      "汐見蛍",
+      "Hotaru Shiomi",
+      "Shiomi Hotaru",
+      "しおみ ほたる",
+      "しおみほたる",
+      "楽壇の天使",
+      "乐坛的天使"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/millsage/shiomi-hotaru/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5002",
+    "name": "伊泽枣",
+    "aliases": [
+      "伊沢 なつめ",
+      "伊沢なつめ",
+      "Natsume Izawa",
+      "Izawa Natsume",
+      "いざわ なつめ",
+      "いざわなつめ",
+      "なつめちゃん",
+      "なつめ先輩"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/millsage/izawa-natsume/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5003",
+    "name": "琴平凪",
+    "aliases": [
+      "琴平 凪",
+      "Nagi Kotohira",
+      "Kotohira Nagi",
+      "ことひら なぎ",
+      "ことひらなぎ",
+      "凪ちゃん"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/millsage/kotohira-nagi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5004",
+    "name": "滨崎茉幌",
+    "aliases": [
+      "浜崎 まほろ",
+      "浜崎まほろ",
+      "Mahoro Hamasaki",
+      "Hamasaki Mahoro",
+      "はまさき まほろ",
+      "はまさきまほろ",
+      "まほろちゃん",
+      "まほろさん",
+      "濱崎茉幌"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/millsage/hamasaki-mahoro/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5005",
+    "name": "和泉朋花",
+    "aliases": [
+      "和泉 朋花",
+      "Houka Izumi",
+      "Izumi Houka",
+      "いずみ ほうか",
+      "いずみほうか",
+      "朋花ちゃん",
+      "朋花さん"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/millsage/izumi-houka/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5006",
+    "name": "须贺蕾叶",
+    "aliases": [
+      "須賀 蕾叶",
+      "須賀蕾叶",
+      "Raika Suga",
+      "Suga Raika",
+      "すが らいか",
+      "すがらいか",
+      "蕾叶ちゃん",
+      "蕾叶さん",
+      "ファミリーバカ"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/suga-raika/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5007",
+    "name": "马桥心玖",
+    "aliases": [
+      "馬橋 心玖",
+      "馬橋心玖",
+      "Miku Mahashi",
+      "Mahashi Miku",
+      "まはし みく",
+      "まはしみく",
+      "心玖ちゃん",
+      "みくちゃん"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/mahashi-miku/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5008",
+    "name": "矢仓蓬咲",
+    "aliases": [
+      "矢倉 蓬咲",
+      "矢倉蓬咲",
+      "Yomogi Yakura",
+      "Yakura Yomogi",
+      "やくら よもぎ",
+      "やくらよもぎ",
+      "蓬咲さん"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/yakura-yomogi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5009",
+    "name": "梅里千樱梨",
+    "aliases": [
+      "梅里 ちえり",
+      "梅里ちえり",
+      "Chieri Umezato",
+      "Umezato Chieri",
+      "うめざと ちえり",
+      "うめざとちえり",
+      "チェリ",
+      "エリ",
+      "梅里千櫻梨"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/umezato-chieri/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-5010",
+    "name": "四宫宁月",
+    "aliases": [
+      "四宮 寧月",
+      "四宮寧月",
+      "Shizuku Shinomiya",
+      "Shinomiya Shizuku",
+      "しのみや しずく",
+      "しのみやしずく",
+      "寧月ちゃん",
+      "寧月さん"
+    ],
+    "group": "",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/ikka-dumb-rock/shinomiya-shizuku/"
+    ]
+  },
+  {
+    "id": "BD-BAND-0011",
+    "name": "Poppin’Party",
+    "aliases": [
+      "Poppin'Party",
+      "ポピパ",
+      "PoPiPa"
+    ]
+  },
+  {
+    "id": "BD-BAND-0012",
+    "name": "Roselia",
+    "aliases": [
+      "ロゼリア"
+    ]
+  },
+  {
+    "id": "BD-BAND-0013",
+    "name": "RAISE A SUILEN",
+    "aliases": [
+      "RAS",
+      "レイズ ア スイレン"
+    ]
+  },
+  {
+    "id": "BD-BAND-0014",
+    "name": "Afterglow",
+    "aliases": [
+      "アフターグロウ"
+    ]
+  },
+  {
+    "id": "BD-BAND-0015",
+    "name": "Pastel＊Palettes",
+    "aliases": [
+      "Pastel*Palettes",
+      "パスパレ"
+    ]
+  },
+  {
+    "id": "BD-BAND-0016",
+    "name": "Hello, Happy World!",
+    "aliases": [
+      "ハロー、ハッピーワールド！",
+      "ハロハピ"
+    ]
+  },
+  {
+    "id": "BD-BAND-0017",
+    "name": "Morfonica",
+    "aliases": [
+      "モルフォニカ",
+      "モニカ"
+    ]
+  },
+  {
+    "id": "BD-BAND-2001",
+    "name": "Glitter*Green",
+    "aliases": [
+      "Glitter Green",
+      "グリグリ"
+    ]
+  },
+  {
+    "id": "BD-BAND-2002",
+    "name": "CHiSPA",
+    "aliases": [
+      "チスパ"
+    ]
+  },
+  {
+    "id": "BD-BAND-2003",
+    "name": "Death Galaxy",
+    "aliases": [
+      "デスギャラクシー"
+    ]
+  },
+  {
+    "id": "BD-CHAR-2001",
+    "name": "牛込百合",
+    "aliases": [
+      "牛込ゆり"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-2002",
+    "name": "户山明日香",
+    "aliases": [
+      "戸山明日香",
+      "あっちゃん"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-2003",
+    "name": "海野夏希",
+    "aliases": [
+      "海野夏希（CHiSPA）"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-2004",
+    "name": "月岛麻里奈",
+    "aliases": [
+      "月島まりな",
+      "月岛玛丽娜"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-2005",
+    "name": "宇崎空",
+    "aliases": [
+      "宇崎宙",
+      "うざきそら"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-2006",
+    "name": "山吹千纮",
+    "aliases": [
+      "山吹千紘"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "BD-PLACE-2001",
+    "name": "SPACE",
+    "aliases": [
+      "Live House SPACE"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2002",
+    "name": "Galaxy",
+    "aliases": [
+      "ライブハウス Galaxy"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2003",
+    "name": "CiRCLE",
+    "aliases": [
+      "ライブハウス CiRCLE"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2004",
+    "name": "dub",
+    "aliases": [
+      "Live House dub"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2005",
+    "name": "日本武道馆",
+    "aliases": [
+      "日本武道館"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2006",
+    "name": "流星堂",
+    "aliases": [
+      "流星堂の蔵"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2007",
+    "name": "山吹面包店",
+    "aliases": [
+      "やまぶきベーカリー"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2008",
+    "name": "拉面银河",
+    "aliases": [
+      "ラーメン銀河"
+    ]
+  },
+  {
+    "id": "BD-PLACE-2009",
+    "name": "HEPAESTUS TOWER"
+  },
+  {
+    "id": "BD-PLACE-2010",
+    "name": "鴨川",
+    "aliases": [
+      "鸭川"
+    ]
+  },
+  {
+    "id": "BD-ITEM-2001",
+    "name": "Random Star",
+    "aliases": [
+      "ランダムスター"
+    ]
+  },
+  {
+    "id": "BD-SONG-2001",
+    "name": "STAR BEAT！～ホシノコドウ～"
+  },
+  {
+    "id": "BD-SONG-2002",
+    "name": "私の心はチョココロネ"
+  },
+  {
+    "id": "BD-SONG-2003",
+    "name": "前へススメ！"
+  },
+  {
+    "id": "BD-SONG-2004",
+    "name": "Returns"
+  },
+  {
+    "id": "BD-SONG-2005",
+    "name": "Dreamers Go!"
+  },
+  {
+    "id": "BD-SONG-2006",
+    "name": "Step×Step！"
+  },
+  {
+    "id": "BD-SONG-2007",
+    "name": "EXPOSE ‘Burn out!!!’"
+  },
+  {
+    "id": "BD-SONG-2008",
+    "name": "ぽっぴん’しゃっふる"
+  },
+  {
+    "id": "BD-SONG-2009",
+    "name": "FIRE BIRD"
+  },
+  {
+    "id": "BD-SONG-2010",
+    "name": "Beautiful Birthday"
+  },
+  {
+    "id": "BD-SONG-2011",
+    "name": "ミライトレイン"
+  },
+  {
+    "id": "BD-SONG-2012",
+    "name": "Avant-garde HISTORY"
+  },
+  {
+    "id": "BD-SONG-2013",
+    "name": "夢を撃ち抜く瞬間に！"
+  },
+  {
+    "id": "BD-CHAR-4001",
+    "name": "经纪人",
+    "group": "",
+    "aliases": [],
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-4002",
+    "name": "ビオラ",
+    "group": "",
+    "aliases": [],
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-4003",
+    "name": "ベル",
+    "group": "",
+    "aliases": [],
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-4004",
+    "name": "ポポ",
+    "group": "",
+    "aliases": [],
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-4005",
+    "name": "コハル",
+    "group": "",
+    "aliases": [],
+    "pages": []
+  },
+  {
+    "id": "BD-BAND-0018",
+    "name": "夢限大みゅーたいぷ",
+    "aliases": [
+      "みゅーたいぷ",
+      "ゆめみた",
+      "梦限大",
+      "Mugendai MewType"
+    ]
+  },
+  {
+    "id": "BD-BAND-4001",
+    "name": "フェアリィブゥケ",
+    "aliases": [
+      "Fairy Bouquet"
+    ]
+  },
+  {
+    "id": "BD-BAND-4002",
+    "name": "ららららガールズ",
+    "aliases": [
+      "La La La La Girls"
+    ]
+  },
+  {
+    "id": "BD-BAND-4003",
+    "name": "supremacy",
+    "aliases": [
+      "Supremacy"
+    ]
+  },
+  {
+    "id": "BD-ORG-4001",
+    "name": "神田白八馬アカデミー",
+    "aliases": [
+      "神田白八馬学园"
+    ]
+  },
+  {
+    "id": "BD-SONG-4001",
+    "name": "TearJerker"
+  },
+  {
+    "id": "BD-SONG-4002",
+    "name": "Face the Next"
+  },
+  {
+    "id": "BD-SONG-4003",
+    "name": "in my words"
+  },
+  {
+    "id": "BD-SONG-4004",
+    "name": "愛は衝動"
+  },
+  {
+    "id": "GBC-BAND-0001",
+    "name": "无刺有刺",
+    "aliases": [
+      "トゲナシトゲアリ",
+      "Togenashi Togeari"
+    ]
+  },
+  {
+    "id": "GBC-BAND-0002",
+    "name": "新川崎（仮）",
+    "aliases": [
+      "新川崎(仮)",
+      "Shin-Kawasaki"
+    ]
+  },
+  {
+    "id": "GBC-BAND-0003",
+    "name": "红生姜",
+    "aliases": [
+      "beni-shouga",
+      "ベニショウガ"
+    ]
+  },
+  {
+    "id": "GBC-BAND-0004",
+    "name": "钻石星尘",
+    "aliases": [
+      "ダイヤモンドダスト",
+      "Diamond Dust",
+      "ダイダス"
+    ]
+  },
+  {
+    "id": "GBC-BAND-0005",
+    "name": "智与卢帕的旧四人乐队"
+  },
+  {
+    "id": "GBC-BAND-0006",
+    "name": "Canna Lily"
+  },
+  {
+    "id": "GBC-BAND-0007",
+    "name": "F-272"
+  },
+  {
+    "id": "GBC-BAND-0008",
+    "name": "クズミミズク"
+  },
+  {
+    "id": "GBC-ORG-0001",
+    "name": "黄金射手事务所",
+    "aliases": [
+      "Golden Archer"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0001",
+    "name": "川崎站东口",
+    "aliases": [
+      "川崎駅東口駅前広場"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0002",
+    "name": "川崎 LAZONA 鲁弗广场",
+    "aliases": [
+      "ラゾーナ川崎プラザ ルーファ広場"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0003",
+    "name": "川崎セルビアンナイト",
+    "aliases": [
+      "塞尔维亚之夜"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0004",
+    "name": "诹访 clubrockhearts",
+    "aliases": [
+      "諏訪",
+      "clubrockhearts"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0005",
+    "name": "川崎牛丼店",
+    "aliases": [
+      "吉野家"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0006",
+    "name": "BAYCAMP 主舞台"
+  },
+  {
+    "id": "GBC-PLACE-0007",
+    "name": "FREE THROW GARDEN"
+  },
+  {
+    "id": "GBC-PLACE-0008",
+    "name": "CLUB CITTA'"
+  },
+  {
+    "id": "GBC-PLACE-0009",
+    "name": "日本武道馆",
+    "aliases": [
+      "日本武道館"
+    ]
+  },
+  {
+    "id": "GBC-PLACE-0010",
+    "name": "神明神社"
+  },
+  {
+    "id": "GBC-SONG-0001",
+    "name": "空の箱"
+  },
+  {
+    "id": "GBC-SONG-0002",
+    "name": "声なき魚"
+  },
+  {
+    "id": "GBC-SONG-0003",
+    "name": "ETERNAL FLAME ～空の箱～"
+  },
+  {
+    "id": "GBC-SONG-0004",
+    "name": "視界の隅 朽ちる音"
+  },
+  {
+    "id": "GBC-SONG-0005",
+    "name": "名もなき何もかも"
+  },
+  {
+    "id": "GBC-SONG-0006",
+    "name": "心象的フラクタル"
+  },
+  {
+    "id": "GBC-SONG-0007",
+    "name": "Cycle Of Sorrow"
+  },
+  {
+    "id": "GBC-SONG-0008",
+    "name": "空白とカタルシス"
+  },
+  {
+    "id": "GBC-SONG-0009",
+    "name": "運命の華"
+  },
+  {
+    "id": "GBC-CHAR-0034",
+    "name": "若堀若葉",
+    "aliases": [
+      "若堀 若葉",
+      "わかほり わかば"
+    ],
+    "group": "",
+    "pages": [
+      "https://gbc-firstriff.com/character/kuzumimizuku/wakaba/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0035",
+    "name": "飯豊澄羽",
+    "aliases": [
+      "飯豊 澄羽",
+      "いいとよ すう"
+    ],
+    "group": "",
+    "pages": [
+      "https://gbc-firstriff.com/character/kuzumimizuku/su/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0036",
+    "name": "乙津歌留多",
+    "aliases": [
+      "乙津 歌留多",
+      "おとづ かるた"
+    ],
+    "group": "",
+    "pages": [
+      "https://gbc-firstriff.com/character/kuzumimizuku/karuta/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0037",
+    "name": "卯木風薫",
+    "aliases": [
+      "卯木 風薫",
+      "うつぎ ふうか"
+    ],
+    "group": "",
+    "pages": [
+      "https://gbc-firstriff.com/character/kuzumimizuku/fuka/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0038",
+    "name": "八峰志乃",
+    "aliases": [
+      "八峰 志乃",
+      "やつみね しの"
+    ],
+    "group": "",
+    "pages": [
+      "https://gbc-firstriff.com/character/kuzumimizuku/shino/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0039",
+    "name": "中田",
+    "aliases": [
+      "中田先生"
+    ],
+    "group": "",
+    "pages": []
+  },
+  {
+    "id": "KON-BAND-0001",
+    "name": "放课后茶时",
+    "aliases": [
+      "放課後ティータイム",
+      "放学后 Tea Time",
+      "放学后Tea Time",
+      "HTT"
+    ]
+  },
+  {
+    "id": "KON-BAND-0002",
+    "name": "Death Devil",
+    "aliases": [
+      "DEATH DEVIL",
+      "デスデビル"
+    ]
+  },
+  {
+    "id": "KON-BAND-0003",
+    "name": "Love Crisis",
+    "aliases": [
+      "Love Crysis",
+      "ラブクライシス"
+    ]
+  },
+  {
+    "id": "KON-BAND-0004",
+    "name": "Black Frill",
+    "aliases": [
+      "ブラックフリル"
+    ]
+  },
+  {
+    "id": "KON-BAND-0005",
+    "name": "Death Bang Bang Chicken",
+    "aliases": [
+      "デスバンバンジー"
+    ]
+  },
+  {
+    "id": "KON-BAND-0006",
+    "name": "若叶 Girls",
+    "aliases": [
+      "わかばガールズ",
+      "若叶Girls"
+    ]
+  },
+  {
+    "id": "KON-BAND-0007",
+    "name": "恩那组",
+    "aliases": [
+      "恩那組"
+    ]
+  },
+  {
+    "id": "KON-BAND-0008",
+    "name": "唯梓",
+    "aliases": [
+      "ゆいあず"
+    ]
+  },
+  {
+    "id": "KON-ORG-0001",
+    "name": "樱丘高中轻音部",
+    "aliases": [
+      "樱丘轻音部",
+      "桜が丘高校軽音部"
+    ]
+  },
+  {
+    "id": "KON-ORG-0002",
+    "name": "秋山澪粉丝俱乐部",
+    "aliases": [
+      "秋山澪ファンクラブ"
+    ]
+  },
+  {
+    "id": "KON-ORG-0003",
+    "name": "光丘轻音同好会",
+    "aliases": [
+      "光ヶ丘高校軽音同好会"
+    ]
+  },
+  {
+    "id": "KON-SONG-0001",
+    "name": "翼をください",
+    "aliases": [
+      "请给我翅膀"
+    ]
+  },
+  {
+    "id": "KON-SONG-0002",
+    "name": "ふわふわ時間",
+    "aliases": [
+      "轻飘飘时间"
+    ]
+  },
+  {
+    "id": "KON-SONG-0003",
+    "name": "わたしの恋はホッチキス",
+    "aliases": [
+      "我的恋爱是订书机"
+    ]
+  },
+  {
+    "id": "KON-SONG-0004",
+    "name": "ふでペン 〜ボールペン〜",
+    "aliases": [
+      "毛笔～圆珠笔～"
+    ]
+  },
+  {
+    "id": "KON-SONG-0005",
+    "name": "ぴゅあぴゅあはーと",
+    "aliases": [
+      "纯纯的心"
+    ]
+  },
+  {
+    "id": "KON-SONG-0006",
+    "name": "ごはんはおかず",
+    "aliases": [
+      "米饭是配菜"
+    ]
+  },
+  {
+    "id": "KON-SONG-0007",
+    "name": "U&I"
+  },
+  {
+    "id": "KON-SONG-0008",
+    "name": "天使にふれたよ！",
+    "aliases": [
+      "相遇天使"
+    ]
+  },
+  {
+    "id": "KON-SONG-0009",
+    "name": "むすんでひらいて"
+  },
+  {
+    "id": "KON-SONG-0010",
+    "name": "ラヴ",
+    "aliases": [
+      "LOVE"
+    ]
+  },
+  {
+    "id": "KON-SONG-0011",
+    "name": "カレーのちライス",
+    "aliases": [
+      "咖喱之后是白饭"
+    ]
+  },
+  {
+    "id": "KON-SONG-0012",
+    "name": "五月雨20ラブ"
+  },
+  {
+    "id": "KON-SONG-0013",
+    "name": "Honey sweet tea time"
+  },
+  {
+    "id": "BD-CHAR-0105",
+    "name": "千早爱音的母亲",
+    "aliases": [
+      "愛音母",
+      "爱音妈妈",
+      "爱音母亲"
+    ],
+    "group": "千早家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0106",
+    "name": "山田えみ",
+    "aliases": [
+      "Emi Yamada",
+      "Yamada Emi",
+      "山田 えみ",
+      "山田さん",
+      "山田惠美",
+      "山田绘美"
+    ],
+    "group": "若叶家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0107",
+    "name": "希艾拉",
+    "aliases": [
+      "シエラ",
+      "茜艾拉"
+    ],
+    "group": "Ave Mujica 配角",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0108",
+    "name": "末广",
+    "aliases": [
+      "末広"
+    ],
+    "group": "Ave Mujica 配角",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0109",
+    "name": "校长",
+    "aliases": [
+      "Tsukinomori Principal",
+      "月之森校长",
+      "校長"
+    ],
+    "group": "月之森女子学园",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0111",
+    "name": "椎名真希",
+    "aliases": [
+      "Maki Shiina",
+      "Shiina Maki",
+      "しいな まき",
+      "しいなまき",
+      "椎名 真希"
+    ],
+    "group": "椎名家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0112",
+    "name": "瑟娜",
+    "aliases": [
+      "セーナ"
+    ],
+    "group": "Ave Mujica 配角",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0113",
+    "name": "真次凛凛子",
+    "aliases": [
+      "Matsugi Ririko",
+      "Ririko Matsugi",
+      "まつぎ りりこ",
+      "まつぎりりこ",
+      "真次 凛々子",
+      "真次凛々子"
+    ],
+    "group": "RiNG",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0115",
+    "name": "胜浦",
+    "aliases": [
+      "勝浦"
+    ],
+    "group": "演艺事务所",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0116",
+    "name": "若叶隆文",
+    "aliases": [
+      "たあくん",
+      "わかば たかふみ",
+      "わかばたかふみ",
+      "若葉 隆文",
+      "若葉隆文"
+    ],
+    "group": "若叶家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0119",
+    "name": "高松光",
+    "aliases": [
+      "たかまつ ひかり",
+      "たかまつひかり",
+      "燈の母親",
+      "高松 ひかり",
+      "高松ひかり"
+    ],
+    "group": "高松家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0120",
+    "name": "高松由司",
+    "aliases": [
+      "高松 由司"
+    ],
+    "group": "高松家",
+    "pages": []
+  },
+  {
+    "id": "BD-CHAR-0122",
+    "name": "花园多惠",
+    "aliases": [
+      "HANAZONO",
+      "Hanazono Tae",
+      "Tae Hanazono",
+      "おたえ",
+      "はなぞの たえ",
+      "はなぞのたえ",
+      "ハナゾノ",
+      "花園 たえ",
+      "花園たえ"
+    ],
+    "group": "Poppin’Party",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/poppinparty/hanazono-tae/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0123",
+    "name": "牛込里美",
+    "aliases": [
+      "Rimi Ushigome",
+      "Ushigome Rimi",
+      "うしごめ りみ",
+      "うしごめりみ",
+      "牛込 りみ",
+      "牛込りみ"
+    ],
+    "group": "Poppin’Party",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/poppinparty/ushigome-rimi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0124",
+    "name": "山吹沙绫",
+    "aliases": [
+      "Saaya Yamabuki",
+      "Saya Yamabuki",
+      "Sāya Yamabuki",
+      "Yamabuki Saaya",
+      "Yamabuki Saya",
+      "Yamabuki Sāya",
+      "やまぶき さあや",
+      "やまぶきさあや",
+      "山吹 沙綾",
+      "山吹沙綾"
+    ],
+    "group": "Poppin’Party",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/poppinparty/yamabuki-saya/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0125",
+    "name": "市谷有咲",
+    "aliases": [
+      "Arisa Ichigaya",
+      "Ichigaya Arisa",
+      "いちがや ありさ",
+      "いちがやありさ",
+      "市ヶ谷 有咲",
+      "市ヶ谷有咲"
+    ],
+    "group": "Poppin’Party",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/poppinparty/ichigaya-arisa/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0126",
+    "name": "美竹兰",
+    "aliases": [
+      "Mitake Ran",
+      "Ran Mitake",
+      "みたけ らん",
+      "みたけらん",
+      "美竹 蘭",
+      "美竹蘭"
+    ],
+    "group": "Afterglow",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/afterglow/mitake-ran/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0127",
+    "name": "青叶摩卡",
+    "aliases": [
+      "Aoba Moca",
+      "Moca Aoba",
+      "あおば もか",
+      "あおばもか",
+      "青葉 モカ",
+      "青葉モカ"
+    ],
+    "group": "Afterglow",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/afterglow/aoba-moca/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0128",
+    "name": "上原绯玛丽",
+    "aliases": [
+      "Himari Uehara",
+      "Uehara Himari",
+      "うえはら ひまり",
+      "うえはらひまり",
+      "上原 ひまり",
+      "上原ひまり"
+    ],
+    "group": "Afterglow",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/afterglow/uehara-himari/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0129",
+    "name": "宇田川巴",
+    "aliases": [
+      "Tomoe Udagawa",
+      "Udagawa Tomoe",
+      "うだがわ ともえ",
+      "うだがわともえ",
+      "宇田川 巴"
+    ],
+    "group": "Afterglow",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/afterglow/udagawa-tomoe/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0130",
+    "name": "羽泽鸫",
+    "aliases": [
+      "Hazawa Tsugumi",
+      "Tsugumi Hazawa",
+      "はざわ つぐみ",
+      "はざわつぐみ",
+      "羽沢 つぐみ",
+      "羽沢つぐみ"
+    ],
+    "group": "Afterglow",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/afterglow/hazawa-tsugumi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0131",
+    "name": "丸山彩",
+    "aliases": [
+      "Aya Maruyama",
+      "Maruyama Aya",
+      "まるやま あや",
+      "まるやまあや",
+      "丸山 彩"
+    ],
+    "group": "Pastel＊Palettes",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/pastel-palettes/maruyama-aya/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0132",
+    "name": "冰川日菜",
+    "aliases": [
+      "Hikawa Hina",
+      "Hina",
+      "Hina Hikawa",
+      "ひかわ ひな",
+      "ひかわひな",
+      "日菜",
+      "氷川 日菜",
+      "氷川日菜"
+    ],
+    "group": "Pastel＊Palettes",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/pastel-palettes/hikawa-hina/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0133",
+    "name": "白鹭千圣",
+    "aliases": [
+      "Chisato Shirasagi",
+      "Shirasagi Chisato",
+      "しらさぎ ちさと",
+      "しらさぎちさと",
+      "白鷺 千聖",
+      "白鷺千聖"
+    ],
+    "group": "Pastel＊Palettes",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/pastel-palettes/shirasagi-chisato/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0134",
+    "name": "大和麻弥",
+    "aliases": [
+      "Maya Yamato",
+      "Yamato Maya",
+      "やまと まや",
+      "やまとまや",
+      "大和 麻弥"
+    ],
+    "group": "Pastel＊Palettes",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/pastel-palettes/yamato-maya/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0135",
+    "name": "若宫伊芙",
+    "aliases": [
+      "Eve Wakamiya",
+      "Wakamiya Eve",
+      "わかみや イヴ",
+      "わかみやイヴ",
+      "若宮 イヴ",
+      "若宮イヴ"
+    ],
+    "group": "Pastel＊Palettes",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/pastel-palettes/wakamiya-eve/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0136",
+    "name": "凑友希那",
+    "aliases": [
+      "Minato Yukina",
+      "Yukina Minato",
+      "みなと ゆきな",
+      "みなとゆきな",
+      "湊 友希那",
+      "湊友希那"
+    ],
+    "group": "Roselia",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/roselia/minato-yukina/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0137",
+    "name": "冰川纱夜",
+    "aliases": [
+      "Hikawa Sayo",
+      "Sayo Hikawa",
+      "ひかわ さよ",
+      "ひかわさよ",
+      "氷川 紗夜",
+      "氷川紗夜"
+    ],
+    "group": "Roselia",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/roselia/hikawa-sayo/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0138",
+    "name": "今井莉莎",
+    "aliases": [
+      "Imai Lisa",
+      "Lisa Imai",
+      "いまい リサ",
+      "いまいリサ",
+      "今井 リサ",
+      "今井リサ"
+    ],
+    "group": "Roselia",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/roselia/imai-lisa/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0139",
+    "name": "宇田川亚子",
+    "aliases": [
+      "Ako Udagawa",
+      "Udagawa Ako",
+      "うだがわ あこ",
+      "うだがわあこ",
+      "宇田川 あこ",
+      "宇田川あこ"
+    ],
+    "group": "Roselia",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/roselia/udagawa-ako/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0140",
+    "name": "白金燐子",
+    "aliases": [
+      "Rinko Shirokane",
+      "Shirokane Rinko",
+      "しろかね りんこ",
+      "しろかねりんこ",
+      "白金 燐子"
+    ],
+    "group": "Roselia",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/roselia/shirokane-rinko/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0141",
+    "name": "弦卷心",
+    "aliases": [
+      "Kokoro Tsurumaki",
+      "Tsurumaki Kokoro",
+      "つるまき こころ",
+      "つるまきこころ",
+      "弦巻 こころ",
+      "弦巻こころ"
+    ],
+    "group": "Hello, Happy World!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/tsurumaki-kokoro/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0142",
+    "name": "濑田薰",
+    "aliases": [
+      "Kaoru Seta",
+      "Seta Kaoru",
+      "せた かおる",
+      "せたかおる",
+      "瀬田 薫",
+      "瀬田薫"
+    ],
+    "group": "Hello, Happy World!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/seta-kaoru/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0143",
+    "name": "北泽育美",
+    "aliases": [
+      "Hagumi Kitazawa",
+      "Kitazawa Hagumi",
+      "きたざわ はぐみ",
+      "きたざわはぐみ",
+      "北沢 はぐみ",
+      "北沢はぐみ"
+    ],
+    "group": "Hello, Happy World!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/kitazawa-hagumi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0144",
+    "name": "松原花音",
+    "aliases": [
+      "Kanon Matsubara",
+      "Matsubara Kanon",
+      "まつばら かのん",
+      "まつばらかのん",
+      "松原 花音"
+    ],
+    "group": "Hello, Happy World!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/matsubara-kanon/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0145",
+    "name": "奥泽美咲",
+    "aliases": [
+      "Michelle",
+      "Misaki Okusawa",
+      "Okusawa Misaki",
+      "おくさわ みさき",
+      "おくさわみさき",
+      "ミッシェル",
+      "奥沢 美咲",
+      "奥沢美咲",
+      "米歇尔"
+    ],
+    "group": "Hello, Happy World!",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/okusawa-misaki/",
+      "https://bang-dream.bushimo.jp/character/hello-happy-world/michelle/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0146",
+    "name": "和奏瑞依",
+    "aliases": [
+      "LAYER",
+      "Rei Wakana",
+      "Wakana Rei",
+      "わかな レイ",
+      "わかなレイ",
+      "レイヤ",
+      "和奏 レイ",
+      "和奏レイ"
+    ],
+    "group": "RAISE A SUILEN",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/raise-a-suilen/layer/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0147",
+    "name": "朝日六花",
+    "aliases": [
+      "Asahi Rokka",
+      "LOCK",
+      "Rokka Asahi",
+      "あさひ ろっか",
+      "あさひろっか",
+      "ロック",
+      "朝日 六花"
+    ],
+    "group": "RAISE A SUILEN",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/raise-a-suilen/lock/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0148",
+    "name": "佐藤增姬",
+    "aliases": [
+      "MASKING",
+      "Masuki Sato",
+      "Masuki Satō",
+      "Sato Masuki",
+      "Satō Masuki",
+      "さとう ますき",
+      "さとうますき",
+      "マスキング",
+      "佐藤 ますき",
+      "佐藤ますき"
+    ],
+    "group": "RAISE A SUILEN",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/raise-a-suilen/masking/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0149",
+    "name": "鳰原令王那",
+    "aliases": [
+      "Nyubara Reona",
+      "Nyūbara Reona",
+      "PAREO",
+      "Reona Nyubara",
+      "Reona Nyūbara",
+      "にゅうばら れおな",
+      "にゅうばられおな",
+      "パレオ",
+      "鳰原 令王那"
+    ],
+    "group": "RAISE A SUILEN",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/raise-a-suilen/pareo/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0150",
+    "name": "珠手知由",
+    "aliases": [
+      "CHU2",
+      "CHU²",
+      "Chiyu Tamade",
+      "Tamade Chiyu",
+      "たまで ちゆ",
+      "たまでちゆ",
+      "チュチュ",
+      "珠手 ちゆ",
+      "珠手ちゆ"
+    ],
+    "group": "RAISE A SUILEN",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/raise-a-suilen/chu2/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0151",
+    "name": "仓田真白",
+    "aliases": [
+      "Kurata Mashiro",
+      "Mashiro Kurata",
+      "くらた ましろ",
+      "くらたましろ",
+      "倉田 ましろ",
+      "倉田ましろ"
+    ],
+    "group": "Morfonica",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/morfonica/kurata-mashiro/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0152",
+    "name": "桐谷透子",
+    "aliases": [
+      "Kirigaya Toko",
+      "Kirigaya Tōko",
+      "Toko Kirigaya",
+      "Tōko Kirigaya",
+      "きりがや とうこ",
+      "きりがやとうこ",
+      "桐ヶ谷 透子",
+      "桐ヶ谷透子"
+    ],
+    "group": "Morfonica",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/morfonica/kirigaya-toko/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0153",
+    "name": "广町七深",
+    "aliases": [
+      "Hiromachi Nanami",
+      "Nanami Hiromachi",
+      "ひろまち ななみ",
+      "ひろまちななみ",
+      "広町 七深",
+      "広町七深"
+    ],
+    "group": "Morfonica",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/morfonica/hiromachi-nanami/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0154",
+    "name": "二叶筑紫",
+    "aliases": [
+      "Futaba Tsukushi",
+      "Tsukushi Futaba",
+      "ふたば つくし",
+      "ふたばつくし",
+      "二葉 つくし",
+      "二葉つくし"
+    ],
+    "group": "Morfonica",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/morfonica/futaba-tsukushi/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0155",
+    "name": "八潮瑠唯",
+    "aliases": [
+      "Rui Yashio",
+      "Yashio Rui",
+      "やしお るい",
+      "やしおるい",
+      "八潮 瑠唯"
+    ],
+    "group": "Morfonica",
+    "pages": [
+      "https://bang-dream.bushimo.jp/character/morfonica/yashio-rui/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0156",
+    "name": "仲町あられ",
+    "aliases": [
+      "Arale Nakamachi",
+      "Nakamachi Arale",
+      "えれあ",
+      "なかまち あられ",
+      "なかまちあられ",
+      "仲町 あられ"
+    ],
+    "group": "夢限大みゅーたいぷ",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/yumemita/nakamachi-arale/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0157",
+    "name": "宫永ののか",
+    "aliases": [
+      "Miyanaga Nonoka",
+      "Nonoka Miyanaga",
+      "うさイーターちゃん",
+      "みやなが ののか",
+      "みやながののか",
+      "宮永 ののか",
+      "宮永ののか"
+    ],
+    "group": "夢限大みゅーたいぷ",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/yumemita/miyanaga-nonoka/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0158",
+    "name": "峰月律",
+    "aliases": [
+      "Minetsuki Ritsu",
+      "Ritsu Minetsuki",
+      "みねつき りつ",
+      "みねつきりつ",
+      "クレマチス",
+      "峰月 律"
+    ],
+    "group": "夢限大みゅーたいぷ",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/yumemita/minetsuki-ritsu/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0159",
+    "name": "藤都子",
+    "aliases": [
+      "Fuji Miyako",
+      "Miyako Fuji",
+      "ふじ みやこ",
+      "ふじみやこ",
+      "富士見夜子",
+      "藤 都子"
+    ],
+    "group": "夢限大みゅーたいぷ",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/yumemita/fuji-miyako/"
+    ]
+  },
+  {
+    "id": "BD-CHAR-0160",
+    "name": "千石ユノ",
+    "aliases": [
+      "Sengoku Yuno",
+      "Yuno Sengoku",
+      "せんごく ユノ",
+      "せんごくユノ",
+      "千石 ユノ"
+    ],
+    "group": "夢限大みゅーたいぷ",
+    "pages": [
+      "https://bang-dream-on.bushimo.jp/character/yumemita/sengoku-yuno/"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0001",
+    "name": "平泽唯",
+    "aliases": [
+      "Hirasawa Yui",
+      "Yui",
+      "Yui Hirasawa",
+      "ひらさわ ゆい",
+      "ひらさわゆい",
+      "ゆいちゃん",
+      "呆唯",
+      "唯",
+      "唯前辈",
+      "平沢 唯",
+      "平沢唯"
+    ],
+    "group": "放课后茶时",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara01.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0002",
+    "name": "秋山澪",
+    "aliases": [
+      "Akiyama Mio",
+      "Mio",
+      "Mio Akiyama",
+      "あきやま みお",
+      "あきやまみお",
+      "小澪",
+      "澪",
+      "澪ちゃん",
+      "秋山 澪"
+    ],
+    "group": "放课后茶时",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara02.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0003",
+    "name": "田井中律",
+    "aliases": [
+      "Ritsu",
+      "Ritsu Tainaka",
+      "Tainaka Ritsu",
+      "たいなか りつ",
+      "たいなかりつ",
+      "りっちゃん",
+      "律酱",
+      "律队",
+      "田井中 律"
+    ],
+    "group": "放课后茶时",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara03.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0004",
+    "name": "琴吹紬",
+    "aliases": [
+      "Kotobuki Tsumugi",
+      "Mugi",
+      "Tsumugi",
+      "Tsumugi Kotobuki",
+      "ことぶき つむぎ",
+      "ことぶきつむぎ",
+      "ムギ",
+      "ムギちゃん",
+      "琴吹 紬",
+      "紬酱"
+    ],
+    "group": "放课后茶时",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara04.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0005",
+    "name": "中野梓",
+    "aliases": [
+      "Azusa",
+      "Azusa Nakano",
+      "Nakano Azusa",
+      "あずにゃん",
+      "なかの あずさ",
+      "なかのあずさ",
+      "中野 梓",
+      "梓cat",
+      "梓喵"
+    ],
+    "group": "放课后茶时",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara08.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0006",
+    "name": "山中佐和子",
+    "aliases": [
+      "Catherine",
+      "Sawako Yamanaka",
+      "Yamanaka Sawako",
+      "さわちゃん",
+      "さわ子先生",
+      "やまなか さわこ",
+      "やまなかさわこ",
+      "キャサリン",
+      "凯瑟琳",
+      "山中 さわ子",
+      "山中さわ子",
+      "山中泽子"
+    ],
+    "group": "樱丘轻音部与学生会",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara07.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0007",
+    "name": "真锅和",
+    "aliases": [
+      "Manabe Nodoka",
+      "Nodoka Manabe",
+      "まなべ のどか",
+      "まなべのどか",
+      "和ちゃん",
+      "和和",
+      "和大人",
+      "真鍋 和",
+      "真鍋和"
+    ],
+    "group": "樱丘轻音部与学生会",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara05.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0008",
+    "name": "曾我部惠",
+    "aliases": [
+      "Megumi Sokabe",
+      "Sokabe Megumi",
+      "そかべ めぐみ",
+      "そかべめぐみ",
+      "曽我部 恵",
+      "曽我部恵",
+      "曾我部前辈"
+    ],
+    "group": "樱丘轻音部与学生会",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0009",
+    "name": "平泽忧",
+    "aliases": [
+      "Hirasawa Ui",
+      "Ui Hirasawa",
+      "ひらさわ うい",
+      "ひらさわうい",
+      "小忧",
+      "平沢 憂",
+      "平沢憂",
+      "忧酱",
+      "憂ちゃん"
+    ],
+    "group": "樱丘轻音部与学生会",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara06.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0010",
+    "name": "铃木纯",
+    "aliases": [
+      "Jun Suzuki",
+      "Suzuki Jun",
+      "すずき じゅん",
+      "すずきじゅん",
+      "純ちゃん",
+      "鈴木 純",
+      "鈴木純"
+    ],
+    "group": "樱丘轻音部与学生会",
+    "pages": [
+      "https://www.tbs.co.jp/anime/k-on/k-on_tv/chara/chara09.html"
+    ]
+  },
+  {
+    "id": "KON-CHAR-0011",
+    "name": "齐藤堇",
+    "aliases": [
+      "Saito Sumire",
+      "Saitō Sumire",
+      "Sumire Saito",
+      "Sumire Saitō",
+      "さいとう すみれ",
+      "さいとうすみれ",
+      "スミーレ",
+      "スミーレちゃん",
+      "斉藤 菫",
+      "斉藤菫",
+      "斯密蕾"
+    ],
+    "group": "漫画 · highschool",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0012",
+    "name": "奥田直",
+    "aliases": [
+      "Nao Okuda",
+      "Okuda Nao",
+      "おくだ なお",
+      "おくだなお",
+      "奥田 直",
+      "奥田さん"
+    ],
+    "group": "漫画 · highschool",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0013",
+    "name": "铃木淳司",
+    "aliases": [
+      "Atsushi Suzuki",
+      "Suzuki Atsushi",
+      "あっちゃん",
+      "すずき あつし",
+      "すずきあつし",
+      "小淳",
+      "鈴木 淳司",
+      "鈴木淳司"
+    ],
+    "group": "漫画 · highschool",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0014",
+    "name": "和田晶",
+    "aliases": [
+      "Akira Wada",
+      "Wada Akira",
+      "わだ あきら",
+      "わだあきら",
+      "和田 晶"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0015",
+    "name": "吉田菖",
+    "aliases": [
+      "Ayame Yoshida",
+      "Yoshida Ayame",
+      "よしだ あやめ",
+      "よしだあやめ",
+      "アヤメ",
+      "吉田 菖",
+      "小菖"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0016",
+    "name": "林幸",
+    "aliases": [
+      "Hayashi Sachi",
+      "Sachi Hayashi",
+      "はやし さち",
+      "はやしさち",
+      "林 幸"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0017",
+    "name": "吉井香奈",
+    "aliases": [
+      "Kana Yoshii",
+      "Yoshii Kana",
+      "よしい かな",
+      "よしいかな",
+      "吉井 香奈"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0018",
+    "name": "广濑千代",
+    "aliases": [
+      "廣瀬 千代",
+      "廣瀬千代"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0019",
+    "name": "前田",
+    "aliases": [
+      "前田学长"
+    ],
+    "group": "漫画 · college",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0020",
+    "name": "佐久间紫",
+    "aliases": [
+      "Sakuma Yukari",
+      "Yukari Sakuma",
+      "さくま ゆかり",
+      "さくまゆかり",
+      "佐久間 紫",
+      "佐久間紫",
+      "小紫"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0021",
+    "name": "清水枫",
+    "aliases": [
+      "Kaede Shimizu",
+      "Shimizu Kaede",
+      "しみず かえで",
+      "しみずかえで",
+      "小枫",
+      "清水 楓",
+      "清水楓"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0022",
+    "name": "泽部真帆",
+    "aliases": [
+      "Maho Sawabe",
+      "Sawabe Maho",
+      "さわべ まほ",
+      "さわべまほ",
+      "澤部 真帆",
+      "澤部真帆"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0023",
+    "name": "佐藤莉子",
+    "aliases": [
+      "Riko Sato",
+      "Riko Satō",
+      "Sato Riko",
+      "Satō Riko",
+      "さとう りこ",
+      "さとうりこ",
+      "佐藤 莉子"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0024",
+    "name": "佐久间胡桃",
+    "aliases": [
+      "佐久間 胡桃",
+      "佐久間胡桃"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0025",
+    "name": "山本夏音",
+    "aliases": [
+      "やまもと かの",
+      "やまもとかの",
+      "山本 夏音"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0026",
+    "name": "岩崎志奈乃",
+    "aliases": [
+      "岩崎 しなの",
+      "岩崎しなの"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0027",
+    "name": "岛田花凛",
+    "aliases": [
+      "しまだ かりん",
+      "しまだかりん",
+      "島田 花凛",
+      "島田花凛",
+      "嶋田 花凛",
+      "嶋田花凛"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0028",
+    "name": "川边理沙",
+    "aliases": [
+      "川辺 リサ",
+      "川辺リサ"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0029",
+    "name": "大竹兰花",
+    "aliases": [
+      "大竹 蘭花",
+      "大竹蘭花"
+    ],
+    "group": "漫画 · Shuffle",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0030",
+    "name": "平泽父",
+    "aliases": [
+      "唯の父",
+      "唯的父亲",
+      "忧的父亲"
+    ],
+    "group": "家人与邻里",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0031",
+    "name": "平泽母",
+    "aliases": [
+      "唯の母",
+      "唯的母亲",
+      "忧的母亲"
+    ],
+    "group": "家人与邻里",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0032",
+    "name": "一文字富",
+    "aliases": [
+      "一文字 とみ",
+      "一文字とみ"
+    ],
+    "group": "家人与邻里",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0033",
+    "name": "田井中聪",
+    "aliases": [
+      "田井中 聡",
+      "田井中聡"
+    ],
+    "group": "家人与邻里",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0034",
+    "name": "齐藤管家",
+    "aliases": [
+      "斉藤",
+      "琴吹家管家"
+    ],
+    "group": "家人与邻里",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0035",
+    "name": "冲山阳二",
+    "aliases": [
+      "樱丘校长",
+      "沖山 陽二",
+      "沖山陽二"
+    ],
+    "group": "樱丘教职员",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0036",
+    "name": "堀込老师",
+    "aliases": [
+      "堀込",
+      "堀込先生"
+    ],
+    "group": "樱丘教职员",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0037",
+    "name": "河口纪美",
+    "aliases": [
+      "Christina",
+      "かわぐち のりみ",
+      "かわぐちのりみ",
+      "クリスティーナ",
+      "河口 紀美",
+      "河口紀美"
+    ],
+    "group": "樱丘轻音部前辈与旧识",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0038",
+    "name": "川上",
+    "aliases": [
+      "Janice",
+      "Janis",
+      "洁妮丝"
+    ],
+    "group": "樱丘轻音部前辈与旧识",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0039",
+    "name": "美穗子",
+    "aliases": [
+      "ミホコ"
+    ],
+    "group": "樱丘轻音部前辈与旧识",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0040",
+    "name": "启介",
+    "aliases": [
+      "ケイスケ"
+    ],
+    "group": "樱丘轻音部前辈与旧识",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0041",
+    "name": "真希",
+    "aliases": [
+      "マキ"
+    ],
+    "group": "Love Crysis",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0042",
+    "name": "绫",
+    "aliases": [
+      "アヤ",
+      "綾"
+    ],
+    "group": "Love Crysis",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0043",
+    "name": "诗穗",
+    "aliases": [
+      "シホ",
+      "詩穂"
+    ],
+    "group": "Love Crysis",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0044",
+    "name": "沙耶香",
+    "aliases": [
+      "サヤカ"
+    ],
+    "group": "デスバンバンジー",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0045",
+    "name": "艾莉",
+    "aliases": [
+      "エリ"
+    ],
+    "group": "デスバンバンジー",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0046",
+    "name": "露伊",
+    "aliases": [
+      "ルイ"
+    ],
+    "group": "デスバンバンジー",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0047",
+    "name": "星野瞳",
+    "aliases": [
+      "星野 ひとみ",
+      "星野ひとみ"
+    ],
+    "group": "校外配角",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0048",
+    "name": "三浦一子",
+    "aliases": [
+      "三浦 一子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0049",
+    "name": "中岛信代",
+    "aliases": [
+      "なかじま のぶよ",
+      "なかじまのぶよ",
+      "中島 信代",
+      "中島信代"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0050",
+    "name": "中西敏美",
+    "aliases": [
+      "なかにし としみ",
+      "なかにしとしみ",
+      "中西 とし美",
+      "中西とし美"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0051",
+    "name": "佐久间英子",
+    "aliases": [
+      "佐久間 英子",
+      "佐久間英子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0052",
+    "name": "佐伯三花",
+    "aliases": [
+      "さえき みか",
+      "さえきみか",
+      "佐伯 三花"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0053",
+    "name": "佐佐木曜子",
+    "aliases": [
+      "ささき ようこ",
+      "ささきようこ",
+      "佐々木 曜子",
+      "佐々木曜子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0054",
+    "name": "佐藤茜",
+    "aliases": [
+      "さとう あかね",
+      "さとうあかね",
+      "佐藤 アカネ",
+      "佐藤アカネ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0055",
+    "name": "佐野圭子",
+    "aliases": [
+      "さの けいこ",
+      "さのけいこ",
+      "佐野 圭子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0056",
+    "name": "冈田春菜",
+    "aliases": [
+      "おかだ はるな",
+      "おかだはるな",
+      "岡田 春菜",
+      "岡田春菜"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0057",
+    "name": "卷上君子",
+    "aliases": [
+      "まきがみ きみこ",
+      "まきがみきみこ",
+      "巻上 キミ子",
+      "巻上キミ子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0058",
+    "name": "和岛真纪",
+    "aliases": [
+      "わじま まき",
+      "わじままき",
+      "和嶋 まき",
+      "和嶋まき"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0059",
+    "name": "土屋爱",
+    "aliases": [
+      "つちや あい",
+      "つちやあい",
+      "土屋 愛",
+      "土屋愛"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0060",
+    "name": "太田潮",
+    "aliases": [
+      "おおた うしお",
+      "おおたうしお",
+      "太田 潮"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0061",
+    "name": "宫本哲世",
+    "aliases": [
+      "みやもと あきよ",
+      "みやもとあきよ",
+      "宫本明代",
+      "宮本 アキヨ",
+      "宮本アキヨ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0062",
+    "name": "小矶司",
+    "aliases": [
+      "こいそ つかさ",
+      "こいそつかさ",
+      "小磯 つかさ",
+      "小磯つかさ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0063",
+    "name": "岛千鹤",
+    "aliases": [
+      "しま ちずる",
+      "しまちずる",
+      "島 ちずる",
+      "島ちずる"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0064",
+    "name": "木下静香",
+    "aliases": [
+      "きのした しずか",
+      "きのしたしずか",
+      "木下 しずか",
+      "木下しずか"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0065",
+    "name": "木村文惠",
+    "aliases": [
+      "きむら ふみえ",
+      "きむらふみえ",
+      "木村 文恵",
+      "木村文恵"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0066",
+    "name": "松本美冬",
+    "aliases": [
+      "まつもと みふゆ",
+      "まつもとみふゆ",
+      "松本 美冬"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0067",
+    "name": "柴矢俊美",
+    "aliases": [
+      "しばや としみ",
+      "しばやとしみ",
+      "柴矢 俊美"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0068",
+    "name": "樱井夏香",
+    "aliases": [
+      "さくらい なつか",
+      "さくらいなつか",
+      "なっちゃん",
+      "桜井 夏香",
+      "桜井夏香"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0069",
+    "name": "泷绘里",
+    "aliases": [
+      "たき えり",
+      "たきえり",
+      "泷绘理",
+      "瀧 エリ",
+      "瀧エリ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0070",
+    "name": "清水响子",
+    "aliases": [
+      "しみず きょうこ",
+      "しみずきょうこ",
+      "清水 響子",
+      "清水響子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0071",
+    "name": "矢田真澄",
+    "aliases": [
+      "やだ ますみ",
+      "やだますみ",
+      "矢田 ますみ",
+      "矢田ますみ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0072",
+    "name": "砂原良美",
+    "aliases": [
+      "すなはら よしみ",
+      "すなはらよしみ",
+      "砂原 よしみ",
+      "砂原よしみ"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0073",
+    "name": "立花姬子",
+    "aliases": [
+      "たちばな ひめこ",
+      "たちばなひめこ",
+      "立花 姫子",
+      "立花姫子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0074",
+    "name": "若王子莓",
+    "aliases": [
+      "わかおうじ いちご",
+      "わかおうじいちご",
+      "若王子 いちご",
+      "若王子いちご",
+      "若王子一戀"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0075",
+    "name": "菊池多惠",
+    "aliases": [
+      "きくち たえ",
+      "きくちたえ",
+      "菊池 多恵",
+      "菊池多恵"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0076",
+    "name": "近田春子",
+    "aliases": [
+      "近田 春子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0077",
+    "name": "远藤未知子",
+    "aliases": [
+      "えんどう みちこ",
+      "えんどうみちこ",
+      "マメ",
+      "遠藤 未知子",
+      "遠藤未知子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0078",
+    "name": "野岛千佳",
+    "aliases": [
+      "のじま ちか",
+      "のじまちか",
+      "野島 ちか",
+      "野島ちか"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0079",
+    "name": "饭田庆子",
+    "aliases": [
+      "いいだ けいこ",
+      "いいだけいこ",
+      "飯田 慶子",
+      "飯田慶子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "KON-CHAR-0080",
+    "name": "高桥风子",
+    "aliases": [
+      "たかはし ふうこ",
+      "たかはしふうこ",
+      "高橋 風子",
+      "高橋風子"
+    ],
+    "group": "樱丘三年二班",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0001",
+    "name": "井芹仁菜",
+    "aliases": [
+      "27",
+      "Iseri Nina",
+      "Nina",
+      "Nina Iseri",
+      "いせり にな",
+      "いせりにな",
+      "井芹 仁菜",
+      "小孩姐"
+    ],
+    "group": "无刺有刺",
+    "pages": [
+      "https://girls-band-cry.com/character/nina/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0002",
+    "name": "河原木桃香",
+    "aliases": [
+      "Kawaragi Momoka",
+      "Momoka",
+      "Momoka Kawaragi",
+      "m0m0ka",
+      "mmk",
+      "かわらぎ ももか",
+      "かわらぎももか",
+      "河原木 桃香"
+    ],
+    "group": "无刺有刺",
+    "pages": [
+      "https://girls-band-cry.com/character/momoka/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0003",
+    "name": "安和昴",
+    "aliases": [
+      "486",
+      "Awa Subaru",
+      "Pleia",
+      "Subaru",
+      "Subaru Awa",
+      "あわ すばる",
+      "あわすばる",
+      "プレア",
+      "安和 すばる",
+      "安和すばる"
+    ],
+    "group": "无刺有刺",
+    "pages": [
+      "https://girls-band-cry.com/character/subaru/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0004",
+    "name": "海老冢智",
+    "aliases": [
+      "Ebizuka Tomo",
+      "Tomo",
+      "Tomo Ebizuka",
+      "えびづか とも",
+      "えびづかとも",
+      "小智",
+      "海老塚 智",
+      "海老塚智"
+    ],
+    "group": "无刺有刺",
+    "pages": [
+      "https://girls-band-cry.com/character/tomo/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0005",
+    "name": "卢帕",
+    "aliases": [
+      "RUPA",
+      "ルパ",
+      "鲁帕"
+    ],
+    "group": "无刺有刺",
+    "pages": [
+      "https://girls-band-cry.com/character/rupa/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0006",
+    "name": "雏",
+    "aliases": [
+      "Hina",
+      "ヒナ",
+      "日菜",
+      "阳菜"
+    ],
+    "group": "钻石星尘",
+    "pages": [
+      "https://girls-band-cry.com/cinema/character/hina/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0007",
+    "name": "凛",
+    "aliases": [
+      "Rin",
+      "リン"
+    ],
+    "group": "钻石星尘",
+    "pages": [
+      "https://girls-band-cry.com/cinema/character/rin/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0008",
+    "name": "娜娜",
+    "aliases": [
+      "Nana",
+      "ナナ",
+      "奈奈"
+    ],
+    "group": "钻石星尘",
+    "pages": [
+      "https://girls-band-cry.com/cinema/character/nana/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0009",
+    "name": "爱",
+    "aliases": [
+      "Ai",
+      "アイ"
+    ],
+    "group": "钻石星尘",
+    "pages": [
+      "https://girls-band-cry.com/cinema/character/ai/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0010",
+    "name": "井芹凉音",
+    "aliases": [
+      "Iseri Suzune",
+      "Suzune Iseri",
+      "いせり すずね",
+      "いせりすずね",
+      "井芹 涼音",
+      "井芹涼音"
+    ],
+    "group": "井芹家",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0011",
+    "name": "井芹宗男",
+    "aliases": [
+      "Iseri Muneo",
+      "Muneo Iseri",
+      "いせり むねお",
+      "いせりむねお",
+      "井芹 宗男"
+    ],
+    "group": "井芹家",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0012",
+    "name": "井芹靖惠",
+    "aliases": [
+      "Iseri Yasue",
+      "Yasue Iseri",
+      "いせり やすえ",
+      "いせりやすえ",
+      "井芹 靖恵",
+      "井芹靖恵"
+    ],
+    "group": "井芹家",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0013",
+    "name": "安和天童",
+    "aliases": [
+      "Awa Tendo",
+      "Awa Tendō",
+      "Tendo Awa",
+      "Tendō Awa",
+      "あわ てんどう",
+      "あわてんどう",
+      "安和 天童"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0014",
+    "name": "三浦潮美",
+    "aliases": [
+      "Miura Shiomi",
+      "Shiomi Miura",
+      "みうら しおみ",
+      "みうらしおみ",
+      "三浦 潮美",
+      "三浦潮海"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0015",
+    "name": "林",
+    "aliases": [
+      "Hayashi",
+      "おっちゃん",
+      "はやし"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0016",
+    "name": "美音",
+    "aliases": [
+      "Mine",
+      "ミネ"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0017",
+    "name": "京子",
+    "aliases": [
+      "キョーコ"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0018",
+    "name": "乐队男",
+    "aliases": [
+      "バンド男"
+    ],
+    "group": "演艺与音乐工作者",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0019",
+    "name": "あんず",
+    "aliases": [
+      "Anzu"
+    ],
+    "group": "智与卢帕的旧乐队",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0020",
+    "name": "まな",
+    "aliases": [
+      "Mana"
+    ],
+    "group": "智与卢帕的旧乐队",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0021",
+    "name": "校长",
+    "aliases": [
+      "仁菜原高中校长",
+      "校長",
+      "熊本校长"
+    ],
+    "group": "学校与生活",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0022",
+    "name": "日比野华男",
+    "aliases": [
+      "Hanao Hibino",
+      "Hibino Hanao",
+      "ひびの はなお",
+      "ひびのはなお",
+      "日比野 華男",
+      "日比野華男"
+    ],
+    "group": "学校与生活",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0023",
+    "name": "补习班女学生",
+    "aliases": [
+      "予備校女子生徒",
+      "预备校女学生"
+    ],
+    "group": "学校与生活",
+    "pages": []
+  },
+  {
+    "id": "GBC-CHAR-0024",
+    "name": "加藤嗄生",
+    "aliases": [
+      "Kato Saki",
+      "Katō Saki",
+      "Saki Kato",
+      "Saki Katō",
+      "かとう さき",
+      "かとうさき",
+      "加藤 嗄生"
+    ],
+    "group": "First Riff · F-272",
+    "pages": [
+      "https://gbc-firstriff.com/character/f-272/saki/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0025",
+    "name": "宇田川琴",
+    "aliases": [
+      "Koto Udagawa",
+      "Udagawa Koto",
+      "うだがわ こと",
+      "うだがわこと",
+      "宇田川 琴"
+    ],
+    "group": "First Riff · F-272",
+    "pages": [
+      "https://gbc-firstriff.com/character/f-272/koto/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0026",
+    "name": "黑宫八月",
+    "aliases": [
+      "Hazuki Kuromiya",
+      "Kuromiya Hazuki",
+      "くろみや はづき",
+      "くろみやはづき",
+      "黒宮 八月",
+      "黒宮八月"
+    ],
+    "group": "First Riff · F-272",
+    "pages": [
+      "https://gbc-firstriff.com/character/f-272/hazuki/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0027",
+    "name": "浅井萌萌乃",
+    "aliases": [
+      "Asai Momono",
+      "Momono Asai",
+      "あさい ももの",
+      "あさいももの",
+      "浅井 萌々乃",
+      "浅井萌々乃"
+    ],
+    "group": "First Riff · F-272",
+    "pages": [
+      "https://gbc-firstriff.com/character/f-272/momono/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0028",
+    "name": "中村有",
+    "aliases": [
+      "Ari Nakamura",
+      "Nakamura Ari",
+      "なかむら あり",
+      "なかむらあり",
+      "中村 有"
+    ],
+    "group": "First Riff · F-272",
+    "pages": [
+      "https://gbc-firstriff.com/character/f-272/ari/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0029",
+    "name": "橘田枫",
+    "aliases": [
+      "Kaede Kitsuta",
+      "Kitsuta Kaede",
+      "きつた かえで",
+      "きつたかえで",
+      "橘田 楓",
+      "橘田楓"
+    ],
+    "group": "First Riff · Canna Lily",
+    "pages": [
+      "https://gbc-firstriff.com/character/canna-lily/kaede/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0030",
+    "name": "星亚矢芽",
+    "aliases": [
+      "Ayame Hoshi",
+      "Hoshi Ayame",
+      "ほし あやめ",
+      "ほしあやめ",
+      "星 亜矢芽",
+      "星亜矢芽"
+    ],
+    "group": "First Riff · Canna Lily",
+    "pages": [
+      "https://gbc-firstriff.com/character/canna-lily/ayame/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0031",
+    "name": "榊原紫苑",
+    "aliases": [
+      "Sakakibara Shion",
+      "Shion Sakakibara",
+      "さかきばら しおん",
+      "さかきばらしおん",
+      "榊原 紫苑"
+    ],
+    "group": "First Riff · Canna Lily",
+    "pages": [
+      "https://gbc-firstriff.com/character/canna-lily/shion/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0032",
+    "name": "千崎龙胆",
+    "aliases": [
+      "Chigasaki Rindo",
+      "Chigasaki Rindō",
+      "Rindo Chigasaki",
+      "Rindō Chigasaki",
+      "ちがさき りんどう",
+      "ちがさきりんどう",
+      "千ヶ崎 竜胆",
+      "千ヶ崎竜胆"
+    ],
+    "group": "First Riff · Canna Lily",
+    "pages": [
+      "https://gbc-firstriff.com/character/canna-lily/rindo/"
+    ]
+  },
+  {
+    "id": "GBC-CHAR-0033",
+    "name": "雪志摩ナズナ",
+    "aliases": [
+      "Nazuna Yukishima",
+      "Yukishima Nazuna",
+      "ゆきしま なずな",
+      "ゆきしまなずな",
+      "雪志摩 ナズナ",
+      "雪志摩荠"
+    ],
+    "group": "First Riff · Canna Lily",
+    "pages": [
+      "https://gbc-firstriff.com/character/canna-lily/nazuna/"
+    ]
+  },
+  {
+    "id": "BTR-CHAR-0016",
+    "name": "大槻悠悠子",
+    "aliases": [
+      "Otsuki Yoyoko",
+      "Ōtsuki Yoyoko",
+      "おおつきよよこ",
+      "ヨヨコ",
+      "大槻 ヨヨコ",
+      "大槻ヨヨコ",
+      "大槻代代子"
+    ],
+    "group": "SIDEROS｜原作与外传",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0018",
+    "name": "佐藤爱子",
+    "aliases": [
+      "Aiko Sato",
+      "Poison Yami",
+      "Poison♡黑暗",
+      "Satō Aiko",
+      "さとうあいこ",
+      "ぽいずん♡やみ",
+      "ぽいずん♥やみ",
+      "佐藤 愛子",
+      "佐藤愛子",
+      "毒药暗"
+    ],
+    "group": "音乐媒体及 Stray Beat｜原作与外传",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0019",
+    "name": "长谷川哈欠",
+    "aliases": [
+      "Akubi Hasegawa",
+      "Hasegawa Akubi",
+      "あくび",
+      "はせがわあくび",
+      "はーちゃん",
+      "長谷川 あくび",
+      "長谷川あくび"
+    ],
+    "group": "SIDEROS｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0020",
+    "name": "本城枫子",
+    "aliases": [
+      "Fuko Honjo",
+      "Fūko Honjō",
+      "ほんじょうふうこ",
+      "本城 楓子",
+      "本城楓子",
+      "楓子"
+    ],
+    "group": "SIDEROS｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0021",
+    "name": "内田幽幽",
+    "aliases": [
+      "Uchida Yuyu",
+      "Yuyu Uchida",
+      "うちだゆゆ",
+      "内田 幽々",
+      "内田幽々",
+      "幽々"
+    ],
+    "group": "SIDEROS｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0022",
+    "name": "佐佐木次子",
+    "aliases": [
+      "Sasaki Tsuguko",
+      "Tsuguko Sasaki",
+      "ささきつぐこ",
+      "さっつー",
+      "佐々木 次子",
+      "佐々木次子"
+    ],
+    "group": "秀华高中｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0023",
+    "name": "大山猫猫",
+    "aliases": [
+      "Nene Ōyama",
+      "Oyama Nene",
+      "おおやまねこねこ",
+      "おおやまねね",
+      "大山 猫々",
+      "大山猫々",
+      "猫々"
+    ],
+    "group": "STARRY｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0024",
+    "name": "日向惠恋奈",
+    "aliases": [
+      "Elena Hinata",
+      "Hinata Erena",
+      "ひなたえれな",
+      "ラファエル",
+      "拉斐尔",
+      "日向 恵恋奈",
+      "日向恵恋奈"
+    ],
+    "group": "STARRY｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0025",
+    "name": "司马都",
+    "aliases": [
+      "Miyako Shiba",
+      "Shiba Miyako",
+      "しばみやこ",
+      "司馬 都",
+      "司馬都",
+      "都さん"
+    ],
+    "group": "Stray Beat｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0026",
+    "name": "Ame",
+    "aliases": [
+      "AME",
+      "アメ",
+      "クリムトの夜のAme"
+    ],
+    "group": "克林姆之夜｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0027",
+    "name": "蕨",
+    "aliases": [
+      "Warabi",
+      "わらび",
+      "ワラビ",
+      "克林姆之夜的蕨"
+    ],
+    "group": "克林姆之夜｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0028",
+    "name": "伊地知姐妹的母亲",
+    "aliases": [
+      "伊地知姉妹の母",
+      "伊地知家の母",
+      "星歌の母",
+      "虹夏の母",
+      "虹夏妈妈"
+    ],
+    "group": "伊地知家｜电视提及、原作前史",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0029",
+    "name": "伊地知姐妹的父亲",
+    "aliases": [
+      "伊地知姉妹の父",
+      "伊地知家の父",
+      "星歌の父",
+      "虹夏の父",
+      "虹夏爸爸"
+    ],
+    "group": "伊地知家｜电视提及、原作前史",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0030",
+    "name": "喜多久留代",
+    "aliases": [
+      "Kita Kuruyo",
+      "Kuruyo Kita",
+      "きたくるよ",
+      "喜多 久留代",
+      "喜多母",
+      "喜多郁代的母亲"
+    ],
+    "group": "喜多家｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0031",
+    "name": "喜多实",
+    "aliases": [
+      "Kita Minoru",
+      "Minoru Kita",
+      "きたみのる",
+      "喜多 実",
+      "喜多実",
+      "喜多父",
+      "喜多郁代的父亲"
+    ],
+    "group": "喜多家｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0032",
+    "name": "山田恭一",
+    "aliases": [
+      "Kyōichi Yamada",
+      "やまだきょういち",
+      "リョウの父",
+      "山田 恭一",
+      "山田凉的父亲"
+    ],
+    "group": "山田家｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0033",
+    "name": "山田京香",
+    "aliases": [
+      "Kyōka Yamada",
+      "やまだきょうか",
+      "リョウの母",
+      "山田 京香",
+      "山田凉的母亲"
+    ],
+    "group": "山田家｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0034",
+    "name": "向井豹子",
+    "aliases": [
+      "Hyōko Mukai",
+      "Mukai Hyoko",
+      "むかいひょうこ",
+      "向井",
+      "向井 豹子"
+    ],
+    "group": "なんばガールズ｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0035",
+    "name": "莉娜",
+    "aliases": [
+      "Rina",
+      "リナ",
+      "星歌の元バンドのドラマー",
+      "里奈"
+    ],
+    "group": "星歌旧乐队｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0036",
+    "name": "HAL",
+    "aliases": [
+      "HAL監督",
+      "ハル",
+      "映像監督HAL"
+    ],
+    "group": "影像制作｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0037",
+    "name": "上村",
+    "aliases": [
+      "Uemura",
+      "うえむら",
+      "上村さん",
+      "上村录音师"
+    ],
+    "group": "录音制作｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0038",
+    "name": "臼井",
+    "aliases": [
+      "Usui",
+      "うすい",
+      "臼井さん"
+    ],
+    "group": "合演音乐人｜原作与外传",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0039",
+    "name": "后藤家祖母",
+    "aliases": [
+      "ひとりのおばあちゃん",
+      "一里的祖母",
+      "後藤家の祖母"
+    ],
+    "group": "后藤家｜原作",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0040",
+    "name": "秀华高中学生会长",
+    "aliases": [
+      "学生会长",
+      "生徒会長",
+      "秀華高校生徒会長"
+    ],
+    "group": "秀华高中｜电视",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0041",
+    "name": "乐器店店长",
+    "aliases": [
+      "イシバシ楽器の店長",
+      "楽器店の店長",
+      "楽器店店長"
+    ],
+    "group": "乐器店｜电视",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0042",
+    "name": "乐器店店员",
+    "aliases": [
+      "楽器店の店員",
+      "楽器店店員"
+    ],
+    "group": "乐器店｜电视",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0043",
+    "name": "吉他男",
+    "aliases": [
+      "Gitao",
+      "ぎたお",
+      "ギター男",
+      "ギタ男"
+    ],
+    "group": "一里的想象｜电视",
+    "pages": []
+  },
+  {
+    "id": "BTR-CHAR-0044",
+    "name": "世纪末男子",
+    "aliases": [
+      "せいきまつだんし",
+      "世紀末男子"
+    ],
+    "group": "秀华高中｜电视",
+    "pages": []
+  }
+]

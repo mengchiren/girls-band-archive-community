@@ -1,0 +1,2263 @@
+[
+  {
+    "id": "BD-UNIT-0001",
+    "work": "BD-WORK-0001",
+    "seq": 7,
+    "label": "第7话",
+    "source": "SRC-000001"
+  },
+  {
+    "id": "BD-UNIT-0002",
+    "work": "BD-WORK-0002",
+    "seq": 7,
+    "label": "第7话",
+    "source": "SRC-000002"
+  },
+  {
+    "id": "BD-UNIT-0003",
+    "work": "BD-WORK-0001",
+    "seq": 3,
+    "label": "第3话",
+    "source": "SRC-000005"
+  },
+  {
+    "id": "BD-UNIT-0004",
+    "work": "BD-WORK-0002",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-000006"
+  },
+  {
+    "id": "BD-UNIT-0005",
+    "work": "BD-WORK-0001",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-000012"
+  },
+  {
+    "id": "BD-UNIT-0101",
+    "work": "BD-WORK-0001",
+    "seq": 2,
+    "label": "第2话",
+    "source": "SRC-000111"
+  },
+  {
+    "id": "BD-UNIT-0102",
+    "work": "BD-WORK-0001",
+    "seq": 4,
+    "label": "第4话",
+    "source": "SRC-000129"
+  },
+  {
+    "id": "BD-UNIT-0103",
+    "work": "BD-WORK-0001",
+    "seq": 5,
+    "label": "第5话",
+    "source": "SRC-000136"
+  },
+  {
+    "id": "BD-UNIT-0104",
+    "work": "BD-WORK-0001",
+    "seq": 6,
+    "label": "第6话",
+    "source": "SRC-000144"
+  },
+  {
+    "id": "BD-UNIT-0105",
+    "work": "BD-WORK-0001",
+    "seq": 8,
+    "label": "第8话",
+    "source": "SRC-000156"
+  },
+  {
+    "id": "BD-UNIT-0106",
+    "work": "BD-WORK-0001",
+    "seq": 9,
+    "label": "第9话",
+    "source": "SRC-000165"
+  },
+  {
+    "id": "BD-UNIT-0107",
+    "work": "BD-WORK-0001",
+    "seq": 10,
+    "label": "第10话",
+    "source": "SRC-000176"
+  },
+  {
+    "id": "BD-UNIT-0108",
+    "work": "BD-WORK-0001",
+    "seq": 11,
+    "label": "第11话",
+    "source": "SRC-000192"
+  },
+  {
+    "id": "BD-UNIT-0109",
+    "work": "BD-WORK-0001",
+    "seq": 12,
+    "label": "第12话",
+    "source": "SRC-000198"
+  },
+  {
+    "id": "BD-UNIT-0110",
+    "work": "BD-WORK-0001",
+    "seq": 13,
+    "label": "第13话",
+    "source": "SRC-000212"
+  },
+  {
+    "id": "BD-UNIT-0111",
+    "work": "BD-WORK-0002",
+    "seq": 2,
+    "label": "第2话",
+    "source": "SRC-000237"
+  },
+  {
+    "id": "BD-UNIT-0112",
+    "work": "BD-WORK-0002",
+    "seq": 3,
+    "label": "第3话",
+    "source": "SRC-000248"
+  },
+  {
+    "id": "BD-UNIT-0113",
+    "work": "BD-WORK-0002",
+    "seq": 4,
+    "label": "第4话",
+    "source": "SRC-000257"
+  },
+  {
+    "id": "BD-UNIT-0114",
+    "work": "BD-WORK-0002",
+    "seq": 5,
+    "label": "第5话",
+    "source": "SRC-000266"
+  },
+  {
+    "id": "BD-UNIT-0115",
+    "work": "BD-WORK-0002",
+    "seq": 6,
+    "label": "第6话",
+    "source": "SRC-000275"
+  },
+  {
+    "id": "BD-UNIT-0116",
+    "work": "BD-WORK-0002",
+    "seq": 8,
+    "label": "第8话",
+    "source": "SRC-000302"
+  },
+  {
+    "id": "BD-UNIT-0117",
+    "work": "BD-WORK-0002",
+    "seq": 9,
+    "label": "第9话",
+    "source": "SRC-000317"
+  },
+  {
+    "id": "BD-UNIT-0118",
+    "work": "BD-WORK-0002",
+    "seq": 10,
+    "label": "第10话",
+    "source": "SRC-000332"
+  },
+  {
+    "id": "BD-UNIT-0119",
+    "work": "BD-WORK-0002",
+    "seq": 11,
+    "label": "第11话",
+    "source": "SRC-000345"
+  },
+  {
+    "id": "BD-UNIT-0120",
+    "work": "BD-WORK-0002",
+    "seq": 12,
+    "label": "第12话",
+    "source": "SRC-000357"
+  },
+  {
+    "id": "BD-UNIT-0121",
+    "work": "BD-WORK-0002",
+    "seq": 13,
+    "label": "第13话",
+    "source": "SRC-000370"
+  },
+  {
+    "id": "BD-UNIT-0801",
+    "work": "BD-WORK-0003",
+    "seq": 235,
+    "label": "活动 235",
+    "source": "SRC-010801"
+  },
+  {
+    "id": "BD-UNIT-0802",
+    "work": "BD-WORK-0003",
+    "seq": 240,
+    "label": "活动 240",
+    "source": "SRC-010802"
+  },
+  {
+    "id": "BD-UNIT-0803",
+    "work": "BD-WORK-0003",
+    "seq": 250,
+    "label": "活动 250",
+    "source": "SRC-010803"
+  },
+  {
+    "id": "BD-UNIT-0804",
+    "work": "BD-WORK-0003",
+    "seq": 253,
+    "label": "活动 253",
+    "source": "SRC-010804"
+  },
+  {
+    "id": "BD-UNIT-0805",
+    "work": "BD-WORK-0003",
+    "seq": 277,
+    "label": "活动 277",
+    "source": "SRC-010805"
+  },
+  {
+    "id": "BD-UNIT-0806",
+    "work": "BD-WORK-0003",
+    "seq": 286,
+    "label": "活动 286",
+    "source": "SRC-010806"
+  },
+  {
+    "id": "BD-UNIT-0807",
+    "work": "BD-WORK-0003",
+    "seq": 297,
+    "label": "活动 297",
+    "source": "SRC-010807"
+  },
+  {
+    "id": "BD-UNIT-0808",
+    "work": "BD-WORK-0003",
+    "seq": 307,
+    "label": "活动 307",
+    "source": "SRC-010808"
+  },
+  {
+    "id": "BD-UNIT-0821",
+    "work": "BD-WORK-0004",
+    "seq": 1,
+    "label": "前篇",
+    "source": "SRC-010821"
+  },
+  {
+    "id": "BD-UNIT-0822",
+    "work": "BD-WORK-0005",
+    "seq": 1,
+    "label": "后篇",
+    "source": "SRC-010822"
+  },
+  {
+    "id": "BD-UNIT-0823",
+    "work": "BD-WORK-0006",
+    "seq": 1,
+    "label": "映后谈及的场景",
+    "source": "SRC-010823"
+  },
+  {
+    "id": "KON-UNIT-0831",
+    "work": "KON-WORK-0001",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-010831"
+  },
+  {
+    "id": "GBC-UNIT-0841",
+    "work": "GBC-WORK-0001",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-010841"
+  },
+  {
+    "id": "BTR-UNIT-0001",
+    "work": "BTR-WORK-0001",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-010001"
+  },
+  {
+    "id": "BTR-UNIT-0002",
+    "work": "BTR-WORK-0001",
+    "seq": 2,
+    "label": "第2话",
+    "source": "SRC-010017"
+  },
+  {
+    "id": "BTR-UNIT-0003",
+    "work": "BTR-WORK-0001",
+    "seq": 3,
+    "label": "第3话",
+    "source": "SRC-010030"
+  },
+  {
+    "id": "BTR-UNIT-0004",
+    "work": "BTR-WORK-0001",
+    "seq": 4,
+    "label": "第4话",
+    "source": "SRC-010044"
+  },
+  {
+    "id": "BTR-UNIT-0005",
+    "work": "BTR-WORK-0001",
+    "seq": 5,
+    "label": "第5话",
+    "source": "SRC-010054"
+  },
+  {
+    "id": "BTR-UNIT-0006",
+    "work": "BTR-WORK-0001",
+    "seq": 6,
+    "label": "第6话",
+    "source": "SRC-010072"
+  },
+  {
+    "id": "BTR-UNIT-0007",
+    "work": "BTR-WORK-0001",
+    "seq": 7,
+    "label": "第7话",
+    "source": "SRC-010088"
+  },
+  {
+    "id": "BTR-UNIT-0008",
+    "work": "BTR-WORK-0001",
+    "seq": 8,
+    "label": "第8话",
+    "source": "SRC-010099"
+  },
+  {
+    "id": "BTR-UNIT-0009",
+    "work": "BTR-WORK-0001",
+    "seq": 9,
+    "label": "第9话",
+    "source": "SRC-010121"
+  },
+  {
+    "id": "BTR-UNIT-0010",
+    "work": "BTR-WORK-0001",
+    "seq": 10,
+    "label": "第10话",
+    "source": "SRC-010134"
+  },
+  {
+    "id": "BTR-UNIT-0011",
+    "work": "BTR-WORK-0001",
+    "seq": 11,
+    "label": "第11话",
+    "source": "SRC-010157"
+  },
+  {
+    "id": "BTR-UNIT-0012",
+    "work": "BTR-WORK-0001",
+    "seq": 12,
+    "label": "第12话",
+    "source": "SRC-010173"
+  },
+  {
+    "id": "BTR-UNIT-1001",
+    "work": "BTR-WORK-0002",
+    "seq": 10,
+    "label": "原作第 1 卷",
+    "source": "SRC-021001"
+  },
+  {
+    "id": "BTR-UNIT-1002",
+    "work": "BTR-WORK-0002",
+    "seq": 20,
+    "label": "原作第 2 卷",
+    "source": "SRC-021002"
+  },
+  {
+    "id": "BTR-UNIT-1003",
+    "work": "BTR-WORK-0002",
+    "seq": 30,
+    "label": "原作第 3 卷",
+    "source": "SRC-021003"
+  },
+  {
+    "id": "BTR-UNIT-1004",
+    "work": "BTR-WORK-0002",
+    "seq": 40,
+    "label": "原作第 4 卷",
+    "source": "SRC-021004"
+  },
+  {
+    "id": "BTR-UNIT-1005",
+    "work": "BTR-WORK-0002",
+    "seq": 50,
+    "label": "原作第 5 卷",
+    "source": "SRC-021005"
+  },
+  {
+    "id": "BTR-UNIT-1006",
+    "work": "BTR-WORK-0002",
+    "seq": 55,
+    "label": "原作第 5 卷特别篇｜星に手向けるあいの花",
+    "source": "SRC-021006"
+  },
+  {
+    "id": "BTR-UNIT-1007",
+    "work": "BTR-WORK-0002",
+    "seq": 60,
+    "label": "原作第 6 卷",
+    "source": "SRC-021007"
+  },
+  {
+    "id": "BTR-UNIT-1008",
+    "work": "BTR-WORK-0002",
+    "seq": 70,
+    "label": "原作第 7 卷",
+    "source": "SRC-021008"
+  },
+  {
+    "id": "BTR-UNIT-1009",
+    "work": "BTR-WORK-0002",
+    "seq": 80,
+    "label": "原作第 8 卷",
+    "source": "SRC-021009"
+  },
+  {
+    "id": "BTR-UNIT-1010",
+    "work": "BTR-WORK-0002",
+    "seq": 90,
+    "label": "单行本后连载｜截至《きららMAX》2027 年 2 月号",
+    "source": "SRC-021010"
+  },
+  {
+    "id": "BTR-UNIT-1101",
+    "work": "BTR-WORK-0003",
+    "seq": 10,
+    "label": "深酒日记第 1 卷",
+    "source": "SRC-021101"
+  },
+  {
+    "id": "BTR-UNIT-1102",
+    "work": "BTR-WORK-0003",
+    "seq": 20,
+    "label": "深酒日记第 2 卷",
+    "source": "SRC-021102"
+  },
+  {
+    "id": "BTR-UNIT-1103",
+    "work": "BTR-WORK-0003",
+    "seq": 30,
+    "label": "深酒日记第 3 卷",
+    "source": "SRC-021103"
+  },
+  {
+    "id": "BTR-UNIT-1104",
+    "work": "BTR-WORK-0003",
+    "seq": 40,
+    "label": "深酒日记第 4 卷",
+    "source": "SRC-021104"
+  },
+  {
+    "id": "BTR-UNIT-1105",
+    "work": "BTR-WORK-0003",
+    "seq": 50,
+    "label": "深酒日记第 5 卷",
+    "source": "SRC-021105"
+  },
+  {
+    "id": "BTR-UNIT-1106",
+    "work": "BTR-WORK-0003",
+    "seq": 60,
+    "label": "深酒日记第 6 卷",
+    "source": "SRC-021106"
+  },
+  {
+    "id": "BTR-UNIT-1107",
+    "work": "BTR-WORK-0003",
+    "seq": 70,
+    "label": "深酒日记第 7 卷",
+    "source": "SRC-021107"
+  },
+  {
+    "id": "BTR-UNIT-1108",
+    "work": "BTR-WORK-0003",
+    "seq": 80,
+    "label": "深酒日记第 8 卷",
+    "source": "SRC-021108"
+  },
+  {
+    "id": "BTR-UNIT-1109",
+    "work": "BTR-WORK-0003",
+    "seq": 90,
+    "label": "深酒日记连载｜截至 2026 年 12 月 27 日",
+    "source": "SRC-021109"
+  },
+  {
+    "id": "BTR-UNIT-2001",
+    "work": "BTR-WORK-0004",
+    "seq": 1,
+    "label": "《Re:》片首 · 试演前的谈话",
+    "source": "SRC-030001"
+  },
+  {
+    "id": "BTR-UNIT-2002",
+    "work": "BTR-WORK-0004",
+    "seq": 2,
+    "label": "《Re:》片末 · 台风公演与交底",
+    "source": "SRC-030002"
+  },
+  {
+    "id": "BTR-UNIT-2003",
+    "work": "BTR-WORK-0005",
+    "seq": 1,
+    "label": "《Re:Re:》开场 · 喜多回看",
+    "source": "SRC-030004"
+  },
+  {
+    "id": "BTR-UNIT-2004",
+    "work": "BTR-WORK-0005",
+    "seq": 2,
+    "label": "《Re:Re:》片头 · 首演第三曲与暑假",
+    "source": "SRC-030005"
+  },
+  {
+    "id": "BTR-UNIT-2005",
+    "work": "BTR-WORK-0005",
+    "seq": 3,
+    "label": "《Re:Re:》秀华祭 · 一里与喜多临场配合",
+    "source": "SRC-030007"
+  },
+  {
+    "id": "BTR-UNIT-2006",
+    "work": "BTR-WORK-0005",
+    "seq": 4,
+    "label": "《Re:Re:》尾声 · 电车与回溯",
+    "source": "SRC-030008"
+  },
+  {
+    "id": "BD-UNIT-3001",
+    "work": "BD-WORK-0003",
+    "seq": 6,
+    "label": "活动 6　夕影、鮮明になって",
+    "source": "SRC-080001"
+  },
+  {
+    "id": "BD-UNIT-3002",
+    "work": "BD-WORK-0003",
+    "seq": 54,
+    "label": "活动 54　ツナグ、ソラモヨウ",
+    "source": "SRC-080006"
+  },
+  {
+    "id": "BD-UNIT-3003",
+    "work": "BD-WORK-0003",
+    "seq": 94,
+    "label": "活动 94　それぞれの道、結ぶ茜空",
+    "source": "SRC-080010"
+  },
+  {
+    "id": "BD-UNIT-3004",
+    "work": "BD-WORK-0003",
+    "seq": 129,
+    "label": "活动 129　ONE OF US",
+    "source": "SRC-080015"
+  },
+  {
+    "id": "BD-UNIT-3005",
+    "work": "BD-WORK-0003",
+    "seq": 229,
+    "label": "活动 229　残照、落ちる影は黒くとも",
+    "source": "SRC-080019"
+  },
+  {
+    "id": "BD-UNIT-3006",
+    "work": "BD-WORK-0003",
+    "seq": 239,
+    "label": "活动 239　互いの音、空の果て",
+    "source": "SRC-080024"
+  },
+  {
+    "id": "BD-UNIT-3007",
+    "work": "BD-WORK-0003",
+    "seq": 268,
+    "label": "活动 268　夕影、鮮やかに溶け出して",
+    "source": "SRC-080031"
+  },
+  {
+    "id": "BD-UNIT-3008",
+    "work": "BD-WORK-0003",
+    "seq": 306,
+    "label": "活动 306　パンと、ノートと、ギターと、きみ",
+    "source": "SRC-080035"
+  },
+  {
+    "id": "BD-UNIT-3009",
+    "work": "BD-WORK-0003",
+    "seq": 336,
+    "label": "活动 336　あの夕映えに誓って",
+    "source": "SRC-080040"
+  },
+  {
+    "id": "BD-UNIT-3010",
+    "work": "BD-WORK-0003",
+    "seq": 346,
+    "label": "活动 346　夕日の先に羽を広げて",
+    "source": "SRC-080044"
+  },
+  {
+    "id": "BD-UNIT-3011",
+    "work": "BD-WORK-0003",
+    "seq": 8,
+    "label": "活动 8　あゆみ続けた道、彩られる未来",
+    "source": "SRC-080048"
+  },
+  {
+    "id": "BD-UNIT-3012",
+    "work": "BD-WORK-0003",
+    "seq": 24,
+    "label": "活动 24　イヴのホームパーティへようこそ",
+    "source": "SRC-080052"
+  },
+  {
+    "id": "BD-UNIT-3013",
+    "work": "BD-WORK-0003",
+    "seq": 46,
+    "label": "活动 46　もういちど ルミナス",
+    "source": "SRC-080057"
+  },
+  {
+    "id": "BD-UNIT-3014",
+    "work": "BD-WORK-0003",
+    "seq": 135,
+    "label": "活动 135　TITLE IDOL",
+    "source": "SRC-080061"
+  },
+  {
+    "id": "BD-UNIT-3015",
+    "work": "BD-WORK-0003",
+    "seq": 323,
+    "label": "活动 323　千の言葉でも足りないくらい",
+    "source": "SRC-080065"
+  },
+  {
+    "id": "BD-UNIT-3016",
+    "work": "BD-WORK-0003",
+    "seq": 337,
+    "label": "活动 337　真っ白なページ、紡いでいく彩り",
+    "source": "SRC-080070"
+  },
+  {
+    "id": "BD-UNIT-3017",
+    "work": "BD-WORK-0003",
+    "seq": 35,
+    "label": "活动 35　儚さ薫るホワイトデーミュージカル",
+    "source": "SRC-080075"
+  },
+  {
+    "id": "BD-UNIT-3018",
+    "work": "BD-WORK-0003",
+    "seq": 141,
+    "label": "活动 141　にこにこねくと！",
+    "source": "SRC-080079"
+  },
+  {
+    "id": "BD-UNIT-3019",
+    "work": "BD-WORK-0003",
+    "seq": 208,
+    "label": "活动 208　旅立つ人へ",
+    "source": "SRC-080084"
+  },
+  {
+    "id": "BD-UNIT-3020",
+    "work": "BD-WORK-0003",
+    "seq": 275,
+    "label": "活动 275　探検！体験！ワクワクアクアリウム！",
+    "source": "SRC-080088"
+  },
+  {
+    "id": "BD-UNIT-3021",
+    "work": "BD-WORK-0003",
+    "seq": 283,
+    "label": "活动 283　遠き君へのカーテンコール",
+    "source": "SRC-080092"
+  },
+  {
+    "id": "BD-UNIT-3022",
+    "work": "BD-WORK-0003",
+    "seq": 351,
+    "label": "活动 351　紡ぐえがおの物語",
+    "source": "SRC-080097"
+  },
+  {
+    "id": "BD-UNIT-3023",
+    "work": "BD-WORK-0003",
+    "seq": 165,
+    "label": "活动 165　fly with the night",
+    "source": "SRC-080102"
+  },
+  {
+    "id": "BD-UNIT-3024",
+    "work": "BD-WORK-0003",
+    "seq": 223,
+    "label": "活动 223　迷える蝶たちのトライトーン",
+    "source": "SRC-080106"
+  },
+  {
+    "id": "BD-UNIT-3025",
+    "work": "BD-WORK-0003",
+    "seq": 259,
+    "label": "活动 259　月の森に響く未来へのアルス・ノヴァ",
+    "source": "SRC-080111"
+  },
+  {
+    "id": "BD-UNIT-3026",
+    "work": "BD-WORK-0003",
+    "seq": 282,
+    "label": "活动 282　あなたの道に続くカノン",
+    "source": "SRC-080115"
+  },
+  {
+    "id": "BD-UNIT-3027",
+    "work": "BD-WORK-0003",
+    "seq": 318,
+    "label": "活动 318　あなたを照らすオーバード",
+    "source": "SRC-080120"
+  },
+  {
+    "id": "BD-UNIT-3028",
+    "work": "BD-WORK-0021",
+    "seq": 1,
+    "label": "第1话 夏モニカ計画",
+    "source": "SRC-080125"
+  },
+  {
+    "id": "BD-UNIT-3029",
+    "work": "BD-WORK-0021",
+    "seq": 2,
+    "label": "第2话 Shining days",
+    "source": "SRC-080131"
+  },
+  {
+    "id": "BD-UNIT-3030",
+    "work": "BD-WORK-0003",
+    "seq": 41,
+    "label": "活动 41　二重の虹（ダブル レインボウ）",
+    "source": "SRC-080140"
+  },
+  {
+    "id": "BD-UNIT-3031",
+    "work": "BD-WORK-0003",
+    "seq": 43,
+    "label": "活动 43　Neo-Aspect",
+    "source": "SRC-080144"
+  },
+  {
+    "id": "BD-UNIT-3032",
+    "work": "BD-WORK-0003",
+    "seq": 147,
+    "label": "活动 147　Live Beyond!!",
+    "source": "SRC-080148"
+  },
+  {
+    "id": "BD-UNIT-3033",
+    "work": "BD-WORK-0003",
+    "seq": 156,
+    "label": "活动 156　Sprechchor",
+    "source": "SRC-080152"
+  },
+  {
+    "id": "BD-UNIT-3034",
+    "work": "BD-WORK-0003",
+    "seq": 166,
+    "label": "活动 166　１００回生まれ変わっても",
+    "source": "SRC-080156"
+  },
+  {
+    "id": "BD-UNIT-3035",
+    "work": "BD-WORK-0003",
+    "seq": 172,
+    "label": "活动 172　CORUSCATE -DNA-",
+    "source": "SRC-080161"
+  },
+  {
+    "id": "BD-UNIT-3036",
+    "work": "BD-WORK-0003",
+    "seq": 210,
+    "label": "活动 210　ベーカリーの明かりは落ちて",
+    "source": "SRC-080166"
+  },
+  {
+    "id": "BD-UNIT-3037",
+    "work": "BD-WORK-0003",
+    "seq": 237,
+    "label": "活动 237　A step to the WORLD",
+    "source": "SRC-080170"
+  },
+  {
+    "id": "BD-UNIT-3038",
+    "work": "BD-WORK-0003",
+    "seq": 264,
+    "label": "活动 264　白き想い、約束を咲かせて",
+    "source": "SRC-080174"
+  },
+  {
+    "id": "BD-UNIT-3039",
+    "work": "BD-WORK-0003",
+    "seq": 288,
+    "label": "活动 288　Illumination and Shadow",
+    "source": "SRC-080179"
+  },
+  {
+    "id": "BD-UNIT-3040",
+    "work": "BD-WORK-0003",
+    "seq": 352,
+    "label": "活动 352　Stars in my heart",
+    "source": "SRC-080183"
+  },
+  {
+    "id": "BD-UNIT-3041",
+    "work": "BD-WORK-0003",
+    "seq": 64,
+    "label": "活动 64　ふたつ星のアンサンブル",
+    "source": "SRC-080187"
+  },
+  {
+    "id": "BD-UNIT-3042",
+    "work": "BD-WORK-0003",
+    "seq": 69,
+    "label": "活动 69　お休みの日は商店街へ",
+    "source": "SRC-080192"
+  },
+  {
+    "id": "BD-UNIT-3043",
+    "work": "BD-WORK-0003",
+    "seq": 217,
+    "label": "活动 217　Let's start new party!",
+    "source": "SRC-080196"
+  },
+  {
+    "id": "BD-UNIT-3044",
+    "work": "BD-WORK-0003",
+    "seq": 266,
+    "label": "活动 266　サマーバケーションは突然に",
+    "source": "SRC-080203"
+  },
+  {
+    "id": "BD-UNIT-3045",
+    "work": "BD-WORK-0003",
+    "seq": 304,
+    "label": "活动 304　祭囃子、胸高鳴って",
+    "source": "SRC-080207"
+  },
+  {
+    "id": "BD-UNIT-3046",
+    "work": "BD-WORK-0003",
+    "seq": 317,
+    "label": "活动 317　迷い道の先、福来たる",
+    "source": "SRC-080211"
+  },
+  {
+    "id": "BD-UNIT-3047",
+    "work": "BD-WORK-0003",
+    "seq": 350,
+    "label": "活动 350　君が為にベルは鳴る",
+    "source": "SRC-080216"
+  },
+  {
+    "id": "BD-UNIT-3048",
+    "work": "BD-WORK-0003",
+    "seq": 17,
+    "label": "活动 17　儚世に咲く薔薇の名は",
+    "source": "SRC-080220"
+  },
+  {
+    "id": "BD-UNIT-3049",
+    "work": "BD-WORK-0003",
+    "seq": 100,
+    "label": "活动 100　幼き日の面影は今もそばに",
+    "source": "SRC-080224"
+  },
+  {
+    "id": "BD-UNIT-3050",
+    "work": "BD-WORK-0003",
+    "seq": 206,
+    "label": "活动 206　その鐘は夜を知らない",
+    "source": "SRC-080229"
+  },
+  {
+    "id": "BD-UNIT-3051",
+    "work": "BD-WORK-0003",
+    "seq": 327,
+    "label": "活动 327　黎明のスタン・バイ",
+    "source": "SRC-080233"
+  },
+  {
+    "id": "BD-UNIT-5101",
+    "work": "BD-WORK-0041",
+    "seq": 101,
+    "source": "SRC-100016",
+    "label": "millsage · 主线 01 · 街头钢琴第一次合奏"
+  },
+  {
+    "id": "BD-UNIT-5102",
+    "work": "BD-WORK-0041",
+    "seq": 102,
+    "source": "SRC-100018",
+    "label": "millsage · 主线 02 · 两人谈起乐队与家庭约定"
+  },
+  {
+    "id": "BD-UNIT-5103",
+    "work": "BD-WORK-0041",
+    "seq": 103,
+    "source": "SRC-100020",
+    "label": "millsage · 主线 03 · 后台第一次听见奏多死讯"
+  },
+  {
+    "id": "BD-UNIT-5104",
+    "work": "BD-WORK-0041",
+    "seq": 104,
+    "source": "SRC-100022",
+    "label": "millsage · 主线 04 · 茉幌回忆原团怎样扩充"
+  },
+  {
+    "id": "BD-UNIT-5105",
+    "work": "BD-WORK-0041",
+    "seq": 105,
+    "source": "SRC-100024",
+    "label": "millsage · 主线 05 · 三人说明解散决定"
+  },
+  {
+    "id": "BD-UNIT-5106",
+    "work": "BD-WORK-0041",
+    "seq": 106,
+    "source": "SRC-100026",
+    "label": "millsage · 主线 06 · 萤在前台劝阻解散"
+  },
+  {
+    "id": "BD-UNIT-5107",
+    "work": "BD-WORK-0041",
+    "seq": 107,
+    "source": "SRC-100028",
+    "label": "millsage · 主线 07 · 朋花说明键盘支援的局限"
+  },
+  {
+    "id": "BD-UNIT-5108",
+    "work": "BD-WORK-0041",
+    "seq": 108,
+    "source": "SRC-100030",
+    "label": "millsage · 主线 08 · 车库提出通过音乐比一场"
+  },
+  {
+    "id": "BD-UNIT-5109",
+    "work": "BD-WORK-0041",
+    "seq": 109,
+    "source": "SRC-100032",
+    "label": "millsage · 主线 09 · 首次较量使枣动摇"
+  },
+  {
+    "id": "BD-UNIT-5110",
+    "work": "BD-WORK-0041",
+    "seq": 110,
+    "source": "SRC-100034",
+    "label": "millsage · 主线 10 · 枣当面对萤认输"
+  },
+  {
+    "id": "BD-UNIT-5111",
+    "work": "BD-WORK-0041",
+    "seq": 111,
+    "source": "SRC-100036",
+    "label": "millsage · 主线 11 · 重整作曲工作并收到演出邀请"
+  },
+  {
+    "id": "BD-UNIT-5112",
+    "work": "BD-WORK-0041",
+    "seq": 112,
+    "source": "SRC-100038",
+    "label": "millsage · 主线 12 · 萤对茉幌讲出虹色"
+  },
+  {
+    "id": "BD-UNIT-5113",
+    "work": "BD-WORK-0041",
+    "seq": 113,
+    "source": "SRC-100040",
+    "label": "millsage · 主线 13 · 凪发现茉幌还要接作词"
+  },
+  {
+    "id": "BD-UNIT-5114",
+    "work": "BD-WORK-0041",
+    "seq": 114,
+    "source": "SRC-100042",
+    "label": "millsage · 主线 14 · 凪和茉幌谈减负"
+  },
+  {
+    "id": "BD-UNIT-5115",
+    "work": "BD-WORK-0041",
+    "seq": 115,
+    "source": "SRC-100044",
+    "label": "millsage · 主线 15 · 演出前凪确认茉幌状态"
+  },
+  {
+    "id": "BD-UNIT-5116",
+    "work": "BD-WORK-0041",
+    "seq": 116,
+    "source": "SRC-100046",
+    "label": "millsage · 主线 16 · 复团后首演，萤开口接唱"
+  },
+  {
+    "id": "BD-UNIT-5117",
+    "work": "BD-WORK-0041",
+    "seq": 117,
+    "source": "SRC-100048",
+    "label": "millsage · 主线 17 · 演出后茉幌向朋花发问"
+  },
+  {
+    "id": "BD-UNIT-5118",
+    "work": "BD-WORK-0041",
+    "seq": 118,
+    "source": "SRC-100050",
+    "label": "millsage · 主线 18 · 茉幌向凪承认想成为主角"
+  },
+  {
+    "id": "BD-UNIT-5119",
+    "work": "BD-WORK-0041",
+    "seq": 119,
+    "source": "SRC-100052",
+    "label": "millsage · 主线 19 · 宣布挑战彗星 Rising"
+  },
+  {
+    "id": "BD-UNIT-5120",
+    "work": "BD-WORK-0041",
+    "seq": 120,
+    "source": "SRC-100054",
+    "label": "millsage · 主线 20 · 萤私下读奏多的记录"
+  },
+  {
+    "id": "BD-UNIT-5201",
+    "work": "BD-WORK-0041",
+    "seq": 201,
+    "source": "SRC-100056",
+    "label": "家团 · 主线 01 · 心玖看房时选中学生寮"
+  },
+  {
+    "id": "BD-UNIT-5202",
+    "work": "BD-WORK-0041",
+    "seq": 202,
+    "source": "SRC-100058",
+    "label": "家团 · 主线 02 · 等领钥匙时初遇蕾叶"
+  },
+  {
+    "id": "BD-UNIT-5203",
+    "work": "BD-WORK-0041",
+    "seq": 203,
+    "source": "SRC-100060",
+    "label": "家团 · 主线 03 · 蕾叶说明住进寮的条件"
+  },
+  {
+    "id": "BD-UNIT-5204",
+    "work": "BD-WORK-0041",
+    "seq": 204,
+    "source": "SRC-100062",
+    "label": "家团 · 主线 04 · 一顿饭上说出外婆的旧家"
+  },
+  {
+    "id": "BD-UNIT-5205",
+    "work": "BD-WORK-0041",
+    "seq": 205,
+    "source": "SRC-100064",
+    "label": "家团 · 主线 05 · 千樱梨发现心玖会弹吉他"
+  },
+  {
+    "id": "BD-UNIT-5206",
+    "work": "BD-WORK-0041",
+    "seq": 206,
+    "source": "SRC-100066",
+    "label": "家团 · 主线 06 · 寮里照料倒下的宁月"
+  },
+  {
+    "id": "BD-UNIT-5207",
+    "work": "BD-WORK-0041",
+    "seq": 207,
+    "source": "SRC-100068",
+    "label": "家团 · 主线 07 · 蕾叶请鈴木来看 Nest 的定期演出"
+  },
+  {
+    "id": "BD-UNIT-5208",
+    "work": "BD-WORK-0041",
+    "seq": 208,
+    "source": "SRC-100070",
+    "label": "家团 · 主线 08 · 四人各给 Family 一个回答"
+  },
+  {
+    "id": "BD-UNIT-5209",
+    "work": "BD-WORK-0041",
+    "seq": 209,
+    "source": "SRC-100072",
+    "label": "家团 · 主线 09 · 五人首次定期演出"
+  },
+  {
+    "id": "BD-UNIT-5210",
+    "work": "BD-WORK-0041",
+    "seq": 210,
+    "source": "SRC-100074",
+    "label": "家团 · 主线 10 · 蕾叶立下下周卖完票的赌约"
+  },
+  {
+    "id": "BD-UNIT-5211",
+    "work": "BD-WORK-0041",
+    "seq": 211,
+    "source": "SRC-100076",
+    "label": "家团 · 主线 11 · 用商店街特卖帮忙卖票"
+  },
+  {
+    "id": "BD-UNIT-5212",
+    "work": "BD-WORK-0041",
+    "seq": 212,
+    "source": "SRC-100078",
+    "label": "家团 · 主线 12 · 心玖核对日用品余量"
+  },
+  {
+    "id": "BD-UNIT-5213",
+    "work": "BD-WORK-0041",
+    "seq": 213,
+    "source": "SRC-100080",
+    "label": "家团 · 主线 13 · 队友听见心玖悄悄写曲"
+  },
+  {
+    "id": "BD-UNIT-5214",
+    "work": "BD-WORK-0041",
+    "seq": 214,
+    "source": "SRC-100082",
+    "label": "家团 · 主线 14 · 未售罄的演出换来缓期"
+  },
+  {
+    "id": "BD-UNIT-5215",
+    "work": "BD-WORK-0041",
+    "seq": 215,
+    "source": "SRC-100084",
+    "label": "家团 · 主线 15 · 心玖退寮时拒绝继续扮家人"
+  },
+  {
+    "id": "BD-UNIT-5216",
+    "work": "BD-WORK-0041",
+    "seq": 216,
+    "source": "SRC-100086",
+    "label": "家团 · 主线 16 · 宁月播放心玖托付的 demo"
+  },
+  {
+    "id": "BD-UNIT-5217",
+    "work": "BD-WORK-0041",
+    "seq": 217,
+    "source": "SRC-100088",
+    "label": "家团 · 主线 17 · 外婆转述心玖所做的交易"
+  },
+  {
+    "id": "BD-UNIT-5218",
+    "work": "BD-WORK-0041",
+    "seq": 218,
+    "source": "SRC-100090",
+    "label": "家团 · 主线 18 · 蕾叶决定以放手场馆换队友回来"
+  },
+  {
+    "id": "BD-UNIT-5219",
+    "work": "BD-WORK-0041",
+    "seq": 219,
+    "source": "SRC-100092",
+    "label": "家团 · 主线 19 · 心玖请求蕾叶带她回寮"
+  },
+  {
+    "id": "BD-UNIT-5220",
+    "work": "BD-WORK-0041",
+    "seq": 220,
+    "source": "SRC-100094",
+    "label": "家团 · 主线 20 · 场馆转让后心玖提议夺回 Nest"
+  },
+  {
+    "id": "BD-UNIT-5121",
+    "work": "BD-WORK-0041",
+    "seq": 121,
+    "source": "SRC-100096",
+    "label": "millsage另视点 · Another 01 · 萤在海边庆功时推掉奖励"
+  },
+  {
+    "id": "BD-UNIT-5122",
+    "work": "BD-WORK-0041",
+    "seq": 122,
+    "source": "SRC-100098",
+    "label": "millsage另视点 · Another 02 · 枣在屋顶仍护着自己的吉他"
+  },
+  {
+    "id": "BD-UNIT-5123",
+    "work": "BD-WORK-0041",
+    "seq": 123,
+    "source": "SRC-100100",
+    "label": "millsage另视点 · Another 03 · 茉幌说参赛也为了自己"
+  },
+  {
+    "id": "BD-UNIT-5124",
+    "work": "BD-WORK-0041",
+    "seq": 124,
+    "source": "SRC-100102",
+    "label": "millsage另视点 · Another 04 · 茉幌翻回奏多的旧词"
+  },
+  {
+    "id": "BD-UNIT-5125",
+    "work": "BD-WORK-0041",
+    "seq": 125,
+    "source": "SRC-100104",
+    "label": "millsage另视点 · Another 05 · 朋花当面给萤和茉幌道歉"
+  },
+  {
+    "id": "BD-UNIT-5221",
+    "work": "BD-WORK-0041",
+    "seq": 221,
+    "source": "SRC-100106",
+    "label": "家团另视点 · Another 01 · 外婆临行前告诉蕾叶可以分担难过"
+  },
+  {
+    "id": "BD-UNIT-5222",
+    "work": "BD-WORK-0041",
+    "seq": 222,
+    "source": "SRC-100108",
+    "label": "家团另视点 · Another 02 · 心玖回复母亲的追问"
+  },
+  {
+    "id": "BD-UNIT-5223",
+    "work": "BD-WORK-0041",
+    "seq": 223,
+    "source": "SRC-100110",
+    "label": "家团另视点 · Another 03 · 蓬咲在演出当日用漫画缓解紧张"
+  },
+  {
+    "id": "BD-UNIT-5224",
+    "work": "BD-WORK-0041",
+    "seq": 224,
+    "source": "SRC-100112",
+    "label": "家团另视点 · Another 04 · 心玖肯定千樱梨照料寮友"
+  },
+  {
+    "id": "BD-UNIT-5225",
+    "work": "BD-WORK-0041",
+    "seq": 225,
+    "source": "SRC-100114",
+    "label": "家团另视点 · Another 05 · 宁月第一次学寮里清扫"
+  },
+  {
+    "id": "BD-UNIT-5001",
+    "work": "BD-WORK-0041",
+    "seq": 301,
+    "source": "SRC-100116",
+    "label": "MyGO续篇 · Extra 21 · 爱音在 RiNG 宣布 111 日纪念"
+  },
+  {
+    "id": "BD-UNIT-5002",
+    "work": "BD-WORK-0041",
+    "seq": 302,
+    "source": "SRC-100118",
+    "label": "MyGO续篇 · Extra 22 · 由狗叫谐音决定纪念日"
+  },
+  {
+    "id": "BD-UNIT-5003",
+    "work": "BD-WORK-0041",
+    "seq": 303,
+    "source": "SRC-100120",
+    "label": "MyGO续篇 · Extra 23 · 派对计划落空后改去家庭餐厅"
+  },
+  {
+    "id": "BD-UNIT-5011",
+    "work": "BD-WORK-0041",
+    "seq": 311,
+    "source": "SRC-100122",
+    "label": "Ave续篇 · Extra 21 · 祥子开会提议宾客戴面具"
+  },
+  {
+    "id": "BD-UNIT-5012",
+    "work": "BD-WORK-0041",
+    "seq": 312,
+    "source": "SRC-100124",
+    "label": "Ave续篇 · Extra 22 · 客轮上无名少女与祥子跳舞"
+  },
+  {
+    "id": "BD-UNIT-5013",
+    "work": "BD-WORK-0041",
+    "seq": 313,
+    "source": "SRC-100126",
+    "label": "Ave续篇 · Extra 23 · 祥子识破幻象，演出后再面对丰川"
+  },
+  {
+    "id": "BD-UNIT-5021",
+    "work": "BD-WORK-0041",
+    "seq": 321,
+    "source": "SRC-100128",
+    "label": "梦限大续篇 · Extra 21 · 律带队去休整远足"
+  },
+  {
+    "id": "BD-UNIT-5022",
+    "work": "BD-WORK-0041",
+    "seq": 322,
+    "source": "SRC-100130",
+    "label": "梦限大续篇 · Extra 22 · 水族馆的鱼与午饭"
+  },
+  {
+    "id": "BD-UNIT-5023",
+    "work": "BD-WORK-0041",
+    "seq": 323,
+    "source": "SRC-100132",
+    "label": "梦限大续篇 · Extra 23 · 从观览车讨论体能与曲单"
+  },
+  {
+    "id": "BD-UNIT-5401",
+    "work": "BD-WORK-0041",
+    "seq": 401,
+    "source": "SRC-100134",
+    "label": "活动 · 活动选段 01 · 由乃在 VR Floor 交巡演曲"
+  },
+  {
+    "id": "BD-UNIT-5402",
+    "work": "BD-WORK-0041",
+    "seq": 402,
+    "source": "SRC-100136",
+    "label": "活动 · 活动选段 02 · 凪回忆姐姐停打篮球"
+  },
+  {
+    "id": "BD-UNIT-5403",
+    "work": "BD-WORK-0041",
+    "seq": 403,
+    "source": "SRC-100138",
+    "label": "活动 · 活动选段 03 · 宁月跟蓬咲和千樱梨逛电器店"
+  },
+  {
+    "id": "BD-UNIT-5404",
+    "work": "BD-WORK-0041",
+    "seq": 404,
+    "source": "SRC-100140",
+    "label": "活动 · 活动选段 04 · 宁月讲母亲怎样规定答案"
+  },
+  {
+    "id": "BD-UNIT-5405",
+    "work": "BD-WORK-0041",
+    "seq": 405,
+    "source": "SRC-100142",
+    "label": "活动 · 活动选段 05 · 蓬咲讲漫画与外出困难"
+  },
+  {
+    "id": "BD-UNIT-5406",
+    "work": "BD-WORK-0041",
+    "seq": 406,
+    "source": "SRC-100144",
+    "label": "活动 · 活动选段 06 · 仮面舞会写出多重面貌的姬君"
+  },
+  {
+    "id": "BD-UNIT-5407",
+    "work": "BD-WORK-0041",
+    "seq": 407,
+    "source": "SRC-100146",
+    "label": "活动 · 活动选段 07 · 祥子在剧场向睦道谢"
+  },
+  {
+    "id": "BD-UNIT-5408",
+    "work": "BD-WORK-0041",
+    "seq": 408,
+    "source": "SRC-100148",
+    "label": "活动 · 活动选段 08 · 都子向律说出丸君的来源"
+  },
+  {
+    "id": "BD-UNIT-5409",
+    "work": "BD-WORK-0041",
+    "seq": 409,
+    "source": "SRC-100150",
+    "label": "活动 · 活动选段 09 · 朋花回想自己如何确信奏多的光"
+  },
+  {
+    "id": "BD-UNIT-5410",
+    "work": "BD-WORK-0041",
+    "seq": 410,
+    "source": "SRC-100152",
+    "label": "活动 · 活动选段 10 · millsage 确认通过彗星 Rising 一次审查"
+  },
+  {
+    "id": "BD-UNIT-5411",
+    "work": "BD-WORK-0041",
+    "seq": 411,
+    "source": "SRC-100154",
+    "label": "活动 · 活动选段 11 · 灯用自己的感受写成圣诞歌"
+  },
+  {
+    "id": "BD-UNIT-5412",
+    "work": "BD-WORK-0041",
+    "seq": 412,
+    "source": "SRC-100156",
+    "label": "活动 · 活动选段 12 · 千樱梨因为一句夸奖要停鼓"
+  },
+  {
+    "id": "BD-UNIT-5413",
+    "work": "BD-WORK-0041",
+    "seq": 413,
+    "source": "SRC-100158",
+    "label": "活动 · 活动选段 13 · 千樱梨讲父母与她的落差"
+  },
+  {
+    "id": "BD-UNIT-5414",
+    "work": "BD-WORK-0041",
+    "seq": 414,
+    "source": "SRC-100160",
+    "label": "活动 · 活动选段 14 · 千樱梨恢复负责家团鼓组"
+  },
+  {
+    "id": "BD-UNIT-2001",
+    "work": "BD-WORK-0011",
+    "seq": 1,
+    "label": "第1话　出会っちゃった！",
+    "source": "SRC-070003"
+  },
+  {
+    "id": "BD-UNIT-2002",
+    "work": "BD-WORK-0011",
+    "seq": 2,
+    "label": "第2话　やっちゃった！",
+    "source": "SRC-070008"
+  },
+  {
+    "id": "BD-UNIT-2003",
+    "work": "BD-WORK-0011",
+    "seq": 3,
+    "label": "第3话　逃げちゃった！",
+    "source": "SRC-070013"
+  },
+  {
+    "id": "BD-UNIT-2004",
+    "work": "BD-WORK-0011",
+    "seq": 4,
+    "label": "第4话　怒っちゃった！",
+    "source": "SRC-070018"
+  },
+  {
+    "id": "BD-UNIT-2005",
+    "work": "BD-WORK-0011",
+    "seq": 5,
+    "label": "第5话　ドキドキしちゃった！",
+    "source": "SRC-070023"
+  },
+  {
+    "id": "BD-UNIT-2006",
+    "work": "BD-WORK-0011",
+    "seq": 6,
+    "label": "第6话　作っちゃった！",
+    "source": "SRC-070028"
+  },
+  {
+    "id": "BD-UNIT-2007",
+    "work": "BD-WORK-0011",
+    "seq": 7,
+    "label": "第7话　ケンカしちゃった！",
+    "source": "SRC-070033"
+  },
+  {
+    "id": "BD-UNIT-2008",
+    "work": "BD-WORK-0011",
+    "seq": 8,
+    "label": "第8话　走っちゃった！",
+    "source": "SRC-070039"
+  },
+  {
+    "id": "BD-UNIT-2009",
+    "work": "BD-WORK-0011",
+    "seq": 9,
+    "label": "第9话　バイトしちゃった！",
+    "source": "SRC-070044"
+  },
+  {
+    "id": "BD-UNIT-2010",
+    "work": "BD-WORK-0011",
+    "seq": 10,
+    "label": "第10话　驚いちゃった！",
+    "source": "SRC-070049"
+  },
+  {
+    "id": "BD-UNIT-2011",
+    "work": "BD-WORK-0011",
+    "seq": 11,
+    "label": "第11话　歌えなくなっちゃった",
+    "source": "SRC-070056"
+  },
+  {
+    "id": "BD-UNIT-2012",
+    "work": "BD-WORK-0011",
+    "seq": 12,
+    "label": "第12话　キラキラしちゃった！？",
+    "source": "SRC-070061"
+  },
+  {
+    "id": "BD-UNIT-2013",
+    "work": "BD-WORK-0011",
+    "seq": 13,
+    "label": "第13话　歌っちゃった！",
+    "source": "SRC-070066"
+  },
+  {
+    "id": "BD-UNIT-2014",
+    "work": "BD-WORK-0011",
+    "seq": 14,
+    "label": "OVA　遊んじゃった！",
+    "source": "SRC-070072"
+  },
+  {
+    "id": "BD-UNIT-2015",
+    "work": "BD-WORK-0012",
+    "seq": 1,
+    "label": "第1话　Happy Party!",
+    "source": "SRC-070078"
+  },
+  {
+    "id": "BD-UNIT-2016",
+    "work": "BD-WORK-0012",
+    "seq": 2,
+    "label": "第2话　黒き咆哮",
+    "source": "SRC-070084"
+  },
+  {
+    "id": "BD-UNIT-2017",
+    "work": "BD-WORK-0012",
+    "seq": 3,
+    "label": "第3话　Sing Girls",
+    "source": "SRC-070090"
+  },
+  {
+    "id": "BD-UNIT-2018",
+    "work": "BD-WORK-0012",
+    "seq": 4,
+    "label": "第4话　ゴーカ！ごーかい！？のっびのびワールド！",
+    "source": "SRC-070096"
+  },
+  {
+    "id": "BD-UNIT-2019",
+    "work": "BD-WORK-0012",
+    "seq": 5,
+    "label": "第5话　雨のRing-Dong-Dance",
+    "source": "SRC-070101"
+  },
+  {
+    "id": "BD-UNIT-2020",
+    "work": "BD-WORK-0012",
+    "seq": 6,
+    "label": "第6话　You Only Live Once",
+    "source": "SRC-070107"
+  },
+  {
+    "id": "BD-UNIT-2021",
+    "work": "BD-WORK-0012",
+    "seq": 7,
+    "label": "第7话　ナカナ イナ カナイ",
+    "source": "SRC-070112"
+  },
+  {
+    "id": "BD-UNIT-2022",
+    "work": "BD-WORK-0012",
+    "seq": 8,
+    "label": "第8话　ひとりじゃないんだから",
+    "source": "SRC-070117"
+  },
+  {
+    "id": "BD-UNIT-2023",
+    "work": "BD-WORK-0012",
+    "seq": 9,
+    "label": "第9话　スクールフェスティバルシンフォニー",
+    "source": "SRC-070123"
+  },
+  {
+    "id": "BD-UNIT-2024",
+    "work": "BD-WORK-0012",
+    "seq": 10,
+    "label": "第10话　R・I・O・T",
+    "source": "SRC-070129"
+  },
+  {
+    "id": "BD-UNIT-2025",
+    "work": "BD-WORK-0012",
+    "seq": 11,
+    "label": "第11话　ホシノナミダ",
+    "source": "SRC-070135"
+  },
+  {
+    "id": "BD-UNIT-2026",
+    "work": "BD-WORK-0012",
+    "seq": 12,
+    "label": "第12话　Returns",
+    "source": "SRC-070142"
+  },
+  {
+    "id": "BD-UNIT-2027",
+    "work": "BD-WORK-0012",
+    "seq": 13,
+    "label": "第13话　キズナミュージック♪",
+    "source": "SRC-070148"
+  },
+  {
+    "id": "BD-UNIT-2028",
+    "work": "BD-WORK-0013",
+    "seq": 1,
+    "label": "第1话　最高の夢――ですよね！",
+    "source": "SRC-070154"
+  },
+  {
+    "id": "BD-UNIT-2029",
+    "work": "BD-WORK-0013",
+    "seq": 2,
+    "label": "第2话　おびえてるじゃない",
+    "source": "SRC-070160"
+  },
+  {
+    "id": "BD-UNIT-2030",
+    "work": "BD-WORK-0013",
+    "seq": 3,
+    "label": "第3话　帰らん！",
+    "source": "SRC-070166"
+  },
+  {
+    "id": "BD-UNIT-2031",
+    "work": "BD-WORK-0013",
+    "seq": 4,
+    "label": "第4话　タコさんウィンナーだぎゃあ",
+    "source": "SRC-070172"
+  },
+  {
+    "id": "BD-UNIT-2032",
+    "work": "BD-WORK-0013",
+    "seq": 5,
+    "label": "第5话　ポピブイ！",
+    "source": "SRC-070178"
+  },
+  {
+    "id": "BD-UNIT-2033",
+    "work": "BD-WORK-0013",
+    "seq": 6,
+    "label": "第6话　This is it.",
+    "source": "SRC-070185"
+  },
+  {
+    "id": "BD-UNIT-2034",
+    "work": "BD-WORK-0013",
+    "seq": 7,
+    "label": "第7话　音に残しておきたくて",
+    "source": "SRC-070192"
+  },
+  {
+    "id": "BD-UNIT-2035",
+    "work": "BD-WORK-0013",
+    "seq": 8,
+    "label": "第8话　のんびりしていてよいのでしょうか",
+    "source": "SRC-070198"
+  },
+  {
+    "id": "BD-UNIT-2036",
+    "work": "BD-WORK-0013",
+    "seq": 9,
+    "label": "第9话　いくぞポピパ",
+    "source": "SRC-070205"
+  },
+  {
+    "id": "BD-UNIT-2037",
+    "work": "BD-WORK-0013",
+    "seq": 10,
+    "label": "第10话　ボーカルは……星……",
+    "source": "SRC-070213"
+  },
+  {
+    "id": "BD-UNIT-2038",
+    "work": "BD-WORK-0013",
+    "seq": 11,
+    "label": "第11话　パレオはもういません",
+    "source": "SRC-070222"
+  },
+  {
+    "id": "BD-UNIT-2039",
+    "work": "BD-WORK-0013",
+    "seq": 12,
+    "label": "第12话　ポピパさんと共演やーーーーーーーーーーーーーー！",
+    "source": "SRC-070230"
+  },
+  {
+    "id": "BD-UNIT-2040",
+    "work": "BD-WORK-0013",
+    "seq": 13,
+    "label": "第13话　これが……これこそが、大ガールズバンド時代や！",
+    "source": "SRC-070237"
+  },
+  {
+    "id": "BD-UNIT-2041",
+    "work": "BD-WORK-0014",
+    "seq": 1,
+    "label": "Episode of Roselia I：约定",
+    "source": "SRC-070243"
+  },
+  {
+    "id": "BD-UNIT-2042",
+    "work": "BD-WORK-0015",
+    "seq": 1,
+    "label": "Episode of Roselia II：Song I am.",
+    "source": "SRC-070249"
+  },
+  {
+    "id": "BD-UNIT-2043",
+    "work": "BD-WORK-0016",
+    "seq": 1,
+    "label": "Poppin’Dream!",
+    "source": "SRC-070255"
+  },
+  {
+    "id": "BD-UNIT-4001",
+    "work": "BD-WORK-0031",
+    "seq": 1,
+    "label": "第1话",
+    "source": "SRC-090001"
+  },
+  {
+    "id": "BD-UNIT-4002",
+    "work": "BD-WORK-0031",
+    "seq": 2,
+    "label": "第2话",
+    "source": "SRC-090012"
+  },
+  {
+    "id": "BD-UNIT-4003",
+    "work": "BD-WORK-0031",
+    "seq": 3,
+    "label": "第3话",
+    "source": "SRC-090025"
+  },
+  {
+    "id": "BD-UNIT-4004",
+    "work": "BD-WORK-0031",
+    "seq": 4,
+    "label": "第4话",
+    "source": "SRC-090040"
+  },
+  {
+    "id": "BD-UNIT-4005",
+    "work": "BD-WORK-0031",
+    "seq": 5,
+    "label": "第5话",
+    "source": "SRC-090051"
+  },
+  {
+    "id": "BD-UNIT-4006",
+    "work": "BD-WORK-0031",
+    "seq": 6,
+    "label": "第6话",
+    "source": "SRC-090064"
+  },
+  {
+    "id": "BD-UNIT-4007",
+    "work": "BD-WORK-0031",
+    "seq": 7,
+    "label": "第7话",
+    "source": "SRC-090079"
+  },
+  {
+    "id": "BD-UNIT-4008",
+    "work": "BD-WORK-0031",
+    "seq": 8,
+    "label": "第8话",
+    "source": "SRC-090092"
+  },
+  {
+    "id": "BD-UNIT-4009",
+    "work": "BD-WORK-0031",
+    "seq": 9,
+    "label": "第9话",
+    "source": "SRC-090104"
+  },
+  {
+    "id": "BD-UNIT-4010",
+    "work": "BD-WORK-0031",
+    "seq": 10,
+    "label": "第10话",
+    "source": "SRC-090118"
+  },
+  {
+    "id": "BD-UNIT-4011",
+    "work": "BD-WORK-0031",
+    "seq": 11,
+    "label": "第11话",
+    "source": "SRC-090132"
+  },
+  {
+    "id": "BD-UNIT-4012",
+    "work": "BD-WORK-0031",
+    "seq": 12,
+    "label": "第12话",
+    "source": "SRC-090149"
+  },
+  {
+    "id": "BD-UNIT-4013",
+    "work": "BD-WORK-0031",
+    "seq": 13,
+    "label": "第13话",
+    "source": "SRC-090161"
+  },
+  {
+    "id": "GBC-UNIT-1002",
+    "work": "GBC-WORK-0001",
+    "seq": 2,
+    "label": "第2话",
+    "source": "SRC-050052"
+  },
+  {
+    "id": "GBC-UNIT-1003",
+    "work": "GBC-WORK-0001",
+    "seq": 3,
+    "label": "第3话",
+    "source": "SRC-050059"
+  },
+  {
+    "id": "GBC-UNIT-1004",
+    "work": "GBC-WORK-0001",
+    "seq": 4,
+    "label": "第4话",
+    "source": "SRC-050066"
+  },
+  {
+    "id": "GBC-UNIT-1005",
+    "work": "GBC-WORK-0001",
+    "seq": 5,
+    "label": "第5话",
+    "source": "SRC-050073"
+  },
+  {
+    "id": "GBC-UNIT-1006",
+    "work": "GBC-WORK-0001",
+    "seq": 6,
+    "label": "第6话",
+    "source": "SRC-050079"
+  },
+  {
+    "id": "GBC-UNIT-1007",
+    "work": "GBC-WORK-0001",
+    "seq": 7,
+    "label": "第7话",
+    "source": "SRC-050085"
+  },
+  {
+    "id": "GBC-UNIT-1008",
+    "work": "GBC-WORK-0001",
+    "seq": 8,
+    "label": "第8话",
+    "source": "SRC-050094"
+  },
+  {
+    "id": "GBC-UNIT-1009",
+    "work": "GBC-WORK-0001",
+    "seq": 9,
+    "label": "第9话",
+    "source": "SRC-050104"
+  },
+  {
+    "id": "GBC-UNIT-1010",
+    "work": "GBC-WORK-0001",
+    "seq": 10,
+    "label": "第10话",
+    "source": "SRC-050111"
+  },
+  {
+    "id": "GBC-UNIT-1011",
+    "work": "GBC-WORK-0001",
+    "seq": 11,
+    "label": "第11话",
+    "source": "SRC-050123"
+  },
+  {
+    "id": "GBC-UNIT-1012",
+    "work": "GBC-WORK-0001",
+    "seq": 12,
+    "label": "第12话",
+    "source": "SRC-050131"
+  },
+  {
+    "id": "GBC-UNIT-1013",
+    "work": "GBC-WORK-0001",
+    "seq": 13,
+    "label": "第13话",
+    "source": "SRC-050138"
+  },
+  {
+    "id": "GBC-UNIT-3001",
+    "work": "GBC-WORK-0003",
+    "seq": 1,
+    "label": "前篇公开场景",
+    "source": "SRC-050150"
+  },
+  {
+    "id": "GBC-UNIT-3002",
+    "work": "GBC-WORK-0004",
+    "seq": 1,
+    "label": "后篇公开场景",
+    "source": "SRC-050151"
+  },
+  {
+    "id": "GBC-UNIT-3003",
+    "work": "GBC-WORK-0005",
+    "seq": 1,
+    "label": "公映前官方故事简介",
+    "source": "SRC-050152"
+  },
+  {
+    "id": "KON-UNIT-1001",
+    "work": "KON-WORK-0001",
+    "seq": 2,
+    "label": "第2话 乐器！",
+    "source": "SRC-040005"
+  },
+  {
+    "id": "KON-UNIT-1002",
+    "work": "KON-WORK-0001",
+    "seq": 3,
+    "label": "第3话 特训！",
+    "source": "SRC-040009"
+  },
+  {
+    "id": "KON-UNIT-1003",
+    "work": "KON-WORK-0001",
+    "seq": 4,
+    "label": "第4话 合宿！",
+    "source": "SRC-040012"
+  },
+  {
+    "id": "KON-UNIT-1004",
+    "work": "KON-WORK-0001",
+    "seq": 5,
+    "label": "第5话 顾问！",
+    "source": "SRC-040015"
+  },
+  {
+    "id": "KON-UNIT-1005",
+    "work": "KON-WORK-0001",
+    "seq": 6,
+    "label": "第6话 学园祭！",
+    "source": "SRC-040019"
+  },
+  {
+    "id": "KON-UNIT-1006",
+    "work": "KON-WORK-0001",
+    "seq": 7,
+    "label": "第7话 圣诞节！",
+    "source": "SRC-040023"
+  },
+  {
+    "id": "KON-UNIT-1007",
+    "work": "KON-WORK-0001",
+    "seq": 8,
+    "label": "第8话 新生欢迎会！",
+    "source": "SRC-040026"
+  },
+  {
+    "id": "KON-UNIT-1008",
+    "work": "KON-WORK-0001",
+    "seq": 9,
+    "label": "第9话 新部员！",
+    "source": "SRC-040030"
+  },
+  {
+    "id": "KON-UNIT-1009",
+    "work": "KON-WORK-0001",
+    "seq": 10,
+    "label": "第10话 又合宿！",
+    "source": "SRC-040033"
+  },
+  {
+    "id": "KON-UNIT-1010",
+    "work": "KON-WORK-0001",
+    "seq": 11,
+    "label": "第11话 危机！",
+    "source": "SRC-040037"
+  },
+  {
+    "id": "KON-UNIT-1011",
+    "work": "KON-WORK-0001",
+    "seq": 12,
+    "label": "第12话 轻音！",
+    "source": "SRC-040042"
+  },
+  {
+    "id": "KON-UNIT-1012",
+    "work": "KON-WORK-0001",
+    "seq": 13,
+    "label": "第13话 冬日！",
+    "source": "SRC-040046"
+  },
+  {
+    "id": "KON-UNIT-1013",
+    "work": "KON-WORK-0001",
+    "seq": 14,
+    "label": "第14话 Live House 演出！",
+    "source": "SRC-040049"
+  },
+  {
+    "id": "KON-UNIT-1014",
+    "work": "KON-WORK-0002",
+    "seq": 1,
+    "label": "第1话 高三！",
+    "source": "SRC-040053"
+  },
+  {
+    "id": "KON-UNIT-1015",
+    "work": "KON-WORK-0002",
+    "seq": 2,
+    "label": "第2话 整理！",
+    "source": "SRC-040056"
+  },
+  {
+    "id": "KON-UNIT-1016",
+    "work": "KON-WORK-0002",
+    "seq": 3,
+    "label": "第3话 鼓手！",
+    "source": "SRC-040059"
+  },
+  {
+    "id": "KON-UNIT-1017",
+    "work": "KON-WORK-0002",
+    "seq": 4,
+    "label": "第4话 修学旅行！",
+    "source": "SRC-040062"
+  },
+  {
+    "id": "KON-UNIT-1018",
+    "work": "KON-WORK-0002",
+    "seq": 5,
+    "label": "第5话 看家！",
+    "source": "SRC-040066"
+  },
+  {
+    "id": "KON-UNIT-1019",
+    "work": "KON-WORK-0002",
+    "seq": 6,
+    "label": "第6话 梅雨！",
+    "source": "SRC-040071"
+  },
+  {
+    "id": "KON-UNIT-1020",
+    "work": "KON-WORK-0002",
+    "seq": 7,
+    "label": "第7话 茶会！",
+    "source": "SRC-040074"
+  },
+  {
+    "id": "KON-UNIT-1021",
+    "work": "KON-WORK-0002",
+    "seq": 8,
+    "label": "第8话 升学与出路！",
+    "source": "SRC-040078"
+  },
+  {
+    "id": "KON-UNIT-1022",
+    "work": "KON-WORK-0002",
+    "seq": 9,
+    "label": "第9话 期末考试！",
+    "source": "SRC-040082"
+  },
+  {
+    "id": "KON-UNIT-1023",
+    "work": "KON-WORK-0002",
+    "seq": 10,
+    "label": "第10话 老师！",
+    "source": "SRC-040085"
+  },
+  {
+    "id": "KON-UNIT-1024",
+    "work": "KON-WORK-0002",
+    "seq": 11,
+    "label": "第11话 好热！",
+    "source": "SRC-040088"
+  },
+  {
+    "id": "KON-UNIT-1025",
+    "work": "KON-WORK-0002",
+    "seq": 12,
+    "label": "第12话 夏季音乐节！",
+    "source": "SRC-040091"
+  },
+  {
+    "id": "KON-UNIT-1026",
+    "work": "KON-WORK-0002",
+    "seq": 13,
+    "label": "第13话 夏末问候！",
+    "source": "SRC-040094"
+  },
+  {
+    "id": "KON-UNIT-1027",
+    "work": "KON-WORK-0002",
+    "seq": 14,
+    "label": "第14话 暑期补习！",
+    "source": "SRC-040098"
+  },
+  {
+    "id": "KON-UNIT-1028",
+    "work": "KON-WORK-0002",
+    "seq": 15,
+    "label": "第15话 马拉松大会！",
+    "source": "SRC-040102"
+  },
+  {
+    "id": "KON-UNIT-1029",
+    "work": "KON-WORK-0002",
+    "seq": 16,
+    "label": "第16话 学姐！",
+    "source": "SRC-040106"
+  },
+  {
+    "id": "KON-UNIT-1030",
+    "work": "KON-WORK-0002",
+    "seq": 17,
+    "label": "第17话 没有部室！",
+    "source": "SRC-040110"
+  },
+  {
+    "id": "KON-UNIT-1031",
+    "work": "KON-WORK-0002",
+    "seq": 18,
+    "label": "第18话 主角！",
+    "source": "SRC-040114"
+  },
+  {
+    "id": "KON-UNIT-1032",
+    "work": "KON-WORK-0002",
+    "seq": 19,
+    "label": "第19话 罗密欧与朱丽叶！",
+    "source": "SRC-040118"
+  },
+  {
+    "id": "KON-UNIT-1033",
+    "work": "KON-WORK-0002",
+    "seq": 20,
+    "label": "第20话 又一次学园祭！",
+    "source": "SRC-040122"
+  },
+  {
+    "id": "KON-UNIT-1034",
+    "work": "KON-WORK-0002",
+    "seq": 21,
+    "label": "第21话 毕业纪念册！",
+    "source": "SRC-040125"
+  },
+  {
+    "id": "KON-UNIT-1035",
+    "work": "KON-WORK-0002",
+    "seq": 22,
+    "label": "第22话 入学考试！",
+    "source": "SRC-040128"
+  },
+  {
+    "id": "KON-UNIT-1036",
+    "work": "KON-WORK-0002",
+    "seq": 23,
+    "label": "第23话 放学后！",
+    "source": "SRC-040133"
+  },
+  {
+    "id": "KON-UNIT-1037",
+    "work": "KON-WORK-0002",
+    "seq": 24,
+    "label": "第24话 毕业典礼！",
+    "source": "SRC-040136"
+  },
+  {
+    "id": "KON-UNIT-1038",
+    "work": "KON-WORK-0002",
+    "seq": 25,
+    "label": "第25话 企划会议！",
+    "source": "SRC-040140"
+  },
+  {
+    "id": "KON-UNIT-1039",
+    "work": "KON-WORK-0002",
+    "seq": 26,
+    "label": "第26话 拜访！",
+    "source": "SRC-040143"
+  },
+  {
+    "id": "KON-UNIT-1040",
+    "work": "KON-WORK-0002",
+    "seq": 27,
+    "label": "第27话 计划！",
+    "source": "SRC-040146"
+  },
+  {
+    "id": "KON-UNIT-1041",
+    "work": "KON-WORK-0003",
+    "seq": 1,
+    "label": "第1段 梓推开部室门，听见前辈在吵架",
+    "source": "SRC-040150"
+  },
+  {
+    "id": "KON-UNIT-1042",
+    "work": "KON-WORK-0003",
+    "seq": 2,
+    "label": "第2段 唯想做一次像样的前辈",
+    "source": "SRC-040152"
+  },
+  {
+    "id": "KON-UNIT-1043",
+    "work": "KON-WORK-0003",
+    "seq": 3,
+    "label": "第3段 伦敦是怎么选出来的",
+    "source": "SRC-040155"
+  },
+  {
+    "id": "KON-UNIT-1044",
+    "work": "KON-WORK-0003",
+    "seq": 4,
+    "label": "第4段 写歌的主意来自一把没带走的吉他",
+    "source": "SRC-040160"
+  },
+  {
+    "id": "KON-UNIT-1045",
+    "work": "KON-WORK-0003",
+    "seq": 5,
+    "label": "第5段 从飞机上的笔记本到走错的旅馆",
+    "source": "SRC-040163"
+  },
+  {
+    "id": "KON-UNIT-1046",
+    "work": "KON-WORK-0003",
+    "seq": 6,
+    "label": "第6段 想吃一顿寿司，先被请上了台",
+    "source": "SRC-040166"
+  },
+  {
+    "id": "KON-UNIT-1047",
+    "work": "KON-WORK-0003",
+    "seq": 7,
+    "label": "第7段 梓看见了半个秘密",
+    "source": "SRC-040169"
+  },
+  {
+    "id": "KON-UNIT-1048",
+    "work": "KON-WORK-0003",
+    "seq": 8,
+    "label": "第8段 第二场邀约，这次是指名要她们",
+    "source": "SRC-040171"
+  },
+  {
+    "id": "KON-UNIT-1049",
+    "work": "KON-WORK-0003",
+    "seq": 9,
+    "label": "第9段 赶飞机的车上，礼物终于有了方向",
+    "source": "SRC-040174"
+  },
+  {
+    "id": "KON-UNIT-1050",
+    "work": "KON-WORK-0003",
+    "seq": 10,
+    "label": "第10段 三年二班的课桌被拼成了舞台",
+    "source": "SRC-040176"
+  },
+  {
+    "id": "KON-UNIT-1051",
+    "work": "KON-WORK-0003",
+    "seq": 11,
+    "label": "第11段 练了那么久，到毕业当天还差一点",
+    "source": "SRC-040179"
+  },
+  {
+    "id": "KON-UNIT-1052",
+    "work": "KON-WORK-0003",
+    "seq": 12,
+    "label": "第12段 天台、信和部室里的听众",
+    "source": "SRC-040183"
+  }
+]

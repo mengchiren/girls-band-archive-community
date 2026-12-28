@@ -1,0 +1,25 @@
+name: 资料补充
+description: 提交新场景、歌曲、人物或官方链接
+title: "【资料补充】"
+body:
+  - type: markdown
+    attributes:
+      value: "请避免在标题剧透。问题将公开显示，请勿提交凭证、隐私或未授权的媒体文件。"
+  - type: textarea
+    id: field1
+    attributes:
+      label: "作品与具体版本"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "希望新增的内容"
+    validations:
+      required: true
+  - type: textarea
+    id: field3
+    attributes:
+      label: "可复查的来源与定位"
+    validations:
+      required: true

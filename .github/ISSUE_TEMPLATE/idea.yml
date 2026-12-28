@@ -1,0 +1,19 @@
+name: 功能建议
+description: 描述新的使用需求或体验改进
+title: "【功能建议】"
+body:
+  - type: markdown
+    attributes:
+      value: "请避免在标题剧透。问题将公开显示，请勿提交凭证、隐私或未授权的媒体文件。"
+  - type: textarea
+    id: field1
+    attributes:
+      label: "你正在尝试完成什么"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "建议怎样改善"
+    validations:
+      required: true

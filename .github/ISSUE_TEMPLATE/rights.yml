@@ -1,0 +1,19 @@
+name: 权利反馈
+description: 请求更正署名、移除链接或处理内容归属
+title: "【权利反馈】"
+body:
+  - type: markdown
+    attributes:
+      value: "请避免在标题剧透。问题将公开显示，请勿提交凭证、隐私或未授权的媒体文件。"
+  - type: textarea
+    id: field1
+    attributes:
+      label: "涉及的公开页面和编号"
+    validations:
+      required: true
+  - type: textarea
+    id: field2
+    attributes:
+      label: "请求与公开可查的依据"
+    validations:
+      required: true
