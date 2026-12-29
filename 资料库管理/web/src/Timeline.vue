@@ -40,7 +40,7 @@ function toggle(id){expanded.value=expanded.value.includes(id)?expanded.value.fi
 <template>
 <div class="heading"><div><h1>剧情时间线</h1></div><span class="count">{{list.length}} 个场景</span></div>
 <div v-if="!event" class="controls flow">
-  <label class="field"><Search :size="18"/><input v-model="q" type="search" placeholder="场景、歌曲、乐队或地点" aria-label="检索剧情"></label>
+  <label class="field"><Search :size="18"/><input v-model="q" type="search" name="scene" autocomplete="off" spellcheck="false" placeholder="场景、歌曲、乐队或地点…" aria-label="检索剧情"></label>
   <select aria-label="世界" v-model="world"><option value="">全部世界</option><option v-for="w in lib.worlds" :value="w.id" :key="w.id">{{w.name}}</option></select>
   <select aria-label="作品" v-model="work">
     <option value="">全部作品</option>
@@ -54,20 +54,21 @@ function toggle(id){expanded.value=expanded.value.includes(id)?expanded.value.fi
 </div>
 <div v-if="!event&&songs.length" class="chips"><a v-for="id in songs" :key="id" :href="routeTo('music',{q:entityName(id),world:id.split('-')[0]})">曲库 · {{entityName(id)}} <ArrowRight :size="15"/></a></div>
 <div class="subbar" v-if="!event">
-  <div class="switch"><button :class="{active:order==='watch'}" @click="order='watch'">观看顺序</button><button :class="{active:order==='story'}" @click="order='story'">故事顺序</button></div>
+  <div class="switch" role="group" aria-label="场景排序"><button :class="{active:order==='watch'}" :aria-pressed="order==='watch'" @click="order='watch'">观看顺序</button><button :class="{active:order==='story'}" :aria-pressed="order==='story'" @click="order='story'">故事顺序</button></div>
   <span class="hint">{{order==='watch'?'按首次呈现排序，展开含后续补叙。':'按有依据的先后排列，未明确的顺序仅供导航。'}}<a class="link" :href="routeTo('context',{person,unit,track:by(work)?.track})">按进度检索</a></span>
 </div>
 <div v-else class="crumbs"><a class="more" href="#/timeline"><ArrowLeft :size="15"/>全部场景</a></div>
 <div class="empty" v-if="!list.length">未找到匹配的场景。可减少条件，或在全库搜索更多资料。</div>
 <div class="timeline">
   <section class="event" v-for="e in list" :key="e.id">
-    <div class="event-tag">{{unitName(e.unit)}}<span v-if="e.place">　·　{{entityName(e.place)}}</span><small>　#{{e.id.split('-').pop()}}</small></div>
+    <div class="event-tag"><span>{{unitName(e.unit)}}</span><span v-if="e.place" class="event-place">{{entityName(e.place)}}</span><small>#{{e.id.split('-').pop()}}</small></div>
     <div class="panel">
-      <button class="event-title" @click="toggle(e.id)" :aria-expanded="expanded.includes(e.id)">
-        <strong>{{e.name}}</strong><ChevronDown :size="18"/>
+      <button class="event-title" @click="toggle(e.id)" :aria-expanded="expanded.includes(e.id)" :aria-controls="'details-'+e.id">
+        <strong>{{e.name}}</strong><ChevronDown :size="18" aria-hidden="true"/>
       </button>
       <div class="roles"><a v-for="p in e.participants" :key="p.person" :href="'#/person/'+p.person">{{entityName(p.person)}} <small>{{label(p.role)}}</small></a></div>
-      <div v-if="expanded.includes(e.id)" class="event-body">
+      <div :id="'details-'+e.id" :hidden="!expanded.includes(e.id)" :class="{'event-body':expanded.includes(e.id)}">
+        <template v-if="expanded.includes(e.id)">
         <p v-if="e.also_in?.length" class="hint">回看与补叙　{{e.also_in.map(unitName).join('、')}}</p>
         <p v-if="e.songs?.length" class="hint">演出曲目　<a v-for="id in e.songs" :key="id" class="link event-song" :href="routeTo('music',{q:entityName(id),world:id.split('-')[0]})">{{entityName(id)}}</a></p>
         <h3 v-if="claimsByEvent[e.id]?.length">经过与解读</h3>
@@ -85,6 +86,7 @@ function toggle(id){expanded.value=expanded.value.includes(id)?expanded.value.fi
           <span class="hint">{{label(e.review)}} · 场景出处 <EvidenceLinks :ids="e.sources"/></span>
           <a class="more" :href="routeTo('context',{person:person||e.participants[0]?.person,unit:e.unit,at:e.id})">按此时点检索 <ArrowRight :size="15"/></a>
         </div>
+        </template>
       </div>
     </div>
   </section>

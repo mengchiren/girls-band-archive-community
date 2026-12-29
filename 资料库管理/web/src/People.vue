@@ -11,7 +11,7 @@ const p=by(route.value.id), params=route.value.params
 const world=ref(params.world||''), q=ref(params.q||''), group=ref(params.group||'')
 const photo = ref(['has','missing'].includes(params.photo) ? params.photo : '')
 const page = ref(Math.max(1, Number.parseInt(params.page, 10) || 1)), pageSize = 24
-const portraits = shallowRef(null), loading = ref(true), error = ref(''), listing = ref()
+const portraits = shallowRef(null), loading = ref(true), error = ref(''), listing = ref(), searchInput = ref()
 const portrait = person => portraits.value?.get(person.id)
 const image = person => portrait(person)?.images.find(item => localPortrait(item.src))
 function framing(person) {
@@ -39,13 +39,15 @@ function personURL(id) {
 function sync() {
   if (route.value.name === 'people') updateRoute('people', fields())
 }
-function reset() {
+async function reset() {
   world.value = group.value = q.value = photo.value = ''
+  await nextTick()
+  searchInput.value?.focus()
 }
 async function paginate(value) {
   page.value = value
   await nextTick()
-  listing.value?.focus()
+  listing.value?.focus({ preventScroll: true })
   listing.value?.scrollIntoView({ block: 'start' })
 }
 async function load() {
@@ -70,17 +72,17 @@ onMounted(load)
 </script>
 <template>
 <template v-if="route.name==='people'">
-  <div class="heading"><div><h1>人物档案</h1></div><span class="count">{{list.length}} 位人物</span></div>
+  <div class="heading portrait-heading"><div><h1>人物档案</h1></div><span class="count" aria-live="polite">{{list.length}} 位人物</span></div>
   <div class="controls portrait-filters">
-    <label class="field"><Search :size="18" /><input type="search" v-model="q" aria-label="搜索人物" placeholder="中文名、日文名、舞台名或乐队"/></label>
+    <label class="field"><Search :size="18" aria-hidden="true"/><input ref="searchInput" type="search" name="person" autocomplete="off" spellcheck="false" v-model="q" aria-label="搜索人物" placeholder="中文名、日文名、舞台名或乐队…"/></label>
     <select v-model="world" aria-label="世界"><option value="">全部世界</option><option v-for="w in lib.worlds" :value="w.id" :key="w.id">{{w.name}}</option></select>
     <select v-model="group" aria-label="乐队或分类"><option value="">全部分组</option><option v-for="b in bands" :key="b">{{b}}</option></select>
     <select v-model="photo" :disabled="!portraits" aria-label="图片情况"><option value="">全部图片状态</option><option value="has">已收录图片</option><option value="missing">暂无图片</option></select>
-    <button v-if="world||group||q||photo" @click="reset" class="reset"><X :size="15"/>重置</button>
+    <button v-if="world||group||q||photo" @click="reset" class="reset" type="button"><X :size="15"/>重置</button>
   </div>
   <p v-if="loading" class="media-portrait-status hint" role="status">正在加载本地人物图鉴…</p>
   <p v-else-if="error" class="media-portrait-status hint">{{error}} <button class="more" @click="load"><RefreshCw :size="14"/>重新加载图片</button></p>
-  <div ref="listing" class="person-list portrait-list" tabindex="-1" aria-label="人物查询结果">
+  <div ref="listing" class="person-list portrait-list" role="region" tabindex="-1" aria-label="人物查询结果">
     <a v-for="v in visible" :key="v.id" :href="personURL(v.id)" :class="v.id.split('-')[0]" :aria-label="v.name+(v.group?' · '+v.group:'')">
       <div class="portrait-tile" :class="framing(v)">
         <PortraitImage v-if="portraits" :image="image(v)" alt="" defer-gif/>

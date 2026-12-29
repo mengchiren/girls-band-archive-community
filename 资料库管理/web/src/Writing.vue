@@ -123,7 +123,7 @@ async function copy(){
 </div>
 <div class="desk">
   <div class="panel form">
-    <div class="switch"><button :class="{active:mode==='perspective'}" @click="mode='perspective'">人物所知</button><button :class="{active:mode==='reader'}" @click="mode='reader'">读者视角</button></div>
+    <div class="switch" role="group" aria-label="检索视角"><button :class="{active:mode==='perspective'}" :aria-pressed="mode==='perspective'" @click="mode='perspective'">人物所知</button><button :class="{active:mode==='reader'}" :aria-pressed="mode==='reader'" @click="mode='reader'">读者视角</button></div>
     <label class="media-choice">作品与媒介<select v-model="track" aria-label="作品与媒介"><optgroup v-for="{world,tracks: choices} in trackGroups" :label="world.name" :key="world.id"><option v-for="t in choices" :value="t" :key="t">{{trackName(t)}}</option></optgroup></select></label>
     <label>人物<select v-model="person" aria-label="人物"><option v-if="isHidden(person)" :value="person">身份暂未揭示</option><option v-for="p in visiblePeople" :value="p.id" :key="p.id">{{p.name}}</option></select></label>
     <label>观看进度<select v-model="unit" aria-label="观看进度"><option v-for="u in list" :value="u.id" :key="u.id">{{progressName(u)}}</option></select></label>
@@ -134,10 +134,10 @@ async function copy(){
     <p class="hint">按所选媒介的话数、卷数或篇章限制进度。故事时点用场景编号标记，也可从剧情页进入。</p>
   </div>
   <section class="output">
-    <div class="title-row"><h2>{{displayName}} <span class="count">{{result?.items.length??0}} 条</span></h2><button v-if="result?.items.length" @click="copy" class="more"><Copy :size="15"/>{{message||'复制结果与链接'}}</button></div>
+    <div class="title-row"><h2>{{displayName}} <span class="count" role="status">{{result?.items.length??0}} 条</span></h2><button v-if="result?.items.length" @click="copy" class="more"><Copy :size="15"/>{{message||'复制结果与链接'}}</button></div>
     <p class="hint">{{mode==='reader'?'读者已看到的事件不代表人物本人知情。':'只列有证据说明人物在此时已知的事。'}}</p>
-    <p v-if="error" class="warning">{{error}}</p>
-    <p v-else-if="!result" class="empty">正在检索…</p>
+    <p v-if="error" class="warning" role="status">{{error}}</p>
+    <p v-else-if="!result" class="empty" role="status">正在检索…</p>
     <div v-else-if="!result.items.length" class="empty context-empty">
       <p>这个进度下还没有符合条件的记录。</p>
       <p class="hint">资料不足时，无法断定人物是否知情。可以调整进度或切换视角。</p>

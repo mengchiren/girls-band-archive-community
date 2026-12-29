@@ -12,7 +12,7 @@ const search = ref(init.q || ''), world = ref(Object.hasOwn(musicWorlds, init.wo
 const category = ref(init.category || ''), format = ref(Object.hasOwn(formats, init.format) ? init.format : '')
 const page = ref(Math.max(1, Number.parseInt(init.page, 10) || 1))
 const tracks = shallowRef(null), loading = ref(true), error = ref(''), copyStatus = ref('')
-const listing = ref()
+const listing = ref(), searchInput = ref()
 const samples = ['春日影', 'ふわふわ時間', '名もなき何もかも', 'ギターと孤独と蒼い惑星']
 const icons = { '试听': Headphones, '播放': CirclePlay, 'MV': Clapperboard, '现场': Radio }
 const sceneSongs = computed(() => new Set(lib.value.events.flatMap(event => event.songs || [])))
@@ -60,8 +60,10 @@ function sync() {
     page: page.value > 1 ? page.value : '',
   })
 }
-function reset() {
+async function reset() {
   search.value = world.value = category.value = format.value = ''
+  await nextTick()
+  searchInput.value?.focus()
 }
 watch([search, world, category, format], () => {
   page.value = 1
@@ -71,7 +73,7 @@ watch(page, sync)
 async function paginate(value) {
   page.value = value
   await nextTick()
-  listing.value?.focus()
+  listing.value?.focus({ preventScroll: true })
   listing.value?.scrollIntoView({ block: 'start' })
 }
 async function share() {
@@ -185,8 +187,8 @@ onBeforeUnmount(stop)
       <h1 id="music-title">少女乐队曲库</h1>
       <div class="music-hero-copy">
         <label class="field music-search">
-          <Search :size="20" />
-          <input v-model="search" type="search" aria-label="搜索曲库" placeholder="歌名、乐队、专辑或制作人员" />
+          <Search :size="20" aria-hidden="true"/>
+          <input ref="searchInput" v-model="search" type="search" name="track" autocomplete="off" spellcheck="false" aria-label="搜索曲库" placeholder="歌名、乐队、专辑或制作人员…" />
         </label>
         <div class="music-samples" aria-label="曲目快捷搜索">
           <a v-for="song in samples" :key="song" :href="routeTo('music', { q: song })">{{song}}</a>

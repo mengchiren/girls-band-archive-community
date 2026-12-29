@@ -5,7 +5,7 @@ import { externalURL, localPortrait } from './media'
 import PortraitImage from './PortraitImage.vue'
 
 const props = defineProps({ person: Object, record: Object })
-const selected = ref(0), dialog = ref(), open = ref(false)
+const selected = ref(0), dialog = ref(), open = ref(false), trigger = ref()
 const images = computed(() => (props.record?.images || []).filter(img => localPortrait(img.src)))
 const active = computed(() => images.value[selected.value])
 const source = computed(() => externalURL(active.value?.source)?.href)
@@ -15,6 +15,10 @@ async function view() {
   await nextTick()
   dialog.value.showModal()
 }
+function closeViewer() {
+  open.value = false
+  trigger.value?.focus({ preventScroll: true })
+}
 function select(index) {
   selected.value = (images.value.length + index) % images.value.length
 }
@@ -22,9 +26,9 @@ function select(index) {
 
 <template>
   <section v-if="images.length" class="portrait-gallery" aria-label="人物图片">
-    <button class="portrait-main" type="button" aria-label="打开人物图鉴" @click="view">
+    <button ref="trigger" class="portrait-main" type="button" aria-haspopup="dialog" aria-label="打开人物图鉴" @click="view">
       <PortraitImage :image="active" :alt="info" defer-gif/>
-      <span class="portrait-expand"><Expand :size="15"/>打开图鉴</span>
+      <span class="portrait-expand"><Expand :size="15" aria-hidden="true"/>打开图鉴</span>
     </button>
     <div v-if="images.length > 1" class="portrait-options" aria-label="选择其他图片" role="group">
       <button v-for="(image, index) in images" :key="image.src" type="button"
@@ -42,12 +46,12 @@ function select(index) {
     <p v-if="active.note" class="portrait-note">{{active.note}}</p>
     <p v-if="record.note" class="portrait-note">{{record.note}}</p>
     <dialog ref="dialog" class="portrait-dialog" aria-labelledby="portrait-dialog-title"
-      @close="open = false" @keydown.left.prevent="select(selected - 1)" @keydown.right.prevent="select(selected + 1)">
+      @close="closeViewer" @keydown.left.prevent="select(selected - 1)" @keydown.right.prevent="select(selected + 1)">
       <div v-if="open" class="portrait-viewer">
         <div class="portrait-dialog-top">
           <div>
             <h2 id="portrait-dialog-title">{{person.name}} · 图片</h2>
-            <small>{{active.kind}}<template v-if="images.length > 1"> · {{selected + 1}} / {{images.length}}</template></small>
+            <small aria-live="polite">{{active.kind}}<template v-if="images.length > 1"> · {{selected + 1}} / {{images.length}}</template></small>
           </div>
           <button class="icon" type="button" autofocus aria-label="关闭图鉴" @click="dialog.close()"><X :size="22"/></button>
         </div>

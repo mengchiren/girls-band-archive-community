@@ -62,21 +62,23 @@ function selectPerson(e){center(e.target.value)}
 <div class="graph-grid" v-if="current">
   <div class="panel map">
     <svg viewBox="0 0 420 342" role="group" aria-label="人物关系网络">
-      <circle cx="210" cy="171" r="137" fill="none" stroke="var(--line)" stroke-dasharray="3 6"/>
+      <circle cx="210" cy="171" r="137" class="map-orbit" aria-hidden="true"/>
       <line v-for="n in nodes" :key="n.id" class="edge" :class="{selected:current.id===n.id}" aria-hidden="true" x1="210" y1="171" :x2="n.x" :y2="n.y" :stroke-dasharray="n.claims.length?'':'3 3'"/>
       <g v-for="n in nodes" :key="n.id" :class="{'selected':current.id===n.id}" class="node"
-          role="button" tabindex="0" :aria-label="'查看与'+entityName(n.id)+'的关系'" @click="pair=n.id" @keydown.enter="pair=n.id" @keydown.space.prevent="pair=n.id">
-        <rect :x="n.x-43" :y="n.y-17" width="86" height="34" rx="17"/>
+          role="button" tabindex="0" :aria-label="'查看与'+entityName(n.id)+'的关系'" :aria-pressed="current.id===n.id" aria-controls="graph-relation" @click="pair=n.id" @keydown.enter="pair=n.id" @keydown.space.prevent="pair=n.id">
+        <rect :x="n.x-43" :y="n.y-20" width="86" height="40" rx="3"/>
         <text :x="n.x" :y="n.y+5" :font-size="nodeSize(n.id,78)">{{entityName(n.id)}}</text>
       </g>
-      <rect x="157" y="148" width="106" height="46" rx="23" fill="var(--ink)"/>
+      <rect x="157" y="148" width="106" height="46" rx="3" fill="var(--ink)"/>
       <text x="210" y="177" :font-size="nodeSize(person,96)" fill="#fff">{{entityName(person)}}</text>
     </svg>
-    <div class="legend"><span>互动记录</span><span>共同场景</span></div>
-    <div v-if="neighbors.length>size" class="pages"><button @click="page--" :disabled="!page">上一组</button><span>{{page+1}} / {{Math.ceil(neighbors.length/size)}}</span><button @click="page++" :disabled="(page+1)*size>=neighbors.length">下一组</button></div>
+    <div class="map-footer">
+      <div class="legend"><span>互动记录</span><span>共同场景</span></div>
+      <div v-if="neighbors.length>size" class="pages"><button @click="page--" :disabled="!page">上一组</button><span>{{page+1}} / {{Math.ceil(neighbors.length/size)}}</span><button @click="page++" :disabled="(page+1)*size>=neighbors.length">下一组</button></div>
+    </div>
   </div>
-  <div class="relation">
-    <div class="title-row"><h2>{{entityName(person)}} <ArrowLeftRight :size="18"/> {{entityName(current.id)}}</h2></div>
+  <div class="relation" id="graph-relation">
+    <div class="title-row"><h2 aria-live="polite">{{entityName(person)}} <ArrowLeftRight :size="18" aria-hidden="true"/> {{entityName(current.id)}}</h2></div>
     <button class="more" @click="center(current.id,person)">以{{entityName(current.id)}}为中心 <Network :size="16"/></button>
     <section v-for="c in current.claims" :key="c.id" class="statement">
       <small>{{unitName(by(c.event).unit)}}　·　{{label(c.kind)}}</small>

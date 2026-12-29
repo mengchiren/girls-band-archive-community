@@ -4,6 +4,7 @@ import { Search, ArrowUpRight, ChevronRight, ChevronLeft, ArrowRight, X, FileTex
 import {api,query,by,route,routeTo,updateRoute,collections,lib,people,personMatch,folderName,groups,docLink,pathLink,btrFolder} from './library'
 import { covers } from './covers'
 import hitori from './covers/hitori.jpg'
+const keywords=ref()
 const init=route.value.params
 const search=route.value.name==='search'
 const q=ref(init.q||''), folder=ref(init.folder||''), category=ref(init.category||''), loading=ref(false), error=ref('')
@@ -47,7 +48,7 @@ watch([q,folder,category,page], (args,prev,cleanup)=>{
 <template>
 <template v-if="btrGuide">
   <section class="feature feature-starry collection-feature">
-    <img class="feature-photo" :src="hitori" alt="后藤一里和她的吉他">
+    <img class="feature-photo" :src="hitori" width="1280" height="720" alt="后藤一里和她的吉他">
     <div class="copy">
       
       <h1>孤独摇滚！</h1>
@@ -70,15 +71,15 @@ watch([q,folder,category,page], (args,prev,cleanup)=>{
 <div v-else class="heading"><div><h1>{{search?'全库搜索':folder?folderName(folder):'作品与资料'}}</h1></div></div>
 <div v-if="!search&&!folder&&!q&&!category" class="cardgrid catalog-covers">
   <a v-for="c in collections.filter(c=>covers[c.folder])" class="tape" :class="{'reference-tile':c.reference}" :href="routeTo('works',{folder:c.folder})" :key="c.folder">
-    <div :class="['jacket',covers[c.folder].slug]"><img :src="covers[c.folder].image" alt="" :style="{objectPosition:covers[c.folder].focus}"></div>
+    <div :class="['jacket',covers[c.folder].slug]"><img :src="covers[c.folder].image" width="480" height="300" alt="" :style="{objectPosition:covers[c.folder].focus}"></div>
     <div class="spine"><strong>{{c.title}}</strong></div>
   </a>
 </div>
 <div class="controls catalog-filters">
-  <label class="field"><Search :size="18"/><input type="search" aria-label="检索正文" placeholder="输入人名、曲名或原文关键词" v-model="q" maxlength="256"></label>
+  <label class="field"><Search :size="18"/><input type="search" name="keywords" ref="keywords" autocomplete="off" spellcheck="false" aria-label="检索正文" placeholder="搜索人名、曲名或正文…" v-model="q" maxlength="256"></label>
   <select v-model="folder" aria-label="作品目录"><option value="">全部目录</option><option v-for="c in collections" :value="c.folder" :key="c.folder">{{c.title}}</option></select>
   <select v-model="category" aria-label="资料类型"><option value="">全部类型</option><option v-for="c in categories" :key="c">{{c}}</option></select>
-  <button v-if="folder||category||q" class="reset" @click="folder=category=q=''"><X :size="15"/>重置</button>
+  <button v-if="folder||category||q" class="reset" @click="folder=category=q='';keywords?.focus()"><X :size="15"/>重置</button>
 </div>
 <div v-if="!btrGuide&&topics.length&&!q" class="chips"><a v-for="d in topics" :key="d.id" :href="docLink(d.id)">{{d.path.split('/').pop().slice(3,-3)}}<ArrowUpRight :size="14"/></a></div>
 <template v-if="matches.length">
@@ -86,7 +87,7 @@ watch([q,folder,category,page], (args,prev,cleanup)=>{
   <div class="chips"><a v-for="p in matches" :href="'#/person/'+p.id" :key="p.id">{{p.name}} <small>{{p.group}}</small></a></div>
 </template>
 <div class="title-row"><h2>文档</h2><span class="count" role="status">{{loading?'检索中…':error?'':total+' 篇'}}</span></div>
-<p v-if="error" class="empty">{{error}}</p>
+<p v-if="error" role="alert" class="empty">{{error}}</p>
 <p v-else-if="!loading&&!rows.length" class="empty">没有找到相关文档。试试换个关键词或减少筛选条件。</p>
 <div v-else class="results" :aria-busy="loading">
   <a v-for="item in rows" :key="item.id" :href="item.link||docLink(item.id)">

@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed, watch, onMounted } from 'vue'
+import { ref, computed, watch, onMounted, nextTick, onUnmounted } from 'vue'
 import { Search, Menu, X, ArrowUp, ArrowUpRight, RefreshCw, Headphones, ChevronRight } from 'lucide-vue-next'
 import { api, brand, lib, readRoute, route, routeTo, toAnchor, folderName } from './library'
 import Home from './Home.vue'
@@ -16,7 +16,26 @@ import RecordMark from './RecordMark.vue'
 const navigation = [['home','总览'],['works','作品'],['music','曲库'],['people','人物'],['timeline','剧情'],['graph','关系图'],['sources','来源'],['issues','疑点'],['context','创作检索']]
 const components = {home:Home,works:Catalog,music:Music,people:People,person:People,timeline:Timeline,graph:Graph,sources:Evidence,issues:Evidence,context:Writing,doc:Reader,search:Catalog}
 const page=computed(()=>components[route.value.name])
-const credits = ref()
+const credits = ref(), burger=ref(), nav=ref(), main=ref()
+function closeMenu(restore=true){
+  if(!menu.value)return
+  menu.value=false
+  if(restore) burger.value?.focus()
+}
+async function toggleMenu(){
+  if(menu.value)return closeMenu()
+  menu.value=true
+  await nextTick()
+  const target=nav.value?.querySelector('[aria-current="page"]') ?? nav.value?.querySelector('a')
+  target?.focus()
+}
+function leaveHeader(e){
+  if(menu.value && e.relatedTarget && !e.currentTarget.contains(e.relatedTarget))closeMenu(false)
+}
+function skip(){
+  main.value.focus({preventScroll:true})
+  window.scrollTo(0,0)
+}
 const imageSources = [
   ['MyGO!!!!! 舞台插画与高松灯特写', 'Craft Egg · 少女乐团派对！', 'https://prtimes.jp/main/html/rd/p/000000067.000091141.html'],
   ['MyGO!!!!! 与 Ave Mujica 乐队合照', 'BanG Dream! Our Notes', 'https://bang-dream-on.bushimo.jp/'],
@@ -39,9 +58,11 @@ function go(){
     return
   }
   const hash = routeTo('search',{q:q.value.trim()})
-  if(location.hash===hash)window.scrollTo(0,0)
-  else location.hash=hash
-  search.value.blur()
+  if(location.hash===hash)skip()
+  else {
+    search.value.blur()
+    location.hash=hash
+  }
 }
 async function boot(){
   error.value=''
@@ -54,62 +75,89 @@ function change(){
   if (!isDoc)key.value++
   route.value=to
   menu.value=false
-  if (!isDoc)window.scrollTo(0,0)
+  if (!isDoc){
+    window.scrollTo(0,0)
+    nextTick(()=>main.value?.focus({preventScroll:true}))
+  }
 }
 function shortcut(e){
-  if ((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){
+  if ((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k' && !document.querySelector('dialog[open], [aria-modal=true]')){
     e.preventDefault(); menu.value=false;search.value?.focus();search.value?.select()
   }
-  if(e.key==='Escape'){menu.value=false;search.value?.blur()} 
+  if(menu.value && e.key==='Tab'){
+    const items=nav.value.querySelectorAll('a')
+    const edge=e.shiftKey ? items[0] : items[items.length-1]
+    if(document.activeElement===edge){
+      e.preventDefault()
+      closeMenu()
+    }
+  }
+  if(e.key==='Escape'){
+    if(menu.value)closeMenu()
+    else if(document.activeElement===search.value && !q.value)search.value.blur()
+  }
 }
 function repeat(e){
   const a=e.target.closest('a')
-  if(!a?.hash)return
+  if(!a?.hash || e.defaultPrevented || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey)return
+  const fromMenu=menu.value
   menu.value=false
   if(a.hash===location.hash&&a.origin===location.origin){
-    if(!route.value.anchor||!toAnchor(route.value.anchor))window.scrollTo(0,0)
+    if(fromMenu)nextTick(skip)
+    else if(!route.value.anchor||!toAnchor(route.value.anchor))window.scrollTo(0,0)
   }
 }
+const onScroll=()=>{scrolled.value=window.scrollY>420}
+const wide=window.matchMedia('(min-width:956px)')
+const closeWide=()=>closeMenu(false)
 onMounted(()=>{
   window.addEventListener('hashchange',change)
   window.addEventListener('keydown',shortcut)
-  window.addEventListener('scroll',()=>scrolled.value=window.scrollY>420,{passive:true})
+  window.addEventListener('scroll',onScroll,{passive:true})
+  wide.addEventListener('change',closeWide)
   boot()
 })
-function top(){window.scrollTo(0,0)}
+onUnmounted(()=>{
+  window.removeEventListener('scroll',onScroll)
+  window.removeEventListener('hashchange',change)
+  window.removeEventListener('keydown',shortcut)
+  wide.removeEventListener('change',closeWide)
+})
+function top(){ skip() }
 </script>
 
 <template>
 <div @click="repeat">
-  <header class="top">
+  <button class="skip-link" @click="skip">跳至正文</button>
+  <header class="top" @focusout="leaveHeader">
     <div class="wrap bar">
-      <a class="brand" href="#/home">
+      <a class="brand" href="#/home" aria-label="少女乐队资料库">
         <RecordMark/>
-        <span>少女乐队资料库</span>
+        <span>少女乐队资料库<small aria-hidden="true">GIRLS BAND ARCHIVE</small></span>
       </a>
-      <nav :class="{open:menu}" aria-label="主菜单">
+      <nav ref="nav" id="main-navigation" :class="{open:menu}" aria-label="主菜单">
         <a v-for="[name,title] in navigation" :key="name" :href="'#/'+name" :aria-current="navId===name?'page':undefined">{{title}}<ChevronRight class="small-only" :size="16" /></a>
       </nav>
       <form class="quick" @submit.prevent="go" role="search">
         <button aria-label="搜索全库" class="icon"><Search :size="18" /></button>
-        <input v-model="q" ref="search" type="search" aria-label="搜索全库" placeholder="搜索全库" />
+        <input v-model="q" ref="search" type="search" name="q" autocomplete="off" aria-keyshortcuts="Control+k Meta+k" spellcheck="false" aria-label="搜索全库" placeholder="搜索全库…" />
         <kbd v-if="!q" aria-hidden="true">Ctrl K</kbd>
       </form>
-      <button class="icon burger" @click="menu=!menu" :aria-expanded="menu" aria-label="导航菜单">
+      <button class="icon burger" ref="burger" aria-controls="main-navigation" @click="toggleMenu" :aria-expanded="menu" aria-label="导航菜单">
         <X v-if="menu"/><Menu v-else/>
       </button>
     </div>
   </header>
-  <button v-if="menu" aria-label="关闭菜单" class="scrim small-only" @click="menu=false"></button>
-  <main class="wrap" :class="'view-'+(page?route.name:'missing')">
-    <div v-if="error" class="empty"><p>{{error}}</p><button class="btn" @click="boot"><RefreshCw :size="15"/>重新连接</button></div>
-    <div v-else-if="!lib" class="empty" role="status"><Headphones/> 正在打开本地资料库…</div>
+  <button v-if="menu" tabindex="-1" aria-label="关闭菜单" class="scrim small-only" @mousedown.prevent @click="closeMenu"></button>
+  <main ref="main" tabindex="-1" class="wrap" :class="'view-'+(page?route.name:'missing')">
+    <div v-if="error" role="alert" class="empty"><p>{{error}}</p><button class="btn" @click="boot"><RefreshCw :size="15"/>重新连接</button></div>
+    <div v-else-if="!lib" class="empty" role="status"><Headphones/> 正在打开资料库…</div>
     <component v-else-if="page" :is="page" :key="key"/>
     <div v-else class="empty">没有找到这个页面。<a href="#/home" class="link">返回总览</a></div>
   </main>
   <footer class="wrap">
     <a class="footer-brand" href="#/home"><RecordMark/>少女乐队资料库</a>
-    <span>本地资料与解读，含后续剧情<button @click="credits.showModal()" aria-haspopup="dialog">配图出处</button></span>
+    <span>资料与解读含后续剧情<button @click="credits.showModal()" aria-haspopup="dialog">配图出处</button></span>
   </footer>
   <dialog class="credits" ref="credits" aria-labelledby="credit-title" @click.self="credits.close()">
     <div>
