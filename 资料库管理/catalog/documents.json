@@ -703,7 +703,7 @@
     {
       "id": "DOC-000140",
       "path": "01_轻音少女/03_其他资料/出版作品/轻音少女! Shuffle.md",
-      "sha256": "c401d914c56849fba42203f6eb4745ca202a0d3a1e78520da5d2d28ea79b59c3"
+      "sha256": "14014598fd77906d81e39682194e6eb92a8e8f4dd5c217ea05af727d4fdc01de"
     },
     {
       "id": "DOC-000141",
@@ -1343,7 +1343,7 @@
     {
       "id": "DOC-000268",
       "path": "02_MyGO!!!!!/03_其他资料/出版作品/漫画雨中祈晴.md",
-      "sha256": "a5ef649a260beb096e6bf3e55e1ca6f6c4de8987bd46b0cb9f5250a98a4cf57b"
+      "sha256": "7bc89b85296728158a4696438495de89cae152c59502644ffb5a23675f712821"
     },
     {
       "id": "DOC-000269",
@@ -1928,7 +1928,7 @@
     {
       "id": "DOC-000385",
       "path": "03_AveMujica/03_其他资料/出版作品/漫画 manuscriptus.md",
-      "sha256": "89b82b2fe5ee24bff9cf51eff1cfef2cb4bb7b9caea742b10fdf8af5483b3600"
+      "sha256": "56bf60c054c153812d84d0a5edc621f64a6231aec86c4ae5e4534568886478f4"
     },
     {
       "id": "DOC-000386",
@@ -2443,12 +2443,12 @@
     {
       "id": "DOC-000488",
       "path": "04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版 Secret Live.md",
-      "sha256": "fc5bbe86efcaf5944a6ffbce2c9c21ade42cf6aa54b4be2092c4ed913cb5db62"
+      "sha256": "e04d4377dff305993136c4e4a4c02b149a88292be3dd0822e9425948e562d01b"
     },
     {
       "id": "DOC-000489",
       "path": "04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版.md",
-      "sha256": "8bb3264eb0dc88ad5a4d0c544508bf4bccbb574a53e8dbc7d98a28aa9a2591e5"
+      "sha256": "7ee0d5d53718c2838b381f7f37c7845d54cdccc84e7dddc60073d28d509904c1"
     },
     {
       "id": "DOC-000490",
@@ -3743,7 +3743,7 @@
     {
       "id": "DOC-000748",
       "path": "00_跨作品关联/乐队写作资料/00_乐队写作总导航.md",
-      "sha256": "8b12bc1ff67cd16201e891328c6b7d5adb630c2295d3723c3e4f1a69119675d2"
+      "sha256": "f862a79d8aab0e22401fdb15e56302b1451e4b37aab2179d45facb5fc1efd244"
     },
     {
       "id": "DOC-000749",
@@ -3848,17 +3848,17 @@
     {
       "id": "DOC-011002",
       "path": "05_孤独摇滚_BTR/05_漫画与外传/01_原作分卷与时间线.md",
-      "sha256": "a3a04b37c2b1b3012d8796367ee9af791126b7d6c2fb27d8ce9686d272dc6572"
+      "sha256": "8fa524981a67adb489c9fb6bfbe46a6236e9d7a6ee9359dc7fc188fd04705d8c"
     },
     {
       "id": "DOC-011003",
       "path": "05_孤独摇滚_BTR/05_漫画与外传/02_电视改编对照.md",
-      "sha256": "4d97c39bbfa6236d5a01609c8eb716610095e052c6e25c16ec4121fdee4cfd3f"
+      "sha256": "8932a8771d2a421bb07f833dbd82d727d35821056ceae96befc4ed2fa9f2b031"
     },
     {
       "id": "DOC-011004",
       "path": "05_孤独摇滚_BTR/05_漫画与外传/03_广井菊里的深酒日记.md",
-      "sha256": "82f30509bd2504d978ffdab8787445ddaa13dee0672fcd9160b43ebdc1a60feb"
+      "sha256": "79624aa52882844357cde2a449ae30866fb836d450cdfb1d79d6c2e80419eb19"
     },
     {
       "id": "DOC-011005",
@@ -3933,7 +3933,7 @@
     {
       "id": "DOC-020007",
       "path": "01_轻音少女/05_乐队写作资料/06_原作大学高中与Shuffle.md",
-      "sha256": "ac6a9173684d68927e9db3d62cca6feb293bd70b9af9f03d18aa425aca4a11a8"
+      "sha256": "3833bc9fcbe838dd0bb5154cdf6a91888aa7a5544c348d217b06a649195a498a"
     },
     {
       "id": "DOC-020008",
@@ -4073,7 +4073,7 @@
     {
       "id": "DOC-023006",
       "path": "BanG Dream!/11_乐队写作资料/02_前三季与三团/08_电影漫画与舞台版本.md",
-      "sha256": "58ca0899b6d2253c10cf8eda6f01df29f66d7d4ae62c7812c0a4a268774a67aa"
+      "sha256": "c1fe9dbaf39ec4246c043b7ec8eb17c30c8f4ae79e7bebf4c46563d31926bef8"
     },
     {
       "id": "DOC-023011",
@@ -4330,7 +4330,11 @@
     "expansions/p12_ave.json": "565167ea41930690c9084b9d86a7dc9bb20ca122c70736f26ea7659808c091a0",
     "expansions/p12_foreshadow.json": "57c3d165caace2599bcae78413dd8b69170fa6d62eaa5aa25690a160cd4f51fe",
     "expansions/p12_interview.json": "7d42f228455c61e077ee7c6de06a3c160c0b47a610f624bfc1c1d35287bb56da",
-    "expansions/p12_mygo.json": "1c090309eb77659e62ee1ce25deb1b233b761845e6c89052d9b38f2d1503706b"
+    "expansions/p12_mygo.json": "1c090309eb77659e62ee1ce25deb1b233b761845e6c89052d9b38f2d1503706b",
+    "expansions/p13_bd_manga.json": "4714845fbceb28abb33e992fc2b7a7420a781f1b357f84b678f3f62fe7eb99b4",
+    "expansions/p13_btr_manga.json": "4bef720528f4ebe05ea04164e8a025b872c1dd92498809731f382daeb6a17397",
+    "expansions/p13_gbc_manga.json": "e48c494bd8d0188d075e152a817d85955c5f716666bc92fd5628dc9dc431de91",
+    "expansions/p13_kon_manga.json": "ffb0dbf68358f3fee51d395da7f85d6220eb885a8feccaa7bb7ff6c41d8b1ef3"
   },
   "auto_highest": 755
 }

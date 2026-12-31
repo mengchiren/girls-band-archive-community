@@ -1,0 +1,596 @@
+{
+  "version": "1.0",
+  "works": [
+    {
+      "id": "BD-WORK-2021",
+      "title": "BanG Dream! It's MyGO!!!!! 雨にそよいで晴れを請う",
+      "medium": "manga",
+      "track": "BD-MANGA_MYGO",
+      "track_order": 100
+    },
+    {
+      "id": "BD-WORK-2022",
+      "title": "BanG Dream! Ave Mujica -manuscriptus-",
+      "medium": "manga",
+      "track": "BD-MANGA_AVE",
+      "track_order": 100
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-150401",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/484a78a1e9871257",
+      "locator": "ブシロードワークス 2024-12-27 新闻稿：コミックグロウル日英简中三语同步连载，原作ブシロード/脚本灰渕ヨツジ/漫画ゆあま",
+      "visible_from": "BD-UNIT-15001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150402",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/93814d15c84978e2",
+      "locator": "ブシロードワークス 2025-05-08 第1卷发售新闻稿：B6判、长崎爽世月之森女子学园与祥子邀约简介、ISBN 978-4-04-899682-2 / 特装版 978-4-04-899683-9",
+      "visible_from": "BD-UNIT-15001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150403",
+      "kind": "official",
+      "url": "https://www.kadokawa.co.jp/product/302502003179/",
+      "locator": "KADOKAWA 第1卷商品页：192页，目录 #1 運命の出会い 至 #5 はじまり 及特别读切",
+      "visible_from": "BD-UNIT-15001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150404",
+      "kind": "official",
+      "url": "https://comic-growl.com/series/4c21dc7ce230d",
+      "locator": "コミックグロウル作品连载页（既刊4卷，连载中）",
+      "visible_from": "BD-UNIT-15002",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150411",
+      "kind": "internal",
+      "doc": "DOC-000268",
+      "anchor": "p13-manga-audit",
+      "cue": "从就读月之森女子学园的长崎爽世出发，回溯丰川祥子邀请她组建乐队、CRYCHIC 相遇与崩解直至走向新开始的经过"
+    },
+    {
+      "id": "SRC-150412",
+      "kind": "internal",
+      "doc": "DOC-000268",
+      "anchor": "p13-manga-audit",
+      "cue": "漫画第 1 卷先锚定爽世与祥子、CRYCHIC 的羁绊与丧失，信息揭示顺序显著早于动画中由爱音旁听到的片段"
+    },
+    {
+      "id": "SRC-150413",
+      "kind": "internal",
+      "doc": "DOC-000268",
+      "anchor": "p13-manga-audit",
+      "cue": "第 2 至第 4 卷的逐话目录、页数、定价及具体增删分镜尚未逐页翻阅单行本核对"
+    },
+    {
+      "id": "SRC-150421",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/ea79cff4e3deed85",
+      "locator": "ブシロードワークス 2025-01-10 连载开始新闻稿：コミックグロウル三语连载、第1卷 2025-02-07 发售、176页、通常版 978-4-04-899665-5 / 特装版 978-4-04-899664-8",
+      "visible_from": "BD-UNIT-15011",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150422",
+      "kind": "official",
+      "url": "https://www.kadokawa.co.jp/product/302507000907/",
+      "locator": "KADOKAWA 第2卷商品页：2025-09-08 发售、176页、ISBN 978-4-04-899768-3",
+      "visible_from": "BD-UNIT-15012",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150423",
+      "kind": "official",
+      "url": "https://www.kadokawa.co.jp/product/302602000997/",
+      "locator": "KADOKAWA 第3卷（最终卷）商品页：2026-04-08 发售、192页、ISBN 978-4-04-921124-5",
+      "visible_from": "BD-UNIT-15013",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150424",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/2ff9e3aa615be04e",
+      "locator": "ブシロード 2025-09-08 第2卷发售新闻稿：素颜活动人气膨胀与睦发生异变的官方简介",
+      "visible_from": "BD-UNIT-15012",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150425",
+      "kind": "official",
+      "url": "https://comic-growl.com/episodes/9e06ccbacccf4",
+      "locator": "コミックグロウル作品连载页（2026-03-19 完结，全3卷）",
+      "visible_from": "BD-UNIT-15013",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150431",
+      "kind": "internal",
+      "doc": "DOC-000385",
+      "anchor": "p13-manga-audit",
+      "cue": "它在开篇便用祥子的台词「言ったでしょう？ 残りの人生、わたくしに下さいと」直接锚定她失去同伴与成长之家后仍强行背负他人人生的困境"
+    },
+    {
+      "id": "SRC-150432",
+      "kind": "internal",
+      "doc": "DOC-000385",
+      "anchor": "p13-manga-audit",
+      "cue": "Ave Mujica 摘下面具以素颜活动后关注度与人气违背祥子预期地加速膨胀，同时若叶睦发生异变，除祥子外的成员接受了展露不同面孔的睦"
+    },
+    {
+      "id": "SRC-150433",
+      "kind": "internal",
+      "doc": "DOC-000385",
+      "anchor": "p13-manga-audit",
+      "cue": "Ave Mujica 突然解散后，担心祥子与睦的 MyGO!!!!! 成员灯、爽世、立希以及原 CRYCHIC 成员开始行动，最终 Ave Mujica 再度启动"
+    },
+    {
+      "id": "SRC-150441",
+      "kind": "official",
+      "url": "https://bang-dream.com/comic-bangdream/",
+      "locator": "バンドリ！公式サイト コミック版作品页：全4卷完结（原作ブシロード/故事原案中村航/漫画柏原麻实）",
+      "visible_from": "BD-UNIT-15021",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150451",
+      "kind": "internal",
+      "doc": "DOC-023006",
+      "anchor": "p13-manga-audit",
+      "cue": "户山香澄在仓库遇见星形吉他 Random Star，开启寻找「闪耀心动」的旅程"
+    },
+    {
+      "id": "SRC-150452",
+      "kind": "internal",
+      "doc": "DOC-023006",
+      "anchor": "p13-manga-audit",
+      "cue": "分卷节奏、细节对白与人物情绪过渡属于柏原麻实漫画版独立文本，写作时须区分于"
+    },
+    {
+      "id": "SRC-150461",
+      "kind": "official",
+      "url": "https://www.kadokawa.co.jp/product/301912000092/",
+      "locator": "KADOKAWA 第1卷商品页：漫画しいはらりゅう、原案ブシロード、ストーリー原案中村航，聚焦 RAS 五人过去与结成秘事",
+      "visible_from": "BD-UNIT-15031",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150462",
+      "kind": "official",
+      "url": "https://bushiroad.com/media/afd186b9152a6ea9",
+      "locator": "ブシロード 第4卷（最终卷）电子版公告：2024-11-08 配信，含税 748 日元",
+      "visible_from": "BD-UNIT-15034",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-150471",
+      "kind": "internal",
+      "doc": "DOC-023006",
+      "anchor": "p13-manga-audit",
+      "cue": "第 3、4 卷转为ブシロードワークス电子书形式配信"
+    },
+    {
+      "id": "SRC-150472",
+      "kind": "internal",
+      "doc": "DOC-023006",
+      "anchor": "p13-manga-audit",
+      "cue": "既有评论亦指出漫画与动画在 PAREO 的校园形象、LAYER 或 MASKING 的受邀细节以及家庭背景表述上存在差异"
+    }
+  ],
+  "units": [
+    {
+      "id": "BD-UNIT-15001",
+      "work": "BD-WORK-2021",
+      "seq": 1,
+      "label": "第1卷（#1–#5 及特别读切）",
+      "source": "SRC-150402"
+    },
+    {
+      "id": "BD-UNIT-15002",
+      "work": "BD-WORK-2021",
+      "seq": 2,
+      "label": "第2卷",
+      "source": "SRC-150404"
+    },
+    {
+      "id": "BD-UNIT-15003",
+      "work": "BD-WORK-2021",
+      "seq": 3,
+      "label": "第3卷",
+      "source": "SRC-150404"
+    },
+    {
+      "id": "BD-UNIT-15004",
+      "work": "BD-WORK-2021",
+      "seq": 4,
+      "label": "第4卷",
+      "source": "SRC-150404"
+    },
+    {
+      "id": "BD-UNIT-15011",
+      "work": "BD-WORK-2022",
+      "seq": 1,
+      "label": "第1卷",
+      "source": "SRC-150421"
+    },
+    {
+      "id": "BD-UNIT-15012",
+      "work": "BD-WORK-2022",
+      "seq": 2,
+      "label": "第2卷",
+      "source": "SRC-150422"
+    },
+    {
+      "id": "BD-UNIT-15013",
+      "work": "BD-WORK-2022",
+      "seq": 3,
+      "label": "第3卷（最终卷）",
+      "source": "SRC-150423"
+    },
+    {
+      "id": "BD-UNIT-15021",
+      "work": "BD-WORK-2011",
+      "seq": 1,
+      "label": "第1卷",
+      "source": "SRC-150441"
+    },
+    {
+      "id": "BD-UNIT-15022",
+      "work": "BD-WORK-2011",
+      "seq": 2,
+      "label": "第2卷",
+      "source": "SRC-150441"
+    },
+    {
+      "id": "BD-UNIT-15023",
+      "work": "BD-WORK-2011",
+      "seq": 3,
+      "label": "第3卷",
+      "source": "SRC-150441"
+    },
+    {
+      "id": "BD-UNIT-15024",
+      "work": "BD-WORK-2011",
+      "seq": 4,
+      "label": "第4卷（最终卷）",
+      "source": "SRC-150441"
+    },
+    {
+      "id": "BD-UNIT-15031",
+      "work": "BD-WORK-2012",
+      "seq": 1,
+      "label": "第1卷",
+      "source": "SRC-150461"
+    },
+    {
+      "id": "BD-UNIT-15032",
+      "work": "BD-WORK-2012",
+      "seq": 2,
+      "label": "第2卷",
+      "source": "SRC-150461"
+    },
+    {
+      "id": "BD-UNIT-15033",
+      "work": "BD-WORK-2012",
+      "seq": 3,
+      "label": "第3卷（电子版）",
+      "source": "SRC-150462"
+    },
+    {
+      "id": "BD-UNIT-15034",
+      "work": "BD-WORK-2012",
+      "seq": 4,
+      "label": "第4卷（电子版・最终卷）",
+      "source": "SRC-150462"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-15001",
+      "name": "《雨にそよいで晴れを請う》第1卷：长崎爽世在月之森日常中被丰川祥子邀请组建乐队",
+      "unit": "BD-UNIT-15001",
+      "participants": [
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0001", "role": "present" }
+      ],
+      "sources": ["SRC-150402", "SRC-150403"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-EVT-15002",
+      "name": "《雨にそよいで晴れを請う》第1卷以长崎爽世视角呈现 CRYCHIC 相遇、崩解与走向新开始",
+      "unit": "BD-UNIT-15001",
+      "participants": [
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" }
+      ],
+      "sources": ["SRC-150411"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15003",
+      "name": "《雨にそよいで晴れを請う》第2至第4卷待逐页核验边界登记",
+      "unit": "BD-UNIT-15004",
+      "participants": [
+        { "person": "BD-CHAR-0005", "role": "present" }
+      ],
+      "sources": ["SRC-150413"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15011",
+      "name": "《manuscriptus》第1卷：祥子以「残りの人生、わたくしに下さい」组建并背负 Ave Mujica",
+      "unit": "BD-UNIT-15011",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0009", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-150421", "SRC-150431"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15012",
+      "name": "《manuscriptus》第2卷：Ave Mujica 素颜活动后人气膨胀，若叶睦发生异变",
+      "unit": "BD-UNIT-15012",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0009", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-150424", "SRC-150432"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15013",
+      "name": "《manuscriptus》第3卷：Ave Mujica 突然解散后 MyGO 与原 CRYCHIC 成员介入并走向再度启动",
+      "unit": "BD-UNIT-15013",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" }
+      ],
+      "sources": ["SRC-150423", "SRC-150425", "SRC-150433"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15021",
+      "name": "《コミック版 BanG Dream! バンドリ》第1卷：户山香澄遇见星形吉他 Random Star 并开启寻梦之旅",
+      "unit": "BD-UNIT-15021",
+      "participants": [
+        { "person": "BD-CHAR-0121", "role": "present" }
+      ],
+      "sources": ["SRC-150441", "SRC-150451"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15022",
+      "name": "《コミック版 BanG Dream! バンドリ》第4卷收束首阶段乐队结成与演出",
+      "unit": "BD-UNIT-15024",
+      "participants": [
+        { "person": "BD-CHAR-0121", "role": "present" },
+        { "person": "BD-CHAR-0122", "role": "present" },
+        { "person": "BD-CHAR-0123", "role": "present" },
+        { "person": "BD-CHAR-0124", "role": "present" },
+        { "person": "BD-CHAR-0125", "role": "present" }
+      ],
+      "sources": ["SRC-150441", "SRC-150452"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-15031",
+      "name": "《RAiSe! The story of my music》第1卷展开 RAS 五人的过去与结成前史",
+      "unit": "BD-UNIT-15031",
+      "participants": [
+        { "person": "BD-CHAR-0146", "role": "present" },
+        { "person": "BD-CHAR-0147", "role": "present" },
+        { "person": "BD-CHAR-0148", "role": "present" },
+        { "person": "BD-CHAR-0149", "role": "present" },
+        { "person": "BD-CHAR-0150", "role": "present" }
+      ],
+      "sources": ["SRC-150461"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-EVT-15032",
+      "name": "《RAiSe! The story of my music》第3、4卷转为电子书配信完结",
+      "unit": "BD-UNIT-15034",
+      "participants": [
+        { "person": "BD-CHAR-0147", "role": "present" },
+        { "person": "BD-CHAR-0150", "role": "present" }
+      ],
+      "sources": ["SRC-150462", "SRC-150471"],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-15001",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "官方出版新闻稿确认《BanG Dream! It's MyGO!!!!! 雨にそよいで晴れを請う》以就读月之森女子学园的长崎爽世被丰川祥子邀请组建乐队为开篇，第1卷（B6判、192页）收录 #1 至 #5 及特别读切，通常版 ISBN 为 978-4-04-899682-2。",
+      "event": "BD-EVT-15001",
+      "revealed_in": "BD-UNIT-15001",
+      "sources": ["SRC-150401", "SRC-150402", "SRC-150403"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-15002",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "与 TV 动画第 1 话从外来转学生千早爱音切入不同，漫画第 1 卷优先以长崎爽世视角锚定 CRYCHIC 的羁绊与丧失，因此同一事件在两条轨道上的信息揭示顺序明显不同，考据时需标注 BD-MANGA_MYGO 轨道。",
+      "event": "BD-EVT-15002",
+      "revealed_in": "BD-UNIT-15001",
+      "sources": ["SRC-150411", "SRC-150412"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15003",
+      "subject": "BD-BAND-0002",
+      "kind": "fact",
+      "text": "截至 2027-01-01，本库仅完成《雨にそよいで晴れを請う》第 1 至第 4 卷公开出版元数据核查，第 2 至第 4 卷的逐话目录、定价及分镜增删尚未逐页翻阅单行本核对。",
+      "event": "BD-EVT-15003",
+      "revealed_in": "BD-UNIT-15004",
+      "sources": ["SRC-150413"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15011",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "官方出版新闻稿与商品页确认《BanG Dream! Ave Mujica -manuscriptus-》由宏山ぴんふ作画，第 1 卷（2025-02-07，176页，ISBN 978-4-04-899665-5）呈现 Ave Mujica 商业成功及丰川祥子背负成员人生的困境。",
+      "event": "BD-EVT-15011",
+      "revealed_in": "BD-UNIT-15011",
+      "sources": ["SRC-150421", "SRC-150431"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15012",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "第 2 卷（2025-09-08，176页，ISBN 978-4-04-899768-3）中，Ave Mujica 摘下面具以素颜活动后关注度违背祥子预期地加速膨胀，若叶睦发生异变且除祥子外成员接受了展露不同面孔的睦。",
+      "event": "BD-EVT-15012",
+      "revealed_in": "BD-UNIT-15012",
+      "sources": ["SRC-150422", "SRC-150424", "SRC-150432"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15013",
+      "subject": "BD-BAND-0003",
+      "kind": "fact",
+      "text": "第 3 卷最终卷（2026-04-08，192页，ISBN 978-4-04-921124-5）中，Ave Mujica 突然解散后，担心祥子与睦的 MyGO!!!!! 成员灯、爽世、立希及原 CRYCHIC 成员开始行动，最终 Ave Mujica 再度启动。",
+      "event": "BD-EVT-15013",
+      "revealed_in": "BD-UNIT-15013",
+      "sources": ["SRC-150423", "SRC-150425", "SRC-150433"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15014",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "《manuscriptus》作为独立于 BD-TV 的官方漫画化文本，开篇即以祥子的「残りの人生、わたくしに下さい」定调其控制与失落并行的人格处境，且不得将后续剧场版或衍生日常漫《祥子ちゃん家の晩ごはん》情节并入本作。",
+      "event": "BD-EVT-15011",
+      "revealed_in": "BD-UNIT-15011",
+      "sources": ["SRC-150431"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15021",
+      "subject": "BD-CHAR-0121",
+      "kind": "fact",
+      "text": "《コミック版 BanG Dream! バンドリ》由ブシロード原作、中村航故事原案、柏原麻实作画，全 4 卷完结；第 1 卷从户山香澄在仓库遇见星形吉他 Random Star 开启寻找「闪耀心动」的旅程。",
+      "event": "BD-EVT-15021",
+      "revealed_in": "BD-UNIT-15021",
+      "sources": ["SRC-150441", "SRC-150451"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15022",
+      "subject": "BD-BAND-0011",
+      "kind": "interpretation",
+      "text": "柏原麻实漫画版虽与 TV 第 1 季共享 Random Star、里美初次拒绝与 Glitter*Green 登台困难等节点，但其分卷节奏、对白与情绪过渡属独立 BD-MANGA_POPIPA 文本，写作考据时不得与 BD-TV 混拼。",
+      "event": "BD-EVT-15022",
+      "revealed_in": "BD-UNIT-15024",
+      "sources": ["SRC-150452"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15031",
+      "subject": "BD-BAND-0013",
+      "kind": "fact",
+      "text": "官方商品页确认《RAiSe! The story of my music》由しいはらりゅう作画、ブシロード原案、中村航故事原案，聚焦 RAISE A SUILEN 五名成员的过去与乐队结成秘事。",
+      "event": "BD-EVT-15031",
+      "revealed_in": "BD-UNIT-15031",
+      "sources": ["SRC-150461"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-15032",
+      "subject": "BD-BAND-0013",
+      "kind": "fact",
+      "text": "《RAiSe! The story of my music》第 3、4 卷转为ブシロードワークス电子书形式配信，第 4 卷（最终卷）于 2024-11-08 配信完结。",
+      "event": "BD-EVT-15032",
+      "revealed_in": "BD-UNIT-15034",
+      "sources": ["SRC-150462", "SRC-150471"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-15033",
+      "subject": "BD-CHAR-0149",
+      "kind": "interpretation",
+      "text": "既有评论指出《RAiSe!》漫画与动画在 PAREO 校园形象、LAYER 或 MASKING 受邀细节及家庭背景表述上存在差异，考据时需以对应卷章电子版正页复核，不得跨轨道混用人物前史。",
+      "event": "BD-EVT-15032",
+      "revealed_in": "BD-UNIT-15034",
+      "sources": ["SRC-150472"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-15001",
+      "at": "BD-EVT-15001",
+      "revealed_in": "BD-UNIT-15001",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-150402"],
+      "review": "primary_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-15011",
+      "at": "BD-EVT-15011",
+      "revealed_in": "BD-UNIT-15011",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-150421", "SRC-150431"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-15012",
+      "at": "BD-EVT-15012",
+      "revealed_in": "BD-UNIT-15012",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150424", "SRC-150432"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0121",
+      "claim": "BD-CLAIM-15021",
+      "at": "BD-EVT-15021",
+      "revealed_in": "BD-UNIT-15021",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150441", "SRC-150451"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0147",
+      "claim": "BD-CLAIM-15031",
+      "at": "BD-EVT-15031",
+      "revealed_in": "BD-UNIT-15031",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150461"],
+      "review": "primary_checked"
+    }
+  ]
+}

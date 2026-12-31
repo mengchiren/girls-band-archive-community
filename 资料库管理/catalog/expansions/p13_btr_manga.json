@@ -1,0 +1,935 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-150201",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5248/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 3 卷官方出版页（2021-02-25 发售，ISBN 9784832272521）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1003"
+    },
+    {
+      "id": "SRC-150202",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5519/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 4 卷官方出版页（2022-08-26 发售，ISBN 9784832273887）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1004"
+    },
+    {
+      "id": "SRC-150203",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5581/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 5 卷官方出版页（2022-11-26 发售，ISBN 9784832274198）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1005"
+    },
+    {
+      "id": "SRC-150204",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5694/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 6 卷官方出版页（2023-08-25 发售，ISBN 9784832274778）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1007"
+    },
+    {
+      "id": "SRC-150205",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5798/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 7 卷官方出版页（2024-10-25 发售，ISBN 9784832295810）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1008"
+    },
+    {
+      "id": "SRC-150206",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/12759/",
+      "locator": "芳文社《ぼっち・ざ・ろっく！》第 8 卷官方出版页（2025-11-27 发售，ISBN 9784832296770）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1009"
+    },
+    {
+      "id": "SRC-150207",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara-max/2027/02/13927/",
+      "locator": "芳文社《まんがタイムきららMAX》2027 年 2 月号目录（2026-12-18 发售）与次号预告",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1010"
+    },
+    {
+      "id": "SRC-150208",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?current=2&p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "芳文社 FUZ Comics《廣井きくりの深酒日記》第 1–3 卷官方书目页（含第 2 卷 ISBN 9784832203877 及简介）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1102"
+    },
+    {
+      "id": "SRC-150209",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?current=2&p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "芳文社 FUZ Comics《廣井きくりの深酒日記》第 3 卷官方简介（清醒状态下的菊理、STARRY 情人节巧克力失踪一案）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1103"
+    },
+    {
+      "id": "SRC-150210",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "芳文社 FUZ Comics《廣井きくりの深酒日記》第 4 卷官方简介（成年组三人去游乐园）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1104"
+    },
+    {
+      "id": "SRC-150211",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "芳文社 FUZ Comics《廣井きくりの深酒日記》第 6 卷官方简介（模特、音乐节做烤肉卷、突访小田原）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1106"
+    },
+    {
+      "id": "SRC-150212",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%25A4%25DC%25A4%25C3%25A4%25C1%25A1%25A6%25A4%25B6%25A1%25A6%25A4%25ED%25A4%25C3%25A4%25AF%25A1%25AA%25B3%25B0%25C5%25C1%25A1%25A1%25D7%25A2%25B0%25E6%25A4%25AD%25A4%25AF%25A4%25EA%25A4%25CE%25BF%25BC%25BC%25F2%25C6%25FC%25B5%25AD",
+      "locator": "芳文社 FUZ Comics《廣井きくりの深酒日記》第 8 卷官方简介（尾随星歌、歌舞伎町男公关、高级旅店、福冈和青森远征、五能线旅行）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1108"
+    },
+    {
+      "id": "SRC-150213",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/viewer/82665",
+      "locator": "COMIC FUZ《廣井きくりの深酒日記》连载列表（2026-12-20 番外编 33 及第 8 卷特典、2026-12-27 第 68 话）",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1109"
+    },
+    {
+      "id": "SRC-150214",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/viewer/45282",
+      "locator": "COMIC FUZ《廣井きくりの深酒日記》第 4 话正版单话入口",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1101"
+    },
+    {
+      "id": "SRC-150215",
+      "kind": "official",
+      "url": "https://comic-fuz.com/manga/viewer/48918",
+      "locator": "COMIC FUZ《廣井きくりの深酒日記》第 11 话正版单话入口",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-1102"
+    },
+    {
+      "id": "SRC-150221",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "山田凉遭遇创作瓶颈并由粉丝 1 号、粉丝 2 号协助拍摄宣传影像"
+    },
+    {
+      "id": "SRC-150222",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "纽带乐队在新宿 FOLT 的 SICK HACK 专场担任客演并体验陌生台下互动"
+    },
+    {
+      "id": "SRC-150223",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "大槻悠悠子与 SIDEROS 正式进入视野形成同行较劲"
+    },
+    {
+      "id": "SRC-150224",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "伊地知虹夏则因演出安排与姐姐伊地知星歌发生摩擦"
+    },
+    {
+      "id": "SRC-150225",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "经佐藤爱子（ぽいずん♡やみ）牵线，乐队正式接触独立厂牌 Stray Beat"
+    },
+    {
+      "id": "SRC-150226",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "并进入集训与后续准备阶段"
+    },
+    {
+      "id": "SRC-150227",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "父亲后藤直树提醒她先让别人听见成品"
+    },
+    {
+      "id": "SRC-150228",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "喜多郁代从后辈大山猫猫买琴见闻中积累词句尝试作词"
+    },
+    {
+      "id": "SRC-150229",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "录制期间也交织着打工晚辈登场与虹夏面对的录制困难"
+    },
+    {
+      "id": "SRC-150230",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "母亲离世后星歌照料年幼虹夏、姐妹走出疏远并重建羁绊"
+    },
+    {
+      "id": "SRC-150231",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "喜多郁代在升学冲突后借演出向家人证明决心"
+    },
+    {
+      "id": "SRC-150232",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "菊理造访后藤家"
+    },
+    {
+      "id": "SRC-150233",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "凉寻找住处、虹夏练习开车"
+    },
+    {
+      "id": "SRC-150234",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "佐藤爱子采访以及粉丝 1 号和 2 号再次登场"
+    },
+    {
+      "id": "SRC-150235",
+      "kind": "internal",
+      "doc": "DOC-011002",
+      "anchor": "p13-manga-audit",
+      "cue": "按大阪、名古屋巡演与返回东京衔接"
+    },
+    {
+      "id": "SRC-150241",
+      "kind": "internal",
+      "doc": "DOC-011004",
+      "anchor": "p13-manga-audit",
+      "cue": "第 4 话补写菊理借用伊地知家浴室的经过"
+    }
+  ],
+  "events": [
+    {
+      "id": "BTR-EVT-15001",
+      "name": "凉遭遇创作瓶颈并由粉丝 1 号与 2 号协助拍摄",
+      "unit": "BTR-UNIT-1003",
+      "participants": [
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0013", "role": "present"},
+        {"person": "BTR-CHAR-0014", "role": "present"}
+      ],
+      "sources": ["SRC-150221", "SRC-150201"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1005"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15002",
+      "name": "纽带乐队在新宿 FOLT 的 SICK HACK 专场担任客演",
+      "unit": "BTR-UNIT-1003",
+      "participants": [
+        {"person": "BTR-CHAR-0001", "role": "performer"},
+        {"person": "BTR-CHAR-0002", "role": "performer"},
+        {"person": "BTR-CHAR-0003", "role": "performer"},
+        {"person": "BTR-CHAR-0004", "role": "performer"},
+        {"person": "BTR-CHAR-0007", "role": "performer"}
+      ],
+      "sources": ["SRC-150222"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1005"],
+      "bands": ["BTR-BAND-0001", "BTR-BAND-0002"]
+    },
+    {
+      "id": "BTR-EVT-15003",
+      "name": "大槻悠悠子与 SIDEROS 进入竞争视野",
+      "unit": "BTR-UNIT-1003",
+      "participants": [
+        {"person": "BTR-CHAR-0016", "role": "present"},
+        {"person": "BTR-CHAR-0001", "role": "present"}
+      ],
+      "sources": ["SRC-150223"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1005"]
+    },
+    {
+      "id": "BTR-EVT-15004",
+      "name": "虹夏因演出安排与星歌发生摩擦",
+      "unit": "BTR-UNIT-1003",
+      "participants": [
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0005", "role": "present"}
+      ],
+      "sources": ["SRC-150224"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1005"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15005",
+      "name": "佐藤爱子牵线纽带乐队接触独立厂牌 Stray Beat",
+      "unit": "BTR-UNIT-1004",
+      "participants": [
+        {"person": "BTR-CHAR-0018", "role": "present"},
+        {"person": "BTR-CHAR-0001", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150225", "SRC-150202"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1007"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15006",
+      "name": "纽带乐队在厂牌接洽后进入集训与后续准备",
+      "unit": "BTR-UNIT-1004",
+      "participants": [
+        {"person": "BTR-CHAR-0001", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150226"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-15005"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15007",
+      "name": "后藤直树鼓励一里先让别人听见编曲成品",
+      "unit": "BTR-UNIT-1005",
+      "participants": [
+        {"person": "BTR-CHAR-0009", "role": "present"},
+        {"person": "BTR-CHAR-0001", "role": "present"}
+      ],
+      "sources": ["SRC-150227", "SRC-150203"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1008"]
+    },
+    {
+      "id": "BTR-EVT-15008",
+      "name": "喜多从大山猫猫买琴见闻中积累词句尝试作词",
+      "unit": "BTR-UNIT-1005",
+      "participants": [
+        {"person": "BTR-CHAR-0004", "role": "present"},
+        {"person": "BTR-CHAR-0023", "role": "present"}
+      ],
+      "sources": ["SRC-150228"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1008"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15009",
+      "name": "首张迷你专辑录制期间虹夏面对录制困难",
+      "unit": "BTR-UNIT-1005",
+      "participants": [
+        {"person": "BTR-CHAR-0002", "role": "performer"}
+      ],
+      "sources": ["SRC-150229"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1008"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15010",
+      "name": "母亲离世后星歌照料年幼虹夏并重建姐妹联系",
+      "unit": "BTR-UNIT-1006",
+      "participants": [
+        {"person": "BTR-CHAR-0005", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0028", "role": "present"}
+      ],
+      "sources": ["SRC-150230"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-EVT-15011",
+      "name": "喜多借演出向家人证明乐队决心",
+      "unit": "BTR-UNIT-1007",
+      "participants": [
+        {"person": "BTR-CHAR-0004", "role": "performer"},
+        {"person": "BTR-CHAR-0030", "role": "audience"},
+        {"person": "BTR-CHAR-0031", "role": "audience"}
+      ],
+      "sources": ["SRC-150231", "SRC-150204"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1012"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15012",
+      "name": "虹夏备战大学入学考试",
+      "unit": "BTR-UNIT-1008",
+      "participants": [
+        {"person": "BTR-CHAR-0002", "role": "present"}
+      ],
+      "sources": ["SRC-150205"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1012"]
+    },
+    {
+      "id": "BTR-EVT-15013",
+      "name": "一里、凉、虹夏与喜多在发片演出筹备中迎接学业转折",
+      "unit": "BTR-UNIT-1008",
+      "participants": [
+        {"person": "BTR-CHAR-0001", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150205"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1014"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15014",
+      "name": "广井菊理造访后藤家",
+      "unit": "BTR-UNIT-1009",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"},
+        {"person": "BTR-CHAR-0001", "role": "present"}
+      ],
+      "sources": ["SRC-150232", "SRC-150206"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1015"]
+    },
+    {
+      "id": "BTR-EVT-15015",
+      "name": "山田凉寻找住处与伊地知虹夏练习开车",
+      "unit": "BTR-UNIT-1009",
+      "participants": [
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"}
+      ],
+      "sources": ["SRC-150233"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1016"]
+    },
+    {
+      "id": "BTR-EVT-15016",
+      "name": "佐藤爱子采访与粉丝 1 号、2 号再次登场",
+      "unit": "BTR-UNIT-1009",
+      "participants": [
+        {"person": "BTR-CHAR-0018", "role": "present"},
+        {"person": "BTR-CHAR-0013", "role": "present"},
+        {"person": "BTR-CHAR-0014", "role": "present"}
+      ],
+      "sources": ["SRC-150234"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1016"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15017",
+      "name": "纽带乐队完成大阪与名古屋巡演行程后返回东京",
+      "unit": "BTR-UNIT-1010",
+      "participants": [
+        {"person": "BTR-CHAR-0001", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"},
+        {"person": "BTR-CHAR-0003", "role": "present"},
+        {"person": "BTR-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150235"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1016", "BTR-EVT-1017"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15018",
+      "name": "《きららMAX》2027 年 2 月号发售并预告 3 月号合作封面",
+      "unit": "BTR-UNIT-1010",
+      "participants": [
+        {"person": "BTR-CHAR-0001", "role": "present"}
+      ],
+      "sources": ["SRC-150207"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1017"]
+    },
+    {
+      "id": "BTR-EVT-15019",
+      "name": "菊理在第 4 话借用伊地知家浴室",
+      "unit": "BTR-UNIT-1101",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"},
+        {"person": "BTR-CHAR-0002", "role": "present"}
+      ],
+      "sources": ["SRC-150241", "SRC-150214"],
+      "review": "text_checked",
+      "after": ["BTR-EVT-1101"]
+    },
+    {
+      "id": "BTR-EVT-15020",
+      "name": "菊理在文化祭饮酒并从侧面见证纽带乐队秀华祭演出",
+      "unit": "BTR-UNIT-1102",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "audience"},
+        {"person": "BTR-CHAR-0005", "role": "present"}
+      ],
+      "sources": ["SRC-150208", "SRC-150215"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1101"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15021",
+      "name": "菊理前往歌舞伎町与赛艇场饮酒并见证圣诞演出侧面",
+      "unit": "BTR-UNIT-1102",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150208"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-15020"],
+      "bands": ["BTR-BAND-0001"]
+    },
+    {
+      "id": "BTR-EVT-15022",
+      "name": "第 2 卷展现志麻、PA 小姐与佐藤爱子的日常侧面",
+      "unit": "BTR-UNIT-1102",
+      "participants": [
+        {"person": "BTR-CHAR-0012", "role": "present"},
+        {"person": "BTR-CHAR-0006", "role": "present"},
+        {"person": "BTR-CHAR-0018", "role": "present"}
+      ],
+      "sources": ["SRC-150208"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1101"]
+    },
+    {
+      "id": "BTR-EVT-15023",
+      "name": "第 3 卷呈现酒醒后清醒状态的广井菊理",
+      "unit": "BTR-UNIT-1103",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150209"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1102"]
+    },
+    {
+      "id": "BTR-EVT-15024",
+      "name": "STARRY 发生情人节巧克力失踪一案",
+      "unit": "BTR-UNIT-1103",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150209"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1102"]
+    },
+    {
+      "id": "BTR-EVT-15025",
+      "name": "成年组三人结伴前往游乐园",
+      "unit": "BTR-UNIT-1104",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"},
+        {"person": "BTR-CHAR-0005", "role": "present"},
+        {"person": "BTR-CHAR-0006", "role": "present"}
+      ],
+      "sources": ["SRC-150210"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1103"]
+    },
+    {
+      "id": "BTR-EVT-15026",
+      "name": "菊理挑战模特、在音乐节做烤肉卷并突访小田原",
+      "unit": "BTR-UNIT-1106",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150211"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1105"]
+    },
+    {
+      "id": "BTR-EVT-15027",
+      "name": "菊理尾随星歌并经历歌舞伎町与高级旅店日常",
+      "unit": "BTR-UNIT-1108",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"},
+        {"person": "BTR-CHAR-0005", "role": "present"}
+      ],
+      "sources": ["SRC-150212"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1107"]
+    },
+    {
+      "id": "BTR-EVT-15028",
+      "name": "菊理展开福冈与青森远征及五能线旅行",
+      "unit": "BTR-UNIT-1108",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150212"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1109"]
+    },
+    {
+      "id": "BTR-EVT-15029",
+      "name": "COMIC FUZ 上线番外编 33 与第 8 卷特典（2026-12-20）",
+      "unit": "BTR-UNIT-1109",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150213"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-1109"]
+    },
+    {
+      "id": "BTR-EVT-15030",
+      "name": "COMIC FUZ 更新《深酒日记》第 68 话（2026-12-27）",
+      "unit": "BTR-UNIT-1109",
+      "participants": [
+        {"person": "BTR-CHAR-0007", "role": "present"}
+      ],
+      "sources": ["SRC-150213"],
+      "review": "primary_checked",
+      "after": ["BTR-EVT-15029"]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BTR-CLAIM-15001",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "在未确认 Riot 筹备期间，凉遭遇创作瓶颈，并由粉丝 1 号与粉丝 2 号协助拍摄宣传影像。",
+      "event": "BTR-EVT-15001",
+      "revealed_in": "BTR-UNIT-1003",
+      "sources": ["SRC-150221"],
+      "review": "text_checked",
+      "relation": {"type": "协助拍摄宣传影像", "target": "BTR-CHAR-0013"}
+    },
+    {
+      "id": "BTR-CLAIM-15002",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "纽带乐队在新宿 FOLT 担任 SICK HACK 专场客演，面对陌生台下完成现场互动。",
+      "event": "BTR-EVT-15002",
+      "revealed_in": "BTR-UNIT-1003",
+      "sources": ["SRC-150222"],
+      "review": "text_checked",
+      "relation": {"type": "专场客演同台", "target": "BTR-CHAR-0007"}
+    },
+    {
+      "id": "BTR-CLAIM-15003",
+      "subject": "BTR-CHAR-0016",
+      "kind": "fact",
+      "text": "大槻悠悠子与 SIDEROS 在第 3 卷正式进入纽带乐队的竞争视野。",
+      "event": "BTR-EVT-15003",
+      "revealed_in": "BTR-UNIT-1003",
+      "sources": ["SRC-150223"],
+      "review": "text_checked",
+      "relation": {"type": "形成同行竞争", "target": "BTR-CHAR-0001"}
+    },
+    {
+      "id": "BTR-CLAIM-15004",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏因演出安排与星歌发生摩擦，重申四人能够独立应对现场。",
+      "event": "BTR-EVT-15004",
+      "revealed_in": "BTR-UNIT-1003",
+      "sources": ["SRC-150224"],
+      "review": "text_checked",
+      "relation": {"type": "因演出安排发生摩擦", "target": "BTR-CHAR-0005"}
+    },
+    {
+      "id": "BTR-CLAIM-15005",
+      "subject": "BTR-CHAR-0018",
+      "kind": "fact",
+      "text": "佐藤爱子（ぽいずん♡やみ）在未确认 Riot 后牵线纽带乐队接触独立厂牌 Stray Beat。",
+      "event": "BTR-EVT-15005",
+      "revealed_in": "BTR-UNIT-1004",
+      "sources": ["SRC-150225"],
+      "review": "text_checked",
+      "relation": {"type": "牵线接触独立厂牌", "target": "BTR-CHAR-0001"}
+    },
+    {
+      "id": "BTR-CLAIM-15006",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "与厂牌接洽后，纽带乐队进入集训与后续准备阶段。",
+      "event": "BTR-EVT-15006",
+      "revealed_in": "BTR-UNIT-1004",
+      "sources": ["SRC-150226"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15007",
+      "subject": "BTR-CHAR-0009",
+      "kind": "fact",
+      "text": "一里对初次编曲犹豫时，父亲后藤直树提醒她先让别人听见成品。",
+      "event": "BTR-EVT-15007",
+      "revealed_in": "BTR-UNIT-1005",
+      "sources": ["SRC-150227"],
+      "review": "text_checked",
+      "relation": {"type": "鼓励先交出编曲成品", "target": "BTR-CHAR-0001"}
+    },
+    {
+      "id": "BTR-CLAIM-15008",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "喜多郁代从后辈大山猫猫买琴见闻中积累词句并尝试作词。",
+      "event": "BTR-EVT-15008",
+      "revealed_in": "BTR-UNIT-1005",
+      "sources": ["SRC-150228"],
+      "review": "text_checked",
+      "relation": {"type": "由其买琴见闻积累歌词素材", "target": "BTR-CHAR-0023"}
+    },
+    {
+      "id": "BTR-CLAIM-15009",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "首张迷你专辑录制期间，虹夏面对录制困难并推进打工晚辈相关日常。",
+      "event": "BTR-EVT-15009",
+      "revealed_in": "BTR-UNIT-1005",
+      "sources": ["SRC-150229"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15010",
+      "subject": "BTR-CHAR-0005",
+      "kind": "fact",
+      "text": "第 5 卷卷末特别篇补完母亲离世后星歌照料年幼虹夏、姐妹走出疏远并重建羁绊的经过。",
+      "event": "BTR-EVT-15010",
+      "revealed_in": "BTR-UNIT-1006",
+      "sources": ["SRC-150230"],
+      "review": "text_checked",
+      "relation": {"type": "照料并重建姐妹羁绊", "target": "BTR-CHAR-0002"}
+    },
+    {
+      "id": "BTR-CLAIM-15011",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "升学冲突后，喜多借现场演出向父母证明继续乐队活动的决心。",
+      "event": "BTR-EVT-15011",
+      "revealed_in": "BTR-UNIT-1007",
+      "sources": ["SRC-150231"],
+      "review": "text_checked",
+      "relation": {"type": "借演出向家人证明决心", "target": "BTR-CHAR-0030"}
+    },
+    {
+      "id": "BTR-CLAIM-15012",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "芳文社第 7 卷官方简介确认虹夏面临大学入学考试。",
+      "event": "BTR-EVT-15012",
+      "revealed_in": "BTR-UNIT-1008",
+      "sources": ["SRC-150205"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15013",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "芳文社第 7 卷官方简介确认乐队在发片演出筹备期间同步迎来学业阶段转折。",
+      "event": "BTR-EVT-15013",
+      "revealed_in": "BTR-UNIT-1008",
+      "sources": ["SRC-150205"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15014",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "第 8 卷支线记录广井菊理造访后藤家。",
+      "event": "BTR-EVT-15014",
+      "revealed_in": "BTR-UNIT-1009",
+      "sources": ["SRC-150232"],
+      "review": "text_checked",
+      "relation": {"type": "造访其家", "target": "BTR-CHAR-0001"}
+    },
+    {
+      "id": "BTR-CLAIM-15015",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "第 8 卷支线包含山田凉寻找住处与伊地知虹夏练习开车。",
+      "event": "BTR-EVT-15015",
+      "revealed_in": "BTR-UNIT-1009",
+      "sources": ["SRC-150233"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15016",
+      "subject": "BTR-CHAR-0018",
+      "kind": "fact",
+      "text": "第 8 卷支线包括佐藤爱子采访以及粉丝 1 号与粉丝 2 号再次登场。",
+      "event": "BTR-EVT-15016",
+      "revealed_in": "BTR-UNIT-1009",
+      "sources": ["SRC-150234"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15017",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "第 8 卷之后的连载按大阪、名古屋巡演行程与返回东京衔接。",
+      "event": "BTR-EVT-15017",
+      "revealed_in": "BTR-UNIT-1010",
+      "sources": ["SRC-150235"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15018",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "芳文社《きららMAX》2027 年 2 月号于 2026-12-18 发售，并预告 2027 年 3 月号合作封面。",
+      "event": "BTR-EVT-15018",
+      "revealed_in": "BTR-UNIT-1010",
+      "sources": ["SRC-150207"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15019",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "《深酒日记》第 4 话补写菊理借用伊地知家浴室的经过。",
+      "event": "BTR-EVT-15019",
+      "revealed_in": "BTR-UNIT-1101",
+      "sources": ["SRC-150241", "SRC-150214"],
+      "review": "text_checked",
+      "relation": {"type": "借用其家浴室", "target": "BTR-CHAR-0002"}
+    },
+    {
+      "id": "BTR-CLAIM-15020",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 2 卷官方简介确认收录菊理在文化祭饮酒，以及纽带乐队秀华祭演出的本篇未描侧面。",
+      "event": "BTR-EVT-15020",
+      "revealed_in": "BTR-UNIT-1102",
+      "sources": ["SRC-150208", "SRC-150215"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15021",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 2 卷官方简介确认包含歌舞伎町与赛艇场饮酒出行，以及圣诞演出的侧面记录。",
+      "event": "BTR-EVT-15021",
+      "revealed_in": "BTR-UNIT-1102",
+      "sources": ["SRC-150208"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15022",
+      "subject": "BTR-CHAR-0012",
+      "kind": "fact",
+      "text": "芳文社第 2 卷官方简介确认展现志麻、PA 小姐与佐藤爱子（ぽいずん♡やみ）不为人知的日常侧面。",
+      "event": "BTR-EVT-15022",
+      "revealed_in": "BTR-UNIT-1102",
+      "sources": ["SRC-150208"],
+      "review": "primary_checked",
+      "relation": {"type": "同卷呈现日常侧面", "target": "BTR-CHAR-0006"}
+    },
+    {
+      "id": "BTR-CLAIM-15023",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 3 卷官方简介确认收录菊理在清醒状态下的故事。",
+      "event": "BTR-EVT-15023",
+      "revealed_in": "BTR-UNIT-1103",
+      "sources": ["SRC-150209"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15024",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 3 卷官方简介确认收录 STARRY 情人节巧克力失踪一案。",
+      "event": "BTR-EVT-15024",
+      "revealed_in": "BTR-UNIT-1103",
+      "sources": ["SRC-150209"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15025",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 4 卷官方简介确认收录成年组三人结伴前往游乐园的故事。",
+      "event": "BTR-EVT-15025",
+      "revealed_in": "BTR-UNIT-1104",
+      "sources": ["SRC-150210"],
+      "review": "primary_checked",
+      "relation": {"type": "同去游乐园", "target": "BTR-CHAR-0005"}
+    },
+    {
+      "id": "BTR-CLAIM-15026",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 6 卷官方简介确认包含模特挑战、音乐节制作烤肉卷与突访小田原等事件。",
+      "event": "BTR-EVT-15026",
+      "revealed_in": "BTR-UNIT-1106",
+      "sources": ["SRC-150211"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15027",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 8 卷官方简介确认收录菊理尾随星歌、歌舞伎町男公关及高级旅店日常。",
+      "event": "BTR-EVT-15027",
+      "revealed_in": "BTR-UNIT-1108",
+      "sources": ["SRC-150212"],
+      "review": "primary_checked",
+      "relation": {"type": "尾随观察", "target": "BTR-CHAR-0005"}
+    },
+    {
+      "id": "BTR-CLAIM-15028",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "芳文社第 8 卷官方简介确认收录福冈、青森远征及五能线旅行。",
+      "event": "BTR-EVT-15028",
+      "revealed_in": "BTR-UNIT-1108",
+      "sources": ["SRC-150212"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15029",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "COMIC FUZ 连载入口记录 2026-12-20 上线番外编 33 与第 8 卷特典。",
+      "event": "BTR-EVT-15029",
+      "revealed_in": "BTR-UNIT-1109",
+      "sources": ["SRC-150213"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-15030",
+      "subject": "BTR-CHAR-0007",
+      "kind": "fact",
+      "text": "COMIC FUZ 连载入口记录 2026-12-27 更新《深酒日记》第 68 话。",
+      "event": "BTR-EVT-15030",
+      "revealed_in": "BTR-UNIT-1109",
+      "sources": ["SRC-150213"],
+      "review": "primary_checked"
+    }
+  ]
+}

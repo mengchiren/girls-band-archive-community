@@ -1,0 +1,853 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-150001",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-manga-v1",
+      "cue": "田井中律、秋山澪、琴吹紬与平泽唯四人入部并从零开始练习"
+    },
+    {
+      "id": "SRC-150002",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-manga-v2",
+      "cue": "中野梓正式入部、乐队定名为「放課後ティータイム」"
+    },
+    {
+      "id": "SRC-150003",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-manga-v3",
+      "cue": "学园祭话剧《罗密欧与朱丽叶》，以及四人决定报考同一所女子大学"
+    },
+    {
+      "id": "SRC-150004",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-manga-v4",
+      "cue": "四人全部合格同一所女子大学，轻音部迎来毕业与和梓的分别"
+    },
+    {
+      "id": "SRC-150005",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-college-audit",
+      "cue": "同部出现由和田晶、林幸、吉田菖组成的「恩那组」"
+    },
+    {
+      "id": "SRC-150006",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-highschool-audit",
+      "cue": "五人新乐队由佐和子命名为「わかばガールズ」（若叶 Girls）"
+    },
+    {
+      "id": "SRC-150007",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-shuffle-audit-cross",
+      "cue": "经同班篮球部的泽部真帆查到仅剩前辈佐藤莉子的光丘轻音同好会"
+    },
+    {
+      "id": "SRC-150008",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-shuffle-audit-cross",
+      "cue": "写入前辈山本夏音回归，以及新学年欢迎会上川边理沙与大竹兰花前来希望入部"
+    },
+    {
+      "id": "SRC-150009",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "anchor": "p13-shuffle-audit-cross",
+      "cue": "官方简介写到理沙与兰花融入后，前辈诗乃宣布夏合宿却面临赤点补考危机"
+    },
+    {
+      "id": "SRC-150010",
+      "kind": "internal",
+      "doc": "DOC-000135",
+      "heading": "内容范围",
+      "cue": "律、澪、紬、唯四人入部，从零开始练习、合宿与学园祭"
+    },
+    {
+      "id": "SRC-150011",
+      "kind": "internal",
+      "doc": "DOC-000136",
+      "heading": "内容范围",
+      "cue": "二年级学园祭上唯发烧仍完成演出"
+    },
+    {
+      "id": "SRC-150012",
+      "kind": "internal",
+      "doc": "DOC-000137",
+      "heading": "内容范围",
+      "cue": "招募新生未果、升学、学园祭话剧《罗密欧与朱丽叶》"
+    },
+    {
+      "id": "SRC-150013",
+      "kind": "internal",
+      "doc": "DOC-000138",
+      "heading": "内容范围",
+      "cue": "四人决定报考同一所大学并全部合格"
+    },
+    {
+      "id": "SRC-150014",
+      "kind": "internal",
+      "doc": "DOC-000133",
+      "heading": "主要情节线",
+      "cue": "高潮落在大学祭：一年级乐队之间进行对决式演出"
+    },
+    {
+      "id": "SRC-150015",
+      "kind": "internal",
+      "doc": "DOC-000134",
+      "heading": "主要情节线",
+      "cue": "新部长梓举办欢迎新生演出，却因无法自弹自唱而失败"
+    },
+    {
+      "id": "SRC-150016",
+      "kind": "internal",
+      "doc": "DOC-000140",
+      "anchor": "p13-shuffle-audit",
+      "cue": "该告知仅说明暂时休载，并非完结宣言"
+    },
+    {
+      "id": "SRC-150017",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "heading": "写作解读与考据边界（非剧情事实）",
+      "cue": "原作漫画四格偏重紧凑喜剧节奏与学年关键节点"
+    },
+    {
+      "id": "SRC-150018",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "heading": "写作解读与考据边界（非剧情事实）",
+      "cue": "前者是毕业四人面对更硬朗风格同级对手的镜像"
+    },
+    {
+      "id": "SRC-150019",
+      "kind": "internal",
+      "doc": "DOC-020007",
+      "heading": "写作解读与考据边界（非剧情事实）",
+      "cue": "形成同一时间轴上的跨校回声"
+    },
+    {
+      "id": "SRC-150020",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA",
+      "locator": "芳文社《けいおん！》第1巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15001"
+    },
+    {
+      "id": "SRC-150021",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA",
+      "locator": "芳文社《けいおん！》第2巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15002"
+    },
+    {
+      "id": "SRC-150022",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA",
+      "locator": "芳文社《けいおん！》第3巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15003"
+    },
+    {
+      "id": "SRC-150023",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA",
+      "locator": "芳文社《けいおん！》第4巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15004"
+    },
+    {
+      "id": "SRC-150024",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/3245/",
+      "locator": "まんがタイムきららWeb《けいおん！ college》発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15005"
+    },
+    {
+      "id": "SRC-150025",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/3268/",
+      "locator": "まんがタイムきららWeb《けいおん！ highschool》発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15006"
+    },
+    {
+      "id": "SRC-150026",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA%A3%D3%A3%E8%A3%F5%A3%E6%A3%E6%A3%EC%A3%E5",
+      "locator": "芳文社《けいおん！Shuffle》第1巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15007"
+    },
+    {
+      "id": "SRC-150027",
+      "kind": "official",
+      "url": "https://houbunsha.co.jp/comics/detail.php?p=%A4%B1%A4%A4%A4%AA%A4%F3%A1%AA%A3%D3%A3%E8%A3%F5%A3%E6%A3%E6%A3%EC%A3%E5",
+      "locator": "芳文社《けいおん！Shuffle》第2巻 発売日・ISBN",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15008"
+    },
+    {
+      "id": "SRC-150028",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/comics/5752/",
+      "locator": "まんがタイムきららWeb《けいおん！Shuffle 第３巻》発売日・ISBN・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15009"
+    },
+    {
+      "id": "SRC-150029",
+      "kind": "official",
+      "url": "https://www.dokidokivisual.com/magazine/kirara/2025/03/12071/",
+      "locator": "まんがタイムきらら 2025年3月号 休載告知",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-15009"
+    }
+  ],
+  "units": [
+    {
+      "id": "KON-UNIT-15001",
+      "work": "KON-WORK-0004",
+      "seq": 1,
+      "label": "原作第1卷",
+      "source": "SRC-150001"
+    },
+    {
+      "id": "KON-UNIT-15002",
+      "work": "KON-WORK-0004",
+      "seq": 2,
+      "label": "原作第2卷",
+      "source": "SRC-150002"
+    },
+    {
+      "id": "KON-UNIT-15003",
+      "work": "KON-WORK-0004",
+      "seq": 3,
+      "label": "原作第3卷",
+      "source": "SRC-150003"
+    },
+    {
+      "id": "KON-UNIT-15004",
+      "work": "KON-WORK-0004",
+      "seq": 4,
+      "label": "原作第4卷",
+      "source": "SRC-150004"
+    },
+    {
+      "id": "KON-UNIT-15005",
+      "work": "KON-WORK-0005",
+      "seq": 1,
+      "label": "college 全1卷",
+      "source": "SRC-150005"
+    },
+    {
+      "id": "KON-UNIT-15006",
+      "work": "KON-WORK-0006",
+      "seq": 1,
+      "label": "highschool 全1卷",
+      "source": "SRC-150006"
+    },
+    {
+      "id": "KON-UNIT-15007",
+      "work": "KON-WORK-0007",
+      "seq": 1,
+      "label": "Shuffle 第1卷",
+      "source": "SRC-150007"
+    },
+    {
+      "id": "KON-UNIT-15008",
+      "work": "KON-WORK-0007",
+      "seq": 2,
+      "label": "Shuffle 第2卷",
+      "source": "SRC-150008"
+    },
+    {
+      "id": "KON-UNIT-15009",
+      "work": "KON-WORK-0007",
+      "seq": 3,
+      "label": "Shuffle 第3卷",
+      "source": "SRC-150009"
+    }
+  ],
+  "events": [
+    {
+      "id": "KON-EVT-15001",
+      "name": "原作第1卷 四人入部与一年级活动",
+      "unit": "KON-UNIT-15001",
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "present"},
+        {"person": "KON-CHAR-0002", "role": "present"},
+        {"person": "KON-CHAR-0003", "role": "present"},
+        {"person": "KON-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150001", "SRC-150010"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15002",
+      "name": "原作第2卷 梓入部与二年级学园祭",
+      "unit": "KON-UNIT-15002",
+      "after": ["KON-EVT-15001"],
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "present"},
+        {"person": "KON-CHAR-0002", "role": "present"},
+        {"person": "KON-CHAR-0003", "role": "present"},
+        {"person": "KON-CHAR-0004", "role": "present"},
+        {"person": "KON-CHAR-0005", "role": "present"},
+        {"person": "KON-CHAR-0006", "role": "present"}
+      ],
+      "sources": ["SRC-150002", "SRC-150011"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15003",
+      "name": "原作第3卷 三年级前段与报考方向",
+      "unit": "KON-UNIT-15003",
+      "after": ["KON-EVT-15002"],
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "present"},
+        {"person": "KON-CHAR-0002", "role": "present"},
+        {"person": "KON-CHAR-0003", "role": "present"},
+        {"person": "KON-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-150003", "SRC-150012"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15004",
+      "name": "原作第4卷 大学合格与毕业告别",
+      "unit": "KON-UNIT-15004",
+      "after": ["KON-EVT-15003"],
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "present"},
+        {"person": "KON-CHAR-0002", "role": "present"},
+        {"person": "KON-CHAR-0003", "role": "present"},
+        {"person": "KON-CHAR-0004", "role": "present"},
+        {"person": "KON-CHAR-0005", "role": "present"}
+      ],
+      "sources": ["SRC-150004", "SRC-150013"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15005",
+      "name": "大学篇 入学宿舍与恩那组相遇",
+      "unit": "KON-UNIT-15005",
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "present"},
+        {"person": "KON-CHAR-0002", "role": "present"},
+        {"person": "KON-CHAR-0003", "role": "present"},
+        {"person": "KON-CHAR-0004", "role": "present"},
+        {"person": "KON-CHAR-0014", "role": "present"},
+        {"person": "KON-CHAR-0015", "role": "present"},
+        {"person": "KON-CHAR-0016", "role": "present"}
+      ],
+      "sources": ["SRC-150005"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15006",
+      "name": "大学篇 大学祭一年级乐队对决",
+      "unit": "KON-UNIT-15005",
+      "after": ["KON-EVT-15005"],
+      "participants": [
+        {"person": "KON-CHAR-0001", "role": "performer"},
+        {"person": "KON-CHAR-0002", "role": "performer"},
+        {"person": "KON-CHAR-0003", "role": "performer"},
+        {"person": "KON-CHAR-0004", "role": "performer"},
+        {"person": "KON-CHAR-0014", "role": "performer"},
+        {"person": "KON-CHAR-0015", "role": "performer"},
+        {"person": "KON-CHAR-0016", "role": "performer"},
+        {"person": "KON-CHAR-0017", "role": "present"}
+      ],
+      "sources": ["SRC-150005", "SRC-150014"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15007",
+      "name": "高中篇 梓接任部长与忧纯入部",
+      "unit": "KON-UNIT-15006",
+      "participants": [
+        {"person": "KON-CHAR-0005", "role": "present"},
+        {"person": "KON-CHAR-0009", "role": "present"},
+        {"person": "KON-CHAR-0010", "role": "present"}
+      ],
+      "sources": ["SRC-150006", "SRC-150015"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15008",
+      "name": "高中篇 堇直加入与若叶Girls成立",
+      "unit": "KON-UNIT-15006",
+      "after": ["KON-EVT-15007"],
+      "participants": [
+        {"person": "KON-CHAR-0005", "role": "present"},
+        {"person": "KON-CHAR-0006", "role": "present"},
+        {"person": "KON-CHAR-0009", "role": "present"},
+        {"person": "KON-CHAR-0010", "role": "present"},
+        {"person": "KON-CHAR-0011", "role": "present"},
+        {"person": "KON-CHAR-0012", "role": "present"}
+      ],
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15009",
+      "name": "高中篇 学园祭后三人毕业",
+      "unit": "KON-UNIT-15006",
+      "after": ["KON-EVT-15008"],
+      "participants": [
+        {"person": "KON-CHAR-0005", "role": "present"},
+        {"person": "KON-CHAR-0009", "role": "present"},
+        {"person": "KON-CHAR-0010", "role": "present"}
+      ],
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15010",
+      "name": "Shuffle 第1卷 光丘同好会四人重建",
+      "unit": "KON-UNIT-15007",
+      "participants": [
+        {"person": "KON-CHAR-0020", "role": "present"},
+        {"person": "KON-CHAR-0021", "role": "present"},
+        {"person": "KON-CHAR-0022", "role": "present"},
+        {"person": "KON-CHAR-0023", "role": "present"}
+      ],
+      "sources": ["SRC-150007"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15011",
+      "name": "Shuffle 第2卷 夏音回归与新入生来访",
+      "unit": "KON-UNIT-15008",
+      "after": ["KON-EVT-15010"],
+      "participants": [
+        {"person": "KON-CHAR-0020", "role": "present"},
+        {"person": "KON-CHAR-0025", "role": "present"},
+        {"person": "KON-CHAR-0028", "role": "present"},
+        {"person": "KON-CHAR-0029", "role": "present"}
+      ],
+      "sources": ["SRC-150008"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-EVT-15012",
+      "name": "Shuffle 第3卷 诗乃夏合宿宣言与补考危机",
+      "unit": "KON-UNIT-15009",
+      "after": ["KON-EVT-15011"],
+      "participants": [
+        {"person": "KON-CHAR-0020", "role": "present"},
+        {"person": "KON-CHAR-0026", "role": "present"},
+        {"person": "KON-CHAR-0028", "role": "present"},
+        {"person": "KON-CHAR-0029", "role": "present"}
+      ],
+      "sources": ["SRC-150009", "SRC-150028"],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "KON-CLAIM-15001",
+      "subject": "KON-ORG-0001",
+      "kind": "fact",
+      "text": "芳文社《けいおん！》第 1 卷于 2008 年 4 月 26 日发售，ISBN 978-4-8322-7693-2。",
+      "event": "KON-EVT-15001",
+      "revealed_in": "KON-UNIT-15001",
+      "sources": ["SRC-150020"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15002",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "原作第 1 卷覆盖樱丘高中轻音部因旧部员毕业面临废部，律、澪、紬、唯四人入部并从零开始练习、合宿与一年级学园祭。",
+      "event": "KON-EVT-15001",
+      "revealed_in": "KON-UNIT-15001",
+      "sources": ["SRC-150001", "SRC-150010"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15003",
+      "subject": "KON-ORG-0001",
+      "kind": "fact",
+      "text": "芳文社《けいおん！》第 2 卷于 2009 年 2 月 26 日发售，ISBN 978-4-8322-7781-6。",
+      "event": "KON-EVT-15002",
+      "revealed_in": "KON-UNIT-15002",
+      "sources": ["SRC-150021"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15004",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "原作第 2 卷覆盖二年级前半至学园祭：佐和子成为顾问、中野梓入部、乐队定名为「放課後ティータイム」，以及唯在学园祭发烧仍完成演出。",
+      "event": "KON-EVT-15002",
+      "revealed_in": "KON-UNIT-15002",
+      "sources": ["SRC-150002", "SRC-150011"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15005",
+      "subject": "KON-ORG-0001",
+      "kind": "fact",
+      "text": "芳文社《けいおん！》第 3 卷于 2009 年 12 月 18 日发售，ISBN 978-4-8322-7869-1。",
+      "event": "KON-EVT-15003",
+      "revealed_in": "KON-UNIT-15003",
+      "sources": ["SRC-150022"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15006",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "原作第 3 卷对应三年级前段：招募新生未果、升学选择、学园祭话剧《罗密欧与朱丽叶》以及四人决定报考同一所女子大学。",
+      "event": "KON-EVT-15003",
+      "revealed_in": "KON-UNIT-15003",
+      "sources": ["SRC-150003", "SRC-150012"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15007",
+      "subject": "KON-ORG-0001",
+      "kind": "fact",
+      "text": "芳文社《けいおん！》第 4 卷于 2010 年 9 月 27 日发售，ISBN 978-4-8322-7943-8。",
+      "event": "KON-EVT-15004",
+      "revealed_in": "KON-UNIT-15004",
+      "sources": ["SRC-150023"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15008",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "原作第 4 卷为正篇完结卷，收束于四人全部合格同一所女子大学、轻音部迎来毕业与和梓的分别。",
+      "event": "KON-EVT-15004",
+      "revealed_in": "KON-UNIT-15004",
+      "sources": ["SRC-150004", "SRC-150013"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15009",
+      "subject": "KON-BAND-0007",
+      "kind": "fact",
+      "text": "芳文社《けいおん！ college》（全 1 卷）于 2012 年 9 月 27 日发售，ISBN 978-4-8322-4196-1。",
+      "event": "KON-EVT-15005",
+      "revealed_in": "KON-UNIT-15005",
+      "sources": ["SRC-150024"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15010",
+      "subject": "KON-BAND-0007",
+      "kind": "fact",
+      "text": "大学篇中唯、澪、律、紬升入 N 女子大学并入住学生宿舍继续活动，同部出现由和田晶、林幸、吉田菖组成的「恩那组」。",
+      "event": "KON-EVT-15005",
+      "revealed_in": "KON-UNIT-15005",
+      "sources": ["SRC-150005"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15011",
+      "subject": "KON-CHAR-0017",
+      "kind": "fact",
+      "text": "大学祭上，大学轻音部部长吉井香奈将两支一年级乐队放进对决式演出安排，连载终点停在大学一年级学园祭。",
+      "event": "KON-EVT-15006",
+      "revealed_in": "KON-UNIT-15005",
+      "sources": ["SRC-150005", "SRC-150014"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15012",
+      "subject": "KON-BAND-0006",
+      "kind": "fact",
+      "text": "芳文社《けいおん！ highschool》（全 1 卷）于 2012 年 10 月 27 日发售，ISBN 978-4-8322-4209-8。",
+      "event": "KON-EVT-15007",
+      "revealed_in": "KON-UNIT-15006",
+      "sources": ["SRC-150025"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15013",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "高中篇中唯等人毕业后中野梓接任轻音部部长，平泽忧、铃木纯入部；梓的迎新弹唱因无法兼顾而失败。",
+      "event": "KON-EVT-15007",
+      "revealed_in": "KON-UNIT-15006",
+      "sources": ["SRC-150006", "SRC-150015"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15014",
+      "subject": "KON-BAND-0006",
+      "kind": "fact",
+      "text": "高中篇中齐藤堇为取回茶具偶然入部担当鼓手，奥田直在佐和子发掘下承担 DTM 词曲作曲，五人新乐队由佐和子命名为「わかばガールズ」（若叶 Girls）。",
+      "event": "KON-EVT-15008",
+      "revealed_in": "KON-UNIT-15006",
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15015",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "高中篇以梓、忧、纯三人学园祭后毕业收束，与电视动画中忧、纯未以轻音部员身份活动的设定属于不同轨道。",
+      "event": "KON-EVT-15009",
+      "revealed_in": "KON-UNIT-15006",
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15016",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "芳文社《けいおん！Shuffle》第 1 卷于 2020 年 2 月 27 日发售，ISBN 978-4-8322-7171-5。",
+      "event": "KON-EVT-15010",
+      "revealed_in": "KON-UNIT-15007",
+      "sources": ["SRC-150026"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15017",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "《Shuffle》第 1 卷中佐久间紫与清水枫在樱丘学园祭听轻音部演出后想组乐队，经泽部真帆查到仅剩前辈佐藤莉子的光丘轻音同好会，四人共同重建同好会。",
+      "event": "KON-EVT-15010",
+      "revealed_in": "KON-UNIT-15007",
+      "sources": ["SRC-150007"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15018",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "芳文社《けいおん！Shuffle》第 2 卷于 2022 年 7 月 27 日发售，ISBN 978-4-8322-7382-5。",
+      "event": "KON-EVT-15011",
+      "revealed_in": "KON-UNIT-15008",
+      "sources": ["SRC-150027"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15019",
+      "subject": "KON-CHAR-0025",
+      "kind": "fact",
+      "text": "《Shuffle》第 2 卷写入前辈山本夏音回归，以及新学年欢迎会上川边理沙与大竹兰花前来希望入部。",
+      "event": "KON-EVT-15011",
+      "revealed_in": "KON-UNIT-15008",
+      "sources": ["SRC-150008"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15020",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "芳文社《けいおん！Shuffle》第 3 卷于 2024 年 3 月 27 日发售，ISBN 978-4-8322-9535-3，官方定价含税 990 日元；官方简介记载新入生理沙与兰花融入轻音部后，诗乃前辈宣布夏合宿却面临赤点补考危机。",
+      "event": "KON-EVT-15012",
+      "revealed_in": "KON-UNIT-15009",
+      "sources": ["SRC-150028"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15021",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "《まんがタイムきらら》2025 年 3 月号官方页面公告かきふらい《けいおん！Shuffle》暂时休载，恢复连载时间另行告知。",
+      "event": "KON-EVT-15012",
+      "revealed_in": "KON-UNIT-15009",
+      "sources": ["SRC-150029"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-15022",
+      "subject": "KON-ORG-0003",
+      "kind": "fact",
+      "text": "库内考据确认 2025 年 3 月号的休载告知并非完结宣言，截至 2027-01-01 单行本第 4 卷仍未公布发售日。",
+      "event": "KON-EVT-15012",
+      "revealed_in": "KON-UNIT-15009",
+      "sources": ["SRC-150009", "SRC-150016"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15101",
+      "subject": "KON-ORG-0001",
+      "kind": "interpretation",
+      "text": "解读：原作漫画四格偏重紧凑喜剧节奏与学年关键节点，京都动画则以大量原创日常与排练画面放大情感弧光，跨轨引用时应注明出处版本。",
+      "event": "KON-EVT-15004",
+      "revealed_in": "KON-UNIT-15004",
+      "sources": ["SRC-150017"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15102",
+      "subject": "KON-BAND-0007",
+      "kind": "interpretation",
+      "text": "解读：恩那组在大学篇里构成毕业四人面对更硬朗风格同级对手的镜像，与高中篇留校后辈重建分工的若叶 Girls 形成双线对照。",
+      "event": "KON-EVT-15006",
+      "revealed_in": "KON-UNIT-15005",
+      "sources": ["SRC-150018"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-15103",
+      "subject": "KON-ORG-0003",
+      "kind": "interpretation",
+      "text": "解读：《Shuffle》把樱丘学园祭从舞台中心转化为台下观众的出发点，形成同一时间轴上的跨校回声，但不应反推正篇角色参与了光丘部活。",
+      "event": "KON-EVT-15010",
+      "revealed_in": "KON-UNIT-15007",
+      "sources": ["SRC-150019"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-15002",
+      "at": "KON-EVT-15001",
+      "revealed_in": "KON-UNIT-15001",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150001", "SRC-150010"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-15004",
+      "at": "KON-EVT-15002",
+      "revealed_in": "KON-UNIT-15002",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150002", "SRC-150011"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-15006",
+      "at": "KON-EVT-15003",
+      "revealed_in": "KON-UNIT-15003",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150003", "SRC-150012"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-15008",
+      "at": "KON-EVT-15004",
+      "revealed_in": "KON-UNIT-15004",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150004", "SRC-150013"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0014",
+      "claim": "KON-CLAIM-15010",
+      "at": "KON-EVT-15005",
+      "revealed_in": "KON-UNIT-15005",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150005"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0017",
+      "claim": "KON-CLAIM-15011",
+      "at": "KON-EVT-15006",
+      "revealed_in": "KON-UNIT-15005",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150005", "SRC-150014"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-15013",
+      "at": "KON-EVT-15007",
+      "revealed_in": "KON-UNIT-15006",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150006", "SRC-150015"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0011",
+      "claim": "KON-CLAIM-15014",
+      "at": "KON-EVT-15008",
+      "revealed_in": "KON-UNIT-15006",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0012",
+      "claim": "KON-CLAIM-15014",
+      "at": "KON-EVT-15008",
+      "revealed_in": "KON-UNIT-15006",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0009",
+      "claim": "KON-CLAIM-15015",
+      "at": "KON-EVT-15009",
+      "revealed_in": "KON-UNIT-15006",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150006"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0020",
+      "claim": "KON-CLAIM-15017",
+      "at": "KON-EVT-15010",
+      "revealed_in": "KON-UNIT-15007",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150007"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0023",
+      "claim": "KON-CLAIM-15017",
+      "at": "KON-EVT-15010",
+      "revealed_in": "KON-UNIT-15007",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150007"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0025",
+      "claim": "KON-CLAIM-15019",
+      "at": "KON-EVT-15011",
+      "revealed_in": "KON-UNIT-15008",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150008"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0026",
+      "claim": "KON-CLAIM-15020",
+      "at": "KON-EVT-15012",
+      "revealed_in": "KON-UNIT-15009",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-150028"],
+      "review": "primary_checked"
+    }
+  ]
+}

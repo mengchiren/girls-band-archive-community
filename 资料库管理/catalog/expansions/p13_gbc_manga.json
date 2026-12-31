@@ -1,0 +1,349 @@
+{
+  "version": "1.0",
+  "works": [
+    {
+      "id": "GBC-WORK-2001",
+      "title": "ガールズバンドクライ（漫画版）",
+      "medium": "manga",
+      "track": "GBC-MANGA",
+      "track_order": 100
+    },
+    {
+      "id": "GBC-WORK-2002",
+      "title": "ガールズバンドクライ ～Secret Live～",
+      "medium": "manga",
+      "track": "GBC-SPIN",
+      "track_order": 100
+    }
+  ],
+  "documents": [
+    {
+      "id": "DOC-000489",
+      "path": "04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "GBC-WORK-2001"
+      ]
+    },
+    {
+      "id": "DOC-000488",
+      "path": "04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版 Secret Live.md",
+      "role": "topic",
+      "stage": "expanded",
+      "works": [
+        "GBC-WORK-2002"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-150601",
+      "kind": "official",
+      "url": "https://comicride.jp/",
+      "locator": "マイクロマガジン社《コミックライド》官方网站，TV动画《ガールズバンドクライ》漫画版连载平台与作者信息",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-15001"
+    },
+    {
+      "id": "SRC-150602",
+      "kind": "official",
+      "url": "https://prtimes.jp/main/html/rd/p/000002741.000048095.html",
+      "locator": "マイクロマガジン社第1卷发售新闻稿（2026-06-29，ISBN 978-4-86716-988-9，漫画：伊勢海老ボイル）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-15001"
+    },
+    {
+      "id": "SRC-150603",
+      "kind": "internal",
+      "doc": "DOC-000489",
+      "anchor": "p13-manga-audit",
+      "cue": "出版书志核查结论"
+    },
+    {
+      "id": "SRC-150604",
+      "kind": "internal",
+      "doc": "DOC-000489",
+      "anchor": "p13-manga-audit",
+      "cue": "漫画版第 1 卷从「17歳3月」井芹仁菜上京、得知憧憬的河原木桃香即将在附近进行街头演出写起"
+    },
+    {
+      "id": "SRC-150605",
+      "kind": "internal",
+      "doc": "DOC-000489",
+      "anchor": "p13-manga-audit",
+      "cue": "本漫画版属于动画播毕后的纸面与网络改编"
+    },
+    {
+      "id": "SRC-150611",
+      "kind": "official",
+      "url": "https://piccoma.com/web/product/209663",
+      "locator": "ピッコマ《ガールズバンドクライ ～Secret Live～》官方作品页（原作東映アニメーション、文Gahwi、作画Blacha、A.Tempo Media）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-15002"
+    },
+    {
+      "id": "SRC-150612",
+      "kind": "internal",
+      "doc": "DOC-000488",
+      "anchor": "p13-manga-audit",
+      "cue": "出版与配信核查结论"
+    },
+    {
+      "id": "SRC-150613",
+      "kind": "internal",
+      "doc": "DOC-000488",
+      "anchor": "p13-manga-audit",
+      "cue": "收到一场出演者与会场均不公开的「シークレットライブ」邀请开始"
+    },
+    {
+      "id": "SRC-150614",
+      "kind": "internal",
+      "doc": "DOC-000488",
+      "anchor": "p13-manga-audit",
+      "cue": "而《Secret Live》为独立的竖屏衍生轨道"
+    }
+  ],
+  "units": [
+    {
+      "id": "GBC-UNIT-15001",
+      "work": "GBC-WORK-2001",
+      "seq": 1,
+      "label": "第1卷与连载核查",
+      "source": "SRC-150603"
+    },
+    {
+      "id": "GBC-UNIT-15002",
+      "work": "GBC-WORK-2002",
+      "seq": 1,
+      "label": "公开简介与配信核查",
+      "source": "SRC-150612"
+    }
+  ],
+  "events": [
+    {
+      "id": "GBC-EVT-15001",
+      "unit": "GBC-UNIT-15001",
+      "name": "漫画版连载与第1卷发售信息核实",
+      "participants": [
+        {
+          "person": "GBC-CHAR-0001",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-150601",
+        "SRC-150602"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-EVT-15002",
+      "unit": "GBC-UNIT-15001",
+      "name": "漫画版第1卷公开简介起点：仁菜上京与得知桃香街头演出",
+      "participants": [
+        {
+          "person": "GBC-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0002",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-150604"
+      ],
+      "review": "text_checked",
+      "after": [
+        "GBC-EVT-15001"
+      ]
+    },
+    {
+      "id": "GBC-EVT-15003",
+      "unit": "GBC-UNIT-15002",
+      "name": "Secret Live 衍生竖屏漫画配信信息核实",
+      "participants": [
+        {
+          "person": "GBC-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "GBC-BAND-0001"
+      ],
+      "sources": [
+        "SRC-150611"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-EVT-15004",
+      "unit": "GBC-UNIT-15002",
+      "name": "Secret Live 公开简介起点：收到秘密演出邀请与日常后台",
+      "participants": [
+        {
+          "person": "GBC-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "GBC-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "GBC-BAND-0001"
+      ],
+      "sources": [
+        "SRC-150613"
+      ],
+      "review": "text_checked",
+      "after": [
+        "GBC-EVT-15003"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "GBC-CLAIM-15001",
+      "event": "GBC-EVT-15001",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "《ガールズバンドクライ》官方漫画版由東映アニメーション原作、伊勢海老ボイル作画、マイクロマガジン社出版，2026年1月30日起在《コミックライド》与「ライコミ」连载，单行本第1卷于2026年6月29日发售（ISBN 978-4-86716-988-9）。",
+      "revealed_in": "GBC-UNIT-15001",
+      "sources": [
+        "SRC-150601",
+        "SRC-150602"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-15002",
+      "event": "GBC-EVT-15002",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "库内记录显示漫画版第1卷公开简介从「17歳3月」井芹仁菜上京、得知憧憬的河原木桃香即将在附近街头演出写起。",
+      "revealed_in": "GBC-UNIT-15001",
+      "sources": [
+        "SRC-150604"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-15003",
+      "event": "GBC-EVT-15002",
+      "subject": "GBC-CHAR-0001",
+      "kind": "interpretation",
+      "text": "该漫画版是 TV 原创动画播毕后的改编轨道，故事入口与 TV 第 1 话一致；但因尚未逐页核验单行本正文，不能仅据宣传简介推断具体分镜删改或对白调整。",
+      "revealed_in": "GBC-UNIT-15001",
+      "sources": [
+        "SRC-150605"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-15004",
+      "event": "GBC-EVT-15003",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "《ガールズバンドクライ ～Secret Live～》是由東映アニメーション原作、文 Gahwi、作画 Blacha、A.Tempo Media 出版的公式衍生 SMARTOON 竖屏漫画，在ピッコマ独占配信，主打トゲナシトゲアリ五人在动画中未详写的日常与舞台后台。",
+      "revealed_in": "GBC-UNIT-15002",
+      "sources": [
+        "SRC-150611"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-15005",
+      "event": "GBC-EVT-15004",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "库内记录显示《Secret Live》公开简介从五人已经成团、收到出演者与会场均不公开的「シークレットライブ」邀请写起，并穿插打工、做饭、开车等日常。",
+      "revealed_in": "GBC-UNIT-15002",
+      "sources": [
+        "SRC-150613"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-15006",
+      "event": "GBC-EVT-15004",
+      "subject": "GBC-CHAR-0001",
+      "kind": "interpretation",
+      "text": "《Secret Live》属于独立的竖屏衍生轨道（GBC-SPIN），与重走动画开端的横阅读漫画版（GBC-MANGA）入口不同；因未逐话核验正文，不对秘密演出结果或与 TV 正篇的精确衔接点作推断。",
+      "revealed_in": "GBC-UNIT-15002",
+      "sources": [
+        "SRC-150614"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-15002",
+      "state": "knows",
+      "via": "seen",
+      "at": "GBC-EVT-15002",
+      "revealed_in": "GBC-UNIT-15001",
+      "sources": [
+        "SRC-150604"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-15005",
+      "state": "knows",
+      "via": "seen",
+      "at": "GBC-EVT-15004",
+      "revealed_in": "GBC-UNIT-15002",
+      "sources": [
+        "SRC-150613"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISS-150601",
+      "target": "GBC-WORK-2001",
+      "note": "漫画版第1卷单话收录范围存在1至6话（出版社新闻稿）与1至36话（书店介绍页）矛盾；截至2027-01-01未见第2卷正式发售日公告，且尚未逐页核验单行本正文。",
+      "status": "open"
+    },
+    {
+      "id": "ISS-150602",
+      "target": "GBC-WORK-2002",
+      "note": "《Secret Live》连载/完结状态存在检索摘要矛盾；既有PR TIMES引用链接需人工复核企业代码与原文；尚未逐话阅读正文，不推断秘密演出结果及总话数。",
+      "status": "open"
+    }
+  ]
+}
