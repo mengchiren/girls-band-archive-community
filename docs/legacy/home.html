@@ -1,25 +1,236 @@
-<!doctype html><html lang='zh-Hans'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>少女乐队资料库</title><style>body{max-width:860px;margin:32px auto;padding:0 20px;font:16px/1.75 system-ui,'Noto Sans SC',sans-serif;color:#222}a{color:#175cd3}pre{background:#f6f6f3;padding:12px;overflow:auto}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:6px 10px}.top{font-size:14px;border-bottom:1px solid #ddd;padding-bottom:10px;margin-bottom:20px}</style></head><body><div class='top'><a href='../index.html'>← 返回资料库首页</a> · 本页为补充参考文档</div><article><h1>少女乐队资料库（完整开源版）</h1>
-<p>收录《轻音少女》《BanG Dream!》系列（含 MyGO!!!!!、Ave Mujica、Our Notes 与各团手游内容）《哭泣少女乐队》（GBC）《孤独摇滚！》五组少女乐队题材的剧情分话、人物档案、音乐作品、演出活动与跨作品对照资料。</p>
-<p>这是一个非官方爱好者整理库。资料由公开网页、百科与二手整理整理而来，各篇文末附有来源，正文中标有「⚠️存疑」的位置表示来源互相矛盾或暂无法确认，请以原作出处为准。本库不是官方设定集。</p>
-<p><a href="../index.html#/doc/DOC-000748/character-studies">二十四位核心人物深读</a>　按作品选人，从排练、舞台和私下谈话回看人物选择，含剧透。见 <a>P10 整理说明</a>。</p>
-<p><a href="../index.html#/doc/DOC-000748/pair-studies">核心双人关系与演变</a>　覆盖 46 组团内核心关系与 8 组 MyGO!!!!! × Ave Mujica 跨团核心关系的阶段演变，含剧透。见 <a>P11 人物关系研究</a>。</p>
-<p><a>MyGO!!!!! 与 Ave Mujica 两季动画深度考据</a>　补入官方 STORY 出处、主创/声优访谈核验、跨季伏笔台账与角色信息差记录，含两季完整剧透。见 <a href="../index.html#/doc/DOC-000672/p12-foreshadow-ledger">跨季伏笔回收台账</a> · <a href="../index.html#/doc/DOC-000673/p12-interview-audit">从访谈回看剧情</a>。</p>
-<h2>在线阅读与离线阅读</h2>
-<ul>
-<li><strong>在线站（推荐）</strong>：<a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer">https://mengchiren.github.io/girls-band-archive-community/</a><br>
-包含全文检索、人物图鉴、曲库、剧情时间线、关系图、资料来源与按角色视角/观看进度筛选的「创作检索」。</li>
-<li><strong>下载离线包直接双击</strong>：通过 GitHub <code>Code → Download ZIP</code>（或 Release 源码包）下载并<strong>完整解压</strong>后，双击打开 <code>docs/index.html</code>。<br>
-无需联网、无需安装 Python 或 Node.js。全部正文与检索数据已内置在 <code>docs/bundle.js</code>，人物图和唱片封面在 <code>docs/media/</code> 与 <code>docs/assets/</code>。请保持 <code>docs/</code> 内文件和子目录一起移动，不要只单独拷出 <code>index.html</code>。</li>
-<li><strong>本机 Python 服务（含完整后端接口）</strong>：进入 <code>资料库管理/</code> 目录，先按 <a>资料库管理说明</a> 创建虚拟环境、安装依赖并执行一次 <code>python -B -X utf8 app/main.py build</code> 生成索引，之后双击 <code>资料库管理/打开资料库.cmd</code> 或运行 <code>python -B -X utf8 app/main.py serve</code>，浏览器访问 <code>http://127.0.0.1:8765/</code>。</li>
-</ul>
+<!doctype html><html lang='zh-Hans'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>少女乐队资料库</title><style>body{max-width:860px;margin:32px auto;padding:0 20px;font:16px/1.75 system-ui,'Noto Sans SC',sans-serif;color:#222}a{color:#175cd3}pre{background:#f6f6f3;padding:12px;overflow:auto}table{border-collapse:collapse}td,th{border:1px solid #ddd;padding:6px 10px}.top{font-size:14px;border-bottom:1px solid #ddd;padding-bottom:10px;margin-bottom:20px}</style></head><body><div class='top'><a href='../index.html'>← 返回资料库首页</a> · 本页为补充参考文档</div><article><div align="center">
+<h1>少女乐队资料库</h1>
+<p><strong>Girls Band Archive · 完整开源版</strong></p>
+<p>涵盖五组少女乐队题材的剧情考据、人物档案、曲库、时间线、关系图与<strong>防剧透创作检索</strong>的非官方开源资料库</p>
+<p>
+  <a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer"><img alt="在线阅读站" src="https://img.shields.io/badge/%E9%98%85%E8%AF%BB%E7%AB%99-GitHub%20Pages-2f6f4e?style=flat-square"></a>
+  <img alt="正文篇数" src="https://img.shields.io/badge/%E6%AD%A3%E6%96%87-860%20%E7%AF%87-3b5b92?style=flat-square">
+  <img alt="曲目版本" src="https://img.shields.io/badge/%E6%9B%B2%E5%BA%93-2330%20%E7%89%88%E6%9C%AC-5a4f7c?style=flat-square">
+  <img alt="公开人物图" src="https://img.shields.io/badge/%E4%BA%BA%E7%89%A9%E5%9B%BE-221%20%E5%BC%A0-8c5a3c?style=flat-square">
+  <a><img alt="License" src="https://img.shields.io/badge/%E8%AE%B8%E5%8F%AF-MIT%20%2F%20CC%20BY%204.0-555555?style=flat-square"></a>
+</p>
+<p>
+  <a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer">在线阅读站</a> ·
+  <a href="#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B%E4%B8%89%E7%A7%8D%E9%98%85%E8%AF%BB%E6%96%B9%E5%BC%8F">离线双击打开</a> ·
+  <a href="#%E6%94%B6%E5%BD%95%E4%BD%9C%E5%93%81%E4%B8%8E%E5%AF%BC%E8%88%AA">作品导航</a> ·
+  <a href="#%E8%BF%91%E6%9C%9F%E6%B7%B1%E5%BA%A6%E4%B8%93%E9%A2%98p9p12">P9–P12 深度专题</a> ·
+  <a>版权与权利反馈</a>
+</p>
+</div>
+<blockquote>
+<p><strong>免责声明</strong>：本库为非官方爱好者整理库，非官方设定集。各篇文末均附来源出处；正文中标有「⚠️存疑」的位置表示来源待核或存在分歧，请以原作出处为准。</p>
+</blockquote>
+<hr>
+<h2>阅读站核心功能</h2>
+<p>推荐直接访问 <a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer">GitHub Pages 在线阅读站</a>，或解压离线包后双击 <code>docs/index.html</code> 零依赖浏览。</p>
+<table>
+<thead>
+<tr>
+<th>功能模块</th>
+<th>直达入口</th>
+<th>内容亮点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>总览与全文检索</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer">进入总览</a></td>
+<td>跨七大资料目录全文检索、阅读目录导航与字号调节</td>
+</tr>
+<tr>
+<td><strong>曲库</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/#/music" target="_blank" rel="noopener noreferrer">/#/music</a></td>
+<td>2,330 个曲目版本、397 张官方封面，附试听、MV 与现场入口</td>
+</tr>
+<tr>
+<td><strong>人物图鉴</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/#/people" target="_blank" rel="noopener noreferrer">/#/people</a></td>
+<td>221 张随公开版分发的人物配图，逐张标注来源页面与版权署名</td>
+</tr>
+<tr>
+<td><strong>剧情时间线</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/#/timeline" target="_blank" rel="noopener noreferrer">/#/timeline</a></td>
+<td>按观看顺序或故事时序浏览场景与关键节点</td>
+</tr>
+<tr>
+<td><strong>人物关系图</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/#/graph" target="_blank" rel="noopener noreferrer">/#/graph</a></td>
+<td>核心双人互动脉络可视化，支持回查对应场景出处</td>
+</tr>
+<tr>
+<td><strong>防剧透创作检索</strong></td>
+<td><a href="https://mengchiren.github.io/girls-band-archive-community/#/context" target="_blank" rel="noopener noreferrer">/#/context</a></td>
+<td>按人物、媒介、观看截止点与证据类型筛选角色当时所知</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>收录作品与导航</h2>
+<p>覆盖《轻音少女》《BanG Dream!》系列（含 MyGO!!!!!、Ave Mujica、Our Notes 与各团手游内容）《哭泣少女乐队》（GBC）《孤独摇滚！》五组少女乐队题材。</p>
+<table>
+<thead>
+<tr>
+<th>目录</th>
+<th>作品 / 范围</th>
+<th>快捷入口</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>01_轻音少女/</code></td>
+<td>《轻音少女》（K-ON!）放课后茶时</td>
+<td><a href="../index.html#/doc/DOC-000017">索引</a> · <a href="../index.html#/doc/DOC-000016">作品概览</a></td>
+</tr>
+<tr>
+<td><code>02_MyGO!!!!!/</code></td>
+<td>《BanG Dream! It's MyGO!!!!!》</td>
+<td><a href="../index.html#/doc/DOC-000225">索引</a> · <a href="../index.html#/doc/DOC-000224">作品概览</a></td>
+</tr>
+<tr>
+<td><code>03_AveMujica/</code></td>
+<td>《BanG Dream! Ave Mujica》</td>
+<td><a href="../index.html#/doc/DOC-000334">索引</a> · <a href="../index.html#/doc/DOC-000333">作品概览</a></td>
+</tr>
+<tr>
+<td><code>04_哭泣少女乐队_GBC/</code></td>
+<td>《哭泣少女乐队》（Girls Band Cry）无刺有刺</td>
+<td><a href="../index.html#/doc/DOC-000428">索引</a> · <a href="../index.html#/doc/DOC-000427">作品概览</a></td>
+</tr>
+<tr>
+<td><code>05_孤独摇滚_BTR/</code></td>
+<td>《孤独摇滚！》（Bocchi the Rock!）结束乐队</td>
+<td><a href="../index.html#/doc/DOC-000677">索引</a> · <a href="../index.html#/doc/DOC-000676">作品概览</a></td>
+</tr>
+<tr>
+<td><code>BanG Dream!/</code></td>
+<td>邦多利统一世界观、动画、手游剧情与跨团档案</td>
+<td><a href="../index.html#/doc/DOC-000552">统一资料库入口</a></td>
+</tr>
+<tr>
+<td><code>00_跨作品关联/</code></td>
+<td>跨作品对照、时间线与乐队写作总导航</td>
+<td><a href="../index.html#/doc/DOC-000748">乐队写作总导航</a> · <a href="../index.html#/doc/DOC-000014">世界观关联</a></td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>近期深度专题（P9–P12）</h2>
+<blockquote>
+<p>[!NOTE]
+以下专题包含各作品后续发展、转折与结局剧透；需要按观看进度隔离视角时，请使用阅读站的「防剧透创作检索」。</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>阶段</th>
+<th>专题内容</th>
+<th>核心成果</th>
+<th>直达文档与锚点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P9</strong></td>
+<td>资料质量提升</td>
+<td>补齐 59／59 已登记剧情曲目挂接、外部出处披露边界（<code>visible_from</code>）与疑点预览</td>
+<td><a>P9 资料质量提升</a></td>
+</tr>
+<tr>
+<td><strong>P10</strong></td>
+<td>24 位核心人物深读</td>
+<td>从排练、舞台与私下谈话回看人物选择，覆盖五支乐队 24 位核心角色主档</td>
+<td><a href="../index.html#/doc/DOC-000748/character-studies">深读总导航</a> · <a>P10 整理说明</a></td>
+</tr>
+<tr>
+<td><strong>P11</strong></td>
+<td>54 组核心双人关系与演变</td>
+<td>覆盖 46 组团内关系与 8 组 MyGO!!!!! × Ave Mujica 跨团关系的阶段演变</td>
+<td><a href="../index.html#/doc/DOC-000748/pair-studies">关系演变总导航</a> · <a>P11 人物关系研究</a></td>
+</tr>
+<tr>
+<td><strong>P12</strong></td>
+<td>MyGO!!!!! × Ave Mujica 两季动画深度考据</td>
+<td>24 条跨季伏笔台账、10 条回叙盲区对照、主创/声优访谈存档核查与信息差记录</td>
+<td><a>P12 动画深度考据</a> · <a href="../index.html#/doc/DOC-000672/p12-foreshadow-ledger">伏笔台账</a> · <a href="../index.html#/doc/DOC-000006">两季回叙盲区</a> · <a href="../index.html#/doc/DOC-000673/p12-interview-audit">访谈核查</a></td>
+</tr>
+</tbody>
+</table>
+<hr>
 <h2>收录规模</h2>
+<p>以下结构化统计由导出流程在构建时自动写入，与当前发布包内的检索索引保持一致。</p>
+<table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align:right">当前规模</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>正式索引正文</td>
+<td style="text-align:right"><strong>860</strong> 篇</td>
+<td>Markdown 正文，按七个资料目录组织</td>
+</tr>
+<tr>
+<td>世界 / 作品版本</td>
+<td style="text-align:right"><strong>4</strong> / <strong>46</strong></td>
+<td>涵盖四个独立世界观及其多媒介作品版本</td>
+</tr>
+<tr>
+<td>登记人物</td>
+<td style="text-align:right"><strong>253</strong> 位</td>
+<td>主档与分季档分开登记，支持按作品与时期区分</td>
+</tr>
+<tr>
+<td>观看 / 进度单元</td>
+<td style="text-align:right"><strong>323</strong> 个</td>
+<td>用于防剧透截止点与出处披露范围控制</td>
+</tr>
+<tr>
+<td>场景 / 判断</td>
+<td style="text-align:right"><strong>941</strong> / <strong>1,417</strong></td>
+<td>区分可观察事实与解读判断，均附定位出处</td>
+</tr>
+<tr>
+<td>人物知情记录</td>
+<td style="text-align:right"><strong>2,273</strong> 条</td>
+<td>记录角色在具体场景下亲见、听闻、被告知或尚不知情的状态</td>
+</tr>
+<tr>
+<td>结构化出处</td>
+<td style="text-align:right"><strong>2,196</strong> 条</td>
+<td>汇总官方简介、主创访谈、内部锚点与参考来源</td>
+</tr>
+<tr>
+<td>曲库与配图</td>
+<td style="text-align:right"><strong>2,330</strong> 版本 / <strong>221</strong> 人物图</td>
+<td>另含 <strong>397</strong> 张 Apple Music 官方唱片封面用于作品识别（数据见 <code>06_歌曲与人物图片/</code>）</td>
+</tr>
+</tbody>
+</table>
+<hr>
+<h2>快速开始：三种阅读方式</h2>
+<h3>方式 1：在线阅读站（推荐）</h3>
+<p>直接打开 <a href="https://mengchiren.github.io/girls-band-archive-community/" target="_blank" rel="noopener noreferrer">https://mengchiren.github.io/girls-band-archive-community/</a>，无需安装任何环境，即可使用全文检索、曲库、人物图鉴、时间线、关系图与防剧透创作检索。</p>
+<h3>方式 2：下载 ZIP 离线双击打开</h3>
+<p>通过 GitHub <code>Code → Download ZIP</code>（或 Release 源码包）下载并<strong>完整解压</strong>后，双击打开 <code>docs/index.html</code>。</p>
 <ul>
-<li>正式索引正文：<strong>860 篇 Markdown</strong>，按七个资料目录组织（跨作品关联、轻音少女、MyGO!!!!!、Ave Mujica、哭泣少女乐队、孤独摇滚、BanG Dream! 统一库）。</li>
-<li>结构化数据：4 个世界、46 个作品版本、253 位登记人物（主档与分季档分开）、323 个观看/进度单元、941 个场景、1,417 条判断、2,273 条人物知情记录、2,196 条结构化出处。见 <a>P9 资料质量提升</a>。</li>
-<li>曲库：2,330 个曲目版本，含官方试听、播放、MV、现场或发行资料链接；曲库与人物图鉴数据保存在 <code>06_歌曲与人物图片/</code>。</li>
-<li>人物图片：公开版收录 <strong>221 张</strong>配图，逐张标注来源页面、原图地址、类别与版权署名（见各 <code>人物图片/{世界}/index.json</code>）。另有部分配图未随公开仓库分发原图文件，可在人物条目中查看来源说明。唱片封面使用 Apple Music 官方封面图（397 张）用于作品识别。</li>
+<li>无需联网、无需安装 Python 或 Node.js。</li>
+<li>全部正文与检索数据已内置在 <code>docs/bundle.js</code>，人物图与唱片封面位于 <code>docs/media/</code> 与 <code>docs/assets/</code>。</li>
+<li>请保持 <code>docs/</code> 内的文件与子目录一起移动，不要只单独拷出 <code>index.html</code>。</li>
 </ul>
-<h2>目录说明</h2>
+<h3>方式 3：本机 Python FastAPI 完整服务</h3>
+<p>进入 <code>资料库管理/</code> 目录，先按 <a>资料库管理说明</a> 创建虚拟环境、安装依赖并构建一次索引：</p>
+<pre><code class="language-bash">cd 资料库管理
+python -m venv .venv
+./.venv/Scripts/python.exe -m pip install -r requirements.txt -r requirements-test.txt
+./.venv/Scripts/python.exe -B -X utf8 app/main.py build
+./.venv/Scripts/python.exe -B -X utf8 app/main.py serve
+</code></pre>
+<p>启动后访问 <code>http://127.0.0.1:8765/</code>（Windows 下构建索引后也可直接双击 <code>资料库管理/打开资料库.cmd</code>；Linux / macOS 将 <code>.venv/Scripts/python.exe</code> 替换为 <code>.venv/bin/python</code>）。</p>
+<hr>
+<h2>目录结构说明</h2>
 <table>
 <thead>
 <tr>
@@ -30,11 +241,11 @@
 <tbody>
 <tr>
 <td><code>docs/</code></td>
-<td>可直接打开或部署到 GitHub Pages 的完整阅读站（同源静态打包，无需后端）</td>
+<td>可直接双击打开或部署到 GitHub Pages 的完整静态阅读站（零后端同源打包）</td>
 </tr>
 <tr>
 <td><code>00_跨作品关联/</code></td>
-<td>作品对照、时间线与乐队写作导航</td>
+<td>跨作品对照、时间线与乐队写作总导航</td>
 </tr>
 <tr>
 <td><code>01_轻音少女/</code>、<code>02_MyGO!!!!!/</code>、<code>03_AveMujica/</code>、<code>04_哭泣少女乐队_GBC/</code>、<code>05_孤独摇滚_BTR/</code></td>
@@ -42,25 +253,28 @@
 </tr>
 <tr>
 <td><code>BanG Dream!/</code></td>
-<td>邦多利统一世界观、动画、手游剧情、跨团人物与乐队写作资料</td>
+<td>邦多利统一世界观、动画、手游剧情、跨团人物、伏笔考据与访谈整理</td>
 </tr>
 <tr>
 <td><code>06_歌曲与人物图片/</code></td>
-<td>曲目版本 JSON、来源说明、人物图登记索引与随公开版收录的图片文件</td>
+<td>曲目版本 JSON、来源说明、人物图登记索引与随公开版收录的图片文件（见 <a>媒体说明</a>）</td>
 </tr>
 <tr>
 <td><code>资料库管理/</code></td>
-<td>Python FastAPI 本地后端、SQLite 索引构建工具、<code>catalog/</code> 人工核对登记表、前端源码与测试</td>
+<td>Python FastAPI 后端、SQLite 索引构建工具、<code>catalog/</code> 人工核对登记表、前端源码与测试</td>
 </tr>
 </tbody>
 </table>
+<hr>
 <h2>本地开发与验证</h2>
+<details>
+<summary>展开查看前端与 Python 构建 / 测试命令</summary>
 <h3>前端 / 静态站（Node.js 24）</h3>
 <pre><code class="language-bash">npm ci --ignore-scripts --no-audit --no-fund
 npm test
 npm run build
 </code></pre>
-<p><code>npm run build</code> 从 <code>资料库管理/web/src</code> 源码构建单文件应用脚本并刷新 <code>docs/index.html</code>。<code>docs/bundle.js</code> 与图片数据由维护方的导出流程生成。</p>
+<p><code>npm run build</code> 从 <code>资料库管理/web/src</code> 源码构建单文件应用脚本并刷新 <code>docs/index.html</code>；<code>npm test</code> 执行公开仓离线一致性、链接闭合、静态查询冒烟与敏感路径检查。<code>docs/bundle.js</code> 与图片数据由维护方的导出流程生成。</p>
 <h3>本机后端与测试（Python 3.13）</h3>
 <pre><code class="language-bash">cd 资料库管理
 python -m venv .venv
@@ -69,11 +283,14 @@ python -m venv .venv
 ./.venv/Scripts/python.exe -B -X utf8 -m unittest discover -s tests
 ./.venv/Scripts/python.exe -B -X utf8 tools/check_media.py
 </code></pre>
-<p>（Linux / macOS 下把 <code>.venv/Scripts/python.exe</code> 换成 <code>.venv/bin/python</code>。<code>tests/test_static_query.py</code> 额外调用本机 <code>node</code>，用于验证纯静态查询层与 Python 后端的检索及创作视角结果完全一致。）</p>
-<h2>许可与版权边界</h2>
+<p>Linux / macOS 下将 <code>.venv/Scripts/python.exe</code> 替换为 <code>.venv/bin/python</code>。<code>tests/test_static_query.py</code> 额外调用本机 <code>node</code>，用于验证纯静态查询层与 Python 后端的检索及创作视角结果完全一致。</p>
+</details>
+<hr>
+<h2>许可、版权边界与贡献</h2>
 <ul>
-<li>程序代码与构建脚本采用 <a>MIT 许可</a>；可识别的原创整理文字在贡献者有权授权范围内采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>。</li>
-<li>第三方作品的角色名、商标、插画、立绘、剧照、漫画格和唱片封面的权利归各原作者、出版社、动画制作委员会、唱片公司与游戏运营方所有，<strong>不适用上述开源许可</strong>。详见 <a>NOTICE.md</a>。</li>
-<li>权利问题反馈：请通过 <a href="https://github.com/mengchiren/girls-band-archive-community/issues/new?template=rights.yml" target="_blank" rel="noopener noreferrer">Issues 权利反馈表单</a> 提交对应页面或编号，核实后我们会及时更正或移除相关内容。</li>
+<li><strong>开源许可</strong>：程序代码与构建脚本采用 <a>MIT 许可</a>；可识别的原创整理文字在贡献者有权授权范围内采用 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>。</li>
+<li><strong>第三方权利</strong>：作品的角色名、商标、插画、立绘、剧照、漫画格与唱片封面的权利归各原作者、出版社、动画制作委员会、唱片公司与游戏运营方所有，<strong>不适用上述开源许可</strong>。详见 <a>NOTICE.md</a>。</li>
+<li><strong>参与贡献与变更记录</strong>：欢迎阅读 <a>CONTRIBUTING.md</a> 与 <a>CHANGELOG.md</a>。</li>
+<li><strong>权利反馈</strong>：如需更正来源或申请移除相关内容，请通过 <a href="https://github.com/mengchiren/girls-band-archive-community/issues/new?template=rights.yml" target="_blank" rel="noopener noreferrer">Issues 权利反馈表单</a> 提交对应页面或编号，核实后我们会及时处理。</li>
 </ul>
 </article></body></html>
