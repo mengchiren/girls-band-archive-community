@@ -1,0 +1,1305 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-130001",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep3",
+      "cue": "澪负责讲题"
+    },
+    {
+      "id": "SRC-130002",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep4",
+      "cue": "泡澡时，唯反过来感谢澪带自己走进音乐"
+    },
+    {
+      "id": "SRC-130003",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep8",
+      "cue": "原本还紧张主唱任务的澪接过来，替她把开头接稳了"
+    },
+    {
+      "id": "SRC-130004",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep8",
+      "cue": "台上唯报幕说得太起劲，律出声把她拉回正题"
+    },
+    {
+      "id": "SRC-130005",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep3",
+      "cue": "唯也说律在鼓后能带动大家的劲头"
+    },
+    {
+      "id": "SRC-130006",
+      "kind": "internal",
+      "doc": "DOC-000222",
+      "heading": "八、第二场邀约，这次是指名要她们",
+      "cue": "律提醒她们得收拾乐器去赶飞机"
+    },
+    {
+      "id": "SRC-130007",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep2",
+      "cue": "紬开口还价，店员认出她是老板的女儿，把价格降到五万日元"
+    },
+    {
+      "id": "SRC-130008",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep6",
+      "cue": "紬拿毛巾帮她擦头发"
+    },
+    {
+      "id": "SRC-130009",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep12",
+      "cue": "发现紬的鞋不适合跑，唯借她沙滩凉鞋"
+    },
+    {
+      "id": "SRC-130010",
+      "kind": "internal",
+      "doc": "DOC-000222",
+      "heading": "五、从飞机上的笔记本到走错的旅馆",
+      "cue": "唯又装作写的是自己将来的生活计划"
+    },
+    {
+      "id": "SRC-130011",
+      "kind": "internal",
+      "doc": "DOC-000222",
+      "heading": "十二、天台、信和部室里的听众",
+      "cue": "今天四个人却请她坐下"
+    },
+    {
+      "id": "SRC-130012",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep8",
+      "cue": "律把她拉回家练，用扮菠萝的办法逗她放松"
+    },
+    {
+      "id": "SRC-130013",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep11",
+      "cue": "澪得知她在家发烧，亲自去探望，俩人在床边说开了"
+    },
+    {
+      "id": "SRC-130014",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep18",
+      "cue": "表演则在她们学对方的样子时突然通了"
+    },
+    {
+      "id": "SRC-130015",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep4",
+      "cue": "三人后来给低落的澪看了一场临时的表演"
+    },
+    {
+      "id": "SRC-130016",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep14",
+      "cue": "她索性先吃掉澪蛋糕上的草莓，却把澪惹哭了"
+    },
+    {
+      "id": "SRC-130017",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep18",
+      "cue": "紬于是安排大家去熟人经营的咖啡店"
+    },
+    {
+      "id": "SRC-130018",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep9",
+      "cue": "澪告诉她自己很喜欢和这几个人一起演奏"
+    },
+    {
+      "id": "SRC-130019",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep7",
+      "cue": "梓帮她切蛋糕，大家分茶"
+    },
+    {
+      "id": "SRC-130020",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep16",
+      "cue": "刚聊到演出曲目，自己先顺口说要泡茶"
+    },
+    {
+      "id": "SRC-130021",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep1",
+      "cue": "两人的一来一回反倒让紬觉得有趣，她主动留下"
+    },
+    {
+      "id": "SRC-130022",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep14",
+      "cue": "律则帮紬从抓娃娃机里抓到她想要的熊"
+    },
+    {
+      "id": "SRC-130023",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep14",
+      "cue": "律被说得难为情，下意识给了紬一下"
+    },
+    {
+      "id": "SRC-130024",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep10",
+      "cue": "还说律这样的姐姐不太行，偏偏律坐在旁边听了个正着"
+    },
+    {
+      "id": "SRC-130025",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep2",
+      "cue": "律这时留意到梓看见别的社团带新人时有点失落"
+    },
+    {
+      "id": "SRC-130026",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep19",
+      "cue": "几人向梓道歉，决定留校把练习补上"
+    },
+    {
+      "id": "SRC-130027",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep10",
+      "cue": "关键一票在紬手里，她投给了海滩"
+    },
+    {
+      "id": "SRC-130028",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep16",
+      "cue": "紬背上梓的琴照镜子，梓教她按和弦"
+    },
+    {
+      "id": "SRC-130029",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep17",
+      "cue": "紬已完成作曲，澪写的动物题材歌词没有得到认同"
+    },
+    {
+      "id": "SRC-130030",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep17",
+      "cue": "梓写了小猪"
+    }
+  ],
+  "claims": [
+    {
+      "id": "KON-CLAIM-13001",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "补考前夜，澪在平泽家负责给唯讲题，帮助她备考。",
+      "event": "KON-EVT-1009",
+      "revealed_in": "KON-UNIT-1002",
+      "relation": {
+        "type": "辅导",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130001"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13002",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "海滨合宿泡澡时，唯向澪道谢，感谢她带自己走进音乐。",
+      "event": "KON-EVT-1013",
+      "revealed_in": "KON-UNIT-1003",
+      "relation": {
+        "type": "道谢",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130002"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13003",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "新生欢迎演出中唯忘词后，澪接过主唱替她把开头接稳。",
+      "event": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "relation": {
+        "type": "补位主唱",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13101",
+      "subject": "KON-CHAR-0002",
+      "kind": "interpretation",
+      "text": "从作业辅导、合宿听音道谢到迎新舞台接稳开头，唯与澪的照应从课业转向现场协作，分工随各自长处切换。",
+      "event": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "sources": ["SRC-130001", "SRC-130002", "SRC-130003"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13004",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "新生欢迎演出上唯的曲间报幕说得太起劲，律出声把她拉回正题。",
+      "event": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "relation": {
+        "type": "提醒",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130004"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13005",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "律决定回到鼓位时，唯告诉她律在鼓后能带动大家的劲头。",
+      "event": "KON-EVT-1060",
+      "revealed_in": "KON-UNIT-1016",
+      "relation": {
+        "type": "肯定",
+        "target": "KON-CHAR-0003"
+      },
+      "sources": ["SRC-130005"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13006",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "伦敦户外演出时唯拿着话筒想慢慢聊，律提醒她得收拾乐器去赶飞机。",
+      "event": "KON-EVT-1170",
+      "revealed_in": "KON-UNIT-1048",
+      "relation": {
+        "type": "提醒时间",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13102",
+      "subject": "KON-CHAR-0003",
+      "kind": "interpretation",
+      "text": "从樱丘迎新礼堂到伦敦户外舞台，律多次负责打断唯发散的报幕、守住演出与行程节奏，唯则以对鼓声带队感的直觉回应律的位置焦虑。",
+      "event": "KON-EVT-1170",
+      "revealed_in": "KON-UNIT-1048",
+      "sources": ["SRC-130004", "SRC-130005", "SRC-130006"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13007",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "第二次进乐器店时，紬开口还价，使唯得以用五万日元买下心仪的吉他。",
+      "event": "KON-EVT-1006",
+      "revealed_in": "KON-UNIT-1001",
+      "relation": {
+        "type": "协助购琴",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130007"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13008",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "梅雨天唯护琴淋湿制服后，紬先拿毛巾帮她擦头发。",
+      "event": "KON-EVT-1070",
+      "revealed_in": "KON-UNIT-1019",
+      "relation": {
+        "type": "照应",
+        "target": "KON-CHAR-0001"
+      },
+      "sources": ["SRC-130008"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13009",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "夏季音乐节赶场时发现紬的鞋不适合跑，唯借给她沙滩凉鞋。",
+      "event": "KON-EVT-1090",
+      "revealed_in": "KON-UNIT-1025",
+      "relation": {
+        "type": "借出凉鞋",
+        "target": "KON-CHAR-0004"
+      },
+      "sources": ["SRC-130009"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13103",
+      "subject": "KON-CHAR-0001",
+      "kind": "interpretation",
+      "text": "早期由紬动用人脉与生活照料帮唯解决购琴和淋湿等难题，到夏季音乐节变成唯先看到紬赶路的不便并借出凉鞋，彼此的照应转向双向体察。",
+      "event": "KON-EVT-1090",
+      "revealed_in": "KON-UNIT-1025",
+      "sources": ["SRC-130007", "SRC-130008", "SRC-130009"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13010",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "飞往伦敦途中梓注意到笔记后，唯装作写的是将来的生活计划，瞒住赠曲意图。",
+      "event": "KON-EVT-1160",
+      "revealed_in": "KON-UNIT-1045",
+      "relation": {
+        "type": "隐瞒赠曲",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130010"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13011",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "毕业日部室里，唯与另外三名前辈没有让梓拿吉他，而是请她坐下听完赠曲。",
+      "event": "KON-EVT-1182",
+      "revealed_in": "KON-UNIT-1052",
+      "relation": {
+        "type": "请坐下听歌",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130011"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13104",
+      "subject": "KON-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从刚入部时拥抱起昵称、合宿夜里被撞见练琴，到电影里隐瞒赠曲笔记、最后请梓坐下听歌，唯对梓的亲近从外放表达收束为克制而周全的准备。",
+      "event": "KON-EVT-1182",
+      "revealed_in": "KON-UNIT-1052",
+      "sources": ["SRC-130010", "SRC-130011"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13012",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "回忆中小学四年级澪害怕全校朗读，律拉她回家练并用扮菠萝的办法逗她放松。",
+      "event": "KON-EVT-1079",
+      "revealed_in": "KON-UNIT-1021",
+      "relation": {
+        "type": "安抚鼓励",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130012"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13013",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "部室争执后律在家发烧，澪亲自去探望，两人在床边说开和解。",
+      "event": "KON-EVT-1039",
+      "revealed_in": "KON-UNIT-1010",
+      "relation": {
+        "type": "探病和解",
+        "target": "KON-CHAR-0003"
+      },
+      "sources": ["SRC-130013"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13014",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "在律家排练《罗密欧与朱丽叶》时，澪与律通过互相学对方的样子找准了表演感觉。",
+      "event": "KON-EVT-1113",
+      "revealed_in": "KON-UNIT-1031",
+      "relation": {
+        "type": "模仿配合",
+        "target": "KON-CHAR-0003"
+      },
+      "sources": ["SRC-130014"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13105",
+      "subject": "KON-CHAR-0002",
+      "kind": "interpretation",
+      "text": "从小学朗读安抚到分班摩擦后的床边和解，再到高三互学对方演戏，这一对的信任靠私下相处和直接接茬维持，争执与和解的核心只由两人直接经历。",
+      "event": "KON-EVT-1113",
+      "revealed_in": "KON-UNIT-1031",
+      "sources": ["SRC-130012", "SRC-130013", "SRC-130014"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13015",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "第一次海边合宿澪因练习延误低落时，紬与伙伴用一场临时表演安抚她。",
+      "event": "KON-EVT-1012",
+      "revealed_in": "KON-UNIT-1003",
+      "relation": {
+        "type": "安慰",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130015"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13016",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "紬在部室先吃掉澪蛋糕上的草莓，结果把澪惹哭了。",
+      "event": "KON-EVT-1098",
+      "revealed_in": "KON-UNIT-1027",
+      "relation": {
+        "type": "惹哭后道歉",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130016"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13017",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "排练班级剧期间，紬安排大家去熟人经营的咖啡店，让澪练习面对陌生客人开口。",
+      "event": "KON-EVT-1114",
+      "revealed_in": "KON-UNIT-1031",
+      "relation": {
+        "type": "创造练习机会",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130017"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13106",
+      "subject": "KON-CHAR-0004",
+      "kind": "interpretation",
+      "text": "紬常以安排场地与情境的方式照顾澪，也会因误判亲昵分寸把澪惹哭；两人的磨合保留了紬的试验欲与澪的敏感边界。",
+      "event": "KON-EVT-1114",
+      "revealed_in": "KON-UNIT-1031",
+      "sources": ["SRC-130015", "SRC-130016", "SRC-130017"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13018",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "梓哭着回到部室后，澪告诉她自己很喜欢和这几个人一起演奏。",
+      "event": "KON-EVT-1031",
+      "revealed_in": "KON-UNIT-1008",
+      "relation": {
+        "type": "回应",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130018"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13019",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "粉丝茶会上澪紧张致辞后，梓帮她切蛋糕并参与分茶。",
+      "event": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "relation": {
+        "type": "照应",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130019"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13020",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "高三部室里只有澪与梓时，原本想先练琴的梓刚聊到演出曲目就先顺口说要泡茶。",
+      "event": "KON-EVT-1105",
+      "revealed_in": "KON-UNIT-1029",
+      "relation": {
+        "type": "提议泡茶",
+        "target": "KON-CHAR-0002"
+      },
+      "sources": ["SRC-130020"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13107",
+      "subject": "KON-CHAR-0005",
+      "kind": "interpretation",
+      "text": "澪最早接住了梓对练习态度的认真质问，梓也在茶会等场面回馈照应；到高三梓主动提议泡茶，标志她已自然接纳了两人共同的步调。",
+      "event": "KON-EVT-1105",
+      "revealed_in": "KON-UNIT-1029",
+      "sources": ["SRC-130018", "SRC-130019", "SRC-130020"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13021",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "律与澪的一来一回让原本找合唱部的紬觉得有趣，她主动留下加入轻音部。",
+      "event": "KON-EVT-1002",
+      "revealed_in": "KON-UNIT-0831",
+      "relation": {
+        "type": "响应加入",
+        "target": "KON-CHAR-0003"
+      },
+      "sources": ["SRC-130021"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13022",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "暑期补习前一天律带紬去游戏厅，还帮紬从抓娃娃机里抓到她想要的熊。",
+      "event": "KON-EVT-1096",
+      "revealed_in": "KON-UNIT-1027",
+      "relation": {
+        "type": "陪伴游玩",
+        "target": "KON-CHAR-0004"
+      },
+      "sources": ["SRC-130022"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13023",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "回去路上紬夸律体贴，律被说得难为情，下意识给了紬一下。",
+      "event": "KON-EVT-1099",
+      "revealed_in": "KON-UNIT-1027",
+      "relation": {
+        "type": "回应",
+        "target": "KON-CHAR-0004"
+      },
+      "sources": ["SRC-130023"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13108",
+      "subject": "KON-CHAR-0003",
+      "kind": "interpretation",
+      "text": "从旁观律澪斗嘴觉得有趣而入社，到校外单独相处一天，紬主动追求的亲昵动作在两人放松的回家路上自然发生，距离由旁观欣赏转为直接信任。",
+      "event": "KON-EVT-1099",
+      "revealed_in": "KON-UNIT-1027",
+      "sources": ["SRC-130021", "SRC-130022", "SRC-130023"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13024",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "合宿前梓和忧聊天时说律这样的姐姐不太行，被坐在旁边的律听了个正着。",
+      "event": "KON-EVT-1032",
+      "revealed_in": "KON-UNIT-1009",
+      "relation": {
+        "type": "评价前辈",
+        "target": "KON-CHAR-0003"
+      },
+      "sources": ["SRC-130024"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13025",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "梓看见别的社团带新人时有点失落，律率先留意到她的情绪。",
+      "event": "KON-EVT-1057",
+      "revealed_in": "KON-UNIT-1015",
+      "relation": {
+        "type": "察觉失落",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130025"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13026",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "梓因担心轻音部 Live 而在部室独练后，律与其他学姐向梓道歉并决定留校补排。",
+      "event": "KON-EVT-1118",
+      "revealed_in": "KON-UNIT-1032",
+      "relation": {
+        "type": "道歉并补排",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130026"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13109",
+      "subject": "KON-CHAR-0003",
+      "kind": "interpretation",
+      "text": "律公开场合爱逗弄梓、也曾被吐槽不靠谱，但她能敏锐察觉梓因缺新人产生的失落，并在演出焦虑爆发时一同道歉补练，呈现出嘴硬与细心并存的反差。",
+      "event": "KON-EVT-1118",
+      "revealed_in": "KON-UNIT-1032",
+      "sources": ["SRC-130024", "SRC-130025", "SRC-130026"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13027",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "第二次海边合宿表决先玩还是先练时，紬投下关键一票支持先去海滩。",
+      "event": "KON-EVT-1034",
+      "revealed_in": "KON-UNIT-1009",
+      "relation": {
+        "type": "投票先玩",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130027"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13028",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "高三部室里只有紬与梓等大家时，紬背上梓的吉他照镜子，梓教她按和弦。",
+      "event": "KON-EVT-1104",
+      "revealed_in": "KON-UNIT-1029",
+      "relation": {
+        "type": "指导",
+        "target": "KON-CHAR-0004"
+      },
+      "sources": ["SRC-130028"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13029",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "租排练室讨论新曲时，紬已完成作曲并与写下小猪题材词稿的梓等同伴一起看稿比较。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "relation": {
+        "type": "共同排练",
+        "target": "KON-CHAR-0005"
+      },
+      "sources": ["SRC-130029", "SRC-130030"],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-13110",
+      "subject": "KON-CHAR-0004",
+      "kind": "interpretation",
+      "text": "从合宿关键一票偏向玩乐，到高三单独相处时梓教和弦、紬写旋律并共同看词稿，两人在轻松气氛中轮流扮演引导者，学姐学妹的距离感更平等松弛。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "sources": ["SRC-130027", "SRC-130028", "SRC-130029", "SRC-130030"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13001",
+      "at": "KON-EVT-1009",
+      "revealed_in": "KON-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130001"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13001",
+      "at": "KON-EVT-1009",
+      "revealed_in": "KON-UNIT-1002",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130001"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13002",
+      "at": "KON-EVT-1013",
+      "revealed_in": "KON-UNIT-1003",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130002"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13002",
+      "at": "KON-EVT-1013",
+      "revealed_in": "KON-UNIT-1003",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130002"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13003",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130003"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13003",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130003"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13004",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130004"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13004",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130004"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13005",
+      "at": "KON-EVT-1060",
+      "revealed_in": "KON-UNIT-1016",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130005"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13005",
+      "at": "KON-EVT-1060",
+      "revealed_in": "KON-UNIT-1016",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130005"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13006",
+      "at": "KON-EVT-1170",
+      "revealed_in": "KON-UNIT-1048",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130006"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13006",
+      "at": "KON-EVT-1170",
+      "revealed_in": "KON-UNIT-1048",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130006"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13007",
+      "at": "KON-EVT-1006",
+      "revealed_in": "KON-UNIT-1001",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130007"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13007",
+      "at": "KON-EVT-1006",
+      "revealed_in": "KON-UNIT-1001",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130007"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13008",
+      "at": "KON-EVT-1070",
+      "revealed_in": "KON-UNIT-1019",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130008"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13008",
+      "at": "KON-EVT-1070",
+      "revealed_in": "KON-UNIT-1019",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130008"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13009",
+      "at": "KON-EVT-1090",
+      "revealed_in": "KON-UNIT-1025",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130009"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13009",
+      "at": "KON-EVT-1090",
+      "revealed_in": "KON-UNIT-1025",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130009"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13010",
+      "at": "KON-EVT-1160",
+      "revealed_in": "KON-UNIT-1045",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130010"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13010",
+      "at": "KON-EVT-1160",
+      "revealed_in": "KON-UNIT-1045",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-130010"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-13011",
+      "at": "KON-EVT-1182",
+      "revealed_in": "KON-UNIT-1052",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130011"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13011",
+      "at": "KON-EVT-1182",
+      "revealed_in": "KON-UNIT-1052",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130011"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13012",
+      "at": "KON-EVT-1079",
+      "revealed_in": "KON-UNIT-1021",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130012"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13012",
+      "at": "KON-EVT-1079",
+      "revealed_in": "KON-UNIT-1021",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130012"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13013",
+      "at": "KON-EVT-1039",
+      "revealed_in": "KON-UNIT-1010",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130013"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13013",
+      "at": "KON-EVT-1039",
+      "revealed_in": "KON-UNIT-1010",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130013"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13014",
+      "at": "KON-EVT-1113",
+      "revealed_in": "KON-UNIT-1031",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130014"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13014",
+      "at": "KON-EVT-1113",
+      "revealed_in": "KON-UNIT-1031",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130014"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13015",
+      "at": "KON-EVT-1012",
+      "revealed_in": "KON-UNIT-1003",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130015"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13015",
+      "at": "KON-EVT-1012",
+      "revealed_in": "KON-UNIT-1003",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130015"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13016",
+      "at": "KON-EVT-1098",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130016"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13016",
+      "at": "KON-EVT-1098",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130016"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13017",
+      "at": "KON-EVT-1114",
+      "revealed_in": "KON-UNIT-1031",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130017"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13017",
+      "at": "KON-EVT-1114",
+      "revealed_in": "KON-UNIT-1031",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130017"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13018",
+      "at": "KON-EVT-1031",
+      "revealed_in": "KON-UNIT-1008",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130018"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13018",
+      "at": "KON-EVT-1031",
+      "revealed_in": "KON-UNIT-1008",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130018"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13019",
+      "at": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130019"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13019",
+      "at": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130019"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13020",
+      "at": "KON-EVT-1105",
+      "revealed_in": "KON-UNIT-1029",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130020"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-13020",
+      "at": "KON-EVT-1105",
+      "revealed_in": "KON-UNIT-1029",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130020"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13021",
+      "at": "KON-EVT-1002",
+      "revealed_in": "KON-UNIT-0831",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130021"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13021",
+      "at": "KON-EVT-1002",
+      "revealed_in": "KON-UNIT-0831",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130021"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13022",
+      "at": "KON-EVT-1096",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130022"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13022",
+      "at": "KON-EVT-1096",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130022"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13023",
+      "at": "KON-EVT-1099",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130023"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13023",
+      "at": "KON-EVT-1099",
+      "revealed_in": "KON-UNIT-1027",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130023"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13024",
+      "at": "KON-EVT-1032",
+      "revealed_in": "KON-UNIT-1009",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130024"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13024",
+      "at": "KON-EVT-1032",
+      "revealed_in": "KON-UNIT-1009",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130024"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13025",
+      "at": "KON-EVT-1057",
+      "revealed_in": "KON-UNIT-1015",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130025"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13025",
+      "at": "KON-EVT-1057",
+      "revealed_in": "KON-UNIT-1015",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130025"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-13026",
+      "at": "KON-EVT-1118",
+      "revealed_in": "KON-UNIT-1032",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130026"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13026",
+      "at": "KON-EVT-1118",
+      "revealed_in": "KON-UNIT-1032",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130026"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13027",
+      "at": "KON-EVT-1034",
+      "revealed_in": "KON-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130027"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13027",
+      "at": "KON-EVT-1034",
+      "revealed_in": "KON-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130027"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13028",
+      "at": "KON-EVT-1104",
+      "revealed_in": "KON-UNIT-1029",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130028"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13028",
+      "at": "KON-EVT-1104",
+      "revealed_in": "KON-UNIT-1029",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130028"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-13029",
+      "at": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130029"],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-13029",
+      "at": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130030"],
+      "review": "text_checked"
+    }
+  ]
+}

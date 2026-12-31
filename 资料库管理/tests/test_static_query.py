@@ -14,8 +14,9 @@ sys.path[:0] = [str(BASE), str(BASE / "app"), str(BASE / "tests")]
 from adapters.files.media import DIRECTORY, MediaFiles
 from adapters.stores.sqlite import SQLiteIndex
 from application.catalog.use_case import Catalog
-from application.catalog.model import norm
+from application.catalog.model import context
 from context_cases import P7_CONTEXT_CASES
+from test_evidence_scope import EVIDENCE_CASES, PERSON, evidence_fixture
 
 
 def build_bundle_and_queries():
@@ -147,8 +148,7 @@ def build_bundle_and_queries():
 
 
 class StaticQueryEquivalenceTests(unittest.TestCase):
-    def test_matches_python_backend(self):
-        bundle, cases, py_checks = build_bundle_and_queries()
+    def run_static(self, bundle, cases):
         runner = BASE / "web/tests/static_query_runner.mjs"
         module = BASE / "web/src/staticQuery.js"
         with tempfile.TemporaryDirectory() as tmp:
@@ -160,7 +160,23 @@ class StaticQueryEquivalenceTests(unittest.TestCase):
                 ["node", str(runner), str(bp), str(cp), str(op), str(module)],
                 capture_output=True, text=True, encoding="utf-8")
             self.assertEqual(proc.returncode, 0, proc.stderr)
-            js_results = json.loads(op.read_text(encoding="utf-8"))
+            return json.loads(op.read_text(encoding="utf-8"))
+
+    def test_external_source_scope_matches_python(self):
+        lib = evidence_fixture()
+        cases = [{"kind": "context", "params": {"person": PERSON, **params}}
+                 for params, _ in EVIDENCE_CASES]
+        rows = self.run_static({"library": lib}, cases)
+        self.assertEqual(len(rows), len(EVIDENCE_CASES))
+        for row, (params, expected) in zip(rows, EVIDENCE_CASES):
+            with self.subTest(params=params):
+                self.assertEqual(row, {"ok": True, "value": context(lib, PERSON, **params)})
+                self.assertEqual({i["id"]: [s["id"] for s in i["sources"]] for i in row["value"]["items"]},
+                                 expected)
+
+    def test_matches_python_backend(self):
+        bundle, cases, py_checks = build_bundle_and_queries()
+        js_results = self.run_static(bundle, cases)
 
         self.assertEqual(len(js_results), len(py_checks))
         mismatches = []

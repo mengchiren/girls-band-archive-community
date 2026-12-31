@@ -1041,7 +1041,8 @@
       "kind": "secondary",
       "url": "https://www.shitenchou.com/entry/2017/04/09/212618",
       "locator": "第11话　歌えなくなっちゃった分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2011"
     },
     {
       "id": "SRC-070056",
@@ -1139,7 +1140,8 @@
       "kind": "official",
       "url": "https://bang-dream.com/events/ova/",
       "locator": "OVA　遊んじゃった！官方梗概",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2014"
     },
     {
       "id": "SRC-070070",
@@ -1153,7 +1155,8 @@
       "kind": "secondary",
       "url": "https://www.shitenchou.com/entry/2017/08/20/213240",
       "locator": "OVA　遊んじゃった！分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2014"
     },
     {
       "id": "SRC-070072",
@@ -1594,7 +1597,8 @@
       "kind": "secondary",
       "url": "https://anicobin.ldblog.jp/archives/55026972.html",
       "locator": "第11话　ホシノナミダ分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2025"
     },
     {
       "id": "SRC-070135",
@@ -1643,7 +1647,8 @@
       "kind": "secondary",
       "url": "https://mirikai.hatenadiary.jp/entry/2019/03/22/003538",
       "locator": "第12话　Returns分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2026"
     },
     {
       "id": "SRC-070142",
@@ -1853,7 +1858,8 @@
       "kind": "secondary",
       "url": "https://yamanashirei.blog.fc2.com/blog-entry-2723.html",
       "locator": "第4话　タコさんウィンナーだぎゃあ分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2031"
     },
     {
       "id": "SRC-070172",
@@ -1944,7 +1950,8 @@
       "kind": "secondary",
       "url": "https://halkenborg.hatenablog.com/entry/2020/03/06/004345",
       "locator": "第6话　This is it.分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2033"
     },
     {
       "id": "SRC-070185",
@@ -1993,7 +2000,8 @@
       "kind": "secondary",
       "url": "https://anicobin.ldblog.jp/archives/56553466.html",
       "locator": "第7话　音に残しておきたくて分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2034"
     },
     {
       "id": "SRC-070192",
@@ -2084,7 +2092,8 @@
       "kind": "secondary",
       "url": "https://tiwaha.blog.fc2.com/blog-entry-5663.html",
       "locator": "第9话　いくぞポピパ分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2036"
     },
     {
       "id": "SRC-070205",
@@ -2140,7 +2149,8 @@
       "kind": "secondary",
       "url": "https://halkenborg.hatenablog.com/entry/2020/03/21/180551",
       "locator": "第10话　ボーカルは……星……分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2037"
     },
     {
       "id": "SRC-070213",
@@ -2203,7 +2213,8 @@
       "kind": "secondary",
       "url": "https://anicobin.ldblog.jp/archives/56671673.html",
       "locator": "第11话　パレオはもういません分集回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2038"
     },
     {
       "id": "SRC-070222",
@@ -2343,7 +2354,8 @@
       "kind": "official",
       "url": "https://bang-dream.com/discographies/2876/",
       "locator": "Episode of Roselia I：约定官方梗概",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2041"
     },
     {
       "id": "SRC-070242",
@@ -2427,7 +2439,8 @@
       "kind": "official",
       "url": "https://popipa-movie.bang-dream.com/introduction/",
       "locator": "Poppin’Dream!官方梗概",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2043"
     },
     {
       "id": "SRC-070254",
@@ -2469,84 +2482,96 @@
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-1/",
       "locator": "第一季第 1 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2001"
     },
     {
       "id": "SRC-070260",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-2/",
       "locator": "第一季第 2 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2002"
     },
     {
       "id": "SRC-070261",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-3/",
       "locator": "第一季第 3 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2003"
     },
     {
       "id": "SRC-070262",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-4/",
       "locator": "第一季第 4 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2004"
     },
     {
       "id": "SRC-070263",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-6/",
       "locator": "第一季第 6 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2006"
     },
     {
       "id": "SRC-070264",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-7/",
       "locator": "第一季第 7 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2007"
     },
     {
       "id": "SRC-070265",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-8/",
       "locator": "第一季第 8 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2008"
     },
     {
       "id": "SRC-070266",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-9/",
       "locator": "第一季第 9 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2009"
     },
     {
       "id": "SRC-070267",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-10/",
       "locator": "第一季第 10 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2010"
     },
     {
       "id": "SRC-070268",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-12/",
       "locator": "第一季第 12 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2012"
     },
     {
       "id": "SRC-070269",
       "kind": "secondary",
       "url": "https://nizidara.com/bang-dream-13/",
       "locator": "第一季第 13 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2013"
     },
     {
       "id": "SRC-070270",
       "kind": "secondary",
       "url": "https://www.shitenchou.com/entry/2017/02/19/181350",
       "locator": "第一季第 5 话日文回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2005"
     },
     {
       "id": "SRC-070271",
@@ -2581,7 +2606,50 @@
       "kind": "secondary",
       "url": "https://fushifeni.hatenadiary.com/entry/2019/03/24/122407",
       "locator": "第12话分集回顾，香澄家筹备中有咲问新曲与《Dreamers Go!》的联系",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-2026"
+    },
+    {
+      "id": "SRC-091009",
+      "kind": "internal",
+      "doc": "DOC-000645",
+      "anchor": "ep13",
+      "cue": "Poppin'Party 带来《ミライトレイン》"
+    },
+    {
+      "id": "SRC-091010",
+      "kind": "internal",
+      "doc": "DOC-000645",
+      "anchor": "ep13",
+      "cue": "Roselia 演奏《Avant-garde HISTORY》"
+    },
+    {
+      "id": "SRC-091011",
+      "kind": "internal",
+      "doc": "DOC-000645",
+      "anchor": "ep13",
+      "cue": "六花在这里以正式吉他手出现"
+    },
+    {
+      "id": "SRC-091021",
+      "kind": "internal",
+      "doc": "DOC-023013",
+      "anchor": "ep13",
+      "cue": "Poppin’Party 演奏《ミライトレイン》"
+    },
+    {
+      "id": "SRC-091022",
+      "kind": "internal",
+      "doc": "DOC-023013",
+      "anchor": "ep13",
+      "cue": "Roselia 演奏《Avant-garde HISTORY》"
+    },
+    {
+      "id": "SRC-091023",
+      "kind": "internal",
+      "doc": "DOC-023013",
+      "anchor": "ep13",
+      "cue": "RAISE A SUILEN 五人在决赛演奏《Beautiful Birthday》"
     }
   ],
   "units": [
@@ -6674,7 +6742,9 @@
         "BD-BAND-0013"
       ],
       "after": [
-        "BD-EVT-2105"
+        "BD-EVT-9101",
+        "BD-EVT-9102",
+        "BD-EVT-9103"
       ]
     },
     {
@@ -6758,7 +6828,9 @@
         "BD-SONG-2013"
       ],
       "after": [
-        "BD-EVT-2105"
+        "BD-EVT-9101",
+        "BD-EVT-9102",
+        "BD-EVT-9103"
       ]
     },
     {
@@ -6997,6 +7069,132 @@
       "review": "text_checked",
       "after": [
         "BD-EVT-2115"
+      ]
+    },
+    {
+      "id": "BD-EVT-9101",
+      "name": "Poppin’Party 决赛演奏《ミライトレイン》",
+      "unit": "BD-UNIT-2040",
+      "participants": [
+        {
+          "person": "BD-CHAR-0121",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0122",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0123",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0124",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0125",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-091021",
+        "SRC-091009"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-2105"
+      ],
+      "place": "BD-PLACE-2005",
+      "bands": [
+        "BD-BAND-0011"
+      ],
+      "songs": [
+        "BD-SONG-2011"
+      ]
+    },
+    {
+      "id": "BD-EVT-9102",
+      "name": "Roselia 决赛演奏《Avant-garde HISTORY》",
+      "unit": "BD-UNIT-2040",
+      "participants": [
+        {
+          "person": "BD-CHAR-0136",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0137",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0138",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0139",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0140",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-091022",
+        "SRC-091010"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-2105"
+      ],
+      "place": "BD-PLACE-2005",
+      "bands": [
+        "BD-BAND-0012"
+      ],
+      "songs": [
+        "BD-SONG-2012"
+      ]
+    },
+    {
+      "id": "BD-EVT-9103",
+      "name": "RAISE A SUILEN 决赛演奏《Beautiful Birthday》",
+      "unit": "BD-UNIT-2040",
+      "participants": [
+        {
+          "person": "BD-CHAR-0146",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0147",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0148",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0149",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0150",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-091023",
+        "SRC-091011"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-2105"
+      ],
+      "place": "BD-PLACE-2005",
+      "bands": [
+        "BD-BAND-0013"
+      ],
+      "songs": [
+        "BD-SONG-2010"
       ]
     }
   ],
@@ -8659,6 +8857,45 @@
       "sources": [
         "SRC-070258",
         "SRC-070254"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-9101",
+      "subject": "BD-BAND-0011",
+      "kind": "fact",
+      "text": "第三季终话的武道馆决赛上，Poppin’Party 以五人阵容演奏《ミライトレイン》。",
+      "event": "BD-EVT-9101",
+      "revealed_in": "BD-UNIT-2040",
+      "sources": [
+        "SRC-091021",
+        "SRC-091009"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-9102",
+      "subject": "BD-BAND-0012",
+      "kind": "fact",
+      "text": "第三季终话的武道馆决赛上，Roselia 以五人阵容演奏《Avant-garde HISTORY》。",
+      "event": "BD-EVT-9102",
+      "revealed_in": "BD-UNIT-2040",
+      "sources": [
+        "SRC-091022",
+        "SRC-091010"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-9103",
+      "subject": "BD-BAND-0013",
+      "kind": "fact",
+      "text": "第三季终话的武道馆决赛上，RAISE A SUILEN 以五人阵容演奏《Beautiful Birthday》。六花弹吉他，令王那弹键盘，知由也参加正式演出。",
+      "event": "BD-EVT-9103",
+      "revealed_in": "BD-UNIT-2040",
+      "sources": [
+        "SRC-091023",
+        "SRC-091011"
       ],
       "review": "text_checked"
     }

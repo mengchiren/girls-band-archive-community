@@ -515,7 +515,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10060",
       "locator": "millsage · 主线 01 · 街头钢琴第一次合奏；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5101"
     },
     {
       "id": "SRC-100018",
@@ -529,7 +530,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10061",
       "locator": "millsage · 主线 02 · 两人谈起乐队与家庭约定；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5102"
     },
     {
       "id": "SRC-100020",
@@ -543,7 +545,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10062",
       "locator": "millsage · 主线 03 · 后台第一次听见奏多死讯；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5103"
     },
     {
       "id": "SRC-100022",
@@ -557,7 +560,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10063",
       "locator": "millsage · 主线 04 · 茉幌回忆原团怎样扩充；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5104"
     },
     {
       "id": "SRC-100024",
@@ -571,7 +575,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10064",
       "locator": "millsage · 主线 05 · 三人说明解散决定；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5105"
     },
     {
       "id": "SRC-100026",
@@ -585,7 +590,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10065",
       "locator": "millsage · 主线 06 · 萤在前台劝阻解散；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5106"
     },
     {
       "id": "SRC-100028",
@@ -599,7 +605,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10066",
       "locator": "millsage · 主线 07 · 朋花说明键盘支援的局限；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5107"
     },
     {
       "id": "SRC-100030",
@@ -613,7 +620,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10067",
       "locator": "millsage · 主线 08 · 车库提出通过音乐比一场；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5108"
     },
     {
       "id": "SRC-100032",
@@ -627,7 +635,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10068",
       "locator": "millsage · 主线 09 · 首次较量使枣动摇；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5109"
     },
     {
       "id": "SRC-100034",
@@ -641,7 +650,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10069",
       "locator": "millsage · 主线 10 · 枣当面对萤认输；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5110"
     },
     {
       "id": "SRC-100036",
@@ -655,7 +665,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10070",
       "locator": "millsage · 主线 11 · 重整作曲工作并收到演出邀请；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5111"
     },
     {
       "id": "SRC-100038",
@@ -669,7 +680,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10071",
       "locator": "millsage · 主线 12 · 萤对茉幌讲出虹色；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5112"
     },
     {
       "id": "SRC-100040",
@@ -683,7 +695,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10072",
       "locator": "millsage · 主线 13 · 凪发现茉幌还要接作词；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5113"
     },
     {
       "id": "SRC-100042",
@@ -697,7 +710,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10073",
       "locator": "millsage · 主线 14 · 凪和茉幌谈减负；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5114"
     },
     {
       "id": "SRC-100044",
@@ -711,7 +725,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10074",
       "locator": "millsage · 主线 15 · 演出前凪确认茉幌状态；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5115"
     },
     {
       "id": "SRC-100046",
@@ -725,7 +740,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10075",
       "locator": "millsage · 主线 16 · 复团后首演，萤开口接唱；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5116"
     },
     {
       "id": "SRC-100048",
@@ -739,7 +755,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10076",
       "locator": "millsage · 主线 17 · 演出后茉幌向朋花发问；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5117"
     },
     {
       "id": "SRC-100050",
@@ -753,7 +770,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10077",
       "locator": "millsage · 主线 18 · 茉幌向凪承认想成为主角；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5118"
     },
     {
       "id": "SRC-100052",
@@ -767,7 +785,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10078",
       "locator": "millsage · 主线 19 · 宣布挑战彗星 Rising；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5119"
     },
     {
       "id": "SRC-100054",
@@ -781,7 +800,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10079",
       "locator": "millsage · 主线 20 · 萤私下读奏多的记录；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5120"
     },
     {
       "id": "SRC-100056",
@@ -795,7 +815,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10080",
       "locator": "家团 · 主线 01 · 心玖看房时选中学生寮；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5201"
     },
     {
       "id": "SRC-100058",
@@ -809,7 +830,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10081",
       "locator": "家团 · 主线 02 · 等领钥匙时初遇蕾叶；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5202"
     },
     {
       "id": "SRC-100060",
@@ -823,7 +845,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10082",
       "locator": "家团 · 主线 03 · 蕾叶说明住进寮的条件；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5203"
     },
     {
       "id": "SRC-100062",
@@ -837,7 +860,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10083",
       "locator": "家团 · 主线 04 · 一顿饭上说出外婆的旧家；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5204"
     },
     {
       "id": "SRC-100064",
@@ -851,7 +875,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10084",
       "locator": "家团 · 主线 05 · 千樱梨发现心玖会弹吉他；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5205"
     },
     {
       "id": "SRC-100066",
@@ -865,7 +890,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10085",
       "locator": "家团 · 主线 06 · 寮里照料倒下的宁月；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5206"
     },
     {
       "id": "SRC-100068",
@@ -879,7 +905,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10086",
       "locator": "家团 · 主线 07 · 蕾叶请鈴木来看 Nest 的定期演出；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5207"
     },
     {
       "id": "SRC-100070",
@@ -893,7 +920,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10087",
       "locator": "家团 · 主线 08 · 四人各给 Family 一个回答；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5208"
     },
     {
       "id": "SRC-100072",
@@ -907,7 +935,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10088",
       "locator": "家团 · 主线 09 · 五人首次定期演出；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5209"
     },
     {
       "id": "SRC-100074",
@@ -921,7 +950,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10089",
       "locator": "家团 · 主线 10 · 蕾叶立下下周卖完票的赌约；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5210"
     },
     {
       "id": "SRC-100076",
@@ -935,7 +965,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10090",
       "locator": "家团 · 主线 11 · 用商店街特卖帮忙卖票；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5211"
     },
     {
       "id": "SRC-100078",
@@ -949,7 +980,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10091",
       "locator": "家团 · 主线 12 · 心玖核对日用品余量；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5212"
     },
     {
       "id": "SRC-100080",
@@ -963,7 +995,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10092",
       "locator": "家团 · 主线 13 · 队友听见心玖悄悄写曲；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5213"
     },
     {
       "id": "SRC-100082",
@@ -977,7 +1010,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10093",
       "locator": "家团 · 主线 14 · 未售罄的演出换来缓期；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5214"
     },
     {
       "id": "SRC-100084",
@@ -991,7 +1025,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10094",
       "locator": "家团 · 主线 15 · 心玖退寮时拒绝继续扮家人；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5215"
     },
     {
       "id": "SRC-100086",
@@ -1005,7 +1040,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10095",
       "locator": "家团 · 主线 16 · 宁月播放心玖托付的 demo；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5216"
     },
     {
       "id": "SRC-100088",
@@ -1019,7 +1055,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10096",
       "locator": "家团 · 主线 17 · 外婆转述心玖所做的交易；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5217"
     },
     {
       "id": "SRC-100090",
@@ -1033,7 +1070,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10097",
       "locator": "家团 · 主线 18 · 蕾叶决定以放手场馆换队友回来；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5218"
     },
     {
       "id": "SRC-100092",
@@ -1047,7 +1085,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10098",
       "locator": "家团 · 主线 19 · 心玖请求蕾叶带她回寮；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5219"
     },
     {
       "id": "SRC-100094",
@@ -1061,7 +1100,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10099",
       "locator": "家团 · 主线 20 · 场馆转让后心玖提议夺回 Nest；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5220"
     },
     {
       "id": "SRC-100096",
@@ -1075,7 +1115,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10449",
       "locator": "millsage另视点 · Another 01 · 萤在海边庆功时推掉奖励；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5121"
     },
     {
       "id": "SRC-100098",
@@ -1089,7 +1130,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10450",
       "locator": "millsage另视点 · Another 02 · 枣在屋顶仍护着自己的吉他；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5122"
     },
     {
       "id": "SRC-100100",
@@ -1103,7 +1145,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10451",
       "locator": "millsage另视点 · Another 03 · 茉幌说参赛也为了自己；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5123"
     },
     {
       "id": "SRC-100102",
@@ -1117,7 +1160,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10452",
       "locator": "millsage另视点 · Another 04 · 茉幌翻回奏多的旧词；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5124"
     },
     {
       "id": "SRC-100104",
@@ -1131,7 +1175,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10453",
       "locator": "millsage另视点 · Another 05 · 朋花当面给萤和茉幌道歉；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5125"
     },
     {
       "id": "SRC-100106",
@@ -1145,7 +1190,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10454",
       "locator": "家团另视点 · Another 01 · 外婆临行前告诉蕾叶可以分担难过；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5221"
     },
     {
       "id": "SRC-100108",
@@ -1159,7 +1205,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10455",
       "locator": "家团另视点 · Another 02 · 心玖回复母亲的追问；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5222"
     },
     {
       "id": "SRC-100110",
@@ -1173,7 +1220,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10456",
       "locator": "家团另视点 · Another 03 · 蓬咲在演出当日用漫画缓解紧张；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5223"
     },
     {
       "id": "SRC-100112",
@@ -1187,7 +1235,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10457",
       "locator": "家团另视点 · Another 04 · 心玖肯定千樱梨照料寮友；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5224"
     },
     {
       "id": "SRC-100114",
@@ -1201,7 +1250,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10458",
       "locator": "家团另视点 · Another 05 · 宁月第一次学寮里清扫；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5225"
     },
     {
       "id": "SRC-100116",
@@ -1215,7 +1265,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10100",
       "locator": "MyGO续篇 · Extra 21 · 爱音在 RiNG 宣布 111 日纪念；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5001"
     },
     {
       "id": "SRC-100118",
@@ -1229,7 +1280,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10101",
       "locator": "MyGO续篇 · Extra 22 · 由狗叫谐音决定纪念日；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5002"
     },
     {
       "id": "SRC-100120",
@@ -1243,7 +1295,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10102",
       "locator": "MyGO续篇 · Extra 23 · 派对计划落空后改去家庭餐厅；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5003"
     },
     {
       "id": "SRC-100122",
@@ -1257,7 +1310,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10103",
       "locator": "Ave续篇 · Extra 21 · 祥子开会提议宾客戴面具；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5011"
     },
     {
       "id": "SRC-100124",
@@ -1271,7 +1325,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10104",
       "locator": "Ave续篇 · Extra 22 · 客轮上无名少女与祥子跳舞；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5012"
     },
     {
       "id": "SRC-100126",
@@ -1285,7 +1340,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10105",
       "locator": "Ave续篇 · Extra 23 · 祥子识破幻象，演出后再面对丰川；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5013"
     },
     {
       "id": "SRC-100128",
@@ -1299,7 +1355,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10106",
       "locator": "梦限大续篇 · Extra 21 · 律带队去休整远足；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5021"
     },
     {
       "id": "SRC-100130",
@@ -1313,7 +1370,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10107",
       "locator": "梦限大续篇 · Extra 22 · 水族馆的鱼与午饭；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5022"
     },
     {
       "id": "SRC-100132",
@@ -1327,7 +1385,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10108",
       "locator": "梦限大续篇 · Extra 23 · 从观览车讨论体能与曲单；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5023"
     },
     {
       "id": "SRC-100134",
@@ -1341,7 +1400,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10952",
       "locator": "活动 · 活动选段 01 · 由乃在 VR Floor 交巡演曲；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5401"
     },
     {
       "id": "SRC-100136",
@@ -1355,7 +1415,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10957",
       "locator": "活动 · 活动选段 02 · 凪回忆姐姐停打篮球；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5402"
     },
     {
       "id": "SRC-100138",
@@ -1369,7 +1430,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10966",
       "locator": "活动 · 活动选段 03 · 宁月跟蓬咲和千樱梨逛电器店；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5403"
     },
     {
       "id": "SRC-100140",
@@ -1383,7 +1445,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10969",
       "locator": "活动 · 活动选段 04 · 宁月讲母亲怎样规定答案；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5404"
     },
     {
       "id": "SRC-100142",
@@ -1397,7 +1460,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10970",
       "locator": "活动 · 活动选段 05 · 蓬咲讲漫画与外出困难；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5405"
     },
     {
       "id": "SRC-100144",
@@ -1411,7 +1475,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10976",
       "locator": "活动 · 活动选段 06 · 仮面舞会写出多重面貌的姬君；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5406"
     },
     {
       "id": "SRC-100146",
@@ -1425,7 +1490,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10979",
       "locator": "活动 · 活动选段 07 · 祥子在剧场向睦道谢；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5407"
     },
     {
       "id": "SRC-100148",
@@ -1439,7 +1505,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10987",
       "locator": "活动 · 活动选段 08 · 都子向律说出丸君的来源；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5408"
     },
     {
       "id": "SRC-100150",
@@ -1453,7 +1520,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10993",
       "locator": "活动 · 活动选段 09 · 朋花回想自己如何确信奏多的光；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5409"
     },
     {
       "id": "SRC-100152",
@@ -1467,7 +1535,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/10997",
       "locator": "活动 · 活动选段 10 · millsage 确认通过彗星 Rising 一次审查；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5410"
     },
     {
       "id": "SRC-100154",
@@ -1481,7 +1550,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/11014",
       "locator": "活动 · 活动选段 11 · 灯用自己的感受写成圣诞歌；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5411"
     },
     {
       "id": "SRC-100156",
@@ -1495,7 +1565,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/11001",
       "locator": "活动 · 活动选段 12 · 千樱梨因为一句夸奖要停鼓；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5412"
     },
     {
       "id": "SRC-100158",
@@ -1509,7 +1580,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/11005",
       "locator": "活动 · 活动选段 13 · 千樱梨讲父母与她的落差；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5413"
     },
     {
       "id": "SRC-100160",
@@ -1523,7 +1595,8 @@
       "kind": "secondary",
       "url": "https://bdon.moe/ja/story/11006",
       "locator": "活动 · 活动选段 14 · 千樱梨恢复负责家团鼓组；日服游戏已上线对白的同人镜像",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-5414"
     }
   ],
   "units": [

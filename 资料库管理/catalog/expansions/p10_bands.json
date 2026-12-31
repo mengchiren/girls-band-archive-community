@@ -1,0 +1,1050 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-120301",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep20",
+      "cue": "唯还发现自己没带曲目单"
+    },
+    {
+      "id": "SRC-120302",
+      "kind": "secondary",
+      "url": "https://arpus.blog121.fc2.com/blog-entry-1188.html",
+      "locator": "第20话，开场曲后写到「曲の順番を書いたメモ」的曲间主持段。",
+      "visible_from": "KON-UNIT-1033",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120303",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep20",
+      "cue": "同伴们也轮流介绍起了唯"
+    },
+    {
+      "id": "SRC-120304",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep7",
+      "cue": "她还主动念了一首给会员写的诗"
+    },
+    {
+      "id": "SRC-120305",
+      "kind": "secondary",
+      "url": "https://arpus.blog121.fc2.com/blog-entry-1027.html",
+      "locator": "第7话，出现「疲れ切っていた澪」之后的读诗段。",
+      "visible_from": "KON-UNIT-1020",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120306",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep7",
+      "cue": "唯和律主持，澪被请上前致辞，紧张得咬了两次舌头"
+    },
+    {
+      "id": "SRC-120307",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep8",
+      "cue": "律出声把她拉回正题"
+    },
+    {
+      "id": "SRC-120308",
+      "kind": "secondary",
+      "url": "https://glayxxx.blog105.fc2.com/blog-entry-294.html",
+      "locator": "第8话，「憂が講堂につくと」起的曲间主持段。",
+      "visible_from": "KON-UNIT-1007",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120309",
+      "kind": "internal",
+      "doc": "DOC-000219",
+      "anchor": "ep8",
+      "cue": "澪接过来，替她把开头接稳了"
+    },
+    {
+      "id": "SRC-120310",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep17",
+      "cue": "紬写成了侦探故事"
+    },
+    {
+      "id": "SRC-120311",
+      "kind": "internal",
+      "doc": "DOC-000048",
+      "anchor": "character-study",
+      "cue": "紬也亲自试写了一份侦探故事"
+    },
+    {
+      "id": "SRC-120312",
+      "kind": "secondary",
+      "url": "https://superantithese.hatenablog.com/entry/e62a4d95ce3c73d1c3977a22a9b27937",
+      "locator": "第17话，场租将尽前五人喝茶看词稿的侦探故事条目。",
+      "visible_from": "KON-UNIT-1030",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120313",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep17",
+      "cue": "紬已完成作曲，澪写的动物题材歌词没有得到认同"
+    },
+    {
+      "id": "SRC-120314",
+      "kind": "internal",
+      "doc": "DOC-000221",
+      "anchor": "ep17",
+      "cue": "梓写了小猪"
+    },
+    {
+      "id": "SRC-120315",
+      "kind": "internal",
+      "doc": "DOC-000046",
+      "anchor": "character-study",
+      "cue": "她还写过一份给小猪的词"
+    },
+    {
+      "id": "SRC-120316",
+      "kind": "secondary",
+      "url": "https://superantithese.hatenablog.com/entry/e62a4d95ce3c73d1c3977a22a9b27937",
+      "locator": "第17话，五人喝茶看词稿的小猪条目。",
+      "visible_from": "KON-UNIT-1030",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120317",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep5",
+      "cue": "她还没回校喂小龟"
+    },
+    {
+      "id": "SRC-120318",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "把两次社交挫败唱进自编的小段子"
+    },
+    {
+      "id": "SRC-120319",
+      "kind": "secondary",
+      "url": "https://niwakablog.net/bocchi-the-rock-episode-3",
+      "locator": "第3话「ひとりの勧誘」及感想中的「ダブル黒歴史ぼっち弾き語りVer」段。",
+      "visible_from": "BTR-UNIT-0003",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120320",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "喜多追来，听完她弹唱后称赞她"
+    },
+    {
+      "id": "SRC-120321",
+      "kind": "internal",
+      "doc": "DOC-010010",
+      "anchor": "ep10",
+      "cue": "虹夏表达想参加的意愿后，希望一里做出日后想来不会后悔的决定"
+    },
+    {
+      "id": "SRC-120322",
+      "kind": "internal",
+      "doc": "DOC-000689",
+      "anchor": "character-study",
+      "cue": "仍把会不会后悔的决定留给一里"
+    },
+    {
+      "id": "SRC-120323",
+      "kind": "secondary",
+      "url": "https://niwakablog.net/bocchi-the-rock-episode-10",
+      "locator": "第10话「喜多の計らい」前段，STARRY 商量学园祭的对话。",
+      "visible_from": "BTR-UNIT-0010",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120324",
+      "kind": "internal",
+      "doc": "DOC-010010",
+      "anchor": "ep10",
+      "cue": "一里想到熟人会一直记得她失态"
+    },
+    {
+      "id": "SRC-120325",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "凉买下喜多误买的六弦贝斯，再把自己的吉他借给她练习"
+    },
+    {
+      "id": "SRC-120326",
+      "kind": "internal",
+      "doc": "DOC-000692",
+      "anchor": "character-study",
+      "cue": "凉买下那把贝斯，还把吉他借给喜多开始练习"
+    },
+    {
+      "id": "SRC-120327",
+      "kind": "secondary",
+      "url": "https://cinegroove.net/2023/01/06/bocchi/",
+      "locator": "第3话小节，21:00 附近的六弦贝斯和借吉他记录。",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120328",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "这使她努力许久仍找不到吉他教程里的声音"
+    },
+    {
+      "id": "SRC-120329",
+      "kind": "internal",
+      "doc": "DOC-010012",
+      "anchor": "ep12",
+      "cue": "喜多解释自己的长处是配合大家"
+    },
+    {
+      "id": "SRC-120330",
+      "kind": "secondary",
+      "url": "https://anigenavi.com/bocchitherock-ep12/",
+      "locator": "第12话「知ってる天井」，两人在保健室说到演奏长处。",
+      "visible_from": "BTR-UNIT-0012",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120331",
+      "kind": "internal",
+      "doc": "DOC-010012",
+      "anchor": "ep12",
+      "cue": "先用自己加练得来的本领即兴衔接"
+    },
+    {
+      "id": "SRC-120332",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep8",
+      "cue": "仁菜告诉智，这是自己第一次打工，希望有熟人在身边"
+    },
+    {
+      "id": "SRC-120333",
+      "kind": "internal",
+      "doc": "DOC-000452",
+      "anchor": "character-study",
+      "cue": "第一次打工，希望身边有熟人"
+    },
+    {
+      "id": "SRC-120334",
+      "kind": "secondary",
+      "url": "https://note.com/shuhei_sa/n/nb943627f0528",
+      "locator": "第8话「覚悟のススメ」，仁菜向智解释打工选择及后来与桃香的柜台问答。",
+      "visible_from": "GBC-UNIT-1008",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120335",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep13",
+      "cue": "桃香问这场演出的费用，表示以后愿意偿还，但给不出具体时间"
+    },
+    {
+      "id": "SRC-120336",
+      "kind": "internal",
+      "doc": "DOC-000455",
+      "anchor": "character-study",
+      "cue": "问这场到底花了多少，表示愿意以后设法还"
+    },
+    {
+      "id": "SRC-120337",
+      "kind": "secondary",
+      "url": "https://note.com/shuhei_sa/n/n7a1d741bf140",
+      "locator": "第13话「選択と責任」，向三浦递出信封后桃香询问费用的一段。",
+      "visible_from": "GBC-UNIT-1013",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120338",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep6",
+      "cue": "昴先在桃香家给桃香听红生姜的音源，提议先一起试着合奏一首"
+    },
+    {
+      "id": "SRC-120339",
+      "kind": "internal",
+      "doc": "DOC-000454",
+      "anchor": "character-study",
+      "cue": "她先放音源，问对方要不要合一首"
+    },
+    {
+      "id": "SRC-120340",
+      "kind": "secondary",
+      "url": "https://note.com/shuhei_sa/n/n7ed566a2876e",
+      "locator": "第6话「すばるの作戦」，先在桃香家放音源和后来去红生姜住处的两段。",
+      "visible_from": "GBC-UNIT-1006",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120341",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "智听见仁菜试琴后先指出调弦有偏差"
+    },
+    {
+      "id": "SRC-120342",
+      "kind": "internal",
+      "doc": "DOC-000456",
+      "anchor": "character-study",
+      "cue": "她听得到调弦不准，也听见对方问的是能不能拿去登台帮桃香"
+    },
+    {
+      "id": "SRC-120343",
+      "kind": "secondary",
+      "url": "https://note.com/shuhei_sa/n/nf20077a4a122",
+      "locator": "第9话 A 段末，藤架下试弹后先谈调弦、再追问的对话。",
+      "visible_from": "GBC-UNIT-1009",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-120344",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep12",
+      "cue": "卢帕和仁菜举手赞成参演，以两票对三票暂定不参加"
+    },
+    {
+      "id": "SRC-120345",
+      "kind": "internal",
+      "doc": "DOC-000453",
+      "anchor": "character-study",
+      "cue": "第一次做表决却和仁菜一起选参加"
+    },
+    {
+      "id": "SRC-120346",
+      "kind": "secondary",
+      "url": "https://note.com/shuhei_sa/n/nc02b12eb5353",
+      "locator": "第12话「ダイダスとの対バン企画」，队内风险讨论及首次举手表决。",
+      "visible_from": "GBC-UNIT-1012",
+      "checked_on": "2026-12-29"
+    }
+  ],
+  "claims": [
+    {
+      "id": "KON-CLAIM-12001",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "高三学园祭礼堂演出中，唯在开场曲后的主持里发现曲目单没带上台。",
+      "event": "KON-EVT-1121",
+      "revealed_in": "KON-UNIT-1033",
+      "sources": [
+        "SRC-120301",
+        "SRC-120302"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12101",
+      "subject": "KON-CHAR-0001",
+      "kind": "interpretation",
+      "text": "唯把曲间报幕变成了观众和队友都能接话的环节。曲目单缺席，开场已经建立的互动仍能接下去。场末轮到另外四人介绍唯，可以看作队友学着用她的办法把话递给她。",
+      "event": "KON-EVT-1121",
+      "revealed_in": "KON-UNIT-1033",
+      "sources": [
+        "SRC-120301",
+        "SRC-120302",
+        "SRC-120303"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12002",
+      "subject": "KON-CHAR-0002",
+      "kind": "fact",
+      "text": "粉丝茶会看完幻灯片后，澪主动向会员朗读一首自己为她们写的诗。",
+      "event": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "sources": [
+        "SRC-120304",
+        "SRC-120305"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12102",
+      "subject": "KON-CHAR-0002",
+      "kind": "interpretation",
+      "text": "茶会致辞时澪会紧张得咬到舌头，幻灯片放完却愿意主动给同一批人读诗。给听众写好一份东西再开口，使她也有机会自己决定要向谁表达什么。",
+      "event": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "sources": [
+        "SRC-120304",
+        "SRC-120305",
+        "SRC-120306"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12003",
+      "subject": "KON-CHAR-0003",
+      "kind": "fact",
+      "text": "新生欢迎演出中，唯的曲间报幕说长了，律开口提醒她继续演奏。",
+      "event": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "sources": [
+        "SRC-120307",
+        "SRC-120308"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12103",
+      "subject": "KON-CHAR-0003",
+      "kind": "interpretation",
+      "text": "迎新时律接住的是曲间谈话，开唱缺词以后则由澪补主唱。把两次接话连起来读，律的部长行动落在何时该切到下一首，而演奏中出现的空位可由听见它的团员补上。",
+      "event": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "sources": [
+        "SRC-120307",
+        "SRC-120308",
+        "SRC-120309"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12004",
+      "subject": "KON-CHAR-0004",
+      "kind": "fact",
+      "text": "轻音部租排练室那天，紬在大家拿出来比较的新曲词稿中写的是侦探故事。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "sources": [
+        "SRC-120310",
+        "SRC-120311",
+        "SRC-120312"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12104",
+      "subject": "KON-CHAR-0004",
+      "kind": "interpretation",
+      "text": "旋律已经由紬写成，讨论词稿时她又跟大家交了一份自己的版本。她能先给五人一段可用的音乐，也愿让自己写的唱词跟其他提案一起等人挑选。这两步可以写成不同的分工。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "sources": [
+        "SRC-120310",
+        "SRC-120311",
+        "SRC-120312",
+        "SRC-120313"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12005",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "轻音部在租排练室那天一起看词稿时，梓也拿出自己的版本，写的是轻音部养的猪鼻龟「小猪」（トンちゃん）。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "sources": [
+        "SRC-120314",
+        "SRC-120315",
+        "SRC-120316"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-12105",
+      "subject": "KON-CHAR-0005",
+      "kind": "interpretation",
+      "text": "先前梓惦记回校给龟喂食，这次写词又选了猪鼻龟「小猪」作题材。她把部室里原本要照料的一件事带进新曲讨论，也有了催练以外的参与办法。",
+      "event": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "sources": [
+        "SRC-120314",
+        "SRC-120315",
+        "SRC-120316",
+        "SRC-120317"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12001",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "在学校搭话失利后，一里躲到僻静处，把这次挫败编成自嘲小段，自己边弹边唱。",
+      "event": "BTR-EVT-0011",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-120318",
+        "SRC-120319"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12101",
+      "subject": "BTR-CHAR-0001",
+      "kind": "interpretation",
+      "text": "一里当面搭话时卡住，却能马上把这段具体的经历改成唱词。喜多先有机会通过她弹出来的东西认识她。两人把对话接起来时，一里已经做过一件可供对方回应的事。",
+      "event": "BTR-EVT-0011",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-120318",
+        "SRC-120319",
+        "SRC-120320"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12002",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "在 STARRY 商量秀华祭时，虹夏说自己也想参加，又希望一里做出自己日后想来不会后悔的决定。",
+      "event": "BTR-EVT-0048",
+      "revealed_in": "BTR-UNIT-0010",
+      "sources": [
+        "SRC-120321",
+        "SRC-120322",
+        "SRC-120323"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12102",
+      "subject": "BTR-CHAR-0002",
+      "kind": "interpretation",
+      "text": "想试学校演出是虹夏作为外校队友可以提出的愿望。一里担心失误后还要天天见熟人，虹夏把决定交给她，也就让她能按自己的处境衡量。写到这场的带队，可以让虹夏先说自己的意愿，再给对方留出考虑的时间。",
+      "event": "BTR-EVT-0048",
+      "revealed_in": "BTR-UNIT-0010",
+      "sources": [
+        "SRC-120321",
+        "SRC-120322",
+        "SRC-120323",
+        "SRC-120324"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12003",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "喜多回到纽带乐队后，凉买下她误当成吉他的六弦贝斯，再借她吉他练习。",
+      "event": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-120325",
+        "SRC-120326",
+        "SRC-120327"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12103",
+      "subject": "BTR-CHAR-0003",
+      "kind": "interpretation",
+      "text": "凉和虹夏接受喜多回来之后，凉在器材上做的安排让喜多原先照教程练习的困难有了解法。她对一个新手伸手相助，可以先体现为认出用错了什么和给出可用的琴，随后再留给喜多时间练习。",
+      "event": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-120325",
+        "SRC-120326",
+        "SRC-120327",
+        "SRC-120328"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12004",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "喜多在保健室告诉一里，自己觉得更擅长的是配合大家一起弹。",
+      "event": "BTR-EVT-0067",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-120329",
+        "SRC-120330"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-12104",
+      "subject": "BTR-CHAR-0004",
+      "kind": "interpretation",
+      "text": "喜多察觉独奏没如期开始时能先用合奏填进去，保健室里也用配合来说明自己的长处。她继续向一里学琴就有了可写的具体目标，包括怎么听出哪一段需要补上，以及补进去后何时把位置还给主音。",
+      "event": "BTR-EVT-0067",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-120329",
+        "SRC-120330",
+        "SRC-120331"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12001",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "去牛丼店开始上班时，仁菜告诉智，这是自己第一次打工，希望在有熟人的地方做。",
+      "event": "GBC-EVT-1804",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-120332",
+        "SRC-120333",
+        "SRC-120334"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12101",
+      "subject": "GBC-CHAR-0001",
+      "kind": "interpretation",
+      "text": "牛丼店这份工作给第一次打工的仁菜一个能开口求助的起点。她跟智可以先把来上班的理由说得很实在。再遇到桃香，她也能用店员的招呼开始，等对方问下班以后的时间，再回到两人的事。",
+      "event": "GBC-EVT-1804",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-120332",
+        "SRC-120333",
+        "SRC-120334"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12002",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "向三浦提出退社时，桃香先问这场演出花了多少钱，表示愿意以后偿还，也说明当时无法承诺偿还日期。",
+      "event": "GBC-EVT-2307",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-120335",
+        "SRC-120336",
+        "SRC-120337"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12102",
+      "subject": "GBC-CHAR-0002",
+      "kind": "interpretation",
+      "text": "桃香在同三浦交涉时主动提起费用，三浦才能接着回应账目和合同由谁处理。用一次具体的费用提问来写她同队友退出事务所，能让五人的决定落到双方还要谈清楚的事上。",
+      "event": "GBC-EVT-2307",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-120335",
+        "SRC-120336",
+        "SRC-120337"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12003",
+      "subject": "GBC-CHAR-0003",
+      "kind": "fact",
+      "text": "昴在桃香家先放红生姜的音源给桃香听，提议先合奏一首。",
+      "event": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-120338",
+        "SRC-120339",
+        "SRC-120340"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12103",
+      "subject": "GBC-CHAR-0003",
+      "kind": "interpretation",
+      "text": "昴先把合团邀约变成一次能立刻试做的合奏，把组队以后要走多远留给后面的谈话。她在桃香家要回答的是这两件乐器怎样进来，到了红生姜住处才需要说她为什么把较远的目标压后。",
+      "event": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-120338",
+        "SRC-120339",
+        "SRC-120340"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12004",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "仁菜请智听吉他时，智开始就开口指出自己听见的调弦偏差。",
+      "event": "GBC-EVT-1903",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-120341",
+        "SRC-120342",
+        "SRC-120343"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12104",
+      "subject": "GBC-CHAR-0004",
+      "kind": "interpretation",
+      "text": "智最初听见的是一处可以动手修的调弦问题。仁菜接着问到登台，评价便牵涉练习进度能不能赶上演出。把她先后在答的两个问题都写出来，能交代催人进步的一句话是从何时开始变得难以接受的。",
+      "event": "GBC-EVT-1903",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-120341",
+        "SRC-120342",
+        "SRC-120343"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12005",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "五人首次就情人节对邦表决时，卢帕和仁菜举手赞成参加，另三人反对。这轮表决以三票对两票决定不参加。",
+      "event": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "sources": [
+        "SRC-120344",
+        "SRC-120345",
+        "SRC-120346"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-12105",
+      "subject": "GBC-CHAR-0005",
+      "kind": "interpretation",
+      "text": "卢帕会先指出胜负分明将给对手证明实力的机会，仍能在这一轮举手表示愿意应战。她既参与把风险说明白，也亲自选愿意担的一边。这两步可以一起写进乐队开会的场面。",
+      "event": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "sources": [
+        "SRC-120344",
+        "SRC-120345",
+        "SRC-120346"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-12001",
+      "at": "KON-EVT-1121",
+      "revealed_in": "KON-UNIT-1033",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120301",
+        "SRC-120302"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0002",
+      "claim": "KON-CLAIM-12002",
+      "at": "KON-EVT-1075",
+      "revealed_in": "KON-UNIT-1020",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120304",
+        "SRC-120305"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0003",
+      "claim": "KON-CLAIM-12003",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120307",
+        "SRC-120308"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-12003",
+      "at": "KON-EVT-1027",
+      "revealed_in": "KON-UNIT-1007",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120307",
+        "SRC-120308"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0004",
+      "claim": "KON-CLAIM-12004",
+      "at": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120310",
+        "SRC-120311",
+        "SRC-120312"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-12005",
+      "at": "KON-EVT-1109",
+      "revealed_in": "KON-UNIT-1030",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120314",
+        "SRC-120315",
+        "SRC-120316"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-12001",
+      "at": "BTR-EVT-0011",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120318",
+        "SRC-120319"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-12002",
+      "at": "BTR-EVT-0048",
+      "revealed_in": "BTR-UNIT-0010",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120321",
+        "SRC-120322",
+        "SRC-120323"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-12002",
+      "at": "BTR-EVT-0048",
+      "revealed_in": "BTR-UNIT-0010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120321",
+        "SRC-120322",
+        "SRC-120323"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-12003",
+      "at": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120325",
+        "SRC-120326",
+        "SRC-120327"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-12003",
+      "at": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120325",
+        "SRC-120326",
+        "SRC-120327"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-12004",
+      "at": "BTR-EVT-0067",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120329",
+        "SRC-120330"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-12004",
+      "at": "BTR-EVT-0067",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120329",
+        "SRC-120330"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-12001",
+      "at": "GBC-EVT-1804",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120332",
+        "SRC-120333",
+        "SRC-120334"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-12001",
+      "at": "GBC-EVT-1804",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-120332",
+        "SRC-120333",
+        "SRC-120334"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-12002",
+      "at": "GBC-EVT-2307",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120335",
+        "SRC-120336",
+        "SRC-120337"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0014",
+      "claim": "GBC-CLAIM-12002",
+      "at": "GBC-EVT-2307",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120335",
+        "SRC-120336",
+        "SRC-120337"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-12003",
+      "at": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120338",
+        "SRC-120339",
+        "SRC-120340"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-12003",
+      "at": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120338",
+        "SRC-120339",
+        "SRC-120340"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-12004",
+      "at": "GBC-EVT-1903",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-120341",
+        "SRC-120342",
+        "SRC-120343"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-12004",
+      "at": "GBC-EVT-1903",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-120341",
+        "SRC-120342",
+        "SRC-120343"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-12005",
+      "at": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120344",
+        "SRC-120345",
+        "SRC-120346"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-12005",
+      "at": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-120344",
+        "SRC-120345",
+        "SRC-120346"
+      ],
+      "review": "text_checked"
+    }
+  ]
+}

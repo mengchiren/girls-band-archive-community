@@ -105,12 +105,13 @@
         "cue": {"$ref":"#/$defs/text"},
         "url": {"type":"string","pattern":"^https?://[^\\s]+$"},
         "locator": {"$ref":"#/$defs/text"},
+        "visible_from": {"$ref":"#/$defs/unitId"},
         "checked_on": {"type":"string","format":"date"}
       },
       "if": {"properties":{"kind":{"const":"internal"}}},
       "then": {
         "required": ["doc","cue"],
-        "not": {"anyOf":[{"required":["url"]},{"required":["locator"]}]},
+        "not": {"anyOf":[{"required":["url"]},{"required":["locator"]},{"required":["visible_from"]}]},
         "oneOf": [{"required":["anchor"]},{"required":["heading"]}]
       },
       "else": {
@@ -205,7 +206,7 @@
         "at": {"$ref":"#/$defs/eventId"},
         "revealed_in": {"$ref":"#/$defs/unitId"},
         "state": {"enum":["knows","believes","unknown","unaware"]},
-        "via": {"enum":["seen","heard","told","inferred","unknown"]},
+        "via": {"enum":["seen","heard","told","stated","inferred","unknown"]},
         "sources": {"type":"array","items":{"$ref":"#/$defs/sourceId"},"minItems":1,"uniqueItems":true},
         "review": {"$ref":"#/$defs/review"}
       },

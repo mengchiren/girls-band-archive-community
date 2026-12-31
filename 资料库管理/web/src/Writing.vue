@@ -1,7 +1,7 @@
 <script setup>
 import {computed,ref,shallowRef,watch} from 'vue'
 import {ArrowUpRight, Copy, BookOpen, ShieldCheck} from 'lucide-vue-next'
-import {api,query,lib,by,entityName,label,peopleInEvents,route,updateRoute,unitName,units,watchOrder,unitOrder,workName,copyText,pathLink,writingPaths} from './library'
+import {api,query,lib,by,entityName,label,peopleInEvents,route,updateRoute,unitName,units,watchOrder,unitOrder,workName,copyText,pathLink,writingPaths,safeExternal} from './library'
 const init=route.value.params
 const initialUnit=units.value.find(u=>u.id===init.unit)
 const trackOf = u=>by(u.work).track
@@ -146,7 +146,14 @@ async function copy(){
     <section v-else v-for="r in result.items" :key="r.id" class="statement">
       <small><span class="tag" :class="{warn:r.kind!=='fact'}">{{label(r.kind)}}</span> {{unitName(r.unit)}} · {{label(r.review)}} {{r.via?' · '+label(r.via):''}}</small>
       <p>{{r.text}}</p>
-      <div class="proof"><a :href="r.link"><BookOpen :size="14"/> 查看原文</a><a v-if="r.knowledge_links?.length&&r.knowledge_links[0]!==r.link" :href="r.knowledge_links[0]">知情依据 <ArrowUpRight :size="14"/></a></div>
+      <div class="proof">
+        <a v-if="r.sources[0]?.kind==='internal'" :href="r.link"><BookOpen :size="14"/> 查看原文</a>
+        <a v-else-if="safeExternal(r.link)" :href="r.link" target="_blank" rel="noopener noreferrer">{{label(r.sources[0]?.kind)}} <ArrowUpRight :size="14"/></a>
+        <template v-if="r.knowledge_links?.length&&r.knowledge_links[0]!==r.link">
+          <a v-if="r.knowledge_links[0].startsWith('#/doc/')" :href="r.knowledge_links[0]">知情依据 <ArrowUpRight :size="14"/></a>
+          <a v-else-if="safeExternal(r.knowledge_links[0])" :href="r.knowledge_links[0]" target="_blank" rel="noopener noreferrer">知情依据 <ArrowUpRight :size="14"/></a>
+        </template>
+      </div>
     </section>
   </section>
 </div>

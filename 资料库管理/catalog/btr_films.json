@@ -195,7 +195,8 @@
       "kind": "official",
       "url": "https://bocchi.rocks/omnibus/news/?article_id=65941",
       "locator": "Aniplex 后篇片头曲公告，明确为纽带乐队初次正式演出的第三曲",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-2004"
     },
     {
       "id": "SRC-030014",

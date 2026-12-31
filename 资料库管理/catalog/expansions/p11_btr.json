@@ -1,0 +1,775 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-130201",
+      "kind": "internal",
+      "doc": "DOC-010001",
+      "anchor": "ep1",
+      "cue": "第一次彩排却和另外两人对不上"
+    },
+    {
+      "id": "SRC-130202",
+      "kind": "internal",
+      "doc": "DOC-010007",
+      "anchor": "ep7",
+      "cue": "凉用奶奶病重的说法推掉聚会"
+    },
+    {
+      "id": "SRC-130203",
+      "kind": "internal",
+      "doc": "DOC-010012",
+      "anchor": "ep12",
+      "cue": "凉和虹夏维持乐段"
+    },
+    {
+      "id": "SRC-130204",
+      "kind": "internal",
+      "doc": "DOC-010006",
+      "anchor": "ep6",
+      "cue": "虹夏问同校的喜多一里平时的处境"
+    },
+    {
+      "id": "SRC-130205",
+      "kind": "internal",
+      "doc": "DOC-010007",
+      "anchor": "ep7",
+      "cue": "和喜多一同去后藤家"
+    },
+    {
+      "id": "SRC-130206",
+      "kind": "internal",
+      "doc": "DOC-010011",
+      "anchor": "ep11",
+      "cue": "现场迅速由更擅长说话的喜多和虹夏接过"
+    },
+    {
+      "id": "SRC-130207",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "凉接手那件器材并为喜多的吉他解决办法"
+    },
+    {
+      "id": "SRC-130208",
+      "kind": "internal",
+      "doc": "DOC-010011",
+      "anchor": "ep11",
+      "cue": "喜多以她平时不会往人群里走的习惯来判断藏处"
+    },
+    {
+      "id": "SRC-130209",
+      "kind": "internal",
+      "doc": "DOC-010002",
+      "anchor": "ep2",
+      "cue": "凉自己说明，她享受独处"
+    },
+    {
+      "id": "SRC-130210",
+      "kind": "internal",
+      "doc": "DOC-010004",
+      "anchor": "ep4",
+      "cue": "一里按凉的意见从自己的经验出发重写"
+    },
+    {
+      "id": "SRC-130211",
+      "kind": "internal",
+      "doc": "DOC-010001",
+      "anchor": "ep1",
+      "cue": "见一里身上有琴便请她救场"
+    },
+    {
+      "id": "SRC-130212",
+      "kind": "internal",
+      "doc": "DOC-010008",
+      "anchor": "ep8",
+      "cue": "抢在第二首的合奏前用吉他即兴开头"
+    },
+    {
+      "id": "SRC-130213",
+      "kind": "internal",
+      "doc": "DOC-010008",
+      "anchor": "ep8",
+      "cue": "虹夏接住朋友确实有些沉重的托付"
+    },
+    {
+      "id": "SRC-130214",
+      "kind": "internal",
+      "doc": "DOC-010003",
+      "anchor": "ep3",
+      "cue": "一里反而摸到喜多指上练弦留下的硬茧"
+    },
+    {
+      "id": "SRC-130215",
+      "kind": "internal",
+      "doc": "DOC-010012",
+      "anchor": "ep12",
+      "cue": "以滑棒奏法把独奏接上"
+    },
+    {
+      "id": "SRC-130216",
+      "kind": "internal",
+      "doc": "DOC-010012",
+      "anchor": "ep12",
+      "cue": "称呼由姓氏称呼改成「ひとりちゃん」"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BTR-CLAIM-13001",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "在 STARRY 第一次三人彩排中，虹夏作为鼓手、凉作为贝斯手同在台上与一里合奏。",
+      "event": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "relation": {
+        "type": "并肩合奏",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130201"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13002",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "凉用奶奶病重的说法推掉了前往后藤家的团衫聚会，实际独自享受休息日。",
+      "event": "BTR-EVT-0032",
+      "revealed_in": "BTR-UNIT-0007",
+      "relation": {
+        "type": "编造借口推辞",
+        "target": "BTR-CHAR-0002"
+      },
+      "sources": [
+        "SRC-130202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13003",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "秀华祭《星座になれたら》一里断弦时，虹夏和凉稳住节奏，共同维持乐段直到独奏接上。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "relation": {
+        "type": "配合维持乐段",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13101",
+      "subject": "BTR-CHAR-0002",
+      "kind": "interpretation",
+      "text": "从第1话三人彩排、第7话推辞团衫聚会到第12话断弦稳住乐段，虹夏与凉之间保留着日常互拆与台上托底并存的老搭档节奏。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "relation": {
+        "type": "老搭档默契",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130201",
+        "SRC-130202",
+        "SRC-130203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13004",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏向同校的喜多打听一里平时的学校处境，确认她只是难以接近而非遭人欺负。",
+      "event": "BTR-EVT-0028",
+      "revealed_in": "BTR-UNIT-0006",
+      "relation": {
+        "type": "询问同伴在校处境",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13005",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "为了商量演出团衫，虹夏和喜多结伴前往后藤家。",
+      "event": "BTR-EVT-0032",
+      "revealed_in": "BTR-UNIT-0007",
+      "relation": {
+        "type": "结伴家访筹备",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130205"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13006",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "文化祭女仆咖啡厅现场，喜多和虹夏一同接过更擅长说话的接待角色。",
+      "event": "BTR-EVT-0060",
+      "revealed_in": "BTR-UNIT-0011",
+      "relation": {
+        "type": "协助接待观众",
+        "target": "BTR-CHAR-0002"
+      },
+      "sources": [
+        "SRC-130206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13102",
+      "subject": "BTR-CHAR-0002",
+      "kind": "interpretation",
+      "text": "从第3话道歉归队、第6话校内信息互通、第7话结伴家访到第11话共同接手接待，虹夏与喜多逐渐形成乐队对外沟通与推进事务的双重支点。",
+      "event": "BTR-EVT-0060",
+      "revealed_in": "BTR-UNIT-0011",
+      "relation": {
+        "type": "社交与团务互补",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130204",
+        "SRC-130205",
+        "SRC-130206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13007",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "喜多归队后，凉接手她误买的六弦贝斯并借出吉他帮她走上正确练习轨道。",
+      "event": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "relation": {
+        "type": "收购错琴并借琴",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130207"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13008",
+      "subject": "BTR-CHAR-0004",
+      "kind": "fact",
+      "text": "秀华祭首日，喜多凭自己对一里的了解，协助前来班上找人的虹夏与凉定位躲藏处。",
+      "event": "BTR-EVT-0057",
+      "revealed_in": "BTR-UNIT-0011",
+      "relation": {
+        "type": "随队寻找同伴",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13103",
+      "subject": "BTR-CHAR-0004",
+      "kind": "interpretation",
+      "text": "从第3话单向仰慕与器材解围，到第10话主动请教加练、第11话在学校场域反过来为凉和虹夏带路，喜多与凉的关系已从崇拜前辈扩展到互相补位的队友合作。",
+      "event": "BTR-EVT-0057",
+      "revealed_in": "BTR-UNIT-0011",
+      "relation": {
+        "type": "从仰慕走向并肩协作",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130207",
+        "SRC-130208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13009",
+      "subject": "BTR-CHAR-0003",
+      "kind": "fact",
+      "text": "三人掷骰会议上，凉向一里说明自己享受独处，使一里意识到两人看似安静却处境不同。",
+      "event": "BTR-EVT-0006",
+      "revealed_in": "BTR-UNIT-0002",
+      "relation": {
+        "type": "点明独处差异",
+        "target": "BTR-CHAR-0001"
+      },
+      "sources": [
+        "SRC-130209"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13010",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里按凉的意见从自身经验出发重写歌词，将原本想藏起来的部分带回乐队。",
+      "event": "BTR-EVT-0019",
+      "revealed_in": "BTR-UNIT-0004",
+      "relation": {
+        "type": "受促保留词作个性",
+        "target": "BTR-CHAR-0003"
+      },
+      "sources": [
+        "SRC-130210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13104",
+      "subject": "BTR-CHAR-0003",
+      "kind": "interpretation",
+      "text": "凉在第2话划清两人独处的差异，又在第4话鼓励一里用自己的语言写词并顺手请她垫餐钱；这种不强迫迎合的认可，使一里在凉面前反而更易交代真实想法。",
+      "event": "BTR-EVT-0019",
+      "revealed_in": "BTR-UNIT-0004",
+      "relation": {
+        "type": "创作共鸣与日常松弛",
+        "target": "BTR-CHAR-0001"
+      },
+      "sources": [
+        "SRC-130209",
+        "SRC-130210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13011",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏见一里背着琴在公园，临场邀她作为代打吉他手救场。",
+      "event": "BTR-EVT-0003",
+      "revealed_in": "BTR-UNIT-0001",
+      "relation": {
+        "type": "公园邀作代演",
+        "target": "BTR-CHAR-0001"
+      },
+      "sources": [
+        "SRC-130211"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13012",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "台风首演冷场之际，一里抢先以吉他独奏带进《あのバンド》，让包括虹夏在内的乐队重新跟上。",
+      "event": "BTR-EVT-0040",
+      "revealed_in": "BTR-UNIT-0008",
+      "relation": {
+        "type": "以独奏带动合奏",
+        "target": "BTR-CHAR-0002"
+      },
+      "sources": [
+        "SRC-130212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13105",
+      "subject": "BTR-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从第1话公园拉人代打到第8话店外互认秘密，虹夏给了一里第一次进入乐队的具体入口，一里则用舞台表现回应了虹夏替姐姐继续前行的愿望，关系转为双向托付。",
+      "event": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "relation": {
+        "type": "互相托付梦想",
+        "target": "BTR-CHAR-0002"
+      },
+      "sources": [
+        "SRC-130211",
+        "SRC-130212",
+        "SRC-130213"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13013",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里摸到喜多指上的硬茧后改变想法，在喜多想离开时追出去开口挽留。",
+      "event": "BTR-EVT-0014",
+      "revealed_in": "BTR-UNIT-0003",
+      "relation": {
+        "type": "察觉硬茧并挽留",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13014",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "秀华祭《星座になれたら》断弦后，一里接住喜多即兴衔接出的空间，用玻璃杯滑棒奏法完成独奏。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "relation": {
+        "type": "滑棒接上独奏",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130215"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-13106",
+      "subject": "BTR-CHAR-0001",
+      "kind": "interpretation",
+      "text": "第3话一里主动挽留喜多并承诺教琴，第12话喜多先接住断弦空档、再在保健室改称「ひとりちゃん」；两人从单向求助与教学演变为彼此听信号补位的平等搭档。",
+      "event": "BTR-EVT-0067",
+      "revealed_in": "BTR-UNIT-0012",
+      "relation": {
+        "type": "两次位置互换的补位",
+        "target": "BTR-CHAR-0004"
+      },
+      "sources": [
+        "SRC-130214",
+        "SRC-130215",
+        "SRC-130216"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13001",
+      "at": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130201"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13001",
+      "at": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130201"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13002",
+      "at": "BTR-EVT-0032",
+      "revealed_in": "BTR-UNIT-0007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13003",
+      "at": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13003",
+      "at": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13004",
+      "at": "BTR-EVT-0028",
+      "revealed_in": "BTR-UNIT-0006",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13004",
+      "at": "BTR-EVT-0028",
+      "revealed_in": "BTR-UNIT-0006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13005",
+      "at": "BTR-EVT-0032",
+      "revealed_in": "BTR-UNIT-0007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130205"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13005",
+      "at": "BTR-EVT-0032",
+      "revealed_in": "BTR-UNIT-0007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130205"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13006",
+      "at": "BTR-EVT-0060",
+      "revealed_in": "BTR-UNIT-0011",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13006",
+      "at": "BTR-EVT-0060",
+      "revealed_in": "BTR-UNIT-0011",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13007",
+      "at": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130207"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13007",
+      "at": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130207"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13008",
+      "at": "BTR-EVT-0057",
+      "revealed_in": "BTR-UNIT-0011",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13008",
+      "at": "BTR-EVT-0057",
+      "revealed_in": "BTR-UNIT-0011",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13009",
+      "at": "BTR-EVT-0006",
+      "revealed_in": "BTR-UNIT-0002",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130209"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13009",
+      "at": "BTR-EVT-0006",
+      "revealed_in": "BTR-UNIT-0002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130209"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13010",
+      "at": "BTR-EVT-0019",
+      "revealed_in": "BTR-UNIT-0004",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0003",
+      "claim": "BTR-CLAIM-13010",
+      "at": "BTR-EVT-0019",
+      "revealed_in": "BTR-UNIT-0004",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13011",
+      "at": "BTR-EVT-0003",
+      "revealed_in": "BTR-UNIT-0001",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130211"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13011",
+      "at": "BTR-EVT-0003",
+      "revealed_in": "BTR-UNIT-0001",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130211"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13012",
+      "at": "BTR-EVT-0040",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-13012",
+      "at": "BTR-EVT-0040",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13013",
+      "at": "BTR-EVT-0014",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13013",
+      "at": "BTR-EVT-0014",
+      "revealed_in": "BTR-UNIT-0003",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130214"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-13014",
+      "at": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130215"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0004",
+      "claim": "BTR-CLAIM-13014",
+      "at": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130215"
+      ],
+      "review": "text_checked"
+    }
+  ]
+}

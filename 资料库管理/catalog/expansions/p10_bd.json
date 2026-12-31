@@ -1,0 +1,1035 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-110001",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "她叫定治照顾自己的父亲"
+    },
+    {
+      "id": "SRC-110002",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep2",
+      "cue": "现在她听见的是很难辨认的一种呼喊"
+    },
+    {
+      "id": "SRC-110003",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep13",
+      "cue": "面对企鹅，爱音把愿意继续陪她的心意再说了一遍"
+    },
+    {
+      "id": "SRC-110004",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "就说这里还有一个在睡觉的"
+    },
+    {
+      "id": "SRC-110005",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "两人互报姓名"
+    },
+    {
+      "id": "SRC-110006",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "爱音也把自己最初看重存在感的动机摆进去"
+    },
+    {
+      "id": "SRC-110007",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep12",
+      "cue": "立希会送她很远"
+    },
+    {
+      "id": "SRC-110008",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "在她听来，那把琴像是在唱歌"
+    },
+    {
+      "id": "SRC-110009",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep11",
+      "cue": "祥子察觉女孩这回比平常安静"
+    },
+    {
+      "id": "SRC-110010",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep2",
+      "cue": "海铃还有别的乐队要演"
+    },
+    {
+      "id": "SRC-110011",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep2",
+      "cue": "若麦把观众的热烈反应当成成功"
+    },
+    {
+      "id": "SRC-110012",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep4",
+      "cue": "灯反倒问，若谁都没有错，乐队为什么会散"
+    },
+    {
+      "id": "SRC-110013",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "给人端红茶"
+    },
+    {
+      "id": "SRC-110014",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep12",
+      "cue": "她给立希发出开始的信号"
+    },
+    {
+      "id": "SRC-110015",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep4",
+      "cue": "爱音还在想一个人究竟活多少年"
+    },
+    {
+      "id": "SRC-110016",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep2",
+      "cue": "祥子就为了擅自揭面的事质问若麦"
+    },
+    {
+      "id": "SRC-110021",
+      "kind": "internal",
+      "doc": "DOC-000001",
+      "anchor": "character-study",
+      "cue": "同一架琴前，她如何接住别人的话"
+    },
+    {
+      "id": "SRC-110022",
+      "kind": "internal",
+      "doc": "DOC-000639",
+      "anchor": "character-study",
+      "cue": "灯怎样让话抵达一个具体的人"
+    },
+    {
+      "id": "SRC-110023",
+      "kind": "internal",
+      "doc": "DOC-000591",
+      "anchor": "character-study",
+      "cue": "从找个能站的位置，到开口请大家一起做"
+    },
+    {
+      "id": "SRC-110024",
+      "kind": "internal",
+      "doc": "DOC-000633",
+      "anchor": "character-study",
+      "cue": "什么时候开口，什么时候用吉他接下去"
+    },
+    {
+      "id": "SRC-110025",
+      "kind": "internal",
+      "doc": "DOC-000635",
+      "anchor": "character-study",
+      "cue": "她终于肯把问题留给对方回答"
+    },
+    {
+      "id": "SRC-110026",
+      "kind": "internal",
+      "doc": "DOC-000615",
+      "anchor": "character-study",
+      "cue": "谁能让打鼓的人停下来听"
+    },
+    {
+      "id": "SRC-110027",
+      "kind": "internal",
+      "doc": "DOC-000629",
+      "anchor": "character-study",
+      "cue": "坐过的那张椅子，和想弹给自己听的琴"
+    },
+    {
+      "id": "SRC-110028",
+      "kind": "internal",
+      "doc": "DOC-000573",
+      "anchor": "character-study",
+      "cue": "借来的名字能唱歌，自己的名字要有人听见"
+    },
+    {
+      "id": "SRC-110029",
+      "kind": "internal",
+      "doc": "DOC-000585",
+      "anchor": "character-study",
+      "cue": "听得出什么时候该走，第一次认真问能不能留下"
+    },
+    {
+      "id": "SRC-110030",
+      "kind": "internal",
+      "doc": "DOC-000623",
+      "anchor": "character-study",
+      "cue": "观众该看见谁，要看她正在和谁说话"
+    },
+    {
+      "id": "SRC-110031",
+      "kind": "secondary",
+      "url": "https://note.com/srx40090/n/nb352fdff3e00",
+      "locator": "辻 第2话「アヴァン」，演出结束后的后台争执",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110032",
+      "kind": "secondary",
+      "url": "https://note.com/srx40090/n/nb352fdff3e00",
+      "locator": "辻 第2话后一个「MyGO!!!!!パート」，灯从歌中听到的声音",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110033",
+      "kind": "secondary",
+      "url": "https://note.com/srx40090/n/n60e9683e0089",
+      "locator": "辻 第6话「モーティスRiNGに登場」，初见及有人在睡的对话",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110034",
+      "kind": "secondary",
+      "url": "https://note.com/srx40090/n/n60e9683e0089",
+      "locator": "辻 第6话「らーモー」，追上乐奈后的互报称呼",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110035",
+      "kind": "secondary",
+      "url": "https://nizidara.com/avemujica-11/",
+      "locator": "にじだら 第11话「6.1.幼少期～中学生」，童年观星时的日月比喻",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110036",
+      "kind": "secondary",
+      "url": "https://note.com/novatsunawatari/n/n38401e0dac63",
+      "locator": "nova 第4话「対話①」，摩卡咖啡至灯离场",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110037",
+      "kind": "secondary",
+      "url": "https://note.com/cocoreo308/n/n60eedffc4267",
+      "locator": "Cocoreo 第12话「迷路日々」，乐奈在曲间讲话收尾进吉他",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110038",
+      "kind": "secondary",
+      "url": "https://lastbreath.hatenablog.com/entry/2023/09/15/113814",
+      "locator": "イマワノキワ 第13话，企鹅旁关于此刻与今后的对话",
+      "checked_on": "2026-12-29"
+    },
+    {
+      "id": "SRC-110039",
+      "kind": "secondary",
+      "url": "https://note.com/shieldbreaker/n/nd910cf618096",
+      "locator": "第12话丰川宅一段，祥子离开前托定治照顾父亲",
+      "checked_on": "2026-12-29"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-11001",
+      "name": "爽世来见灯，灯仍然追问旧队解散的缘由",
+      "unit": "BD-UNIT-0102",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110012",
+        "SRC-110036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-11002",
+      "name": "合练时，灯谈从 Ave Mujica 的歌里听到的祥子",
+      "unit": "BD-UNIT-0111",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110002",
+        "SRC-110032"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0207"
+      ]
+    },
+    {
+      "id": "BD-EVT-11003",
+      "name": "爱音与灯再去水族馆，在企鹅旁谈继续陪伴",
+      "unit": "BD-UNIT-0110",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110003",
+        "SRC-110038"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0150"
+      ]
+    },
+    {
+      "id": "BD-EVT-11004",
+      "name": "爽世带来一位女孩，乐奈说还有人在睡",
+      "unit": "BD-UNIT-0115",
+      "participants": [
+        {
+          "person": "BD-CHAR-0002",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110004",
+        "SRC-110033"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0223"
+      ],
+      "place": "BD-PLACE-0001"
+    },
+    {
+      "id": "BD-EVT-11005",
+      "name": "离开 RiNG 后，乐奈与追来的 Mortis 互问称呼",
+      "unit": "BD-UNIT-0115",
+      "participants": [
+        {
+          "person": "BD-CHAR-0004",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110005",
+        "SRC-110034"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-11004"
+      ]
+    },
+    {
+      "id": "BD-EVT-11006",
+      "name": "武道馆演出后的后台，祥子向若麦追问揭面",
+      "unit": "BD-UNIT-0111",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-110016",
+        "SRC-110010",
+        "SRC-110011",
+        "SRC-110031"
+      ],
+      "review": "text_checked",
+      "after": [
+        "BD-EVT-0205"
+      ]
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-11001",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在丰川宅准备离开时，祥子当着初音请定治照顾自己的父亲。",
+      "event": "BD-EVT-0260",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-110001",
+        "SRC-110039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11002",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "灯在 MyGO!!!!! 合练时说，自己从 Ave Mujica 的歌里听见的是不熟悉的祥子的呼喊。",
+      "event": "BD-EVT-11002",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-110002",
+        "SRC-110032"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11003",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "回到水族馆时，爱音在企鹅旁对灯重申愿意继续陪她。",
+      "event": "BD-EVT-11003",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": [
+        "SRC-110003",
+        "SRC-110038"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11004",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "Mortis 追上乐奈问名字。乐奈报出自己的名字，随后听她说自己叫 Mortis，睡着的人叫睦。",
+      "event": "BD-EVT-11005",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-110005",
+        "SRC-110034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11005",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "在爽世家谈乐队的去留时，爱音承认自己当初组队也有想出风头的成分。",
+      "event": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-110006"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11006",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "两首歌之间，灯转向队友讲话，当面说起立希会送自己很远。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": [
+        "SRC-110007",
+        "SRC-000203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11007",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "乐奈在 RiNG 弹《迷星叫》时，睦听见了琴声，感觉那把琴像是在唱歌。",
+      "event": "BD-EVT-0226",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-110008",
+        "SRC-000282"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11008",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "据初音回忆，童年观星那晚，她亲耳听见祥子把眼前的她比作温柔的月光，当时仍叫她初华。",
+      "event": "BD-EVT-0253",
+      "revealed_in": "BD-UNIT-0119",
+      "sources": [
+        "SRC-110009",
+        "SRC-000347",
+        "SRC-110035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11009",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "武道馆演出后队友在后台争论揭面时，海铃提到自己还有别的乐队的演出。",
+      "event": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-110010",
+        "SRC-110031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11010",
+      "subject": "BD-CHAR-0010",
+      "kind": "fact",
+      "text": "武道馆演出结束后祥子质问擅自揭面，若麦当面把观众的热烈反应视作成功。",
+      "event": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-110011",
+        "SRC-110031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11011",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "爽世劝灯别责怪自己或祥子以后，灯追问既然谁都没错，乐队为什么还会散。",
+      "event": "BD-EVT-11001",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": [
+        "SRC-110012",
+        "SRC-110036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11012",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "爽世带来一位女孩时，乐奈说还有一个人在睡，又说眼前有两个人。",
+      "event": "BD-EVT-11004",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-110004",
+        "SRC-110033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11013",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "灯结束曲间发言后，乐奈用吉他接入《迷路日々》。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": [
+        "SRC-000202",
+        "SRC-110037"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11015",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爱音到爽世家谈乐队的去留时，爽世给她端了红茶。",
+      "event": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-110013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11101",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从最初搬去亲自照顾父亲，到离宅时把照料托给定治，祥子把先前独自承担的事说成了一句对长辈的请求。两次行动之间的变化，可以说明她已经能一边坚持自己的去向，一边承认家里仍有一件事需要别人接手。",
+      "event": "BD-EVT-0260",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-110001",
+        "SRC-000225",
+        "SRC-110021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11102",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "爽世劝人放下责怪，灯紧接着追问为什么会散。这场谈话里，她可以听见有人替自己开脱，同时仍需要知道曾经好好的几个人是怎样走散的。那声追问把被安慰和得到解释分成了两件事。",
+      "event": "BD-EVT-11001",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": [
+        "SRC-110012",
+        "SRC-110022"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11103",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "RiNG 那次谈到一辈子，爱音先想到一个人究竟活多少年。回到企鹅旁，她能把同一个问题答成愿意继续陪眼前的人。季末把答复放在一次两人的出游里，让持续相处成为她眼下就能践行的约定。",
+      "event": "BD-EVT-11003",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": [
+        "SRC-110003",
+        "SRC-110015",
+        "SRC-110023"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11104",
+      "subject": "BD-CHAR-0004",
+      "kind": "interpretation",
+      "text": "灯在曲间逐个谈完同伴，乐奈从讲话的收尾接进吉他。发言和下一首歌贴得很近，吉他既领队友入曲，也把灯刚说出的几段关系留在演出里。这场合奏使她回应同伴时选的那一下变得可听见。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": [
+        "SRC-000202",
+        "SRC-000203",
+        "SRC-110037",
+        "SRC-110024"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11105",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "红茶仍照常端出来，拒绝也被爽世当面说清。待客的熟练给两个人留出说话的地方，爱音也有机会承认自己最初想得到什么。读这一场的分寸，可以看她怎样在继续款待来客时，容许谈话停在一次明确的拒绝上。",
+      "event": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-110013",
+        "SRC-000186",
+        "SRC-110006",
+        "SRC-110025"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11106",
+      "subject": "BD-CHAR-0006",
+      "kind": "interpretation",
+      "text": "立希在开场接的是灯给的信号，随后曲间听见灯把她送自己回去的事讲给大家。两处都给了灯决定何时开口的位置，让鼓手平常做惯了的照顾在舞台上得到一个可以亲耳听见的回应。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": [
+        "SRC-110014",
+        "SRC-110007",
+        "SRC-110026"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11107",
+      "subject": "BD-CHAR-0007",
+      "kind": "interpretation",
+      "text": "琴在睦听来像在唱歌。等两人谈起醒来之后各自做什么，睦接着提出要亲自去见祥子。把听见琴和自己要求见人连起来读，可以看出这次恢复主动性很快延伸到一段需要她开口的关系里。",
+      "event": "BD-EVT-0227",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-000284",
+        "SRC-110008",
+        "SRC-000281",
+        "SRC-110027"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11108",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "祥子用不同的光形容两次相处，在观星的回忆里仍叫眼前人初华。祥子说出了只属于那一晚的印象。那份欣喜和名字的错位，也由初音自己留在回忆里。",
+      "event": "BD-EVT-0253",
+      "revealed_in": "BD-UNIT-0119",
+      "sources": [
+        "SRC-110009",
+        "SRC-000348",
+        "SRC-110035",
+        "SRC-110028"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11109",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "在揭面后的后台，别人正在争论哪一场演出做对了什么，海铃开口报的是接下来还有工作的安排。这个动作把她能分给 Ave Mujica 的时间变成一件听得清的事，也让队友此时能从她口中得到的答复停在具体行程上。",
+      "event": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-110010",
+        "SRC-110016",
+        "SRC-110031",
+        "SRC-110029"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-11110",
+      "subject": "BD-CHAR-0010",
+      "kind": "interpretation",
+      "text": "后台质问揭面时，若麦拿听见的喝彩解释自己的做法。后来在仙台前讨论是否重演，她又把观众想看什么摆到队友面前。沿着这两次对答，可以看见观众的反应怎样成为她在团内要求行动的依据。",
+      "event": "BD-EVT-0213",
+      "revealed_in": "BD-UNIT-0112",
+      "sources": [
+        "SRC-000254",
+        "SRC-110011",
+        "SRC-110031",
+        "SRC-110030"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-11001",
+      "at": "BD-EVT-0260",
+      "revealed_in": "BD-UNIT-0120",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110001",
+        "SRC-110039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-11001",
+      "at": "BD-EVT-0260",
+      "revealed_in": "BD-UNIT-0120",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110001",
+        "SRC-110039"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-11002",
+      "at": "BD-EVT-11002",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110002",
+        "SRC-110032"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-11003",
+      "at": "BD-EVT-11003",
+      "revealed_in": "BD-UNIT-0110",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110003",
+        "SRC-110038"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-11003",
+      "at": "BD-EVT-11003",
+      "revealed_in": "BD-UNIT-0110",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110003",
+        "SRC-110038"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-11004",
+      "at": "BD-EVT-11005",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110005",
+        "SRC-110034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-11005",
+      "at": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110006"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-11005",
+      "at": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110006"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-11006",
+      "at": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110007",
+        "SRC-000203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-11006",
+      "at": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110007",
+        "SRC-000203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-11007",
+      "at": "BD-EVT-0226",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110008",
+        "SRC-000282"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-11008",
+      "at": "BD-EVT-0253",
+      "revealed_in": "BD-UNIT-0119",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110009",
+        "SRC-000347",
+        "SRC-110035"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-11009",
+      "at": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110010",
+        "SRC-110031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-11010",
+      "at": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110011",
+        "SRC-110031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-11010",
+      "at": "BD-EVT-11006",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110011",
+        "SRC-110031"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-11011",
+      "at": "BD-EVT-11001",
+      "revealed_in": "BD-UNIT-0102",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110012",
+        "SRC-110036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-11011",
+      "at": "BD-EVT-11001",
+      "revealed_in": "BD-UNIT-0102",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110012",
+        "SRC-110036"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-11012",
+      "at": "BD-EVT-11004",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-110004",
+        "SRC-110033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-11012",
+      "at": "BD-EVT-11004",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-110004",
+        "SRC-110033"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-11013",
+      "at": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-000202",
+        "SRC-110037"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-11015",
+      "at": "BD-EVT-0137",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-110013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-0217",
+      "at": "BD-EVT-0217",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-000258"
+      ],
+      "review": "text_checked"
+    }
+  ]
+}

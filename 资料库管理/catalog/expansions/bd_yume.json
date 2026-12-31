@@ -656,7 +656,8 @@
       "kind": "recollection",
       "url": "https://note.com/46_unknownlor/n/n1e39c1ceb4e8",
       "locator": "第4话 · 四人上传翻唱",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4004"
     },
     {
       "id": "SRC-090045",
@@ -677,7 +678,8 @@
       "kind": "recollection",
       "url": "https://note.com/46_unknownlor/n/n1e39c1ceb4e8",
       "locator": "第4话 · 回看旧组合的裂缝",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4004"
     },
     {
       "id": "SRC-090048",
@@ -698,7 +700,8 @@
       "kind": "recollection",
       "url": "https://note.com/46_unknownlor/n/n1e39c1ceb4e8",
       "locator": "第4话 · 步道桥道歉受阻",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4004"
     },
     {
       "id": "SRC-090051",
@@ -1013,7 +1016,8 @@
       "kind": "recollection",
       "url": "https://note.com/tokunohdaisuke_/n/n86d1802d9241",
       "locator": "第8话 · 律与あられ商量都子的处境",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4008"
     },
     {
       "id": "SRC-090096",
@@ -1041,7 +1045,8 @@
       "kind": "recollection",
       "url": "https://note.com/tokunohdaisuke_/n/n86d1802d9241",
       "locator": "第8话 · 拒绝被照料",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4008"
     },
     {
       "id": "SRC-090100",
@@ -1069,7 +1074,8 @@
       "kind": "recollection",
       "url": "https://note.com/tokunohdaisuke_/n/n86d1802d9241",
       "locator": "第8话 · ユノ宣布离队",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4008"
     },
     {
       "id": "SRC-090104",
@@ -1300,7 +1306,8 @@
       "kind": "recollection",
       "url": "https://note.com/millinort/n/nd21994336080",
       "locator": "第11话 · コハル对旧团的说明",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4011"
     },
     {
       "id": "SRC-090137",
@@ -1328,7 +1335,8 @@
       "kind": "recollection",
       "url": "https://note.com/millinort/n/nd21994336080",
       "locator": "第11话 · 剪辑视频传播",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4011"
     },
     {
       "id": "SRC-090141",
@@ -1356,7 +1364,8 @@
       "kind": "recollection",
       "url": "https://note.com/millinort/n/nd21994336080",
       "locator": "第11话 · 都子问及视频出处",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4011"
     },
     {
       "id": "SRC-090145",
@@ -1573,7 +1582,8 @@
       "kind": "official",
       "url": "https://prtimes.com/main/html/rd/p/000009738.000014827.html",
       "locator": "第13话 · 终话两段 Live 曲目",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4013"
     },
     {
       "id": "SRC-090176",
@@ -1587,7 +1597,8 @@
       "kind": "secondary",
       "url": "https://atsukotigers.blog.fc2.com/blog-entry-45745.html",
       "locator": "第9话《かいさん》观众分集回顾，都子对あられ的发言被ビオラ录下",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-4009"
     }
   ],
   "units": [

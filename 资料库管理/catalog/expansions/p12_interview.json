@@ -1,0 +1,295 @@
+{
+  "version": "1.0",
+  "worlds": [],
+  "works": [],
+  "entities": [],
+  "documents": [],
+  "sources": [
+    {
+      "id": "SRC-140601",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122402/https://www.anime-recorder.com/tvanime/283670/",
+      "locator": "第7話ラスト问答：导演柿本广大解释爽世视演出为一过性安排、走神望向客席而察觉祥子（原段日文已存档核实，ISS-000001/ISS-060001）",
+      "visible_from": "BD-UNIT-0001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140602",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122402/https://www.anime-recorder.com/tvanime/283670/",
+      "locator": "第3話问答：导演柿本广大谈全话仅经由高松灯视角呈现「燈のフィルター」",
+      "visible_from": "BD-UNIT-0003",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140603",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122402/https://www.anime-recorder.com/tvanime/283670/",
+      "locator": "第6話「そよが考える『CRYCHICを壊したのは誰か』」问答：导演柿本广大谈爽世将睦视为解散犯人的心理筛选",
+      "visible_from": "BD-UNIT-0104",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140604",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122404/https://www.anime-recorder.com/tvanime/283683/",
+      "locator": "第9話海鈴支援问答：导演柿本广大谈立希急于消除不安而放弃等待爽世、忽略灯的情感",
+      "visible_from": "BD-UNIT-0106",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140605",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122404/https://www.anime-recorder.com/tvanime/283683/",
+      "locator": "第10話《詩超絆》问答：导演柿本广大说明立希先落泪、爱音替爽世理发与回忆叠化由分镜担当梅津加入",
+      "visible_from": "BD-UNIT-0107",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140606",
+      "kind": "interview",
+      "url": "https://web.archive.org/web/20240723122404/https://www.anime-recorder.com/tvanime/283683/",
+      "locator": "第13話「Ave Mujicaのライブシーン」问答：导演柿本广大谈原计划延至下季出道，后改为拍出完全受控舞台",
+      "visible_from": "BD-UNIT-0110",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140607",
+      "kind": "interview",
+      "url": "https://animecorner.me/interview-director-kodai-kakimoto-on-ave-mujica-and-its-unique-direction/",
+      "locator": "Q: Were there any major changes...：导演柿本广大谈若叶睦拆解为 Mortis 与睦并导致第4话前后重构剧本",
+      "visible_from": "BD-UNIT-0112",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140608",
+      "kind": "interview",
+      "url": "https://animecorner.me/interview-director-kodai-kakimoto-on-ave-mujica-and-its-unique-direction/",
+      "locator": "Q: Were there any specific moments...：导演柿本广大泛论画面可能传达假象、配乐暗中提示实情（未指定单一镜头）",
+      "visible_from": "BD-UNIT-0117",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140609",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1741242390&p=3",
+      "locator": "「にゃむ、海鈴……それぞれの人物像」小节：导演柿本广大谈若麦作为「持たざる者」的努力与识破虚张声势仍入局",
+      "visible_from": "BD-UNIT-0116",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140610",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1741242390&p=3",
+      "locator": "「にゃむ、海鈴……それぞれの人物像」小节：导演柿本广大谈海铃缺乏「信頼」及与立希在创伤上的差异",
+      "visible_from": "BD-UNIT-0116",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140611",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1741242390&p=3",
+      "locator": "初華问答段：导演柿本广大谈初华是唯一未参照现实原型、以「面具」为母题构建的封闭角色",
+      "visible_from": "BD-UNIT-0117",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140612",
+      "kind": "interview",
+      "url": "https://www.animatetimes.com/news/details.php?id=1707447433&p=3",
+      "locator": "「ひとりひとりが不器用なのも…」后篇：林鼓子谈立希从严厉到学会宽容，立石凛谈爱音对练习的真实迟疑与成长",
+      "visible_from": "BD-UNIT-0107",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140613",
+      "kind": "interview",
+      "url": "https://natalie.mu/comic/news/694081",
+      "locator": "2026-10-17《prima aurora》公开纪念舞台问候实录：高尾奏音谈祥子沉着决断，佐佐木李子谈初华更直率发问，冈田梦以谈海铃享受公演",
+      "visible_from": "BD-UNIT-0121",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140614",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo-avemujica/story/",
+      "locator": "双团续篇官网 STORY 简介：衔接 TV 两季之后 MyGO 成团一年及 Ave Mujica 离开事务所自寻场地的起点状态",
+      "visible_from": "BD-UNIT-0121",
+      "checked_on": "2027-01-01"
+    }
+  ],
+  "units": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "BD-CLAIM-14301",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 上篇（存档 283670）的事后访谈说明，第 7 话首演中其他成员全力演奏无暇顾及台下，爽世则把这次演出视为一过性安排、刻意不投入认真情感，因而走神望向客席并察觉祥子（对应 ISS-000001/ISS-060001 核查）。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": [
+        "SRC-140601"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14302",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 上篇（存档 283670）的事后说明，MyGO 第 3 话刻意只经由高松灯的视角（「燈のフィルター」）推进，用以呈现人物看待人、物与风景时无意识的认知过滤。",
+      "event": "BD-EVT-0004",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": [
+        "SRC-140602"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14303",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 上篇（存档 283670）的事后说明，第 6 话爽世向睦施压是出于寻找「破坏 CRYCHIC 的犯人」的筛选心态，平时不会轻易指责他人的爽世唯独在旧团解散一事上难以释怀。",
+      "event": "BD-EVT-0119",
+      "revealed_in": "BD-UNIT-0104",
+      "sources": [
+        "SRC-140603"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14304",
+      "subject": "BD-CHAR-0006",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 下篇（存档 283683）的事后说明，第 9 话找海铃支援的关键在于立希急于消除自身不安而放弃等待爽世，结果忽略了灯害怕伙伴分散的情感。",
+      "event": "BD-EVT-0131",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": [
+        "SRC-140604"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14305",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 下篇（存档 283683）的事后说明，第 10 话《詩超絆》演出中立希先落泪、爱音替爽世整理头发以及过往回忆叠化等细节系由分镜担当梅津加入。",
+      "event": "BD-EVT-0139",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-140605"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14306",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Recorder 下篇（存档 283683）的事后说明，Ave Mujica 的出道舞台原计划留到下一部开头，后改为在 MyGO 第 13 话拍出完全受控的舞台，以与 MyGO 质朴的演出形成鲜明反差。",
+      "event": "BD-EVT-0152",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": [
+        "SRC-140606"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14307",
+      "subject": "BD-CHAR-0007",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Corner 英文访谈的事后说明，创作团队在深挖若叶睦的「无垢」时拆解出 Mortis（继承父母表演才能的具象化）与睦（拒绝该才能的一侧），导致剧本推进至约第 4 话时推翻重构。",
+      "event": "BD-EVT-0214",
+      "revealed_in": "BD-UNIT-0112",
+      "sources": [
+        "SRC-140607"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14308",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Anime Corner 英文访谈中的创作方法论阐述，Ave Mujica 存在画面传达假象而配乐暗中揭示实情的演出可能；但访谈并未将此泛论指定到具体某一个镜头（如楼梯场）。",
+      "event": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-140608"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14309",
+      "subject": "BD-CHAR-0010",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Animate Times（2025-03-06）访谈中的阐述，祐天寺若麦被塑造成队内的「持たざる者」，即便隐约察觉祥子的虚张声势仍以努力和商品价值计算选择入局，不愿让自身努力被天才们随意支配。",
+      "event": "BD-EVT-0238",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": [
+        "SRC-140609"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14310",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Animate Times（2025-03-06）访谈中的阐述，八幡海铃最缺乏的是「信頼」且害怕不被信任；她因缺乏立希那样的创伤而难以真正理解在泥沼中挣扎的队友。",
+      "event": "BD-EVT-0236",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": [
+        "SRC-140610"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14311",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "据导演柿本广大在 Animate Times（2025-03-06）访谈中的阐述，三角初华是全员中唯一未参照现实人物原型观察塑造、而是以「面具」为核心母题构建的封闭式角色。",
+      "event": "BD-EVT-0243",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-140611"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14312",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "据声优立石凛与林鼓子在 Animate Times（2024-02-14）后篇访谈中的演绎理解，爱音贴近现实、会有对练习迟疑的瞬间，而立希则在认真与严厉之中逐渐学会宽容伙伴。",
+      "event": "BD-EVT-0136",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": [
+        "SRC-140612"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14313",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "据 Comic Natalie（2026-10-17）记录的《prima aurora》映后舞台问候，声优高尾奏音谈到续作电影里祥子面对过去会慌乱的局面已更沉着，佐佐木李子与冈田梦以亦分别谈到初华更直率发问及海铃享受公演。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140613"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14314",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "据双团续篇官网故事介绍的衔接定位，TV 两季收束后时间线将进一步推进至 MyGO 成团一年后、Ave Mujica 离开事务所自寻下一场舞台的阶段（属后续官方简介定位，非 TV 当集明说台词）。",
+      "event": "BD-EVT-0261",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140614"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "knowledge": [],
+  "issues": []
+}

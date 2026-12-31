@@ -227,7 +227,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/6.json",
       "locator": "日本版 第１話『曇天』 (event06-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3001"
     },
     {
       "id": "SRC-080003",
@@ -248,7 +249,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/6.json",
       "locator": "日本版 第４話『一緒にいたい』 (event06-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3001"
     },
     {
       "id": "SRC-080006",
@@ -262,7 +264,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/54.json",
       "locator": "日本版 第3話『新曲完成？』 (event54-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3002"
     },
     {
       "id": "SRC-080008",
@@ -276,7 +279,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/54.json",
       "locator": "日本版 第8話『それぞれの想い』 (event54-08) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3002"
     },
     {
       "id": "SRC-080010",
@@ -290,7 +294,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/94.json",
       "locator": "日本版 第３話『いつも通りであるがゆえ』 (event94-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3003"
     },
     {
       "id": "SRC-080012",
@@ -304,7 +309,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event94_rip/Scenarioevent94-06.asset",
       "locator": "日本版 第５話『ここにいて、ここにいる』 (event94-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3003"
     },
     {
       "id": "SRC-080014",
@@ -325,7 +331,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/129.json",
       "locator": "日本版 第３話『蘭の勇気に乾杯！』 (event129-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3004"
     },
     {
       "id": "SRC-080017",
@@ -339,7 +346,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/129.json",
       "locator": "日本版 第１５話『最高のライブに必要なこと』 (event129-15) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3004"
     },
     {
       "id": "SRC-080019",
@@ -353,7 +361,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event229_rip/Scenarioevent229-03.asset",
       "locator": "日本版 第２話『涙雨』 (event229-03) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3005"
     },
     {
       "id": "SRC-080021",
@@ -374,7 +383,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/229.json",
       "locator": "日本版 第３話『長雨』 (event229-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3005"
     },
     {
       "id": "SRC-080024",
@@ -388,7 +398,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event239_rip/Scenarioevent239-06.asset",
       "locator": "日本版 第５話『ケンカ、しよっか』 (event239-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3006"
     },
     {
       "id": "SRC-080026",
@@ -409,7 +420,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event239_rip/Scenarioevent239-06.asset",
       "locator": "日本版 第５話『ケンカ、しよっか』 (event239-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3006"
     },
     {
       "id": "SRC-080029",
@@ -423,7 +435,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/239.json",
       "locator": "日本版 エンディング『ぶつかり合う音』 (event239-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3006"
     },
     {
       "id": "SRC-080031",
@@ -437,7 +450,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event268_rip/Scenarioevent268-05.asset",
       "locator": "日本版 第４話『褪せない夕陽を君に』 (event268-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3007"
     },
     {
       "id": "SRC-080033",
@@ -451,7 +465,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/268.json",
       "locator": "日本版 第５話『極彩色に染まって』 (event268-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3007"
     },
     {
       "id": "SRC-080035",
@@ -465,7 +480,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event306_rip/Scenarioevent306-01.asset",
       "locator": "日本版 オープニング『一期一会のキラーフレーズ』 (event306-01) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3008"
     },
     {
       "id": "SRC-080037",
@@ -486,7 +502,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/306.json",
       "locator": "日本版 エンディング『いつかきっと、エターナル』 (event306-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3008"
     },
     {
       "id": "SRC-080040",
@@ -500,7 +517,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event336_rip/Scenarioevent336-03.asset",
       "locator": "日本版 第２話『一番ギリギリだったヤツ』 (event336-03) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3009"
     },
     {
       "id": "SRC-080042",
@@ -514,7 +532,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/336.json",
       "locator": "日本版 第５話『夕焼け』 (event336-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3009"
     },
     {
       "id": "SRC-080044",
@@ -528,7 +547,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event346_rip/Scenarioevent346-06.asset",
       "locator": "日本版 第５話『寂しさもありのままで』 (event346-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3010"
     },
     {
       "id": "SRC-080046",
@@ -542,7 +562,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/346.json",
       "locator": "日本版 エンディング『旅は終われども』 (event346-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3010"
     },
     {
       "id": "SRC-080048",
@@ -556,7 +577,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/8.json",
       "locator": "日本版 オープニング『電撃解散！？』 (event08-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3011"
     },
     {
       "id": "SRC-080050",
@@ -570,7 +592,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/8.json",
       "locator": "日本版 第３話『あたしのきっかけ、私のきっかけ』 (event08-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3011"
     },
     {
       "id": "SRC-080052",
@@ -584,7 +607,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event24_rip/Scenarioevent24-02.asset",
       "locator": "日本版 第１話『ブシ失格』 (event24-02) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3012"
     },
     {
       "id": "SRC-080054",
@@ -605,7 +629,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/24.json",
       "locator": "日本版 第５話『大事な友達』 (event24-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3012"
     },
     {
       "id": "SRC-080057",
@@ -619,7 +644,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/46.json",
       "locator": "日本版 第7話『それがブシドー！』 (event46-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3013"
     },
     {
       "id": "SRC-080059",
@@ -633,7 +659,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/46.json",
       "locator": "日本版 第13話『それでもパスパレが好き』 (event46-13) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3013"
     },
     {
       "id": "SRC-080061",
@@ -647,7 +674,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/135.json",
       "locator": "日本版 第７話『震える身体』 (event135-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3014"
     },
     {
       "id": "SRC-080063",
@@ -661,7 +689,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/135.json",
       "locator": "日本版 第１０話『違うストーリー』 (event135-10) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3014"
     },
     {
       "id": "SRC-080065",
@@ -675,7 +704,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/323.json",
       "locator": "日本版 第１話『歌詞のテーマ』 (event323-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3015"
     },
     {
       "id": "SRC-080067",
@@ -689,7 +719,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event323_rip/Scenarioevent323-05.asset",
       "locator": "日本版 第４話『さらけ出せなくて』 (event323-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3015"
     },
     {
       "id": "SRC-080069",
@@ -710,7 +741,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/337.json",
       "locator": "日本版 オープニング『『夢ノート』を開いて』 (event337-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3016"
     },
     {
       "id": "SRC-080072",
@@ -724,7 +756,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event337_rip/Scenarioevent337-06.asset",
       "locator": "日本版 第５話『雨上がりの空に』 (event337-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3016"
     },
     {
       "id": "SRC-080074",
@@ -745,7 +778,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event35_rip/Scenarioevent35-05.asset",
       "locator": "日本版 第４話『秘密の練習』 (event35-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3017"
     },
     {
       "id": "SRC-080077",
@@ -759,7 +793,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/35.json",
       "locator": "日本版 エンディング『ハッピーホワイトデー』 (event35-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3017"
     },
     {
       "id": "SRC-080079",
@@ -773,7 +808,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/141.json",
       "locator": "日本版 第４話『思いがけない出会い』 (event141-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3018"
     },
     {
       "id": "SRC-080081",
@@ -787,7 +823,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/141.json",
       "locator": "日本版 第８話『わけわかんない！』 (event141-08) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3018"
     },
     {
       "id": "SRC-080083",
@@ -808,7 +845,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event208_rip/Scenarioevent208-04.asset",
       "locator": "日本版 第３話『これまでとこれからの笑顔』 (event208-04) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3019"
     },
     {
       "id": "SRC-080086",
@@ -822,7 +860,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/208.json",
       "locator": "日本版 第５話『ステージの熱』 (event208-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3019"
     },
     {
       "id": "SRC-080088",
@@ -836,7 +875,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/275.json",
       "locator": "日本版 第４話『ピッピとキュー』 (event275-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3020"
     },
     {
       "id": "SRC-080090",
@@ -850,7 +890,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/275.json",
       "locator": "日本版 エンディング『信頼のハイタッチ！』 (event275-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3020"
     },
     {
       "id": "SRC-080092",
@@ -864,7 +905,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/283.json",
       "locator": "日本版 第１話『笑顔のためのエトセトラ』 (event283-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3021"
     },
     {
       "id": "SRC-080094",
@@ -878,7 +920,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event283_rip/Scenarioevent283-04.asset",
       "locator": "日本版 第３話『真夜中、静かな音』 (event283-04) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3021"
     },
     {
       "id": "SRC-080096",
@@ -899,7 +942,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event351_rip/Scenarioevent351-02.asset",
       "locator": "日本版 第１話『絵本作り開始！』 (event351-02) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3022"
     },
     {
       "id": "SRC-080099",
@@ -920,7 +964,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/351.json",
       "locator": "日本版 エンディング『まっしろなページ』 (event351-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3022"
     },
     {
       "id": "SRC-080102",
@@ -934,7 +979,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/165.json",
       "locator": "日本版 第４話『火花散る二人』 (event165-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3023"
     },
     {
       "id": "SRC-080104",
@@ -948,7 +994,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/165.json",
       "locator": "日本版 第１３話『心の奥に秘めた想い』 (event165-13) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3023"
     },
     {
       "id": "SRC-080106",
@@ -962,7 +1009,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/223.json",
       "locator": "日本版 第１話『校則がもたらした余波』 (event223-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3024"
     },
     {
       "id": "SRC-080108",
@@ -976,7 +1024,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event223_rip/Scenarioevent223-06.asset",
       "locator": "日本版 第５話『バンドを通して見つけたもの』 (event223-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3024"
     },
     {
       "id": "SRC-080110",
@@ -997,7 +1046,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/259.json",
       "locator": "日本版 第１話『その道を阻むのは』 (event259-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3025"
     },
     {
       "id": "SRC-080113",
@@ -1011,7 +1061,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event259_rip/Scenarioevent259-05.asset",
       "locator": "日本版 第４話『届いた言の葉』 (event259-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3025"
     },
     {
       "id": "SRC-080115",
@@ -1025,7 +1076,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/282.json",
       "locator": "日本版 第３話『戸惑いを内に秘め』 (event282-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3026"
     },
     {
       "id": "SRC-080117",
@@ -1039,7 +1091,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event282_rip/Scenarioevent282-06.asset",
       "locator": "日本版 第５話『あなたの道、私の道』 (event282-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3026"
     },
     {
       "id": "SRC-080119",
@@ -1060,7 +1113,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event318_rip/Scenarioevent318-02.asset",
       "locator": "日本版 第１話『最善の選択』 (event318-02) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3027"
     },
     {
       "id": "SRC-080122",
@@ -1081,7 +1135,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/318.json",
       "locator": "日本版 エンディング『それは陽だまりのような輝き』 (event318-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3027"
     },
     {
       "id": "SRC-080125",
@@ -1200,7 +1255,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/41.json",
       "locator": "日本版 第9話『どうしたらいい？』 (event41-09) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3030"
     },
     {
       "id": "SRC-080142",
@@ -1214,7 +1270,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/41.json",
       "locator": "日本版 第11話『当たり前は偉大』 (event41-11) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3030"
     },
     {
       "id": "SRC-080144",
@@ -1228,7 +1285,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/43.json",
       "locator": "日本版 第4話『失われた音』 (event43-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3031"
     },
     {
       "id": "SRC-080146",
@@ -1242,7 +1300,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/43.json",
       "locator": "日本版 第6話『響く不協和音』 (event43-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3031"
     },
     {
       "id": "SRC-080148",
@@ -1256,7 +1315,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/147.json",
       "locator": "日本版 第５話『LIFE』 (event147-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3032"
     },
     {
       "id": "SRC-080150",
@@ -1270,7 +1330,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/147.json",
       "locator": "日本版 第７話『まず、やってみよう。』 (event147-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3032"
     },
     {
       "id": "SRC-080152",
@@ -1284,7 +1345,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/156.json",
       "locator": "日本版 第７話『求められた代償』 (event156-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3033"
     },
     {
       "id": "SRC-080154",
@@ -1298,7 +1360,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/156.json",
       "locator": "日本版 第１１話『音の迷い』 (event156-11) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3033"
     },
     {
       "id": "SRC-080156",
@@ -1312,7 +1375,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/166.json",
       "locator": "日本版 第１話『ふたりの約束』 (event166-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3034"
     },
     {
       "id": "SRC-080158",
@@ -1326,7 +1390,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/166.json",
       "locator": "日本版 第２話『RASとポピパ』 (event166-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3034"
     },
     {
       "id": "SRC-080160",
@@ -1347,7 +1412,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/172.json",
       "locator": "日本版 第９話『私達にできること』 (event172-09) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3035"
     },
     {
       "id": "SRC-080163",
@@ -1361,7 +1427,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/172.json",
       "locator": "日本版 第１１話『あなたの番だよ』 (event172-11) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3035"
     },
     {
       "id": "SRC-080165",
@@ -1382,7 +1449,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/210.json",
       "locator": "日本版 第１話『それぞれの希望』 (event210-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3036"
     },
     {
       "id": "SRC-080168",
@@ -1396,7 +1464,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/210.json",
       "locator": "日本版 第４話『真っ暗に星を探して』 (event210-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3036"
     },
     {
       "id": "SRC-080170",
@@ -1410,7 +1479,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/237.json",
       "locator": "日本版 第１話『みんなといれば』 (event237-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3037"
     },
     {
       "id": "SRC-080172",
@@ -1424,7 +1494,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/237.json",
       "locator": "日本版 第４話『この胸を焦がす熱』 (event237-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3037"
     },
     {
       "id": "SRC-080174",
@@ -1438,7 +1509,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/264.json",
       "locator": "日本版 第１話『バラバラな音』 (event264-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3038"
     },
     {
       "id": "SRC-080176",
@@ -1459,7 +1531,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event264_rip/Scenarioevent264-06.asset",
       "locator": "日本版 第５話『２人、あの公園で』 (event264-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3038"
     },
     {
       "id": "SRC-080179",
@@ -1473,7 +1546,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/288.json",
       "locator": "日本版 第１話『その輝きは強く』 (event288-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3039"
     },
     {
       "id": "SRC-080181",
@@ -1487,7 +1561,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/288.json",
       "locator": "日本版 第５話『『仲間』』 (event288-06) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3039"
     },
     {
       "id": "SRC-080183",
@@ -1501,7 +1576,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/352.json",
       "locator": "日本版 オープニング『ちょっと特別なこと』 (event352-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3040"
     },
     {
       "id": "SRC-080185",
@@ -1515,7 +1591,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event352_rip/Scenarioevent352-05.asset",
       "locator": "日本版 第４話『上の空の理由は』 (event352-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3040"
     },
     {
       "id": "SRC-080187",
@@ -1529,7 +1606,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/64.json",
       "locator": "日本版 第３話『天文部は魅力いっぱい』 (event64-04) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3041"
     },
     {
       "id": "SRC-080189",
@@ -1543,7 +1621,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event64_rip/Scenarioevent64-05.asset",
       "locator": "日本版 第４話『お姉ちゃんのアドバイス』 (event64-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3041"
     },
     {
       "id": "SRC-080191",
@@ -1564,7 +1643,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/69.json",
       "locator": "日本版 第１話『三毛猫発見？』 (event69-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3042"
     },
     {
       "id": "SRC-080194",
@@ -1578,7 +1658,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/69.json",
       "locator": "日本版 第２話『商店街組、集結』 (event69-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3042"
     },
     {
       "id": "SRC-080196",
@@ -1592,7 +1673,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/217.json",
       "locator": "日本版 第５話『大人の階段』 (event217-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3043"
     },
     {
       "id": "SRC-080198",
@@ -1606,7 +1688,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/217.json",
       "locator": "日本版 第１３話『新生活に彩りを』 (event217-13) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3043"
     },
     {
       "id": "SRC-080200",
@@ -1627,7 +1710,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/217.json",
       "locator": "日本版 第１６話『バイト、絶好調！』 (event217-16) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3043"
     },
     {
       "id": "SRC-080203",
@@ -1641,7 +1725,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/266.json",
       "locator": "日本版 オープニング『思わぬ出会い』 (event266-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3044"
     },
     {
       "id": "SRC-080205",
@@ -1655,7 +1740,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/266.json",
       "locator": "日本版 第４話『それぞれの社交性』 (event266-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3044"
     },
     {
       "id": "SRC-080207",
@@ -1669,7 +1755,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/304.json",
       "locator": "日本版 第１話『お祭り前の高揚感』 (event304-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3045"
     },
     {
       "id": "SRC-080209",
@@ -1683,7 +1770,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/304.json",
       "locator": "日本版 第４話『ゆっくりと、手を引いて』 (event304-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3045"
     },
     {
       "id": "SRC-080211",
@@ -1697,7 +1785,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/317.json",
       "locator": "日本版 オープニング『新年早々……』 (event317-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3046"
     },
     {
       "id": "SRC-080213",
@@ -1711,7 +1800,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/317.json",
       "locator": "日本版 エンディング『迷子じゃなくて』 (event317-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3046"
     },
     {
       "id": "SRC-080215",
@@ -1732,7 +1822,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/350.json",
       "locator": "日本版 第１話『一緒にやらない？』 (event350-02) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3047"
     },
     {
       "id": "SRC-080218",
@@ -1746,7 +1837,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/350.json",
       "locator": "日本版 第４話『今日はクリスマス』 (event350-05) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3047"
     },
     {
       "id": "SRC-080220",
@@ -1760,7 +1852,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/17.json",
       "locator": "日本版 第２話『役への向き合い方』 (event17-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3048"
     },
     {
       "id": "SRC-080222",
@@ -1774,7 +1867,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/17.json",
       "locator": "日本版 エンディング『『かおちゃん』』 (event17-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3048"
     },
     {
       "id": "SRC-080224",
@@ -1788,7 +1882,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event100_rip/Scenarioevent100-03.asset",
       "locator": "日本版 第２話『ふたりだけのお稽古』 (event100-03) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3049"
     },
     {
       "id": "SRC-080226",
@@ -1809,7 +1904,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/100.json",
       "locator": "日本版 エンディング『二人の役者』 (event100-07) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3049"
     },
     {
       "id": "SRC-080229",
@@ -1823,7 +1919,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/206.json",
       "locator": "日本版 オープニング『道の先は見えなくて』 (event206-01) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3050"
     },
     {
       "id": "SRC-080231",
@@ -1837,7 +1934,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event206_rip/Scenarioevent206-05.asset",
       "locator": "日本版 第４話『シュレディンガーの路』 (event206-05) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3050"
     },
     {
       "id": "SRC-080233",
@@ -1851,7 +1949,8 @@
       "kind": "secondary",
       "url": "https://bestdori.com/api/events/327.json",
       "locator": "日本版 第２話『公園のパ・ド・ドゥ』 (event327-03) → stories[].synopsis[0]",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3051"
     },
     {
       "id": "SRC-080235",
@@ -1865,7 +1964,8 @@
       "kind": "original",
       "url": "https://bestdori.com/assets/jp/scenario/eventstory/event327_rip/Scenarioevent327-06.asset",
       "locator": "日本版 第５話『沸々』 (event327-06) → Base.talkData",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BD-UNIT-3051"
     },
     {
       "id": "SRC-080237",
@@ -1873,6 +1973,48 @@
       "doc": "DOC-024008",
       "anchor": "ev327",
       "cue": "童年排练里的照料者可以在两人长大后接受对方反过来推动，还能守住自己对整场作品的判断。"
+    },
+    {
+      "id": "SRC-092002",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "旧同学的话使她觉得依旧像过去的自己"
+    },
+    {
+      "id": "SRC-092003",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "她原来靠想象写歌词"
+    },
+    {
+      "id": "SRC-092004",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "七深提出，对方也可能只是在回忆共同经历"
+    },
+    {
+      "id": "SRC-092005",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "筑紫让真白知道，她现在的样子就有值得大家喜欢的地方"
+    },
+    {
+      "id": "SRC-092006",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf2",
+      "cue": "透子和筑紫到真白家叫她参加月之森的合宿"
+    },
+    {
+      "id": "SRC-092007",
+      "kind": "internal",
+      "doc": "DOC-024006",
+      "anchor": "morf1",
+      "cue": "随她视点出现的蝴蝶和周围景物变暗"
     }
   ],
   "units": [
@@ -3801,6 +3943,38 @@
       "review": "primary_checked",
       "bands": [
         "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3058"
+      ]
+    },
+    {
+      "id": "BD-EVT-9200",
+      "name": "透子与筑紫到真白家叫她参加合宿",
+      "unit": "BD-UNIT-3029",
+      "participants": [
+        {
+          "person": "BD-CHAR-0152",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0154",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0151",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-092006"
+      ],
+      "review": "text_checked",
+      "bands": [
+        "BD-BAND-0017"
+      ],
+      "after": [
+        "BD-EVT-3059"
       ]
     },
     {
@@ -3830,7 +4004,7 @@
         "BD-BAND-0017"
       ],
       "after": [
-        "BD-EVT-3059"
+        "BD-EVT-9200"
       ]
     },
     {
@@ -3856,7 +4030,7 @@
         "BD-BAND-0017"
       ],
       "after": [
-        "BD-EVT-3059"
+        "BD-EVT-9200"
       ]
     },
     {
@@ -5859,11 +6033,24 @@
       "id": "BD-CLAIM-3072",
       "subject": "BD-CHAR-0151",
       "kind": "fact",
-      "text": "真白中途离开练习，随她视点出现的蝴蝶和周围景物变暗。",
+      "text": "真白中途离开乐队练习。",
       "event": "BD-EVT-3058",
       "revealed_in": "BD-UNIT-3028",
       "sources": [
         "SRC-080129",
+        "SRC-080130"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-9201",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "从真白的视角看，蝴蝶和周围景物变暗。",
+      "event": "BD-EVT-3058",
+      "revealed_in": "BD-UNIT-3028",
+      "sources": [
+        "SRC-092007",
         "SRC-080130"
       ],
       "review": "text_checked"
@@ -5882,30 +6069,100 @@
       "review": "primary_checked"
     },
     {
+      "id": "BD-CLAIM-9204",
+      "subject": "BD-CHAR-0152",
+      "kind": "fact",
+      "text": "透子和筑紫到真白家叫她去月之森参加合宿。",
+      "event": "BD-EVT-9200",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-092006"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "invites",
+        "target": "BD-CHAR-0151"
+      }
+    },
+    {
       "id": "BD-CLAIM-3074",
       "subject": "BD-CHAR-0151",
       "kind": "fact",
-      "text": "真白解释，旧同学的话使她觉得依旧像过去的自己，她原来靠想象写歌词。七深提出，对方也可能只是在回忆共同经历。",
+      "text": "真白向队友解释，旧同学的话让她觉得自己还停留在过去。",
       "event": "BD-EVT-3060",
       "revealed_in": "BD-UNIT-3029",
       "sources": [
-        "SRC-080133",
+        "SRC-092002",
+        "SRC-080134"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "confides_in",
+        "target": "BD-CHAR-0153"
+      }
+    },
+    {
+      "id": "BD-CLAIM-9200",
+      "subject": "BD-CHAR-0151",
+      "kind": "fact",
+      "text": "真白在谈话中说明，自己原来靠想象写歌词。",
+      "event": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-092003",
         "SRC-080134"
       ],
       "review": "text_checked"
     },
     {
+      "id": "BD-CLAIM-9202",
+      "subject": "BD-CHAR-0153",
+      "kind": "fact",
+      "text": "七深对真白说，旧同学也可能只是在回忆共同经历。",
+      "event": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-092004",
+        "SRC-080134"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "reassures",
+        "target": "BD-CHAR-0151"
+      }
+    },
+    {
+      "id": "BD-CLAIM-9203",
+      "subject": "BD-CHAR-0154",
+      "kind": "fact",
+      "text": "筑紫让真白知道，她现在的样子就有值得大家喜欢的地方。",
+      "event": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "sources": [
+        "SRC-092005"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "encourages",
+        "target": "BD-CHAR-0151"
+      }
+    },
+    {
       "id": "BD-CLAIM-3075",
       "subject": "BD-CHAR-0152",
       "kind": "fact",
-      "text": "按进藤亚麻音对场景的回顾，透子在放烟花时坦率地向真白道歉。",
+      "text": "放烟花时，透子向真白道歉。",
       "event": "BD-EVT-3061",
       "revealed_in": "BD-UNIT-3029",
       "sources": [
         "SRC-080135",
         "SRC-080136"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "apologizes_to",
+        "target": "BD-CHAR-0151"
+      }
     },
     {
       "id": "BD-CLAIM-3076",
@@ -7259,6 +7516,198 @@
       "sources": [
         "SRC-080123",
         "SRC-080124"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3070",
+      "at": "BD-EVT-3056",
+      "revealed_in": "BD-UNIT-3028",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-080125",
+        "SRC-080126"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-3070",
+      "at": "BD-EVT-3056",
+      "revealed_in": "BD-UNIT-3028",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-080125",
+        "SRC-080126"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3071",
+      "at": "BD-EVT-3057",
+      "revealed_in": "BD-UNIT-3028",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-080127",
+        "SRC-080128"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-9201",
+      "at": "BD-EVT-3058",
+      "revealed_in": "BD-UNIT-3028",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-092007",
+        "SRC-080130"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-9204",
+      "at": "BD-EVT-9200",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-092006"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3074",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-092002",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-3074",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-092002",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-9200",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-092003",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-9200",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-092003",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0153",
+      "claim": "BD-CLAIM-9202",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-092004",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-9202",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-092004",
+        "SRC-080134"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0154",
+      "claim": "BD-CLAIM-9203",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-092005"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-9203",
+      "at": "BD-EVT-3060",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-092005"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0152",
+      "claim": "BD-CLAIM-3075",
+      "at": "BD-EVT-3061",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-080135",
+        "SRC-080136"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0151",
+      "claim": "BD-CLAIM-3075",
+      "at": "BD-EVT-3061",
+      "revealed_in": "BD-UNIT-3029",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-080135",
+        "SRC-080136"
       ],
       "review": "text_checked"
     },

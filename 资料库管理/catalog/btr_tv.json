@@ -292,14 +292,16 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=61660",
       "locator": "＃1「転がるぼっち」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0001"
     },
     {
       "id": "SRC-010003",
       "kind": "secondary",
       "url": "https://anigenavi.com/2022-10-09-230537/",
       "locator": "第1话剧情评述，从中学回顾至纸箱登台",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0001"
     },
     {
       "id": "SRC-010004",
@@ -404,14 +406,16 @@
       "kind": "official",
       "url": "https://news.aniplex.co.jp/detail.html?id=61689",
       "locator": "＃2「また明日」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0002"
     },
     {
       "id": "SRC-010019",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchi_02/",
       "locator": "第2话剧情评述，从团内会议到STARRY接客",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0002"
     },
     {
       "id": "SRC-010020",
@@ -495,21 +499,24 @@
       "kind": "official",
       "url": "https://news.aniplex.co.jp/detail.html?id=61740",
       "locator": "＃3「馳せサンズ」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0003"
     },
     {
       "id": "SRC-010032",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-03",
       "locator": "第3话感想，尤其喜多退出、打工与指尖",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0003"
     },
     {
       "id": "SRC-010033",
       "kind": "secondary",
       "url": "https://niwakablog.net/bocchi-the-rock-episode-3",
       "locator": "校内求教、店里工作、凉的身份与喜多重新加入",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0003"
     },
     {
       "id": "SRC-010034",
@@ -593,21 +600,24 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=61793",
       "locator": "＃4「ジャンピングガール(ズ)」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0004"
     },
     {
       "id": "SRC-010046",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep04/",
       "locator": "第4话剧情评述，艺人照、社交平台与凉的填词建议",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0004"
     },
     {
       "id": "SRC-010047",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-04",
       "locator": "填词困境、合照、凉谈原乐队与歌词改写",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0004"
     },
     {
       "id": "SRC-010048",
@@ -663,21 +673,24 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=61835",
       "locator": "＃5「飛べない魚」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0005"
     },
     {
       "id": "SRC-010056",
       "kind": "secondary",
       "url": "https://animenian.com/11588.html",
       "locator": "第5话剧情感想，姐妹争执、试演、演后反馈",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0005"
     },
     {
       "id": "SRC-010057",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-05",
       "locator": "试演前的梦、合奏中一里的投入与通过",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0005"
     },
     {
       "id": "SRC-010058",
@@ -698,7 +711,8 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=B7BxrAAXl94",
       "locator": "视频标题、剧中曲话数与曲目元数据，引用限文字",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0005"
     },
     {
       "id": "SRC-010061",
@@ -789,35 +803,40 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=61876",
       "locator": "＃6「八景」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0006"
     },
     {
       "id": "SRC-010074",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-06",
       "locator": "第6话感想，从售票、遇见菊理到面对观众",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0006"
     },
     {
       "id": "SRC-010075",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep06/",
       "locator": "街头双人器乐、第一批粉丝、三张票与返程借款",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0006"
     },
     {
       "id": "SRC-010076",
       "kind": "secondary",
       "url": "https://maniac-station.com/haxtukei/",
       "locator": "尾段两位粉丝各购一张、菊理购最后一张与团员不信",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0006"
     },
     {
       "id": "SRC-010077",
       "kind": "secondary",
       "url": "https://animenian.com/11768.html",
       "locator": "票务与家人、喜多回答团员学校情况、路演提醒",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0006"
     },
     {
       "id": "SRC-010078",
@@ -901,28 +920,32 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=61917",
       "locator": "＃7「君の家まで」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0007"
     },
     {
       "id": "SRC-010090",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep07/",
       "locator": "第7话剧情评述，从第一次待客到乐队衫和台风",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0007"
     },
     {
       "id": "SRC-010091",
       "kind": "secondary",
       "url": "https://niwakablog.net/bocchi-the-rock-episode-7",
       "locator": "凉缺席、家人起疑、私服、团衫与天气预报",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0007"
     },
     {
       "id": "SRC-010092",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-07",
       "locator": "到访缘起、待客布置、家人招待与私服",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0007"
     },
     {
       "id": "SRC-010093",
@@ -978,14 +1001,16 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/news/detail/?id=61958",
       "locator": "＃8「ぼっち・ざ・ろっく」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0008"
     },
     {
       "id": "SRC-010101",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep08/",
       "locator": "第8话剧情评述，两首现场曲及打烊前后的两人对话",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0008"
     },
     {
       "id": "SRC-010102",
@@ -999,7 +1024,8 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=5tc14WHUoMw",
       "locator": "片段标题及 STARRY 演出说明，文字核对",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0008"
     },
     {
       "id": "SRC-010104",
@@ -1013,7 +1039,8 @@
       "kind": "secondary",
       "url": "https://niwakablog.net/bocchi-the-rock-episode-8",
       "locator": "雨中来客到打烊前后，包括虹夏询问账号和家情",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0008"
     },
     {
       "id": "SRC-010106",
@@ -1132,35 +1159,40 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=iI05dQocBtI",
       "locator": "＃9「江ノ島エスカー」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0009"
     },
     {
       "id": "SRC-010123",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-09",
       "locator": "第9话感想，从暑假末期到江之岛游览",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0009"
     },
     {
       "id": "SRC-010124",
       "kind": "secondary",
       "url": "https://maniac-station.com/enosimaesuka/",
       "locator": "蝉、成员各自的安排、爬坡与借钱、猛禽及第二天酸痛",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0009"
     },
     {
       "id": "SRC-010125",
       "kind": "recollection",
       "url": "https://ameblo.jp/salt-dd/entry-12779031319.html",
       "locator": "未邀约的解释、海之家、塔顶与归途中独白",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0009"
     },
     {
       "id": "SRC-010126",
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=iI05dQocBtI",
       "locator": "首演成功后的暑假邀约与江之岛概况",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0009"
     },
     {
       "id": "SRC-010127",
@@ -1223,28 +1255,32 @@
       "kind": "official",
       "url": "https://www.aniplex.co.jp/lineup/bocchi/news/detail/?id=62058",
       "locator": "＃10「アフターダーク」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0010"
     },
     {
       "id": "SRC-010136",
       "kind": "secondary",
       "url": "https://niwakablog.net/bocchi-the-rock-episode-10",
       "locator": "第10话剧情小节，申请表、FOLT、菊理及演出决心",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0010"
     },
     {
       "id": "SRC-010137",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-10",
       "locator": "报名犹豫、SICK HACK 放送现场与菊理自述",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0010"
     },
     {
       "id": "SRC-010138",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep10/",
       "locator": "文化祭申请、凉回忆、演出场地和喜多致歉",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0010"
     },
     {
       "id": "SRC-010139",
@@ -1384,35 +1420,40 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=eGb0w2_VviY",
       "locator": "＃11「十二進法の夕景」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0011"
     },
     {
       "id": "SRC-010159",
       "kind": "secondary",
       "url": "https://hivicon.com/2022-autumn-anime/bocchi-the-rocks-anime-11",
       "locator": "第11话感想，女仆咖啡厅、喜多训练及台下应援",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0011"
     },
     {
       "id": "SRC-010160",
       "kind": "recollection",
       "url": "https://ameblo.jp/salt-dd/entry-12780882279.html",
       "locator": "寻找、自己看账号、展出路线、咖啡厅换岗及第二天台下应援",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0011"
     },
     {
       "id": "SRC-010161",
       "kind": "recollection",
       "url": "https://annict.com/works/8128/episodes/147655",
       "locator": "乐队彩排中喜多进步、说到一半，幕启后的观众",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0011"
     },
     {
       "id": "SRC-010162",
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=eGb0w2_VviY",
       "locator": "首日来到一里的班级，四人会合并为第二天准备",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0011"
     },
     {
       "id": "SRC-010163",
@@ -1496,14 +1537,16 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=fJvQflmHRKw",
       "locator": "＃12「君に朝が降る」简介",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0012"
     },
     {
       "id": "SRC-010175",
       "kind": "secondary",
       "url": "https://anigenavi.com/bocchitherock-ep12/",
       "locator": "第12话剧情评述，体育馆、保健室、家中与御茶之水",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0012"
     },
     {
       "id": "SRC-010176",
@@ -1692,7 +1735,15 @@
       "kind": "secondary",
       "url": "https://note.com/daiousuzume/n/nee498b6b61b5",
       "locator": "电视第8话B段场景回顾，第1、2段，虹夏点出同一把琴、一里接话确认本人",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-0008"
+    },
+    {
+      "id": "SRC-092001",
+      "kind": "internal",
+      "doc": "DOC-010008",
+      "anchor": "ep8",
+      "cue": "虹夏觉得原来是她反而很好"
     }
   ],
   "units": [
@@ -4029,7 +4080,8 @@
         "SRC-010177",
         "SRC-010176",
         "SRC-010106",
-        "SRC-010175"
+        "SRC-010175",
+        "SRC-010174"
       ],
       "review": "primary_checked",
       "after": [
@@ -5314,7 +5366,7 @@
       "id": "BTR-CLAIM-0064",
       "subject": "BTR-CHAR-0002",
       "kind": "fact",
-      "text": "庆功店外，虹夏提到刚才的演奏和那把吉他，问一里是不是 guitarhero。一里接话问虹夏，知道是她以后是否失望。",
+      "text": "庆功店外，虹夏提到一里刚才的演奏和用的那把吉他，问她是不是 guitarhero，并从一里的应答确认了身份。",
       "event": "BTR-EVT-0042",
       "revealed_in": "BTR-UNIT-0008",
       "sources": [
@@ -5364,6 +5416,40 @@
       "relation": {
         "type": "commits_to",
         "target": "BTR-BAND-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-0109",
+      "subject": "BTR-CHAR-0001",
+      "kind": "fact",
+      "text": "一里应下自己的 guitarhero 身份，问虹夏得知本人是她后是否失望。",
+      "event": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "sources": [
+        "SRC-010116",
+        "SRC-010399"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "confirms_identity_to",
+        "target": "BTR-CHAR-0002"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-0110",
+      "subject": "BTR-CHAR-0002",
+      "kind": "fact",
+      "text": "虹夏告诉一里，发现 guitarhero 就是她，自己反而觉得很好。",
+      "event": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "sources": [
+        "SRC-092001",
+        "SRC-010105"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "reassures",
+        "target": "BTR-CHAR-0001"
       }
     },
     {
@@ -7517,6 +7603,100 @@
         "SRC-010105"
       ],
       "review": "primary_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-0064",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-010116",
+        "SRC-010105",
+        "SRC-010399"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-0065",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-010119",
+        "SRC-010105",
+        "SRC-010101"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-0066",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-010120",
+        "SRC-010104",
+        "SRC-010105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-0109",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-010116",
+        "SRC-010399"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-0109",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-010116",
+        "SRC-010399"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0002",
+      "claim": "BTR-CLAIM-0110",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-092001",
+        "SRC-010105"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BTR-CHAR-0001",
+      "claim": "BTR-CLAIM-0110",
+      "at": "BTR-EVT-0042",
+      "revealed_in": "BTR-UNIT-0008",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-092001",
+        "SRC-010105"
+      ],
+      "review": "text_checked"
     },
     {
       "person": "BTR-CHAR-0003",

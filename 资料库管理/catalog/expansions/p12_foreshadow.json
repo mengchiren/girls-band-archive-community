@@ -1,0 +1,709 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-140401",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep1",
+      "cue": "祥子没有解释退团的原因"
+    },
+    {
+      "id": "SRC-140402",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep1",
+      "cue": "爱音不知道，两所学校之间已经有这样一段旧关系"
+    },
+    {
+      "id": "SRC-140403",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep2",
+      "cue": "爱音回到 RiNG 再碰上爽世和立希，终于得知灯、爽世及立希过去都在 CRYCHIC"
+    },
+    {
+      "id": "SRC-140404",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep3",
+      "cue": "当时的灯无从知道祥子为什么退团"
+    },
+    {
+      "id": "SRC-140405",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "她们从未在镜头内就这首歌达成明确约定"
+    },
+    {
+      "id": "SRC-140406",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "乐奈听到这里就起了《春日影》的吉他"
+    },
+    {
+      "id": "SRC-140407",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "随后带着眼泪离开"
+    },
+    {
+      "id": "SRC-140408",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep9",
+      "cue": "海铃看出几个人还没有就自己的事说清楚，没勉强留下演"
+    },
+    {
+      "id": "SRC-140409",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep13",
+      "cue": "爱音过后才觉得奇怪，灯那一天并没有自我介绍，初华却好像先认识她"
+    },
+    {
+      "id": "SRC-140410",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep1",
+      "cue": "同时发生的是一笔导致丰川方面损失 168 亿日元的土地交易骗局"
+    },
+    {
+      "id": "SRC-140411",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "海铃、若麦和初华起初以为睦变得健谈"
+    },
+    {
+      "id": "SRC-140412",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "福冈站彩排，Mortis 终于说自己不会弹吉他"
+    },
+    {
+      "id": "SRC-140413",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "Mortis 告诉祥子，自己出来是为了保护受到伤害的睦"
+    },
+    {
+      "id": "SRC-140414",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "又从相关报道查到丰川方面受骗的巨额损失，才把祥子当年退出 CRYCHIC 的原因拼起来"
+    },
+    {
+      "id": "SRC-140415",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep8",
+      "cue": "其他成员却在演出当天集体没来"
+    },
+    {
+      "id": "SRC-140416",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "画面一度让人以为初华把睦推下楼梯，随即回到真实处境，睦仍站在原处"
+    },
+    {
+      "id": "SRC-140417",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "祥子一时面对的是她以为已经回来的睦，乐奈和若麦却看出了破绽"
+    },
+    {
+      "id": "SRC-140418",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "若麦当面拆穿 Mortis 正在扮成睦，Mortis 撑不住，哭了出来"
+    },
+    {
+      "id": "SRC-140419",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "他用祥子从没听过的名字叫住初华，要求她回去"
+    },
+    {
+      "id": "SRC-140420",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep11",
+      "cue": "一直以三角初华的名字活动的少女告诉观众，自己的本名是三角初音"
+    },
+    {
+      "id": "SRC-140421",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "祥子才将原先混在一起的记忆重新对上两个人"
+    },
+    {
+      "id": "SRC-140422",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "对外活动仍叫三角初华"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-14201",
+      "name": "雨夜祥子退团未说明原因",
+      "unit": "BD-UNIT-0005",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" }
+      ],
+      "sources": ["SRC-140401", "SRC-140404"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14202",
+      "name": "丰川家土地交易骗局损失 168 亿日元与清告被逐",
+      "unit": "BD-UNIT-0004",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0102", "role": "present" },
+        { "person": "BD-CHAR-0103", "role": "present" }
+      ],
+      "sources": ["SRC-140410"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14203",
+      "name": "爱音初入羽丘与 RiNG，不知羽丘与月之森旧关系及 CRYCHIC",
+      "unit": "BD-UNIT-0005",
+      "participants": [
+        { "person": "BD-CHAR-0003", "role": "present" },
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0005", "role": "present" }
+      ],
+      "sources": ["SRC-140402"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14204",
+      "name": "爱音在 RiNG 得知灯、爽世、立希原属 CRYCHIC",
+      "unit": "BD-UNIT-0101",
+      "participants": [
+        { "person": "BD-CHAR-0003", "role": "present" },
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" }
+      ],
+      "sources": ["SRC-140403"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14205",
+      "name": "爽世查报道拼出丰川家受骗损失与祥子退团原因",
+      "unit": "BD-UNIT-0115",
+      "participants": [
+        { "person": "BD-CHAR-0005", "role": "present" }
+      ],
+      "sources": ["SRC-140414"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14206",
+      "name": "福冈彩排 Mortis 承认不会弹吉他与保护睦的由来",
+      "unit": "BD-UNIT-0113",
+      "participants": [
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0009", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-140412", "SRC-140413"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14211",
+      "name": "福冈承认前海铃、若麦与初华仍以为睦只是变得健谈",
+      "unit": "BD-UNIT-0113",
+      "participants": [
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0009", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-140411"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14207",
+      "name": "RiNG 聚会 Mortis 模仿睦被乐奈和若麦识破",
+      "unit": "BD-UNIT-0117",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0004", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-140417"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14208",
+      "name": "天文馆外楼梯推人主观幻象",
+      "unit": "BD-UNIT-0117",
+      "participants": [
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" }
+      ],
+      "sources": ["SRC-140416"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14209",
+      "name": "复演后定治在 RiNG 外喊出「初音」",
+      "unit": "BD-UNIT-0118",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0102", "role": "present" }
+      ],
+      "sources": ["SRC-140419"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14212",
+      "name": "独角戏中初华自白本名为三角初音",
+      "unit": "BD-UNIT-0119",
+      "participants": [
+        { "person": "BD-CHAR-0008", "role": "present" }
+      ],
+      "sources": ["SRC-140420"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14213",
+      "name": "岛上坦白后祥子核对观星两姐妹记忆",
+      "unit": "BD-UNIT-0120",
+      "participants": [
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" }
+      ],
+      "sources": ["SRC-140421", "SRC-140422"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14210",
+      "name": "海铃在 RiNG 临时支援贝斯后主动抽身",
+      "unit": "BD-UNIT-0106",
+      "participants": [
+        { "person": "BD-CHAR-0009", "role": "present" }
+      ],
+      "sources": ["SRC-140408"],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-14201",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "雨夜的练习室里，祥子宣布退出 CRYCHIC 但没有解释退团的原因。",
+      "event": "BD-EVT-14201",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": ["SRC-140401"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14202",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "祥子退团前，丰川方面因土地交易骗局损失 168 亿日元，父亲清告被定治赶出家门。",
+      "event": "BD-EVT-14202",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-140410"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14203",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "丰川家变故解释了祥子雨夜退出的处境，而灯在 MyGO 第 3 话回忆时对此毫不知情。",
+      "event": "BD-EVT-14202",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-140404", "SRC-140410"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14204",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音在羽丘与月之森之间初遇祥子与爽世时，不知道两所学校之间已有旧关系。",
+      "event": "BD-EVT-14203",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": ["SRC-140402"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14205",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音回到 RiNG 后才从爽世和立希处得知灯、爽世及立希过去都在 CRYCHIC。",
+      "event": "BD-EVT-14204",
+      "revealed_in": "BD-UNIT-0101",
+      "sources": ["SRC-140403"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14206",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "首演上乐奈听完灯的发言即兴起奏《春日影》，而乐队成员从未在镜头内就演唱这首歌达成明确约定。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-140405", "SRC-140406"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14207",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "台下的祥子听到新阵容演出《春日影》后带着眼泪离开现场。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-140407"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14208",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世在清告所住公寓外又查到丰川方面受骗的巨额损失，至此才把祥子当年退出 CRYCHIC 的原因拼起来。",
+      "event": "BD-EVT-14205",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": ["SRC-140414"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14209",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "爽世在查明家情后虽理解了祥子的苦处，但仍气得要去当面质问，说明知情并不自动抹平旧伤。",
+      "event": "BD-EVT-14205",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": ["SRC-140414"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14210",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "福冈站彩排时 Mortis 才说出自己不会弹吉他，并向祥子表示自己出来是为了保护受到伤害的睦。",
+      "event": "BD-EVT-14206",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": ["SRC-140412", "SRC-140413"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14211",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "在福冈站承认前，海铃、若麦和初华起初以为睦只是变得健谈。",
+      "event": "BD-EVT-14211",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": ["SRC-140411"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14212",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "RiNG 聚会时 Mortis 模仿睦劝祥子答应重组，祥子一时以为面对的是已回来的睦，乐奈和若麦却看出了破绽。",
+      "event": "BD-EVT-14207",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": ["SRC-140417"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14213",
+      "subject": "BD-CHAR-0010",
+      "kind": "fact",
+      "text": "若麦在第 10 话当面拆穿 Mortis 正在扮成睦，Mortis 撑不住哭了出来。",
+      "event": "BD-EVT-0246",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": ["SRC-140418"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14214",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "天文馆外镜头一度闪过初华把睦推下楼梯的画面，随即切回现实处境，睦仍站在原处。",
+      "event": "BD-EVT-14208",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": ["SRC-140416"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14215",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "楼梯推人画面属于初华闪过的主观念头，不能当作现实中已经发生的伤害事件。",
+      "event": "BD-EVT-14208",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": ["SRC-140416"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14216",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "灯在天文馆重遇初华致谢后，爱音事后察觉灯那天并没有自我介绍，初华却好像先认识她。",
+      "event": "BD-EVT-0151",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": ["SRC-140409"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14217",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "初华似已认识灯的细节在 MyGO 第 13 话仅构成悬念，尚不足以在 mygo/13 视角推出初音身世。",
+      "event": "BD-EVT-0151",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": ["SRC-140409"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14218",
+      "subject": "BD-CHAR-0102",
+      "kind": "fact",
+      "text": "复演后丰川定治在 RiNG 外用祥子从未听过的名字「初音」叫住初华，要求她回去。",
+      "event": "BD-EVT-14209",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": ["SRC-140419"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14219",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "一直以三角初华名义活动的少女在独角戏中告诉观众，自己的本名是三角初音。",
+      "event": "BD-EVT-14212",
+      "revealed_in": "BD-UNIT-0119",
+      "sources": ["SRC-140420"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14220",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "岛上坦白后，祥子才将原先混在一起的记忆重新对上姐妹二人，此后对外活动仍叫三角初华。",
+      "event": "BD-EVT-14213",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": ["SRC-140421", "SRC-140422"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14221",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "两姐妹换名与观星记忆拆分直到 Ave 第 11–12 话才完成回收，阅读 mygo/13 时不能提前泄露。",
+      "event": "BD-EVT-14213",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": ["SRC-140420", "SRC-140421"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14222",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃在 RiNG 临时支援贝斯时，看出大家还没把事情说清楚便没有勉强留下演。",
+      "event": "BD-EVT-14210",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": ["SRC-140408"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14223",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃在 Ave 第 8 话才说出，自己加入的第一支乐队其他成员在演出当天集体没来。",
+      "event": "BD-EVT-0238",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": ["SRC-140415"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14224",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "对照 MyGO 第 9 话主动抽身与 Ave 第 8 话自述首团爽约，可见海铃长期接多团兼职背后对稳定归属的防备。",
+      "event": "BD-EVT-0238",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": ["SRC-140408", "SRC-140415"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14202",
+      "at": "BD-EVT-14202",
+      "revealed_in": "BD-UNIT-0004",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-140410"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-14202",
+      "at": "BD-EVT-14201",
+      "revealed_in": "BD-UNIT-0004",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140401", "SRC-140404"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-14205",
+      "at": "BD-EVT-14203",
+      "revealed_in": "BD-UNIT-0101",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140402"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-14205",
+      "at": "BD-EVT-14204",
+      "revealed_in": "BD-UNIT-0101",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140403"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-14206",
+      "at": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-140406"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14206",
+      "at": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140405", "SRC-140407"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-14208",
+      "at": "BD-EVT-14205",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "inferred",
+      "sources": ["SRC-140414"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14210",
+      "at": "BD-EVT-14206",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140412", "SRC-140413"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-14210",
+      "at": "BD-EVT-14211",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140411"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14212",
+      "at": "BD-EVT-14207",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140417"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-14213",
+      "at": "BD-EVT-0246",
+      "revealed_in": "BD-UNIT-0118",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-140418"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14219",
+      "at": "BD-EVT-14212",
+      "revealed_in": "BD-UNIT-0119",
+      "state": "unaware",
+      "via": "unknown",
+      "sources": ["SRC-140419", "SRC-140420"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14220",
+      "at": "BD-EVT-14213",
+      "revealed_in": "BD-UNIT-0120",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140421", "SRC-140422"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-14222",
+      "at": "BD-EVT-14210",
+      "revealed_in": "BD-UNIT-0106",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-140408"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-14223",
+      "at": "BD-EVT-0238",
+      "revealed_in": "BD-UNIT-0116",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-140415"],
+      "review": "text_checked"
+    }
+  ]
+}

@@ -74,56 +74,64 @@
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/4889/",
       "locator": "第 1 卷出版梗概，虹夏率领纽带乐队，后藤加入",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1001"
     },
     {
       "id": "SRC-020002",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5084/",
       "locator": "第 2 卷出版梗概，文化祭出演",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1002"
     },
     {
       "id": "SRC-020003",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5248/",
       "locator": "第 3 卷出版梗概，纽带乐队将参加未确认 Riot 作为目标",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1003"
     },
     {
       "id": "SRC-020004",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5519/",
       "locator": "第 4 卷出版梗概，直播现场审查与 SIDEROS",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1004"
     },
     {
       "id": "SRC-020005",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5581/",
       "locator": "第 5 卷出版梗概，独立出道及一里初次编曲，伊地知姐妹特别篇",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1005"
     },
     {
       "id": "SRC-020006",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5694/",
       "locator": "第 6 卷出版梗概，进路、合作网络节目与店长生日演出",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1007"
     },
     {
       "id": "SRC-020007",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/5798/",
       "locator": "第 7 卷出版梗概，出道、发片演出、Ame、入学考试与修学旅行",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1008"
     },
     {
       "id": "SRC-020008",
       "kind": "official",
       "url": "https://www.dokidokivisual.com/comics/12759/",
       "locator": "第 8 卷出版梗概，东名阪巡演筹备及首张迷你专辑发售",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1009"
     },
     {
       "id": "SRC-020009",
@@ -158,28 +166,32 @@
       "kind": "official",
       "url": "https://yenpress.com/titles/9781975378066-bocchi-the-rock-vol-4",
       "locator": "授权英译第 4 卷梗概，乐队通过赛事前一道审查",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1004"
     },
     {
       "id": "SRC-020014",
       "kind": "official",
       "url": "https://yenpress.com/titles/9798855409321-bocchi-the-rock-vol-6",
       "locator": "授权英译第 6 卷梗概，STARRY 工作人员筹办星歌生日演出",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1007"
     },
     {
       "id": "SRC-020015",
       "kind": "official",
       "url": "https://yenpress.com/titles/9798855419580-bocchi-the-rock-vol-7",
       "locator": "授权英译第 7 卷梗概，Stray Beat、毕业与发片演出",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1008"
     },
     {
       "id": "SRC-020016",
       "kind": "secondary",
       "url": "https://nononsensesnonsense.blog.fc2.com/blog-entry-5012.html",
       "locator": "第 6 卷读后资料，喜多进路问题与家庭沟通",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1007"
     },
     {
       "id": "SRC-020017",
@@ -193,21 +205,24 @@
       "kind": "official",
       "url": "https://www.dokidokivisual.com/magazine/kirara-max/2027/02/13927/",
       "locator": "《きららMAX》2027 年 2 月号目录，2026-12-18 发售及同话试读入口",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1010"
     },
     {
       "id": "SRC-020019",
       "kind": "secondary",
       "url": "https://saitamawhitecat.seesaa.net/article/522315098.html",
       "locator": "2027 年 2 月号读后记录，一里与打工后辈同班及 Ame",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1010"
     },
     {
       "id": "SRC-020020",
       "kind": "official",
       "url": "https://comic-fuz.com/manga/viewer/40104",
       "locator": "第 5 卷伊地知姐妹特别篇的正版单话入口",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1006"
     },
     {
       "id": "SRC-020021",
@@ -242,7 +257,8 @@
       "kind": "official",
       "url": "https://www.dokidokivisual.com/magazine/kirara-max/2018/05/10783/",
       "locator": "2018 年 5 月号新连载及 STARRY 打工",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1001"
     },
     {
       "id": "SRC-020101",
@@ -284,7 +300,8 @@
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=THoIVdWh-XU",
       "locator": "COMIC FUZ 遛狗声漫介绍，第 37 话与菊理的大学学姐星歌",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1105"
     },
     {
       "id": "SRC-020107",
@@ -298,7 +315,8 @@
       "kind": "secondary",
       "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I9784832206212",
       "locator": "国立国会图书馆书目，第 7 卷及志麻离团危机梗概",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "BTR-UNIT-1107"
     },
     {
       "id": "SRC-020109",

@@ -1,0 +1,711 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-140001",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#1 羽丘の不思議ちゃん｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0005",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140002",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#2 もう誘わない｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0101",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140003",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#3 CRYCHIC｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0003",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140004",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#4 一生だよ！？｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0102",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140005",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#5 逃げてない！｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0103",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140006",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#6 なんで今更｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0104",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140007",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#7 今日のライブが終わっても｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140008",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#8 どうして｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0105",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140009",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#9 解散｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0106",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140010",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#10 ずっと迷子｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0107",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140011",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#11 それでも｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0108",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140012",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#12 It's my go!!!!!｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0109",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140013",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/mygo/story/",
+      "locator": "#13 信じられるのは我が身ひとつ｜公式サイト STORY",
+      "visible_from": "BD-UNIT-0110",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-140015",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep1",
+      "cue": "灯收集不同图案的创可贴，讲到企鹅时会认真区分种类"
+    },
+    {
+      "id": "SRC-140016",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep2",
+      "cue": "她听见对方当面啧了一声，上一回的尴尬马上又回来了"
+    },
+    {
+      "id": "SRC-140017",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep2",
+      "cue": "吉他的声音径直盖过旁人的交谈"
+    },
+    {
+      "id": "SRC-140018",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep2",
+      "cue": "祥子让睦别把自己的去向告诉爽世，于是睦被夹在两位旧队友之间"
+    },
+    {
+      "id": "SRC-140019",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep3",
+      "cue": "中三的春天，灯在天桥边伸手够白花，被路过的祥子误以为要翻出去"
+    },
+    {
+      "id": "SRC-140020",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep3",
+      "cue": "灯自己的脸平常看不全，只有镜子、玻璃和同学手里的屏幕会反射出她的样子"
+    },
+    {
+      "id": "SRC-140021",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep4",
+      "cue": "她把灯、爽世约到 RiNG，又从店里叫出正在上班的立希"
+    },
+    {
+      "id": "SRC-140022",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep4",
+      "cue": "递过一杯她以为灯喜欢的摩卡咖啡，劝她别责怪自己，也别责怪祥子"
+    },
+    {
+      "id": "SRC-140023",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep4",
+      "cue": "望见行李箱时却闪回过往"
+    },
+    {
+      "id": "SRC-140024",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep5",
+      "cue": "立希说她逃避时，才会对那两个字反应格外大"
+    },
+    {
+      "id": "SRC-140025",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep5",
+      "cue": "她扫了一眼立希平板上的谱，调好弦，直接弹出《春日影》的一段"
+    },
+    {
+      "id": "SRC-140026",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep5",
+      "cue": "对方听说她去了英国，看到她穿羽丘制服便追问怎么回事"
+    },
+    {
+      "id": "SRC-140027",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep6",
+      "cue": "乐奈却经常下一次又不见，这一点再熟练的演奏也无法替团队解决"
+    },
+    {
+      "id": "SRC-140028",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep6",
+      "cue": "灯等在那里，拿着创可贴，和从前通过贴膏说出关心一样"
+    },
+    {
+      "id": "SRC-140029",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "灯走上去时腿在抖，开头《碧天伴走》里她低着头"
+    },
+    {
+      "id": "SRC-140030",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "灯唱到向前伸手，台下的祥子也有一个伸手的动作，随后带着眼泪离开"
+    },
+    {
+      "id": "SRC-140031",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep8",
+      "cue": "祥子与初华在水边见面"
+    },
+    {
+      "id": "SRC-140032",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep8",
+      "cue": "想对爱音屏蔽联系时，也意识到自己发给祥子的话一直未读"
+    },
+    {
+      "id": "SRC-140033",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep9",
+      "cue": "大家没有一起说过解散，便成了她一直相信还有机会回去的理由"
+    },
+    {
+      "id": "SRC-140034",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep9",
+      "cue": "遇到雨夜的争执后，仍有人试过再来练习，人数才一次次少下去"
+    },
+    {
+      "id": "SRC-140035",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "她在天文馆碰见初华，最初并不知道对方是谁"
+    },
+    {
+      "id": "SRC-140036",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "爽世低着头，刘海一度挡着她的表情，最后也让人看见眼泪"
+    },
+    {
+      "id": "SRC-140037",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep11",
+      "cue": "灯独自在 RiNG 一场接着一场预约的时候，已经留了紧挨着的下次演出"
+    },
+    {
+      "id": "SRC-140038",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep11",
+      "cue": "乐奈拿剪刀按自己的方式动手，留下一件被剪过的衣服要再处理"
+    },
+    {
+      "id": "SRC-140039",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep11",
+      "cue": "乐奈也把印着 SPACE 的拨片交给爱音，告诉她自己曾以为那家店会永远在"
+    },
+    {
+      "id": "SRC-140040",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep11",
+      "cue": "爱音在灯的草稿里看见“迷子”，便提出用“迷路的乐队”作为名字"
+    },
+    {
+      "id": "SRC-140041",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep12",
+      "cue": "立希本想踏踏实实走过舞台排练，结果上台前仍忙得脚不沾地"
+    },
+    {
+      "id": "SRC-140042",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep12",
+      "cue": "后台留了睦送来的黄瓜，爽世把它带回去还给睦"
+    },
+    {
+      "id": "SRC-140043",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep13",
+      "cue": "MyGO!!!!! 在 RiNG 补办演出后的聚餐"
+    },
+    {
+      "id": "SRC-140044",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep13",
+      "cue": "爱音过后才觉得奇怪，灯那一天并没有自我介绍，初华却好像先认识她"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-14001",
+      "name": "立希在 RiNG 当面点破爱音回避练琴是在逃避",
+      "unit": "BD-UNIT-0103",
+      "after": ["BD-EVT-0113"],
+      "place": "BD-PLACE-0001",
+      "participants": [
+        {"person": "BD-CHAR-0006", "role": "present"},
+        {"person": "BD-CHAR-0003", "role": "present"},
+        {"person": "BD-CHAR-0002", "role": "present"},
+        {"person": "BD-CHAR-0005", "role": "present"},
+        {"person": "BD-CHAR-0004", "role": "present"}
+      ],
+      "sources": ["SRC-140005", "SRC-140024"],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-14001",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "黄金周前才转入羽丘女子学园的爱音，在发现校内流行组乐队后急于寻找队友。",
+      "event": "BD-EVT-1001",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": ["SRC-140001"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14002",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "高松灯在卡拉 OK 前后向爱音展示了收集不同图案的创可贴，并在被问及时一次拿出多张。",
+      "event": "BD-EVT-0102",
+      "revealed_in": "BD-UNIT-0005",
+      "sources": ["SRC-140015"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14003",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音再次前往 RiNG 寻找乐队伙伴时，与值班的立希重逢并当面听见对方“啧”了一声。",
+      "event": "BD-EVT-0106",
+      "revealed_in": "BD-UNIT-0101",
+      "sources": ["SRC-140002", "SRC-140016"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14004",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈携吉他器材出现在 RiNG 开放时段并直接上手演奏，吉他声径直盖过咖啡区内爱音与爽世的交谈。",
+      "event": "BD-EVT-1002",
+      "revealed_in": "BD-UNIT-0101",
+      "sources": ["SRC-140017"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14005",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "祥子要求睦保密去向，使爽世无法经由旧友联系祥子，转而借刚认识的爱音寻找灯与羽丘的线索。",
+      "event": "BD-EVT-0105",
+      "revealed_in": "BD-UNIT-0101",
+      "sources": ["SRC-140018"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14006",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "中三春天，灯在天桥边伸手够白花时被路过的祥子误以为要翻出栏杆而拉开，两人由此相识。",
+      "event": "BD-EVT-0107",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": ["SRC-140003", "SRC-140019"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14007",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "第 3 话第一人称主观镜头中，灯的正脸平常看不全，仅通过镜子、玻璃及同学手机屏幕反射显形。",
+      "event": "BD-EVT-1003",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": ["SRC-140020"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14008",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音在得知 CRYCHIC 旧事后，主动将灯、爽世约到 RiNG 并叫出正在上班的立希当面对谈。",
+      "event": "BD-EVT-0112",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": ["SRC-140004", "SRC-140021"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14009",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世在见灯时递出一杯自己以为灯喜欢的摩卡咖啡，劝灯不要责怪自己也不要责怪祥子。",
+      "event": "BD-EVT-11001",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": ["SRC-140022"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14010",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "爱音回家望见行李箱触发闪回，暗示她积极在班上宣布组队的背后隐藏着不愿提起的过往挫折。",
+      "event": "BD-EVT-0112",
+      "revealed_in": "BD-UNIT-0102",
+      "sources": ["SRC-140023"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14011",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "在约定初演前不解散后，立希当面点破爱音只顾讨论队名站位却不练琴的行为是在逃避。",
+      "event": "BD-EVT-14001",
+      "revealed_in": "BD-UNIT-0103",
+      "sources": ["SRC-140005", "SRC-140024"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14012",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈扫过立希平板上的谱子、调弦后直接弹出《春日影》片段，令携带较简单吉他的爱音倍感压力。",
+      "event": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "sources": ["SRC-140025"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14013",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "爱音气愤离开 RiNG 后遇上中学旧同学，对方追问她不是去了英国为何却穿着羽丘制服。",
+      "event": "BD-EVT-0114",
+      "revealed_in": "BD-UNIT-0103",
+      "sources": ["SRC-140026"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14014",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "由于乐奈经常下一次排练就不见踪影，五人难以正常合音，立希在排练不顺中焦躁不断累积。",
+      "event": "BD-EVT-1006",
+      "revealed_in": "BD-UNIT-0104",
+      "sources": ["SRC-140006", "SRC-140027"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14015",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "爱音与灯追到花咲川找到缺席的立希时，灯手里拿着创可贴以自己的方式表达关心。",
+      "event": "BD-EVT-0118",
+      "revealed_in": "BD-UNIT-0104",
+      "sources": ["SRC-140028"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14016",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "RiNG 首演当天，灯双腿发抖走上舞台，在《碧天伴走》开头低着头演唱。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-140007", "SRC-140029"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14017",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "《春日影》演唱到灯向前伸手时，台下的祥子也做出伸手动作，随后带着眼泪离开现场。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-140030"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14018",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在爽世因《春日影》与祥子落泪而断绝联系期间，祥子约出初华在水边会面叙旧。",
+      "event": "BD-EVT-0125",
+      "revealed_in": "BD-UNIT-0105",
+      "sources": ["SRC-140008", "SRC-140031"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14019",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世在家翻看手机准备屏蔽爱音时，意识到自己发给祥子的消息一直处于未读状态。",
+      "event": "BD-EVT-1010",
+      "revealed_in": "BD-UNIT-0105",
+      "sources": ["SRC-140032"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14020",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "对爽世而言，CRYCHIC 的成员没有一起正式说过解散，因此她一直相信仍有机会回去。",
+      "event": "BD-EVT-0129",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": ["SRC-140009", "SRC-140033"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14021",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "回忆显示第 1 话雨夜争执之后仍有人试过再来练习，旧乐队人数是逐次减少的。",
+      "event": "BD-EVT-0129",
+      "revealed_in": "BD-UNIT-0106",
+      "sources": ["SRC-140034"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14022",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "在乐队成员分散、灯独自前往天文馆时，她偶遇了最初并不知道姓名的初华。",
+      "event": "BD-EVT-0133",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": ["SRC-140010", "SRC-140035"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14023",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "《詩超絆》现场合奏中，爽世起初低着头、刘海一度挡住表情，最后也露出眼泪。",
+      "event": "BD-EVT-0139",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": ["SRC-140036"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14024",
+      "subject": "BD-CHAR-0002",
+      "kind": "fact",
+      "text": "《詩超絆》结束后众人得知，灯此前在 RiNG 连续预约时已订下了紧挨着的下一场演出。",
+      "event": "BD-EVT-0140",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": ["SRC-140011", "SRC-140037"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14025",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "在爱音家赶制演出服期间，乐奈拿起剪刀按自己的方式剪改衣服，留下一件需要补救的服装。",
+      "event": "BD-EVT-1011",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": ["SRC-140038"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14026",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "乐奈将印有 SPACE 的拨片交给爱音，并告诉众人自己曾以为那家店会永远存在。",
+      "event": "BD-EVT-0141",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": ["SRC-140039"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14027",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "爱音从灯草稿里的“迷子”提出“迷路的乐队”，使第 4 话口头约定的“一辈子”落实为共同熬夜裁衣写谱的现实协作。",
+      "event": "BD-EVT-1011",
+      "revealed_in": "BD-UNIT-0108",
+      "sources": ["SRC-140040"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14028",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "虽然五人以“迷路的乐队”名义再集结并赶出曲目与服装，立希本想踏实走台却仍忙得脚不沾地。",
+      "event": "BD-EVT-0142",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": ["SRC-140012", "SRC-140041"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14029",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "演出结束后后台留有睦送来的黄瓜，爽世将其带回去直接归还给了睦。",
+      "event": "BD-EVT-0146",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": ["SRC-140042"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14030",
+      "subject": "BD-BAND-0002",
+      "kind": "fact",
+      "text": "演出顺利结束后，MyGO!!!!! 五人在 RiNG 补办了演出庆功聚餐。",
+      "event": "BD-EVT-13004",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": ["SRC-140013", "SRC-140043"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14031",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "灯向初华道谢后，爱音才觉得奇怪：灯当初在天文馆未自我介绍，初华却好像先认识她。",
+      "event": "BD-EVT-0151",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": ["SRC-140044"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-14026",
+      "at": "BD-EVT-0141",
+      "revealed_in": "BD-UNIT-0108",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-140039"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-14026",
+      "at": "BD-EVT-0141",
+      "revealed_in": "BD-UNIT-0108",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140039"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-14026",
+      "at": "BD-EVT-0141",
+      "revealed_in": "BD-UNIT-0108",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140039"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-14011",
+      "at": "BD-EVT-14001",
+      "revealed_in": "BD-UNIT-0103",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-140005", "SRC-140024"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-14011",
+      "at": "BD-EVT-14001",
+      "revealed_in": "BD-UNIT-0103",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-140024"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-14031",
+      "at": "BD-EVT-0151",
+      "revealed_in": "BD-UNIT-0110",
+      "state": "believes",
+      "via": "inferred",
+      "sources": ["SRC-140044"],
+      "review": "text_checked"
+    }
+  ]
+}

@@ -517,6 +517,27 @@
       "cue": "海铃很享受公演，会主动回应台下观众",
       "doc": "DOC-000011",
       "heading": "《BanG Dream! Ave Mujica prima aurora》"
+    },
+    {
+      "id": "SRC-093001",
+      "kind": "internal",
+      "cue": "乐奈从入学式离开去弹电吉他",
+      "doc": "DOC-000011",
+      "heading": "MyGO!!!!! 前篇《春の陽だまり、迷い猫》"
+    },
+    {
+      "id": "SRC-093002",
+      "kind": "internal",
+      "cue": "第二幕五人同席吃饭，祥子接受邀请同去",
+      "doc": "DOC-000011",
+      "heading": "《BanG Dream! Ave Mujica prima aurora》"
+    },
+    {
+      "id": "SRC-093003",
+      "kind": "internal",
+      "cue": "故事时间则先有第二幕日常，再到第一幕公演",
+      "doc": "DOC-000011",
+      "heading": "《BanG Dream! Ave Mujica prima aurora》"
     }
   ],
   "events": [
@@ -929,7 +950,8 @@
       ],
       "review": "text_checked",
       "after": [
-        "BD-EVT-0205"
+        "BD-EVT-0205",
+        "BD-EVT-11006"
       ],
       "place": "BD-PLACE-0004"
     },
@@ -999,7 +1021,8 @@
       ],
       "review": "text_checked",
       "after": [
-        "BD-EVT-0223"
+        "BD-EVT-0223",
+        "BD-EVT-11005"
       ],
       "place": "BD-PLACE-0001"
     },
@@ -1241,6 +1264,7 @@
         }
       ],
       "sources": [
+        "SRC-093001",
         "SRC-060052"
       ],
       "review": "primary_checked"
@@ -1296,6 +1320,7 @@
         }
       ],
       "sources": [
+        "SRC-093002",
         "SRC-060053"
       ],
       "review": "primary_checked",
@@ -1331,6 +1356,7 @@
       ],
       "sources": [
         "SRC-060056",
+        "SRC-093003",
         "SRC-060053"
       ],
       "review": "primary_checked",
@@ -1929,6 +1955,7 @@
       "event": "BD-EVT-1030",
       "revealed_in": "BD-UNIT-0821",
       "sources": [
+        "SRC-093001",
         "SRC-060052"
       ],
       "review": "primary_checked"
@@ -1955,6 +1982,7 @@
       "event": "BD-EVT-1032",
       "revealed_in": "BD-UNIT-0823",
       "sources": [
+        "SRC-093002",
         "SRC-060053"
       ],
       "review": "primary_checked"
@@ -1980,6 +2008,7 @@
       "event": "BD-EVT-1033",
       "revealed_in": "BD-UNIT-0823",
       "sources": [
+        "SRC-093003",
         "SRC-060053"
       ],
       "review": "primary_checked"

@@ -125,6 +125,7 @@ def validate(data, root=ROOT):
             locate(src, texts[src["doc"]])
 
     tracks, order = {}, {}
+    source_units = set()
     for unit in data["units"]:
         key = unit["id"]
         work = get(unit["work"], key)
@@ -132,6 +133,7 @@ def validate(data, root=ROOT):
         tracks[key] = work["track"]
         order[key] = work["track_order"], unit["seq"]
         src = get(unit["source"])
+        source_units.add((src["id"], key))
         if "doc" in src:
             doc = get(src["doc"])
             require(work["id"] in doc.get("works", []), f"{key} 来源作品不匹配")
@@ -146,8 +148,9 @@ def validate(data, root=ROOT):
             return src["doc"], src.get("anchor", src.get("heading"))
         return None
 
-    def evidence(row):
+    def evidence(row, *unit_ids):
         refs = [get(k) for k in row["sources"]]
+        source_units.update((s["id"], unit_id) for s in refs for unit_id in unit_ids)
         if row["review"] == "primary_checked":
             require(any(s["kind"] in {"original", "official", "interview"} and s.get("checked_on")
                         for s in refs), f"{row.get('id', row.get('person'))} 缺已查阅的一手来源")
@@ -160,7 +163,7 @@ def validate(data, root=ROOT):
     event_tracks = {}
     for e in data["events"]:
         key = e["id"]
-        evidence(e)
+        evidence(e, e["unit"], *e.get("also_in", []))
         track = event_tracks[key] = track_of(e["unit"], key)
         graph[key] = set(e.get("after", []))
         for other in e.get("also_in", []):
@@ -200,7 +203,7 @@ def validate(data, root=ROOT):
         key = claim["id"]
         get(claim["subject"], key)
         get(claim["event"], key)
-        evidence(claim)
+        evidence(claim, claim["revealed_in"])
         require(track_of(claim["revealed_in"], key) == event_tracks[claim["event"]], f"{key} 跨版本披露")
         if "relation" in claim:
             rel = claim["relation"]
@@ -215,7 +218,7 @@ def validate(data, root=ROOT):
         get(person)
         claim = get(k["claim"], person)
         get(at, person)
-        evidence(k)
+        evidence(k, k["revealed_in"])
         unique(("knowledge", person, k["claim"], at), "知情记录")
         require(event_tracks[claim["event"]] == event_tracks[at] == track_of(k["revealed_in"], person),
                 f"{person} 跨版本知情")
@@ -229,6 +232,16 @@ def validate(data, root=ROOT):
             require(any(p["person"] == person and p["role"] in {"performer", "audience", "present"}
                         for p in get(claim["event"])["participants"]),
                     f"{person} 目击缺少对应场景的在场记录")
+        if k["via"] == "stated":
+            require(k["state"] == "knows" and claim["subject"] == person and at == claim["event"]
+                    and any(p["person"] == person for p in get(at)["participants"]),
+                    f"{person} 本人明说要求在发言场景本人明确陈述自己的事实")
+
+    for src in data["sources"]:
+        if uid := src.get("visible_from"):
+            require(uid in tracks, f"{src['id']} visible_from 引用未登记单元 {uid}")
+            require((src["id"], uid) in source_units,
+                    f"{src['id']} visible_from {uid} 与来源的单元、事件或披露记录不关联")
 
     for issue in data["issues"]:
         get(issue["target"])

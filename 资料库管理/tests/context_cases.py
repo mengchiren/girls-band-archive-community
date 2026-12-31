@@ -20,7 +20,7 @@ P7_CONTEXT_CASES = (
     ("仓田真白", "morfonication/2", "", "reader", {"BD-CLAIM-3076"}, set()),
     ("凑友希那", "roselia2", "", "perspective", {"BD-CLAIM-2113"}, {"BD-CLAIM-2114"}),
     ("户山香澄", "poppin-dream", "", "perspective", {"BD-CLAIM-2114"}, {"BD-CLAIM-2113"}),
-    ("丰川祥子", "ave-film", "", "reader", {"BD-CLAIM-1047"}, {"BD-CLAIM-1048"}),
+    ("丰川祥子", "ave-film", "", "reader", {"BD-CLAIM-1047", "BD-CLAIM-1048"}, {"BD-CLAIM-5011"}),
     ("宫永ののか", "yumemita/10", "BD-EVT-4035", "perspective", {"BD-CLAIM-4035"}, {"BD-CLAIM-4036"}),
     ("宫永ののか", "yumemita/10", "BD-EVT-4036", "perspective", {"BD-CLAIM-4036"}, {"BD-CLAIM-5021"}),
     ("宫永ののか", "notes-yume/21", "", "perspective", {"BD-CLAIM-5021"}, {"BD-CLAIM-4036"}),

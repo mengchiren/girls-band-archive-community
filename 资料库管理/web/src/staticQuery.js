@@ -193,25 +193,19 @@ export function contextQuery(library, options) {
   const trusted = new Set(["text_checked", "primary_checked"])
   const allowed = key => scope.has(key) && trusted.has(events[key].review)
 
-  const locKey = s => ("doc" in s)
-    ? "D\u0000" + s.doc + "\u0000" + (s.anchor ?? "") + "\u0000" + (s.heading ?? "")
-    : "I\u0000" + s.id
-  const visibleRefs = new Set()
-  for (const u of Object.values(units)) {
-    if (visible(u.id)) {
-      // Python: s for units.values() if visible(u.id) -> evidence_map[u["source"]]
-      const s = evidenceMap[u.source]
-      if (s !== undefined) visibleRefs.add(locKey(s))
-    }
+  const locKey = s => JSON.stringify([s.doc, s.anchor, s.heading])
+  const visibleUnits = new Set(Object.keys(units).filter(visible))
+  const unitSources = [...visibleUnits].map(uid => evidenceMap[units[uid].source])
+  const visibleRefs = new Set(unitSources.filter(s => s?.kind === "internal").map(locKey))
+
+  function permittedSource(s) {
+    if (s.kind === "internal") return visibleRefs.has(locKey(s))
+    return visibleUnits.has(s.visible_from) && typeof s.locator === "string" && s.locator.trim() !== ""
   }
+
   function permitted(ids) {
-    const out = []
-    for (const i of ids) {
-      const s = evidenceMap[i]
-      if (s === undefined) continue
-      if (visibleRefs.has(locKey(s)) && ("doc" in s || s.locator)) out.push(s)
-    }
-    return out
+    const sources = ids.map(id => evidenceMap[id]).filter(s => s && permittedSource(s))
+    return sources.sort((a, b) => Number(a.kind !== "internal") - Number(b.kind !== "internal"))
   }
 
   const knowledge = new Map()
@@ -229,7 +223,7 @@ export function contextQuery(library, options) {
     if (!allowed(c.event) || !visible(c.revealed_in)) continue
     const e = events[c.event]
     const rel = c.relation || {}
-    let via = "", when = null, knowRefs = []
+    let via = "", when = null, knowSources = []
     if (mode === "perspective") {
       const states = knowledge.get(c.id) || []
       const latest = states.filter(k => !states.some(t => t !== k && history(t.at).has(k.at)))
@@ -238,8 +232,8 @@ export function contextQuery(library, options) {
         continue
       }
       const k = latest[0]
-      via = k.via; when = k.at; knowRefs = k.sources
-      if (!permitted(knowRefs).length) continue
+      via = k.via; when = k.at; knowSources = permitted(k.sources)
+      if (!knowSources.length) continue
     } else {
       const involved = new Set([c.subject, rel.target, ...e.participants.map(p => p.person)])
       if (!involved.has(person)) continue
@@ -255,7 +249,7 @@ export function contextQuery(library, options) {
       id: c.id, text: c.text, kind: c.kind, review: c.review,
       via, learned_at: when, event: e.id, unit: c.revealed_in, link: links[0],
       sources: refs.map(s => ({ id: s.id, kind: s.kind, link: s.link })),
-      knowledge_links: permitted(knowRefs).map(s => s.link),
+      knowledge_links: knowSources.map(s => s.link),
       relation: Object.keys(relOut).length ? relOut : null,
     })
   }

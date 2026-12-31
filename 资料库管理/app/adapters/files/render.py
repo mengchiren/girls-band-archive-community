@@ -9,7 +9,14 @@ from markdown_it import MarkdownIt
 
 MD = MarkdownIt("commonmark", {"html": True}).enable("table").enable("strikethrough")
 TAGS = set("h1 h2 h3 h4 h5 h6 p a br hr div ul ol li strong b em i del s blockquote pre code table thead tbody tr th td sup sub details summary".split())
-BLOCKS = set("h1 h2 h3 h4 h5 h6 p li tr pre summary".split())
+HEADINGS = set("h1 h2 h3 h4 h5 h6".split())
+BLOCKS = HEADINGS | set("p li tr pre summary".split())
+NON_ISSUE_MARKERS = ("存疑标记", "存疑」表示", "无存疑", "没有存疑")
+MARKER_GUIDANCE = re.compile(
+    r"(?:用|以|写作|记作)[「『“‘]存疑[」』”’]|"
+    r"[「『“‘]存疑[」』”’](?:表示|代表|标签|标记|一词)"
+)
+SECTION_PREVIEW_LENGTH = 360
 
 
 def link(doc, anchor=""):
@@ -18,6 +25,64 @@ def link(doc, anchor=""):
 
 def clean(node):
     return " ".join(node.text_content().split())
+
+
+def own_text(node):
+    """读取当前块的文字，子列表和独立段落由自己的块负责。"""
+    def parts(element):
+        yield element.text or ""
+        for child in element:
+            if child.tag in BLOCKS:
+                yield " "
+            else:
+                yield from parts(child)
+            if child.tag in {"td", "th", "br"}:
+                yield " "
+            yield child.tail or ""
+
+    return " ".join("".join(parts(node)).split())
+
+
+def section_preview(index, nodes, blocks, levels):
+    level = levels[index]
+    end = next((i for i in levels if i > index and levels[i] <= level), len(blocks))
+    parts = [
+        text for node in nodes[index + 1:end]
+        if node.tag not in HEADINGS and node.tag != "pre"
+        if (text := own_text(node))
+    ]
+    if not parts:
+        return ""
+    preview = " · ".join(parts)
+    if len(preview) > SECTION_PREVIEW_LENGTH:
+        preview = preview[:SECTION_PREVIEW_LENGTH] + "…（其余见原文）"
+    return blocks[index][1] + "｜" + preview
+
+
+def collect_flags(key, nodes, blocks, levels):
+    flags = []
+    ordinal = 0
+    for index, (node, (anchor, text)) in enumerate(zip(nodes, blocks)):
+        if "存疑" not in text or any(term in text for term in NON_ISSUE_MARKERS):
+            continue
+        # 沿用原来的候选顺序，省略重复或无内容的标记时保留其余编号。
+        ordinal += 1
+        if node.tag == "pre":
+            continue
+        if node.tag in HEADINGS:
+            note = section_preview(index, nodes, blocks, levels)
+            if not note:
+                continue
+        else:
+            # 整个 li 的文字包含子列表和段落。只在实际写了标记的块上生成提示。
+            local = own_text(node) if node.tag == "li" else text
+            if "存疑" not in local or MARKER_GUIDANCE.search(local):
+                continue
+            pos = local.index("存疑")
+            note = local[max(0, pos - 42):pos + 145]
+        flags.append(dict(id=f"FLAG-{key}-{ordinal}", target=key, note=note,
+                          link=link(key, anchor), status="open"))
+    return flags
 
 
 def render(doc, markdown, paths, legacy):
@@ -32,7 +97,7 @@ def render(doc, markdown, paths, legacy):
     raw = nh3.clean(MD.render(markdown),tags=TAGS,attributes={"a":{"href","id"}},
                     url_schemes={"http","https"},link_rel=None)
     root = html.fragment_fromstring(raw,create_parent="article")
-    blocks, refs, edges, flags, unresolved, anchors, titles = [], [], [], [], [], set(), {}
+    blocks, nodes, refs, edges, unresolved, anchors, titles = [], [], [], [], [], set(), {}
     current = ""
     positions, levels = {}, {}
     for n,node in enumerate(list(root.iterdescendants())):
@@ -45,7 +110,7 @@ def render(doc, markdown, paths, legacy):
             node.set("id",current)
             anchors.add(current)
             text = clean(node)
-            if node.tag.startswith("h"):
+            if node.tag in HEADINGS:
                 titles[text] = current
                 positions[current] = len(blocks)
                 levels[len(blocks)] = int(node.tag[1])
@@ -56,9 +121,7 @@ def render(doc, markdown, paths, legacy):
                     anchors.add(slug)
             if text:
                 blocks.append((current,text))
-                if "存疑" in text and not any(term in text for term in ("存疑标记","存疑」表示","无存疑","没有存疑")):
-                    pos = text.index("存疑")
-                    flags.append({"target":key,"note":text[max(0,pos-42):pos+145],"link":link(key,current),"status":"open"})
+                nodes.append(node)
         href = node.get("href")
         if node.tag != "a" or not href:
             continue
@@ -97,6 +160,7 @@ def render(doc, markdown, paths, legacy):
     category = {"人物档案":"角色","动画剧情详解":"剧情详解","统一世界观":"世界观"}.get(category,category)
     doc.update(folder=folder,category=category,title=title,chars=len(markdown),works=doc.get("works",[]),
                subjects=doc.get("subjects",[]))
+    flags = collect_flags(key, nodes, blocks, levels)
     return dict(html=html.tostring(root,encoding="unicode",method="html"),blocks=blocks,
                 refs=refs,edges=edges,flags=flags,broken=unresolved,anchors=anchors,titles=titles,
                 positions=positions,levels=levels)
@@ -162,9 +226,9 @@ def publish(data, pages, people):
             links[row["id"]] = links[row["source"] if group=="units" else row["sources"][0]]
     for issue in data["issues"]:
         issue["link"] = links.get(issue["target"],"")
-    for doc_id,page in pages.items():
-        for i,issue in enumerate(page["flags"],1):
-            data["issues"].append(dict(issue,id=f"FLAG-{doc_id}-{i}",origin="marker"))
+    for doc_id, page in pages.items():
+        for issue in page["flags"]:
+            data["issues"].append(dict(issue,origin="marker"))
         for dest,frag,anchor in page["edges"]:
             if frag and frag not in pages[dest]["anchors"]:
                 page["broken"].append(dict(doc=doc_id,href=link(dest,frag),link=link(doc_id,anchor)))

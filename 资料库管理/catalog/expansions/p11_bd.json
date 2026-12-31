@@ -1,0 +1,1054 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-130601",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep5",
+      "cue": "爽世也问乐奈，既然这么会弹，为什么偏来找她们"
+    },
+    {
+      "id": "SRC-130602",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep7",
+      "cue": "爽世一时没反应过来，手却也得跟着现场继续"
+    },
+    {
+      "id": "SRC-130603",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep13",
+      "cue": "乐奈继续找抹茶味的东西，爱音拿手机拍照"
+    },
+    {
+      "id": "SRC-130604",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep1",
+      "cue": "尤其是 sumimi 的三角初华和有艺人父母的若叶睦"
+    },
+    {
+      "id": "SRC-130605",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "若麦看到了这份歌词，转给其他团员，并把初华带去丰川宅"
+    },
+    {
+      "id": "SRC-130606",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "说完她带初华离开，让祥子自己面对已经传到手机上的词"
+    },
+    {
+      "id": "SRC-130607",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep5",
+      "cue": "爱音看见她那套效果器，本能地把自己的吉他抱得更紧"
+    },
+    {
+      "id": "SRC-130608",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep11",
+      "cue": "乐奈也把印着 SPACE 的拨片交给爱音"
+    },
+    {
+      "id": "SRC-130609",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep6",
+      "cue": "乐奈却经常下一次又不见"
+    },
+    {
+      "id": "SRC-130610",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "接着还把立希拉了回来"
+    },
+    {
+      "id": "SRC-130611",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep8",
+      "cue": "海铃便把 Mortis 带到自己的住处"
+    },
+    {
+      "id": "SRC-130612",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "在随后几天继续去看她"
+    },
+    {
+      "id": "SRC-130613",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep11",
+      "cue": "祥子从海铃那里得知那位队友没有来排练"
+    },
+    {
+      "id": "SRC-130614",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "初音回校后用饮料向立希致谢，海铃插话打趣"
+    },
+    {
+      "id": "SRC-130615",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep7",
+      "cue": "等祥子与睦要走时开口叫住两人"
+    },
+    {
+      "id": "SRC-130616",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "又在队内表明愿意承担演出和乐队运营"
+    },
+    {
+      "id": "SRC-130617",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "初华被自己闪过的念头吓到，匆匆离开"
+    },
+    {
+      "id": "SRC-130618",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "两个人对演出有各自的需要，谈到实际能否再合作却还是没有说拢"
+    },
+    {
+      "id": "SRC-130619",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "镜头拍到祥子那本笔记上贴着灯留的一张张便签"
+    },
+    {
+      "id": "SRC-130620",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "祥子则写信给灯，为让 MyGO!!!!! 卷进自己一团人的争执而道歉"
+    },
+    {
+      "id": "SRC-130621",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "爽世去到门前，又从相关报道查到丰川方面受骗的巨额损失"
+    },
+    {
+      "id": "SRC-130622",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep7",
+      "cue": "她把祥子拉到若叶家，逼她把对睦的话说给睦听"
+    },
+    {
+      "id": "SRC-130623",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "爽世因为睦长期缺课，又听说有人把她的消失说成悬案"
+    },
+    {
+      "id": "SRC-130624",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "爽世先帮她离开现场"
+    },
+    {
+      "id": "SRC-130625",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "立希问海铃解散之后有没有关心过睦"
+    },
+    {
+      "id": "SRC-130626",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "立希把海铃也拉进了接下来照看她的事"
+    },
+    {
+      "id": "SRC-130627",
+      "kind": "internal",
+      "doc": "DOC-000004",
+      "anchor": "ep6",
+      "cue": "她也在拿成果跟自己记得的祥子比较"
+    },
+    {
+      "id": "SRC-130628",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep7",
+      "cue": "祥子解释，睦真正不能满意的是自己的吉他演奏"
+    },
+    {
+      "id": "SRC-130629",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "爱音追到车边拦住准备开走的丰川家轿车"
+    },
+    {
+      "id": "SRC-130630",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "爱音说那天只是借排练机会，让原来五人唱一次想唱的歌"
+    },
+    {
+      "id": "SRC-130631",
+      "kind": "internal",
+      "doc": "DOC-000008",
+      "anchor": "ep10",
+      "cue": "睦告诉她和立希，爽世在 CRYCHIC 的事破灭之后状态很差"
+    },
+    {
+      "id": "SRC-130632",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "睦想请灯支持 CRYCHIC，和灯一起去天文馆"
+    },
+    {
+      "id": "SRC-130633",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "灯拿出自己还在写的词，初华认为那些词属于灯现在的乐队"
+    },
+    {
+      "id": "SRC-130634",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "反而和 Mortis 一起出去走，后来还在 RiNG 吃抹茶芭菲"
+    },
+    {
+      "id": "SRC-130635",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "乐奈和若麦却看出了破绽"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-13001",
+      "name": "武道馆公演前，若麦看重初华与睦的既有知名度并提议露脸",
+      "unit": "BD-UNIT-0004",
+      "participants": [
+        { "person": "BD-CHAR-0010", "role": "present" },
+        { "person": "BD-CHAR-0001", "role": "present" },
+        { "person": "BD-CHAR-0008", "role": "present" },
+        { "person": "BD-CHAR-0007", "role": "present" }
+      ],
+      "sources": ["SRC-130604"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-13002",
+      "name": "海铃与若麦各有演艺焦虑与需要，再谈复团仍未说拢",
+      "unit": "BD-UNIT-0117",
+      "participants": [
+        { "person": "BD-CHAR-0009", "role": "present" },
+        { "person": "BD-CHAR-0010", "role": "present" }
+      ],
+      "sources": ["SRC-130618"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-13003",
+      "name": "睦告知灯和立希，爽世在旧团事破灭后状态很差",
+      "unit": "BD-UNIT-0107",
+      "participants": [
+        { "person": "BD-CHAR-0007", "role": "present" },
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" }
+      ],
+      "sources": ["SRC-130631"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-13004",
+      "name": "MyGO!!!!! 演出后五人在 RiNG 聚餐",
+      "unit": "BD-UNIT-0110",
+      "participants": [
+        { "person": "BD-CHAR-0002", "role": "present" },
+        { "person": "BD-CHAR-0003", "role": "present" },
+        { "person": "BD-CHAR-0004", "role": "present" },
+        { "person": "BD-CHAR-0005", "role": "present" },
+        { "person": "BD-CHAR-0006", "role": "present" }
+      ],
+      "sources": ["SRC-130603"],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-13001",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世在 RiNG 质问技术出色的乐奈为何偏偏来找她们这组人。",
+      "event": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "relation": { "type": "质问入队动机", "target": "BD-CHAR-0004" },
+      "sources": ["SRC-130601"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13002",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "首演时乐奈在灯发言后径直起奏《春日影》，令爽世一时未反应过来仍被迫跟着合奏。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "relation": { "type": "即兴起奏牵动", "target": "BD-CHAR-0005" },
+      "sources": ["SRC-130602"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13003",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "从最初警惕乐奈来意、被即兴《春日影》打乱计划，到季末能在 RiNG 聚餐同桌共处，爽世与乐奈的关系从防备过渡到同台接纳。",
+      "event": "BD-EVT-13004",
+      "revealed_in": "BD-UNIT-0110",
+      "relation": { "type": "同桌接纳", "target": "BD-CHAR-0004" },
+      "sources": ["SRC-130601", "SRC-130602", "SRC-130603"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13004",
+      "subject": "BD-CHAR-0010",
+      "kind": "fact",
+      "text": "武道馆公演前，若麦看重假面背后成员既有的知名度，尤其是 sumimi 的三角初华，并主张露脸。",
+      "event": "BD-EVT-13001",
+      "revealed_in": "BD-UNIT-0004",
+      "relation": { "type": "看重知名度", "target": "BD-CHAR-0008" },
+      "sources": ["SRC-130604"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13005",
+      "subject": "BD-CHAR-0010",
+      "kind": "fact",
+      "text": "若麦看到初华写下的歌词后转发给其他团员，并带初华去丰川宅见祥子。",
+      "event": "BD-EVT-0247",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "转发歌词并偕行", "target": "BD-CHAR-0008" },
+      "sources": ["SRC-130605"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13006",
+      "subject": "BD-CHAR-0010",
+      "kind": "interpretation",
+      "text": "若麦将初华私密的请求当作推进复团的工作素材，并在逼问祥子后带她离开，体现两人「情感诉求与务实推进」之间的合作张力。",
+      "event": "BD-EVT-0247",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "推进协作", "target": "BD-CHAR-0008" },
+      "sources": ["SRC-130605", "SRC-130606"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13007",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "乐奈试弹《春日影》并展示效果器时，爱音本能地抱紧了自己的吉他。",
+      "event": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "relation": { "type": "因实力差不安", "target": "BD-CHAR-0004" },
+      "sources": ["SRC-130607"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13008",
+      "subject": "BD-CHAR-0004",
+      "kind": "interpretation",
+      "text": "从最初让爱音因吉他站位而紧张，到将印有 SPACE 的拨片交给爱音，两人的关系转向对共同容身之处的信任。",
+      "event": "BD-EVT-0141",
+      "revealed_in": "BD-UNIT-0108",
+      "relation": { "type": "交付拨片示信", "target": "BD-CHAR-0003" },
+      "sources": ["SRC-130607", "SRC-130608"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13009",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "筹备首演期间，乐奈虽然演奏熟练，却经常下一次排练就不见人影，让统筹进度的立希难以安排。",
+      "event": "BD-EVT-1006",
+      "revealed_in": "BD-UNIT-0104",
+      "relation": { "type": "因缺席焦躁", "target": "BD-CHAR-0004" },
+      "sources": ["SRC-130609"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13010",
+      "subject": "BD-CHAR-0004",
+      "kind": "interpretation",
+      "text": "乐奈不按排程表配合，却在灯独自朗诵时主动把立希拉了回来，体现两人以当下演奏而非规矩为纽带的默契。",
+      "event": "BD-EVT-0135",
+      "revealed_in": "BD-UNIT-0107",
+      "relation": { "type": "以演奏召回", "target": "BD-CHAR-0006" },
+      "sources": ["SRC-130609", "SRC-130610"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13011",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "为了争取复团，海铃把 Mortis 带到自己住处，让她练习模仿睦的持琴与移动动作。",
+      "event": "BD-EVT-1021",
+      "revealed_in": "BD-UNIT-0116",
+      "relation": { "type": "指导模仿持琴", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130611"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13012",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "RiNG 争执拆穿模仿后，海铃进入睦的房间，在随后几天继续探望照看。",
+      "event": "BD-EVT-1024",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "转入日常探望", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130612"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13013",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "初华缺席排练时，由海铃把此事告诉了祥子。",
+      "event": "BD-EVT-1026",
+      "revealed_in": "BD-UNIT-0119",
+      "relation": { "type": "通报缺席", "target": "BD-CHAR-0008" },
+      "sources": ["SRC-130613"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13014",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "从在校园谈复团、向祥子汇报缺席，到初音返校时插话打趣，海铃与初华恢复了花咲川同班间的松弛距离。",
+      "event": "BD-EVT-1028",
+      "revealed_in": "BD-UNIT-0120",
+      "relation": { "type": "校园闲谈接回", "target": "BD-CHAR-0008" },
+      "sources": ["SRC-130613", "SRC-130614"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13015",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "CRYCHIC 旧五人合奏后，海铃追上准备离开的祥子和睦，首次提出复队可能。",
+      "event": "BD-EVT-0235",
+      "revealed_in": "BD-UNIT-0002",
+      "relation": { "type": "追问复队可能", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130615"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13016",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "祥子从此前只顾排程与独自承担，到第 12 话在队内表明愿意承担演出与运营，与海铃的合作开始具备明确分工。",
+      "event": "BD-EVT-0261",
+      "revealed_in": "BD-UNIT-0120",
+      "relation": { "type": "承担运营重启合作", "target": "BD-CHAR-0009" },
+      "sources": ["SRC-130615", "SRC-130616"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13017",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "天文馆外楼梯边，初华脑中闪过把睦推下去的念头，随即被自己吓到并匆匆离开；现实里睦仍站在原处。",
+      "event": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "闪过推人冲动", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130617"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13018",
+      "subject": "BD-CHAR-0008",
+      "kind": "interpretation",
+      "text": "围绕「祥子需要哪个乐队」，两人从早期托付照顾转为立场对立，初华的嫉意与失控感在这里达到顶点。",
+      "event": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "因祥子归属对立", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130617", "SRC-130633"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13019",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "尽管两人各自对演出有需要，海铃与若麦谈到实际能否再合作时仍没有说拢。",
+      "event": "BD-EVT-13002",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "复团协商未拢", "target": "BD-CHAR-0010" },
+      "sources": ["SRC-130618"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13020",
+      "subject": "BD-CHAR-0009",
+      "kind": "interpretation",
+      "text": "海铃与若麦虽在第 8—9 话未能谈拢正式复团条件，但各自出于自身焦虑的行动（探望与转词）仍间接促成了复演。",
+      "event": "BD-EVT-13002",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "考察对方", "target": "BD-CHAR-0010" },
+      "sources": ["SRC-130618", "SRC-130605", "SRC-130612"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13021",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "当面拒绝灯与爱音后，祥子的笔记上仍贴着并保存着灯留的一张张便签。",
+      "event": "BD-EVT-0224",
+      "revealed_in": "BD-UNIT-0115",
+      "relation": { "type": "暗中保存便签", "target": "BD-CHAR-0002" },
+      "sources": ["SRC-130619"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13022",
+      "subject": "BD-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从 MyGO 季拒收本子、Ave 第 6 话暗存便签，到第 12 话写信道歉并致谢，祥子与灯跨越两季完成了从单向追问到各自前行的回应。",
+      "event": "BD-EVT-0261",
+      "revealed_in": "BD-UNIT-0120",
+      "relation": { "type": "回信跨季回应", "target": "BD-CHAR-0002" },
+      "sources": ["SRC-130619", "SRC-130620"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13023",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "爽世按地址找到清告公寓，并从相关报道查到丰川方面受骗的巨额损失，拼出祥子退出 CRYCHIC 的原因。",
+      "event": "BD-EVT-0229",
+      "revealed_in": "BD-UNIT-0115",
+      "relation": { "type": "查明退团隐情", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130621"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13024",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "知晓家情改变了爽世责问的内容，但她仍把祥子拉去若叶家见睦，没有用隐情豁免对方应付的责任。",
+      "event": "BD-EVT-0231",
+      "revealed_in": "BD-UNIT-0002",
+      "relation": { "type": "知情仍坚持问责", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130621", "SRC-130622"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13025",
+      "subject": "BD-CHAR-0005",
+      "kind": "fact",
+      "text": "听说睦长期缺课且失联传闻后，爽世主动前往若叶家探望。",
+      "event": "BD-EVT-0223",
+      "revealed_in": "BD-UNIT-0114",
+      "relation": { "type": "主动上门探望", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130623"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13026",
+      "subject": "BD-CHAR-0005",
+      "kind": "interpretation",
+      "text": "从 MyGO 季借睦传话、退回黄瓜，到 Ave 季上门探望并在 RiNG 争执中先带对方离开，爽世与睦摆脱了以祥子为中介的旧关系。",
+      "event": "BD-EVT-0246",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "直接护持", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130623", "SRC-130624"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13027",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "立希在 Ave 第 6 话当面问海铃解散之后有没有关心过睦。",
+      "event": "BD-EVT-0225",
+      "revealed_in": "BD-UNIT-0115",
+      "relation": { "type": "质问队友自觉", "target": "BD-CHAR-0009" },
+      "sources": ["SRC-130625"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13028",
+      "subject": "BD-CHAR-0006",
+      "kind": "interpretation",
+      "text": "立希与海铃从 MyGO 季「可靠的临时支援贝斯」，在 Ave 季转为立希直接逼问并拉海铃参与照看睦，迫使其直面队友关系。",
+      "event": "BD-EVT-0246",
+      "revealed_in": "BD-UNIT-0118",
+      "relation": { "type": "推动直面队友", "target": "BD-CHAR-0009" },
+      "sources": ["SRC-130625", "SRC-130626"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13029",
+      "subject": "BD-CHAR-0006",
+      "kind": "fact",
+      "text": "立希替灯的新词作曲时，在屋里暗自拿成果和记忆中的祥子比较。",
+      "event": "BD-EVT-0117",
+      "revealed_in": "BD-UNIT-0104",
+      "relation": { "type": "私下才能对照", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130627"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13030",
+      "subject": "BD-CHAR-0006",
+      "kind": "interpretation",
+      "text": "从 MyGO 季把怒气对准祥子又在作曲时暗自对照，到 Ave 第 7 话听见祥子替睦补出原意并完成告别合奏，立希对旧团的怨结得以松动。",
+      "event": "BD-EVT-0233",
+      "revealed_in": "BD-UNIT-0002",
+      "relation": { "type": "听取解释并告别", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130627", "SRC-130628"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13031",
+      "subject": "BD-CHAR-0003",
+      "kind": "fact",
+      "text": "灯摔倒后，爱音追到车边拦住准备开走的丰川家轿车，随后和灯一同去了宅邸。",
+      "event": "BD-EVT-0221",
+      "revealed_in": "BD-UNIT-0114",
+      "relation": { "type": "拦车同行", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130629"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13032",
+      "subject": "BD-CHAR-0003",
+      "kind": "interpretation",
+      "text": "从羽丘音乐室误打误撞邀人被婉拒，到拦车陪同、向初华区分旧团合奏与祥子重组提议，爱音成长为两团间的实务沟通者。",
+      "event": "BD-EVT-0242",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "跨团转述厘清", "target": "BD-CHAR-0001" },
+      "sources": ["SRC-130629", "SRC-130630"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13033",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "睦告诉灯和立希，爽世在 CRYCHIC 的事破灭之后状态很差。",
+      "event": "BD-EVT-13003",
+      "revealed_in": "BD-UNIT-0107",
+      "relation": { "type": "告知爽世近况", "target": "BD-CHAR-0002" },
+      "sources": ["SRC-130631"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13034",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "睦想请灯支持 CRYCHIC，于是和灯一起去了天文馆。",
+      "event": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "邀往天文馆", "target": "BD-CHAR-0002" },
+      "sources": ["SRC-130632"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13035",
+      "subject": "BD-CHAR-0002",
+      "kind": "interpretation",
+      "text": "灯与睦同享 CRYCHIC 过往，但面对睦的重组请求时，灯拿出的新词已属于当下所在的 MyGO!!!!!。",
+      "event": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "以新词回应诉求", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130631", "SRC-130632", "SRC-130633"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13036",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "与 Mortis 互报姓名后，乐奈没有推开她，而是和她一起出去走并在 RiNG 吃抹茶芭菲。",
+      "event": "BD-EVT-1019",
+      "revealed_in": "BD-UNIT-0115",
+      "relation": { "type": "同行吃芭菲", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130634"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13037",
+      "subject": "BD-CHAR-0004",
+      "kind": "fact",
+      "text": "在 RiNG 谈论重组时，Mortis 用睦的语气和举止劝祥子答应，乐奈看出了破绽。",
+      "event": "BD-EVT-0245",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "察觉模仿破绽", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130635"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-13038",
+      "subject": "BD-CHAR-0004",
+      "kind": "interpretation",
+      "text": "乐奈不靠旧团人情判断眼前的人，而是凭直观感知先后辨认出“有两个人”与模仿破绽，成为少数直面 Mortis 的角色。",
+      "event": "BD-EVT-0245",
+      "revealed_in": "BD-UNIT-0117",
+      "relation": { "type": "直观辨认差异", "target": "BD-CHAR-0007" },
+      "sources": ["SRC-130634", "SRC-130635"],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-13001",
+      "at": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130601"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-13001",
+      "at": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130601"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-13002",
+      "at": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130602"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-13004",
+      "at": "BD-EVT-13001",
+      "revealed_in": "BD-UNIT-0004",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130604"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-13005",
+      "at": "BD-EVT-0247",
+      "revealed_in": "BD-UNIT-0118",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130605"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-13005",
+      "at": "BD-EVT-0247",
+      "revealed_in": "BD-UNIT-0118",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130605"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-13007",
+      "at": "BD-EVT-0113",
+      "revealed_in": "BD-UNIT-0103",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130607"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-13009",
+      "at": "BD-EVT-1006",
+      "revealed_in": "BD-UNIT-0104",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130609"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13011",
+      "at": "BD-EVT-1021",
+      "revealed_in": "BD-UNIT-0116",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130611"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-13011",
+      "at": "BD-EVT-1021",
+      "revealed_in": "BD-UNIT-0116",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130611"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13012",
+      "at": "BD-EVT-1024",
+      "revealed_in": "BD-UNIT-0118",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130612"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13013",
+      "at": "BD-EVT-1026",
+      "revealed_in": "BD-UNIT-0119",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130613"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-13013",
+      "at": "BD-EVT-1026",
+      "revealed_in": "BD-UNIT-0119",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130613"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13015",
+      "at": "BD-EVT-0235",
+      "revealed_in": "BD-UNIT-0002",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130615"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-13015",
+      "at": "BD-EVT-0235",
+      "revealed_in": "BD-UNIT-0002",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130615"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-13017",
+      "at": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130617"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13019",
+      "at": "BD-EVT-13002",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130618"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0010",
+      "claim": "BD-CLAIM-13019",
+      "at": "BD-EVT-13002",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130618"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-13021",
+      "at": "BD-EVT-0224",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130619"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-13023",
+      "at": "BD-EVT-0229",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130621"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-13025",
+      "at": "BD-EVT-0223",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130623"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-13027",
+      "at": "BD-EVT-0225",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130625"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-13027",
+      "at": "BD-EVT-0225",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130625"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-13029",
+      "at": "BD-EVT-0117",
+      "revealed_in": "BD-UNIT-0104",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130627"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0003",
+      "claim": "BD-CLAIM-13031",
+      "at": "BD-EVT-0221",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130629"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-13031",
+      "at": "BD-EVT-0221",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130629"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-13033",
+      "at": "BD-EVT-13003",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "stated",
+      "sources": ["SRC-130631"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-13033",
+      "at": "BD-EVT-13003",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130631"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0006",
+      "claim": "BD-CLAIM-13033",
+      "at": "BD-EVT-13003",
+      "revealed_in": "BD-UNIT-0107",
+      "state": "knows",
+      "via": "heard",
+      "sources": ["SRC-130631"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-13034",
+      "at": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130632"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0002",
+      "claim": "BD-CLAIM-13034",
+      "at": "BD-EVT-0244",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130632"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-13036",
+      "at": "BD-EVT-1019",
+      "revealed_in": "BD-UNIT-0115",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130634"],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0004",
+      "claim": "BD-CLAIM-13037",
+      "at": "BD-EVT-0245",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": ["SRC-130635"],
+      "review": "text_checked"
+    }
+  ]
+}

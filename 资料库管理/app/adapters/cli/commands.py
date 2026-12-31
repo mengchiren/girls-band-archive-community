@@ -45,7 +45,7 @@ def writing_result(data,result):
     names={e["id"]:e["name"] for e in data["entities"]}
     captions={x["id"]:x["title"] for x in shortcuts(data).values()}
     kind={"fact":"剧情陈述","interpretation":"解读","hypothesis":"假设"}
-    via={"seen":"目击","heard":"听见","told":"转述","":"读者可见"}
+    via={"seen":"目击","heard":"听见","told":"转述","stated":"本人明说","":"读者可见"}
     lines=[f'# {names[result["person"]]} · 截至 {captions[result["unit"]]}',
            "只列有知情依据的事实。" if result["mode"]=="perspective" else "读者可见的内容不能自动视为人物所知。",
            "未列出不表示一定不知情。原文页面含完整章节，可能剧透。"]

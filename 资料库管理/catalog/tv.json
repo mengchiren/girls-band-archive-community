@@ -3141,7 +3141,8 @@
       "review": "text_checked",
       "after": [
         "BD-EVT-0105",
-        "BD-EVT-0106"
+        "BD-EVT-0106",
+        "BD-EVT-11001"
       ]
     },
     {
@@ -3177,12 +3178,12 @@
     },
     {
       "id": "BD-EVT-0113",
-      "name": "乐奈在练习室试琴后提出入队",
+      "name": "乐奈试弹《春日影》片段后提出入队",
       "unit": "BD-UNIT-0103",
       "participants": [
         {
           "person": "BD-CHAR-0004",
-          "role": "present"
+          "role": "performer"
         },
         {
           "person": "BD-CHAR-0002",
@@ -3198,12 +3199,17 @@
         }
       ],
       "sources": [
-        "SRC-000136"
+        "SRC-000136",
+        "SRC-000137"
       ],
       "review": "text_checked",
       "after": [
         "BD-EVT-0112"
-      ]
+      ],
+      "songs": [
+        "BD-SONG-0001"
+      ],
+      "place": "BD-PLACE-0001"
     },
     {
       "id": "BD-EVT-0114",
@@ -4255,7 +4261,8 @@
       ],
       "review": "text_checked",
       "after": [
-        "BD-EVT-0150"
+        "BD-EVT-0150",
+        "BD-EVT-11003"
       ]
     },
     {
@@ -4499,7 +4506,8 @@
       ],
       "review": "text_checked",
       "after": [
-        "BD-EVT-0206"
+        "BD-EVT-0206",
+        "BD-EVT-11006"
       ],
       "place": "BD-PLACE-0002"
     },
@@ -5038,9 +5046,13 @@
       ],
       "review": "text_checked",
       "after": [
-        "BD-EVT-0223"
+        "BD-EVT-0223",
+        "BD-EVT-1019"
       ],
-      "place": "BD-PLACE-0001"
+      "place": "BD-PLACE-0001",
+      "songs": [
+        "BD-SONG-0005"
+      ]
     },
     {
       "id": "BD-EVT-0227",

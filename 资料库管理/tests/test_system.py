@@ -306,6 +306,8 @@ class QueryTests(unittest.TestCase):
         self.assertNotIn("BTR-EVT-0043",early["scene_ids"])
 
     def test_expanded_writing_examples(self):
+        evidence={s["id"]:s for s in self.lib["sources"]}
+        external_links={s["link"] for s in evidence.values() if s.get("visible_from") and s.get("locator")}
         for person, unit, at, mode, included, excluded in P7_CONTEXT_CASES:
             with self.subTest(person=person,unit=unit,at=at,mode=mode):
                 result=context(self.lib,person,unit,at=at,mode=mode)
@@ -313,8 +315,12 @@ class QueryTests(unittest.TestCase):
                 self.assertTrue(included <= ids, included - ids)
                 self.assertFalse(excluded & ids)
                 for item in result["items"]:
-                    self.assertTrue(all(s["kind"]=="internal" for s in item["sources"]))
-                    self.assertTrue(all(url.startswith("#/doc/") for url in item["knowledge_links"]))
+                    for src in item["sources"]:
+                        if src["kind"]!="internal":
+                            self.assertTrue(evidence[src["id"]].get("visible_from"))
+                            self.assertTrue(evidence[src["id"]].get("locator"))
+                    self.assertTrue(all(url.startswith("#/doc/") or url in external_links
+                                        for url in item["knowledge_links"]))
         for mode in ("perspective","reader"):
             with self.assertRaisesRegex(ValueError,"故事时点"):
                 context(self.lib,"汐见萤","notes-family/20",at="BD-EVT-5103",mode=mode)
@@ -352,14 +358,19 @@ class QueryTests(unittest.TestCase):
             self.assert_all_cutoffs(d,sequence,world,people,exercised)
 
     def assert_all_cutoffs(self,d,sequence,world,people,exercised):
-        evidence={s["id"]:s.get("section_link",s["link"]) for s in d["sources"]}
+        evidence={s["id"]:s for s in d["sources"]}
         checked=0
         for i,unit in enumerate(sequence):
             if unit["work"] not in exercised:
                 continue
             visible={u["id"] for u in sequence[:i+1]}
-            allowed_sections={evidence[u["source"]] for u in sequence[:i+1]}
-            links={s["link"] for s in d["sources"] if evidence[s["id"]] in allowed_sections}
+            allowed_sections={evidence[u["source"]]["section_link"] for u in sequence[:i+1]
+                              if evidence[u["source"]]["kind"]=="internal"}
+            allowed_sources={s["id"] for s in d["sources"] if (
+                s.get("section_link") in allowed_sections if s["kind"]=="internal"
+                else s.get("visible_from") in visible and bool(s.get("locator"))
+            )}
+            links={evidence[s]["link"] for s in allowed_sources}
             for n in people:
                 who=f"{world}-CHAR-{n:04}"
                 entitled={k["claim"] for k in d["knowledge"] if k["person"]==who
@@ -371,7 +382,9 @@ class QueryTests(unittest.TestCase):
                         self.assertIn(item["unit"],visible)
                         self.assertIn(item["link"],links)
                         self.assertTrue(set(item["knowledge_links"])<=links)
-                        self.assertTrue({s["link"] for s in item["sources"]}<=links)
+                        self.assertTrue({s["id"] for s in item["sources"]}<=allowed_sources)
+                        if any(s["kind"]=="internal" for s in item["sources"]):
+                            self.assertEqual(item["sources"][0]["kind"],"internal")
                         if mode=="perspective":
                             self.assertIn(item["id"],entitled)
                         if world=="BD" and checked<22:

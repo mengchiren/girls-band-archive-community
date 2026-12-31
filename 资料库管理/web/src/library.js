@@ -10,8 +10,19 @@ export const labels = {
   tv:'电视动画', film:'电影', ova:'OVA', short:'短篇', game:'游戏', manga:'漫画', novel:'小说', real:'现实企划',
   performer:'演奏者', audience:'观众', present:'在场', caller:'拨打电话', receiver:'接听电话',
   fact:'剧情事实', interpretation:'解读', hypothesis:'假设', pending:'待核实', disputed:'有分歧', primary_checked:'已核对一手资料', text_checked:'已对照文字',
-  seen:'目击', heard:'听见', told:'转述', inferred:'推断', unknown:'未证实', unaware:'尚不知情', knows:'已知', believes:'相信',
-  open:'待处理', deferred:'暂缓', resolved:'已解决', calls:'致电', internal:'库内文字', original:'原作', official:'官方', interview:'访谈', secondary:'二手整理', recollection:'观众回忆'
+  seen:'目击', heard:'听见', told:'转述', stated:'本人明说', inferred:'推断', unknown:'未证实', unaware:'尚不知情', knows:'已知', believes:'相信',
+  open:'待处理', deferred:'暂缓', resolved:'已解决', internal:'库内文字', original:'原作', official:'官方', interview:'访谈', secondary:'二手整理', recollection:'观众回忆',
+  admires:'崇拜', advocates_for:'为对方争取机会', apologizes_to:'道歉', approves:'批准演出',
+  asks_for_lessons:'请教吉他', auditions:'安排试演', borrows_from:'借钱', calls:'致电',
+  cheers_for:'加油', commits_to:'作出承诺', confides_in:'吐露心事', confirms_identity_to:'向对方确认身份',
+  covers_for:'临场补位', designs_for:'为对方设计', doubts:'存疑', encourages:'鼓励',
+  finds:'帮忙找人', founds_for:'为对方创办场地', funds:'提供购琴资金', gives_nickname:'起昵称',
+  helps:'帮忙', hosts:'接待', invites:'邀请', joins:'加入', junior_of:'是对方的后辈',
+  leads:'带领演奏', leaves:'离开', lyricist_for:'填词', mentors:'指导', older_sister_of:'是对方的姐姐',
+  practices_with:'一起练习', reassures:'安慰', receives_microphone_from:'接过对方的话筒', recognizes:'认出身份',
+  saves_for:'代存收入', speaks_for:'代为转达', styles:'帮忙打扮', submits_for:'代交申请',
+  supports:'支持', tells_about:'说起相关情况', thanks:'道谢', uses_given_name_for:'改称名字',
+  visits:'拜访', wishes_to_support:'希望支持'
 }
 export const label = value => labels[value] || value
 export const btrFolder = '05_孤独摇滚_BTR'

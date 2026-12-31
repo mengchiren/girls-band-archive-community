@@ -220,6 +220,22 @@
       "aliases": [
         "中田先生"
       ]
+    },
+    {
+      "id": "GBC-PLACE-0011",
+      "name": "川崎街头的天桥"
+    },
+    {
+      "id": "GBC-PLACE-0012",
+      "name": "多摩川河边"
+    },
+    {
+      "id": "GBC-PLACE-0013",
+      "name": "仁菜在川崎的住处"
+    },
+    {
+      "id": "GBC-PLACE-0014",
+      "name": "桃香在川崎的合租住处"
     }
   ],
   "documents": [
@@ -423,7 +439,8 @@
       "kind": "official",
       "url": "https://www.universal-music.co.jp/togenashitogeari/news/2024-04-20/",
       "locator": "第3话插曲《声なき魚》发布公告，场地及编制",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1003"
     },
     {
       "id": "SRC-050002",
@@ -437,7 +454,8 @@
       "kind": "official",
       "url": "https://girls-band-cry.com/special/post-10.html",
       "locator": "舞台介绍第5期，TV第7话诹访现场和《名もなき何もかも》",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1007"
     },
     {
       "id": "SRC-050004",
@@ -451,7 +469,8 @@
       "kind": "official",
       "url": "https://www.universal-music.co.jp/togenashitogeari/news/2024-06-29/",
       "locator": "第13话插曲《運命の華》配信公告",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1013"
     },
     {
       "id": "SRC-050006",
@@ -528,7 +547,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n20f682e98f22",
       "locator": "第1话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-0841"
     },
     {
       "id": "SRC-050017",
@@ -542,7 +562,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/na0fec1056096",
       "locator": "第2话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1002"
     },
     {
       "id": "SRC-050019",
@@ -556,7 +577,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n1f5059b8513e",
       "locator": "第3话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1003"
     },
     {
       "id": "SRC-050021",
@@ -570,7 +592,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n02bd47846700",
       "locator": "第4话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1004"
     },
     {
       "id": "SRC-050023",
@@ -584,7 +607,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/ne7a8c17ec78e",
       "locator": "第5话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1005"
     },
     {
       "id": "SRC-050025",
@@ -598,7 +622,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n7ed566a2876e",
       "locator": "第6话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1006"
     },
     {
       "id": "SRC-050027",
@@ -612,7 +637,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/ndbf8dd247569",
       "locator": "第7话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1007"
     },
     {
       "id": "SRC-050029",
@@ -626,7 +652,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/nb943627f0528",
       "locator": "第8话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1008"
     },
     {
       "id": "SRC-050031",
@@ -640,7 +667,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/nf20077a4a122",
       "locator": "第9话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1009"
     },
     {
       "id": "SRC-050033",
@@ -654,7 +682,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/nebc80345a350",
       "locator": "第10话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1010"
     },
     {
       "id": "SRC-050035",
@@ -668,7 +697,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n752f50514e87",
       "locator": "第11话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1011"
     },
     {
       "id": "SRC-050037",
@@ -682,7 +712,8 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/nc02b12eb5353",
       "locator": "第12话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1012"
     },
     {
       "id": "SRC-050039",
@@ -696,14 +727,16 @@
       "kind": "secondary",
       "url": "https://note.com/shuhei_sa/n/n7a1d741bf140",
       "locator": "第13话日文分话回顾与截图，场景小节",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-1013"
     },
     {
       "id": "SRC-050041",
       "kind": "official",
       "url": "https://www.youtube.com/watch?v=0WxrHxnM9Uw",
       "locator": "官方公开 TV 第1话全片发布入口；场景另对照分话回顾",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "GBC-UNIT-0841"
     },
     {
       "id": "SRC-050042",
@@ -1537,6 +1570,62 @@
       "doc": "DOC-021013",
       "anchor": "ep10",
       "cue": "拿到钥匙以后，仁菜跑回去抱住父亲，邀请他来听自己将唱的新歌。父亲答应了。"
+    },
+    {
+      "id": "SRC-091003",
+      "kind": "internal",
+      "doc": "DOC-000461",
+      "heading": "第 1 话",
+      "cue": "并和昨天一起演出的同伴接上伴奏"
+    },
+    {
+      "id": "SRC-091004",
+      "kind": "internal",
+      "doc": "DOC-000547",
+      "anchor": "ep1",
+      "cue": "却得知桃香隔天就要回旭川"
+    },
+    {
+      "id": "SRC-091005",
+      "kind": "internal",
+      "doc": "DOC-000547",
+      "anchor": "ep1",
+      "cue": "桃香终于从街头现身接过吉他"
+    },
+    {
+      "id": "SRC-091006",
+      "kind": "internal",
+      "doc": "DOC-000547",
+      "anchor": "ep3",
+      "cue": "桃香便借麦克风喊话"
+    },
+    {
+      "id": "SRC-091007",
+      "kind": "internal",
+      "doc": "DOC-000549",
+      "anchor": "ep12",
+      "cue": "桃香最后同意应战"
+    },
+    {
+      "id": "SRC-091008",
+      "kind": "internal",
+      "doc": "DOC-000549",
+      "anchor": "ep13",
+      "cue": "桃香也听见她确实进步了"
+    },
+    {
+      "id": "SRC-091024",
+      "kind": "internal",
+      "doc": "DOC-021011",
+      "anchor": "ep1",
+      "cue": "京子和她第 1 话的街头演出搭档加入伴奏"
+    },
+    {
+      "id": "SRC-091025",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep13",
+      "cue": "桃香听出仁菜这段时间练琴有了进步"
     }
   ],
   "units": [
@@ -1663,7 +1752,6 @@
         "SRC-050016"
       ],
       "review": "text_checked",
-      "place": "GBC-PLACE-0001",
       "after": [
         "GBC-EVT-2104"
       ]
@@ -1689,9 +1777,9 @@
       ],
       "review": "text_checked",
       "after": [
-        "GBC-EVT-1101",
         "GBC-EVT-0841"
-      ]
+      ],
+      "place": "GBC-PLACE-0014"
     },
     {
       "id": "GBC-EVT-1104",
@@ -1715,7 +1803,8 @@
       "review": "text_checked",
       "after": [
         "GBC-EVT-1103"
-      ]
+      ],
+      "place": "GBC-PLACE-0011"
     },
     {
       "id": "GBC-EVT-1105",
@@ -1753,10 +1842,6 @@
         {
           "person": "GBC-CHAR-0017",
           "role": "performer"
-        },
-        {
-          "person": "GBC-CHAR-0018",
-          "role": "performer"
         }
       ],
       "sources": [
@@ -1764,7 +1849,8 @@
         "SRC-050050",
         "SRC-050016",
         "SRC-050015",
-        "SRC-050041"
+        "SRC-050041",
+        "SRC-091003"
       ],
       "review": "text_checked",
       "songs": [
@@ -1842,7 +1928,8 @@
       "review": "text_checked",
       "after": [
         "GBC-EVT-1202"
-      ]
+      ],
+      "place": "GBC-PLACE-0012"
     },
     {
       "id": "GBC-EVT-1204",
@@ -1924,7 +2011,8 @@
       "review": "text_checked",
       "after": [
         "GBC-EVT-1205"
-      ]
+      ],
+      "place": "GBC-PLACE-0013"
     },
     {
       "id": "GBC-EVT-1301",
@@ -4454,7 +4542,8 @@
       "review": "text_checked",
       "after": [
         "GBC-EVT-2310"
-      ]
+      ],
+      "place": "GBC-PLACE-0005"
     },
     {
       "id": "GBC-EVT-2311",
@@ -4793,14 +4882,18 @@
       "event": "GBC-EVT-1104",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香追到天桥把手机还给仁菜，也为轻看她独居处境的话道歉。",
+      "text": "桃香追到天桥把手机还给仁菜，并为自己轻率评价仁菜的独居处境道歉。",
       "revealed_in": "GBC-UNIT-0841",
       "sources": [
         "SRC-050047",
         "SRC-050046",
         "SRC-050016"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "还手机并道歉",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1004",
@@ -4821,7 +4914,7 @@
       "event": "GBC-EVT-1106",
       "subject": "GBC-CHAR-0001",
       "kind": "fact",
-      "text": "仁菜带着吉他回到川崎站前借麦呼喊；桃香接过琴，两人合唱《空の箱》。",
+      "text": "仁菜带吉他回到川崎站前借麦克风呼喊，劝桃香继续唱。",
       "revealed_in": "GBC-UNIT-0841",
       "sources": [
         "SRC-050051",
@@ -4830,7 +4923,11 @@
         "SRC-050015",
         "SRC-050041"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "借麦挽留",
+        "target": "GBC-CHAR-0002"
+      }
     },
     {
       "id": "GBC-CLAIM-1006",
@@ -4850,26 +4947,34 @@
       "event": "GBC-EVT-1202",
       "subject": "GBC-CHAR-0001",
       "kind": "fact",
-      "text": "仁菜向桃香谈起旧校欺凌经历与继续升学的打算，桃香先答应不再劝她组团。",
+      "text": "仁菜向桃香讲起旧校的欺凌经历及继续升学的打算。",
       "revealed_in": "GBC-UNIT-1002",
       "sources": [
         "SRC-050054",
         "SRC-050018"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "讲述欺凌经历",
+        "target": "GBC-CHAR-0002"
+      }
     },
     {
       "id": "GBC-CLAIM-1008",
       "event": "GBC-EVT-1203",
       "subject": "GBC-CHAR-0001",
       "kind": "fact",
-      "text": "仁菜提议把站前用过的中指手势换成小指，给两人互相打气。",
+      "text": "在多摩川河边，仁菜提议她和桃香以后用小指手势给彼此打气。",
       "revealed_in": "GBC-UNIT-1002",
       "sources": [
         "SRC-050055",
         "SRC-050018"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "提议小指暗号",
+        "target": "GBC-CHAR-0002"
+      }
     },
     {
       "id": "GBC-CLAIM-1009",
@@ -4933,13 +5038,17 @@
       "event": "GBC-EVT-1206",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香再次邀请仁菜唱歌。",
+      "text": "桃香在仁菜房里再次邀她把这些情绪唱出来。",
       "revealed_in": "GBC-UNIT-1002",
       "sources": [
         "SRC-050058",
         "SRC-050018"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "邀请唱歌",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1014",
@@ -5056,13 +5165,17 @@
       "event": "GBC-EVT-1401",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香向仁菜展示旧钻石星尘的照片，说起四人学生时期组团的事。",
+      "text": "桃香拿出旧钻石星尘的照片给仁菜看，说起四人学生时期组团的事。",
       "revealed_in": "GBC-UNIT-1004",
       "sources": [
         "SRC-050067",
         "SRC-050022"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "展示旧团照片",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1023",
@@ -5532,40 +5645,52 @@
       "event": "GBC-EVT-1805",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香本人带仁菜去看卸任后的钻石星尘。",
+      "text": "桃香带仁菜去看现阵容钻石星尘的演出。",
       "revealed_in": "GBC-UNIT-1008",
       "sources": [
         "SRC-050100",
         "SRC-050030",
         "SRC-050002"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "带去看旧团演出",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1058",
       "event": "GBC-EVT-1806",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香把自己当年改走职业路线的经历与现在想退团的念头讲给仁菜。",
+      "text": "桃香向仁菜说出自己当年走职业路线的经过，以及现在想退团的理由。",
       "revealed_in": "GBC-UNIT-1008",
       "sources": [
         "SRC-050101",
         "SRC-050030"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "解释退团意图",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1059",
       "event": "GBC-EVT-1806",
       "subject": "GBC-CHAR-0001",
       "kind": "fact",
-      "text": "仁菜反对桃香以不愿自己重蹈覆辙为由作决定，要求她面对自己当年写下的音乐。",
+      "text": "仁菜反对桃香以不愿她重蹈覆辙为由做决定，让桃香面对自己当年写下的歌。",
       "revealed_in": "GBC-UNIT-1008",
       "sources": [
         "SRC-050101",
         "SRC-050030"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "反对替自己决定",
+        "target": "GBC-CHAR-0002"
+      }
     },
     {
       "id": "GBC-CLAIM-1060",
@@ -5598,26 +5723,34 @@
       "event": "GBC-EVT-1808",
       "subject": "GBC-CHAR-0001",
       "kind": "fact",
-      "text": "回程车里仁菜向桃香明确表达对桃香的歌的珍爱，把接下来的表达称为告白。",
+      "text": "回程车里，仁菜对桃香说自己珍爱她写的歌，并把接下来的话称作告白。",
       "revealed_in": "GBC-UNIT-1008",
       "sources": [
         "SRC-050103",
         "SRC-050030"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "告白",
+        "target": "GBC-CHAR-0002"
+      }
     },
     {
       "id": "GBC-CLAIM-1063",
       "event": "GBC-EVT-1808",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香听完落泪。",
+      "text": "桃香听完仁菜在回程车里的话后落泪。",
       "revealed_in": "GBC-UNIT-1008",
       "sources": [
         "SRC-050103",
         "SRC-050030"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "听完告白后落泪",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1064",
@@ -5819,13 +5952,17 @@
       "event": "GBC-EVT-2005",
       "subject": "GBC-CHAR-0002",
       "kind": "fact",
-      "text": "桃香指出，仁菜当初最难过的还有父亲未能站到她这一边。",
+      "text": "桃香对仁菜指出，仁菜最难过的还有被欺凌时父亲没站在她这一边。",
       "revealed_in": "GBC-UNIT-1010",
       "sources": [
         "SRC-050116",
         "SRC-050034"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "指出她与父亲的分歧",
+        "target": "GBC-CHAR-0001"
+      }
     },
     {
       "id": "GBC-CLAIM-1079",
@@ -6464,6 +6601,111 @@
         "SRC-050008"
       ],
       "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-9101",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "借宿当晚，桃香告诉仁菜自己打算隔天回旭川、结束音乐生活。",
+      "event": "GBC-EVT-1103",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-050045",
+        "SRC-091004"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "告知离开打算",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-9102",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "桃香回到川崎站前接过仁菜带来的吉他，两人在雨中合唱《空の箱》，京子和搭档伴奏。",
+      "event": "GBC-EVT-1106",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-091024",
+        "SRC-050050",
+        "SRC-091005",
+        "SRC-050051",
+        "SRC-091003"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "接琴合唱",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-9103",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "鲁弗广场开演前，桃香用话筒招呼仍在台外的仁菜上场。",
+      "event": "GBC-EVT-1306",
+      "revealed_in": "GBC-UNIT-1003",
+      "sources": [
+        "SRC-050065",
+        "SRC-091006"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "借麦叫上台",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-9104",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "仁菜在神明神社说出应战的想法后，桃香也同意以这支乐队参加对邦。",
+      "event": "GBC-EVT-2205",
+      "revealed_in": "GBC-UNIT-1012",
+      "sources": [
+        "SRC-050136",
+        "SRC-091007"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "答应一同应战",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-9105",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "在讨论如何应对售票差距时，仁菜当着桃香和另外三位队友弹吉他，桃香听出了她的进步。",
+      "event": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-091025",
+        "SRC-050143",
+        "SRC-091008"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "展示练琴成果",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-9106",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "听完仁菜的话，桃香答应先不再劝她组团。",
+      "event": "GBC-EVT-1202",
+      "revealed_in": "GBC-UNIT-1002",
+      "sources": [
+        "SRC-050054"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "暂缓劝组团",
+        "target": "GBC-CHAR-0001"
+      }
     }
   ],
   "knowledge": [
@@ -6585,22 +6827,6 @@
     },
     {
       "person": "GBC-CHAR-0017",
-      "claim": "GBC-CLAIM-1005",
-      "at": "GBC-EVT-1106",
-      "revealed_in": "GBC-UNIT-0841",
-      "state": "knows",
-      "via": "seen",
-      "sources": [
-        "SRC-050051",
-        "SRC-050050",
-        "SRC-050016",
-        "SRC-050015",
-        "SRC-050041"
-      ],
-      "review": "text_checked"
-    },
-    {
-      "person": "GBC-CHAR-0018",
       "claim": "GBC-CLAIM-1005",
       "at": "GBC-EVT-1106",
       "revealed_in": "GBC-UNIT-0841",
@@ -10594,6 +10820,115 @@
       "sources": [
         "SRC-050160",
         "SRC-050034"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-9101",
+      "at": "GBC-EVT-1103",
+      "revealed_in": "GBC-UNIT-0841",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-050045",
+        "SRC-091004"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-9102",
+      "at": "GBC-EVT-1106",
+      "revealed_in": "GBC-UNIT-0841",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-091024",
+        "SRC-050050",
+        "SRC-091005",
+        "SRC-050051",
+        "SRC-091003"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-9103",
+      "at": "GBC-EVT-1306",
+      "revealed_in": "GBC-UNIT-1003",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-050065",
+        "SRC-091006"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-9104",
+      "at": "GBC-EVT-2205",
+      "revealed_in": "GBC-UNIT-1012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-050136",
+        "SRC-091007"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-9105",
+      "at": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-091025",
+        "SRC-050143",
+        "SRC-091008"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0017",
+      "claim": "GBC-CLAIM-9102",
+      "at": "GBC-EVT-1106",
+      "revealed_in": "GBC-UNIT-0841",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-091024",
+        "SRC-050050",
+        "SRC-091005",
+        "SRC-050051",
+        "SRC-091003"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-9106",
+      "at": "GBC-EVT-1202",
+      "revealed_in": "GBC-UNIT-1002",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-050054"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-9106",
+      "at": "GBC-EVT-1202",
+      "revealed_in": "GBC-UNIT-1002",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-050054"
       ],
       "review": "text_checked"
     }

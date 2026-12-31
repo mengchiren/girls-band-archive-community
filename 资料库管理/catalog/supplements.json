@@ -441,47 +441,58 @@
     {
       "id": "KON-EVT-0831",
       "unit": "KON-UNIT-0831",
-      "name": "三人为唯合奏",
+      "name": "轻音部三人给唯器乐合奏《翼をください》",
       "participants": [
         {
           "person": "KON-CHAR-0001",
-          "role": "present"
+          "role": "audience"
         },
         {
           "person": "KON-CHAR-0002",
-          "role": "present"
+          "role": "performer"
         },
         {
           "person": "KON-CHAR-0003",
-          "role": "present"
+          "role": "performer"
         },
         {
           "person": "KON-CHAR-0004",
-          "role": "present"
+          "role": "performer"
         }
       ],
       "review": "text_checked",
       "sources": [
         "SRC-010831"
+      ],
+      "place": "KON-PLACE-0001",
+      "songs": [
+        "KON-SONG-0001"
       ]
     },
     {
       "id": "GBC-EVT-0841",
       "unit": "GBC-UNIT-0841",
-      "name": "仁菜在川崎站前听到《空の箱》",
+      "name": "川崎站前桃香独自弹唱《空の箱》，仁菜听见",
       "participants": [
         {
           "person": "GBC-CHAR-0001",
-          "role": "present"
+          "role": "audience"
         },
         {
           "person": "GBC-CHAR-0002",
-          "role": "present"
+          "role": "performer"
         }
       ],
       "review": "text_checked",
       "sources": [
         "SRC-010841"
+      ],
+      "songs": [
+        "GBC-SONG-0001"
+      ],
+      "place": "GBC-PLACE-0001",
+      "after": [
+        "GBC-EVT-1101"
       ]
     }
   ],

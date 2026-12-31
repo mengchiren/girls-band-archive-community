@@ -1,0 +1,842 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-140201",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-1",
+      "locator": "#1 Sub rosa. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0004"
+    },
+    {
+      "id": "SRC-140202",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-2",
+      "locator": "#2 Exitus acta probat. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0111"
+    },
+    {
+      "id": "SRC-140203",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-3",
+      "locator": "#3 Quid faciam? あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0112"
+    },
+    {
+      "id": "SRC-140204",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-4",
+      "locator": "#4 Acta est fabula. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0113"
+    },
+    {
+      "id": "SRC-140205",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-5",
+      "locator": "#5 Facta fugis, facienda petis. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0114"
+    },
+    {
+      "id": "SRC-140206",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-6",
+      "locator": "#6 Animum reges. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0115"
+    },
+    {
+      "id": "SRC-140207",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-7",
+      "locator": "#7 Post nubila Phoebus. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0002"
+    },
+    {
+      "id": "SRC-140208",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-8",
+      "locator": "#8 Belua multorum es capitums. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0116"
+    },
+    {
+      "id": "SRC-140209",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-9",
+      "locator": "#9 Ne vivam si abis. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0117"
+    },
+    {
+      "id": "SRC-140210",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-10",
+      "locator": "#10 Odi et amo. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0118"
+    },
+    {
+      "id": "SRC-140211",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-11",
+      "locator": "#11 Te ustus amem. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0119"
+    },
+    {
+      "id": "SRC-140212",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-12",
+      "locator": "#12 Fluctuat nec mergitur. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0120"
+    },
+    {
+      "id": "SRC-140213",
+      "kind": "official",
+      "url": "https://anime.bang-dream.com/avemujica/story/#episode-13",
+      "locator": "#13 Per aspera ad astra. あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "BD-UNIT-0121"
+    },
+    {
+      "id": "SRC-140221",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep1",
+      "cue": "画面上的熟悉来电，也使这件事显得早已发生过"
+    },
+    {
+      "id": "SRC-140222",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep2",
+      "cue": "睦却看见自己平时坐的椅子，座面早磨破了"
+    },
+    {
+      "id": "SRC-140223",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep3",
+      "cue": "仙台的公演没有重演睦坐倒"
+    },
+    {
+      "id": "SRC-140224",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "镜头从隔开车里几人的窗框取景"
+    },
+    {
+      "id": "SRC-140225",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "海铃这时仍要在自己的学校生活与演出之间来回赶，也有找立希抄笔记的片段"
+    },
+    {
+      "id": "SRC-140226",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "祥子坚持团里需要真实的演奏，也想见到原来的睦"
+    },
+    {
+      "id": "SRC-140227",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep4",
+      "cue": "福冈站成了巡演的中断点，乐队对外宣布解散"
+    },
+    {
+      "id": "SRC-140228",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "先回到清告住的地方，重新去做呼叫中心的工作"
+    },
+    {
+      "id": "SRC-140229",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "里面的 Mortis 把芭蕾舞鞋当作电话，用它自言自语"
+    },
+    {
+      "id": "SRC-140230",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "祥子看见后落泪，又把纸揉成团"
+    },
+    {
+      "id": "SRC-140231",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep5",
+      "cue": "仍会想起在镜头前迅速抓住观众注意力的 Mortis"
+    },
+    {
+      "id": "SRC-140232",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep6",
+      "cue": "祥子看到视频时，右手抱住自己的左臂"
+    },
+    {
+      "id": "SRC-140233",
+      "kind": "internal",
+      "doc": "DOC-000005",
+      "anchor": "ep7",
+      "cue": "这次她坐在琴前参与到底"
+    },
+    {
+      "id": "SRC-140234",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep8",
+      "cue": "海铃这边在被立希点破之后先去买了一堆东西"
+    },
+    {
+      "id": "SRC-140235",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep9",
+      "cue": "她从待处理的舞台服装里取走了祥子的那套"
+    },
+    {
+      "id": "SRC-140236",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep10",
+      "cue": "在祥子曾借住过的阁楼，抱着她用过的枕头写起词"
+    },
+    {
+      "id": "SRC-140237",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep11",
+      "cue": "清告曾为她向定治进言，要求承认她的存在"
+    },
+    {
+      "id": "SRC-140238",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep12",
+      "cue": "之后乘夜巴返回"
+    },
+    {
+      "id": "SRC-140239",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep13",
+      "cue": "演《顔》时睦向镜头眨眼"
+    },
+    {
+      "id": "SRC-140240",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep13",
+      "cue": "Doloris 的表情和动作里也有一瞬故意露出的不耐"
+    },
+    {
+      "id": "SRC-140241",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep13",
+      "cue": "这个镜头本身不足以确定两者从此怎样分配身体的主导权"
+    },
+    {
+      "id": "SRC-140242",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep13",
+      "cue": "季节也在这一段并行里过去了"
+    },
+    {
+      "id": "SRC-140243",
+      "kind": "internal",
+      "doc": "DOC-000009",
+      "anchor": "ep13",
+      "cue": "两边的观众都起身鼓掌。灯与 MyGO!!!!! 的其余四人牵起手，一同向观众道谢。"
+    }
+  ],
+  "events": [
+    {
+      "id": "BD-EVT-14101",
+      "name": "宣传期车内，其余成员因 Mortis 健谈而放松，祥子隔窗框沉默",
+      "unit": "BD-UNIT-0113",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-140204",
+        "SRC-140224"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14102",
+      "name": "巡演期间，海铃向立希借抄学校笔记",
+      "unit": "BD-UNIT-0113",
+      "participants": [
+        {
+          "person": "BD-CHAR-0009",
+          "role": "present"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-140225"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14103",
+      "name": "解散后，若麦回到网络工作仍想起 Mortis 的关注度",
+      "unit": "BD-UNIT-0114",
+      "participants": [
+        {
+          "person": "BD-CHAR-0010",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-140205",
+        "SRC-140231"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-EVT-14104",
+      "name": "终话两场演出谢幕收束，季节在并行里过去",
+      "unit": "BD-UNIT-0121",
+      "participants": [
+        {
+          "person": "BD-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0004",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0005",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0006",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0007",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0008",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0009",
+          "role": "performer"
+        },
+        {
+          "person": "BD-CHAR-0010",
+          "role": "performer"
+        }
+      ],
+      "bands": [
+        "BD-BAND-0002",
+        "BD-BAND-0003"
+      ],
+      "sources": [
+        "SRC-140242",
+        "SRC-140243"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-14101",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "武道馆公演前，警方致电祥子通知领回醉酒清告，手机屏显显示该类来电此前已反复发生。",
+      "event": "BD-EVT-0203",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": [
+        "SRC-140221",
+        "SRC-140201"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14102",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "若叶家地下练习室被提议共用时，睦看见自己平日坐的椅子座面已经磨破。",
+      "event": "BD-EVT-0265",
+      "revealed_in": "BD-UNIT-0111",
+      "sources": [
+        "SRC-140222",
+        "SRC-140202"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14103",
+      "subject": "BD-BAND-0003",
+      "kind": "fact",
+      "text": "仙台公演未重演睦坐倒一幕，部分观众因此感到少看了一段想看的表演。",
+      "event": "BD-EVT-0266",
+      "revealed_in": "BD-UNIT-0112",
+      "sources": [
+        "SRC-140223",
+        "SRC-140203"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14104",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "宣传期车内取景将聚在一起热闹的其他成员与一旁沉默的祥子隔在窗框两侧。",
+      "event": "BD-EVT-14101",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": [
+        "SRC-140224",
+        "SRC-140204"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14105",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "全国巡演宣传期间，海铃仍在学校与演出之间往返，并曾向立希借抄笔记。",
+      "event": "BD-EVT-14102",
+      "revealed_in": "BD-UNIT-0113",
+      "relation": {
+        "type": "借抄笔记",
+        "target": "BD-CHAR-0006"
+      },
+      "sources": [
+        "SRC-140225"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14106",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "在福冈站讨论是否继续巡演时，祥子拒绝以演技敷衍，坚持乐队需要真实演奏并想见到原来的睦。",
+      "event": "BD-EVT-0215",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": [
+        "SRC-140226"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14107",
+      "subject": "BD-BAND-0003",
+      "kind": "interpretation",
+      "text": "第 4 话官网简介仅停留在话题度回升与祥子态度留白，未写明福冈站因 Mortis 不会弹吉他而解散的转折。",
+      "event": "BD-EVT-0215",
+      "revealed_in": "BD-UNIT-0113",
+      "sources": [
+        "SRC-140204",
+        "SRC-140227"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14108",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "解散后祥子先搬回清告住处并重新从事呼叫中心工作，而非直接返回丰川本家。",
+      "event": "BD-EVT-0219",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-140228",
+        "SRC-140205"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14109",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "爽世来到若叶家时，Mortis 在散落破损玩偶的房间里把芭蕾舞鞋当作电话自言自语。",
+      "event": "BD-EVT-0223",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-140229"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14110",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "祥子在储物柜看到灯询问她是否幸福的便签后落泪，随即把纸揉成团并留下让灯别再继续的意思。",
+      "event": "BD-EVT-0221",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-140230"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14111",
+      "subject": "BD-CHAR-0010",
+      "kind": "interpretation",
+      "text": "若麦回到网络工作后仍反复想起 Mortis 在镜头前的吸睛表现，说明她的焦虑已不只是对播放数据的计算。",
+      "event": "BD-EVT-14103",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-140231",
+        "SRC-140205"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14112",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "看到 RiNG 门外睦与 Mortis 争抢的视频时，祥子右手抱住左臂并认为是自己导致睦变成这样。",
+      "event": "BD-EVT-0228",
+      "revealed_in": "BD-UNIT-0115",
+      "sources": [
+        "SRC-140232",
+        "SRC-140206"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14113",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "RiNG 的 CRYCHIC 重奏中，祥子坐在琴前将《春日影》完整弹完，未再中途离场。",
+      "event": "BD-EVT-0003",
+      "revealed_in": "BD-UNIT-0002",
+      "sources": [
+        "SRC-140233",
+        "SRC-140207"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14114",
+      "subject": "BD-CHAR-0009",
+      "kind": "fact",
+      "text": "海铃被立希点破成员缺乏信任后，先去买了一堆东西，随后约见若麦并说起自己第一支乐队。",
+      "event": "BD-EVT-0238",
+      "revealed_in": "BD-UNIT-0116",
+      "sources": [
+        "SRC-140234",
+        "SRC-140208"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14115",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "重启请求被事务所拒绝后，初华从待处理的舞台服装中取走了祥子的 Oblivionis 演出服。",
+      "event": "BD-EVT-0243",
+      "revealed_in": "BD-UNIT-0117",
+      "sources": [
+        "SRC-140235",
+        "SRC-140209"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14116",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "初华在祥子曾借住过的阁楼里抱着她用过的枕头写词。",
+      "event": "BD-EVT-0247",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": [
+        "SRC-140236",
+        "SRC-140210"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14117",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "初音在独白中称，清告曾为她向定治进言要求承认其存在，但遭定治喝止。",
+      "event": "BD-EVT-0255",
+      "revealed_in": "BD-UNIT-0119",
+      "sources": [
+        "SRC-140237",
+        "SRC-140211"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14118",
+      "subject": "BD-CHAR-0001",
+      "kind": "fact",
+      "text": "祥子与初音重访当年观星地后，先搭渡轮离岛，再乘夜巴返回东京。",
+      "event": "BD-EVT-0259",
+      "revealed_in": "BD-UNIT-0120",
+      "sources": [
+        "SRC-140238",
+        "SRC-140212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14119",
+      "subject": "BD-CHAR-0007",
+      "kind": "fact",
+      "text": "终话剧场演出《顔》时，睦在台上向镜头眨眼。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140239"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14120",
+      "subject": "BD-CHAR-0008",
+      "kind": "fact",
+      "text": "终话剧场演出《顔》期间，Doloris 的表情和动作里有一瞬故意露出的不耐。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140240"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14121",
+      "subject": "BD-BAND-0003",
+      "kind": "fact",
+      "text": "官网第 13 话简介以「彼女達が辿ってきた道、今いる場所の景色。」及台词「季節が、かわってた……」概括终话。",
+      "event": "BD-EVT-0262",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140213"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14122",
+      "subject": "BD-CHAR-0007",
+      "kind": "interpretation",
+      "text": "终话手镜里 Mortis 的微笑呼应第 10 话淡去的形象与若麦的认可，但不足以判定两者此后如何分配身体主导权。",
+      "event": "BD-EVT-0264",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140241",
+        "SRC-140213"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-14123",
+      "subject": "BD-BAND-0003",
+      "kind": "fact",
+      "text": "官网第 5 话简介称，乐队在全国巡演途中解散，Ave Mujica 成员各自回到原本的生活。",
+      "event": "BD-EVT-0219",
+      "revealed_in": "BD-UNIT-0114",
+      "sources": [
+        "SRC-140205"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-14124",
+      "subject": "BD-BAND-0003",
+      "kind": "fact",
+      "text": "终话两个现场的观众各自起身鼓掌，MyGO!!!!! 五人牵手向观众道谢，季节在两团并行的收束中过去。",
+      "event": "BD-EVT-14104",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": [
+        "SRC-140242",
+        "SRC-140243"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-14102",
+      "at": "BD-EVT-0265",
+      "revealed_in": "BD-UNIT-0111",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140222"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0009",
+      "claim": "BD-CLAIM-14105",
+      "at": "BD-EVT-14102",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-140225"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14106",
+      "at": "BD-EVT-0215",
+      "revealed_in": "BD-UNIT-0113",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-140226"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14108",
+      "at": "BD-EVT-0219",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-140228"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0005",
+      "claim": "BD-CLAIM-14109",
+      "at": "BD-EVT-0223",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140229"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14110",
+      "at": "BD-EVT-0221",
+      "revealed_in": "BD-UNIT-0114",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-140230"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14113",
+      "at": "BD-EVT-0003",
+      "revealed_in": "BD-UNIT-0002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140233"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-14115",
+      "at": "BD-EVT-0243",
+      "revealed_in": "BD-UNIT-0117",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140235"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0001",
+      "claim": "BD-CLAIM-14118",
+      "at": "BD-EVT-0259",
+      "revealed_in": "BD-UNIT-0120",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140238"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0007",
+      "claim": "BD-CLAIM-14119",
+      "at": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140239"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "BD-CHAR-0008",
+      "claim": "BD-CLAIM-14120",
+      "at": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-140240"
+      ],
+      "review": "text_checked"
+    }
+  ]
+}

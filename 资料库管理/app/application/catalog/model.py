@@ -261,15 +261,23 @@ def context(library, person, unit, mode="perspective", kind="fact", medium="", r
     def allowed(key):
         return key in scope and events[key]["review"] in trusted
 
-    # 证据入口也按媒介和观看进度筛选。跨季专题没有单独的可见范围。
+    # 库内出处按单元原文定位筛选，外部出处按登记的披露单元筛选。
     def location(s):
-        return (s.get("doc"),s.get("anchor"),s.get("heading")) if "doc" in s else s["id"]
+        return s.get("doc"), s.get("anchor"), s.get("heading")
 
-    visible_refs = {location(evidence_map[u["source"]]) for u in units.values() if visible(u["id"])}
+    visible_units = {uid for uid in units if visible(uid)}
+    unit_sources = [evidence_map[units[uid]["source"]] for uid in visible_units]
+    visible_refs = {location(s) for s in unit_sources if s["kind"] == "internal"}
+
+    def permitted_source(s):
+        if s["kind"] == "internal":
+            return location(s) in visible_refs
+        uid, locator = s.get("visible_from"), s.get("locator")
+        return isinstance(uid, str) and uid in visible_units and isinstance(locator, str) and bool(locator.strip())
+
     def permitted(ids):
         sources = (evidence_map[i] for i in ids)
-        return [s for s in sources if location(s) in visible_refs
-                and ("doc" in s or s.get("locator"))]
+        return sorted((s for s in sources if permitted_source(s)), key=lambda s: s["kind"] != "internal")
 
     knowledge = {}
     for k in library["knowledge"]:
@@ -286,7 +294,7 @@ def context(library, person, unit, mode="perspective", kind="fact", medium="", r
             continue
         e = events[c["event"]]
         rel = c.get("relation", {})
-        via, when, know_refs = "", None, []
+        via, when, know_sources = "", None, []
         if mode == "perspective":
             states = knowledge.get(c["id"], [])
             latest = [k for k in states if not any(k is not t and k["at"] in history(t["at"]) for t in states)]
@@ -294,8 +302,9 @@ def context(library, person, unit, mode="perspective", kind="fact", medium="", r
                     k["review"] not in trusted or k["via"] in {"unknown","inferred"} for k in latest)):
                 continue
             k = latest[0]
-            via, when, know_refs = k["via"], k["at"], k["sources"]
-            if not permitted(know_refs):
+            via, when = k["via"], k["at"]
+            know_sources = permitted(k["sources"])
+            if not know_sources:
                 continue
         elif person not in {c["subject"],rel.get("target"),*(p["person"] for p in e["participants"])}:
             continue
@@ -307,7 +316,7 @@ def context(library, person, unit, mode="perspective", kind="fact", medium="", r
         items.append(dict(id=c["id"], text=c["text"], kind=c["kind"], review=c["review"],
                           via=via, learned_at=when, event=e["id"], unit=c["revealed_in"], link=links[0],
                           sources=[{"id":s["id"],"kind":s["kind"],"link":s["link"]} for s in refs],
-                          knowledge_links=[s["link"] for s in permitted(know_refs)],
+                          knowledge_links=[s["link"] for s in know_sources],
                           relation={k:v for k,v in rel.items() if k in ("type","target")} or None))
     items.sort(key=lambda i: events[i["event"]]["story_order"])
     return dict(person=person,unit=unit,mode=mode,at=at,medium=cutoff["medium"],scene_ids=scene_ids,items=items)

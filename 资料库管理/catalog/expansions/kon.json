@@ -192,6 +192,30 @@
     {
       "id": "KON-SONG-0013",
       "name": "Honey sweet tea time"
+    },
+    {
+      "id": "KON-PLACE-0001",
+      "name": "樱丘高中轻音部部室"
+    },
+    {
+      "id": "KON-PLACE-0002",
+      "name": "樱丘高中三年二班教室"
+    },
+    {
+      "id": "KON-PLACE-0003",
+      "name": "商店街才艺比赛排练的河边"
+    },
+    {
+      "id": "KON-PLACE-0004",
+      "name": "商店街才艺比赛会场"
+    },
+    {
+      "id": "KON-PLACE-0005",
+      "name": "樱丘高中礼堂"
+    },
+    {
+      "id": "KON-PLACE-0006",
+      "name": "第二次合宿的海滨别墅"
     }
   ],
   "documents": [
@@ -1479,7 +1503,8 @@
       ],
       "after": [
         "KON-EVT-1026"
-      ]
+      ],
+      "place": "KON-PLACE-0005"
     },
     {
       "id": "KON-EVT-1028",
@@ -1513,7 +1538,8 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1027"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1029",
@@ -1539,7 +1565,8 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1028"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1030",
@@ -1565,7 +1592,8 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1029"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1031",
@@ -1709,7 +1737,8 @@
       "after": [
         "KON-EVT-1034",
         "KON-EVT-1013"
-      ]
+      ],
+      "place": "KON-PLACE-0006"
     },
     {
       "id": "KON-EVT-1036",
@@ -2207,7 +2236,10 @@
       "sources": [
         "SRC-040053"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "songs": [
+        "KON-SONG-0003"
+      ]
     },
     {
       "id": "KON-EVT-1053",
@@ -2276,7 +2308,8 @@
       "after": [
         "KON-EVT-1053",
         "KON-EVT-1031"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1055",
@@ -3020,7 +3053,7 @@
     },
     {
       "id": "KON-EVT-1081",
-      "name": "梓从忧处得知后主动搭档",
+      "name": "梓在河边主动提出与唯搭档",
       "unit": "KON-UNIT-1022",
       "participants": [
         {
@@ -3037,8 +3070,9 @@
       ],
       "review": "text_checked",
       "after": [
-        "KON-EVT-1080"
-      ]
+        "KON-EVT-9102"
+      ],
+      "place": "KON-PLACE-0003"
     },
     {
       "id": "KON-EVT-1082",
@@ -3070,7 +3104,8 @@
       ],
       "after": [
         "KON-EVT-1081"
-      ]
+      ],
+      "place": "KON-PLACE-0004"
     },
     {
       "id": "KON-EVT-1083",
@@ -3728,7 +3763,8 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1105"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1107",
@@ -4046,7 +4082,8 @@
       "after": [
         "KON-EVT-1117",
         "KON-EVT-1115"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1119",
@@ -4596,7 +4633,8 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1135"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1137",
@@ -4633,7 +4671,8 @@
       ],
       "after": [
         "KON-EVT-1136"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1138",
@@ -5816,8 +5855,9 @@
         "KON-SONG-0007"
       ],
       "after": [
-        "KON-EVT-1174"
-      ]
+        "KON-EVT-9101"
+      ],
+      "place": "KON-PLACE-0002"
     },
     {
       "id": "KON-EVT-1176",
@@ -5992,11 +6032,12 @@
       "after": [
         "KON-EVT-1180",
         "KON-EVT-1181"
-      ]
+      ],
+      "place": "KON-PLACE-0001"
     },
     {
       "id": "KON-EVT-1183",
-      "name": "离校途中唯追上梓和和",
+      "name": "离校途中唯追上梓与真锅和",
       "unit": "KON-UNIT-1052",
       "participants": [
         {
@@ -6018,6 +6059,70 @@
       "review": "text_checked",
       "after": [
         "KON-EVT-1182"
+      ]
+    },
+    {
+      "id": "KON-EVT-9101",
+      "name": "《五月雨20ラブ》拉开教室毕业演出",
+      "unit": "KON-UNIT-1050",
+      "participants": [
+        {
+          "person": "KON-CHAR-0001",
+          "role": "performer"
+        },
+        {
+          "person": "KON-CHAR-0002",
+          "role": "performer"
+        },
+        {
+          "person": "KON-CHAR-0003",
+          "role": "performer"
+        },
+        {
+          "person": "KON-CHAR-0004",
+          "role": "performer"
+        },
+        {
+          "person": "KON-CHAR-0005",
+          "role": "performer"
+        }
+      ],
+      "sources": [
+        "SRC-091001",
+        "SRC-040177"
+      ],
+      "review": "text_checked",
+      "after": [
+        "KON-EVT-1174"
+      ],
+      "place": "KON-PLACE-0002",
+      "bands": [
+        "KON-BAND-0001"
+      ],
+      "songs": [
+        "KON-SONG-0012"
+      ]
+    },
+    {
+      "id": "KON-EVT-9102",
+      "name": "忧把才艺比赛的事告诉梓",
+      "unit": "KON-UNIT-1022",
+      "participants": [
+        {
+          "person": "KON-CHAR-0005",
+          "role": "present"
+        },
+        {
+          "person": "KON-CHAR-0009",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-091002"
+      ],
+      "review": "text_checked",
+      "after": [
+        "KON-EVT-1080"
       ]
     }
   ],
@@ -6376,12 +6481,16 @@
       "event": "KON-EVT-1030",
       "subject": "KON-CHAR-0001",
       "kind": "fact",
-      "text": "佐和子拿出猫耳给梓，唯看到戴上的样子后开始叫她梓喵。",
+      "text": "佐和子拿出猫耳给梓，唯看见梓戴上后开始叫她「梓喵」。",
       "revealed_in": "KON-UNIT-1008",
       "sources": [
         "SRC-040031"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "起昵称",
+        "target": "KON-CHAR-0005"
+      }
     },
     {
       "id": "KON-CLAIM-1031",
@@ -6436,12 +6545,16 @@
       "event": "KON-EVT-1035",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "白天的集体活动已经结束，梓睡不着，遇到独自练习的唯，留下帮她。",
+      "text": "合宿夜里，梓遇到独自练琴的唯，留下帮她练习。",
       "revealed_in": "KON-UNIT-1009",
       "sources": [
         "SRC-040036"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "陪练",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1036",
@@ -6568,12 +6681,16 @@
       "event": "KON-EVT-1046",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "梓第一次遇到猫吐毛球，打电话找唯求助，唯和忧赶来帮忙辨认。",
+      "text": "梓第一次遇到猫吐毛球，打电话向唯求助。",
       "revealed_in": "KON-UNIT-1012",
       "sources": [
         "SRC-040047"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "打电话求助",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1047",
@@ -6868,12 +6985,16 @@
       "event": "KON-EVT-1071",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "梓提醒防潮，唯检查指板未见发霉却发现琴弦生锈，梓帮她换弦。",
+      "text": "唯发现琴弦生锈，梓帮她换弦。",
       "revealed_in": "KON-UNIT-1019",
       "sources": [
         "SRC-040072"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "帮忙换弦",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1072",
@@ -6989,12 +7110,16 @@
       "event": "KON-EVT-1081",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "梓听忧提起活动，又在河边看见唯独练，遂主动加入并制定复习和排练时间表。",
+      "text": "梓在河边当面提出和唯一同参加商店街才艺比赛。",
       "revealed_in": "KON-UNIT-1022",
       "sources": [
         "SRC-040083"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "主动提出搭档",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1082",
@@ -7293,12 +7418,16 @@
       "event": "KON-EVT-1106",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "梓和唯一起清理龟缸，随后梓向唯讲解紬的乐谱。",
+      "text": "梓和唯一起清理龟缸，随后梓给唯讲解紬的乐谱。",
       "revealed_in": "KON-UNIT-1029",
       "sources": [
         "SRC-040108"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "讲解乐谱",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1107",
@@ -7966,12 +8095,16 @@
       "event": "KON-EVT-1162",
       "subject": "KON-CHAR-0001",
       "kind": "fact",
-      "text": "换地铁后唯看到梓因新鞋磨脚走路不舒服，五人停下来让她换鞋。",
+      "text": "唯在伦敦换乘地铁后留意到梓的新鞋磨脚，大家停下来让她换鞋。",
       "revealed_in": "KON-UNIT-1045",
       "sources": [
         "SRC-040165"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "察觉不适",
+        "target": "KON-CHAR-0005"
+      }
     },
     {
       "id": "KON-CLAIM-1163",
@@ -8110,12 +8243,16 @@
       "event": "KON-EVT-1174",
       "subject": "KON-CHAR-0005",
       "kind": "fact",
-      "text": "唯隔窗告知教室演出。梓认为以放学后茶时名义演出就应该有她，重新加入原本只考虑班上四人的安排。",
+      "text": "梓听唯隔窗说起原拟由班上四人完成的演出，当面表示以放课后茶时名义上台也应算她一份。",
       "revealed_in": "KON-UNIT-1050",
       "sources": [
         "SRC-040177"
       ],
-      "review": "text_checked"
+      "review": "text_checked",
+      "relation": {
+        "type": "争取一同上台",
+        "target": "KON-CHAR-0001"
+      }
     },
     {
       "id": "KON-CLAIM-1175",
@@ -8318,6 +8455,159 @@
       "revealed_in": "KON-UNIT-1050",
       "sources": [
         "SRC-040194"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-9101",
+      "subject": "KON-BAND-0001",
+      "kind": "fact",
+      "text": "放课后茶时五人在三年二班以《五月雨20ラブ》开始教室毕业演出。",
+      "event": "KON-EVT-9101",
+      "revealed_in": "KON-UNIT-1050",
+      "sources": [
+        "SRC-091001",
+        "SRC-040177"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-9102",
+      "subject": "KON-CHAR-0009",
+      "kind": "fact",
+      "text": "忧向梓提起才艺比赛。",
+      "event": "KON-EVT-9102",
+      "revealed_in": "KON-UNIT-1022",
+      "sources": [
+        "SRC-091002"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "转告才艺比赛",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9103",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "梓为两人的双人演出提出「唯梓」这个名字。",
+      "event": "KON-EVT-1082",
+      "revealed_in": "KON-UNIT-1022",
+      "sources": [
+        "SRC-040084"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "提出组合名",
+        "target": "KON-CHAR-0001"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9104",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "夏祭烟花响起时，唯拉着梓跑向人群。",
+      "event": "KON-EVT-1093",
+      "revealed_in": "KON-UNIT-1026",
+      "sources": [
+        "SRC-040095"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "拉着穿过人群",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9105",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "梓把亲手写的毕业信交给唯。她也分别给另外三位毕业生写了信。",
+      "event": "KON-EVT-1136",
+      "revealed_in": "KON-UNIT-1037",
+      "sources": [
+        "SRC-040138"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "交付毕业信",
+        "target": "KON-CHAR-0001"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9106",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "唯与律、澪、紬在轻音部部室把《天使にふれたよ！》唱给梓。",
+      "event": "KON-EVT-1137",
+      "revealed_in": "KON-UNIT-1037",
+      "sources": [
+        "SRC-040139"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "演唱赠曲",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9107",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "唯隔窗告诉梓三年二班将举行毕业演出。",
+      "event": "KON-EVT-1174",
+      "revealed_in": "KON-UNIT-1050",
+      "sources": [
+        "SRC-040177"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "告知演出安排",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9108",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "离校路上，唯追上中野梓、真锅和，同时抱住两人。",
+      "event": "KON-EVT-1183",
+      "revealed_in": "KON-UNIT-1052",
+      "sources": [
+        "SRC-040186"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "追上并拥抱",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9109",
+      "subject": "KON-CHAR-0001",
+      "kind": "fact",
+      "text": "梓打电话求助后，唯和忧赶去帮梓辨认猫吐出的毛球。",
+      "event": "KON-EVT-1046",
+      "revealed_in": "KON-UNIT-1012",
+      "sources": [
+        "SRC-040047"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "赶去帮忙",
+        "target": "KON-CHAR-0005"
+      }
+    },
+    {
+      "id": "KON-CLAIM-9110",
+      "subject": "KON-CHAR-0005",
+      "kind": "fact",
+      "text": "梓为这次搭档安排了兼顾期末复习和排演的时间表。",
+      "event": "KON-EVT-1081",
+      "revealed_in": "KON-UNIT-1022",
+      "sources": [
+        "SRC-040083"
       ],
       "review": "text_checked"
     }
@@ -11738,18 +12028,6 @@
       "revealed_in": "KON-UNIT-1022",
       "state": "knows",
       "via": "heard",
-      "sources": [
-        "SRC-040083"
-      ],
-      "review": "text_checked"
-    },
-    {
-      "person": "KON-CHAR-0005",
-      "claim": "KON-CLAIM-1081",
-      "at": "KON-EVT-1081",
-      "revealed_in": "KON-UNIT-1022",
-      "state": "knows",
-      "via": "seen",
       "sources": [
         "SRC-040083"
       ],
@@ -16502,6 +16780,114 @@
         "SRC-040194"
       ],
       "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9102",
+      "at": "KON-EVT-9102",
+      "revealed_in": "KON-UNIT-1022",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-091002"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-1081",
+      "at": "KON-EVT-1081",
+      "revealed_in": "KON-UNIT-1022",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-040083"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-9103",
+      "at": "KON-EVT-1082",
+      "revealed_in": "KON-UNIT-1022",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-040084"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9104",
+      "at": "KON-EVT-1093",
+      "revealed_in": "KON-UNIT-1026",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-040095"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0001",
+      "claim": "KON-CLAIM-9105",
+      "at": "KON-EVT-1136",
+      "revealed_in": "KON-UNIT-1037",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-040138"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9106",
+      "at": "KON-EVT-1137",
+      "revealed_in": "KON-UNIT-1037",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-040139"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9107",
+      "at": "KON-EVT-1174",
+      "revealed_in": "KON-UNIT-1050",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-040177"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9108",
+      "at": "KON-EVT-1183",
+      "revealed_in": "KON-UNIT-1052",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-040186"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "KON-CHAR-0005",
+      "claim": "KON-CLAIM-9109",
+      "at": "KON-EVT-1046",
+      "revealed_in": "KON-UNIT-1012",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-040047"
+      ],
+      "review": "text_checked"
     }
   ],
   "sources": [
@@ -16517,7 +16903,8 @@
       "kind": "official",
       "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story101.html",
       "locator": "各話紹介 第1話・あらすじ",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "KON-UNIT-0831"
     },
     {
       "id": "SRC-040003",
@@ -17056,7 +17443,8 @@
       "kind": "official",
       "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story208.html",
       "locator": "各話紹介 第8話・あらすじ",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "KON-UNIT-1021"
     },
     {
       "id": "SRC-040080",
@@ -17875,7 +18263,22 @@
       "kind": "secondary",
       "url": "https://note.com/yui_irie/n/n0c7bff9823ca",
       "locator": "第10话日文回顾，餐馆外被发现、关东煮摊说明婚礼与借琴",
-      "checked_on": "2026-12-27"
+      "checked_on": "2026-12-27",
+      "visible_from": "KON-UNIT-1023"
+    },
+    {
+      "id": "SRC-091001",
+      "kind": "internal",
+      "doc": "DOC-000222",
+      "heading": "十、三年二班的课桌被拼成了舞台",
+      "cue": "演出从《五月雨20ラブ》开始"
+    },
+    {
+      "id": "SRC-091002",
+      "kind": "internal",
+      "doc": "DOC-000220",
+      "anchor": "ep9",
+      "cue": "梓听忧说起这件事"
     }
   ],
   "issues": [

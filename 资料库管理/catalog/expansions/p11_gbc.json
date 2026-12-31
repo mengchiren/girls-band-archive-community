@@ -1,0 +1,1222 @@
+{
+  "version": "1.0",
+  "sources": [
+    {
+      "id": "SRC-130401",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep10",
+      "cue": "仁菜回到川崎站前，在与桃香认识的地方见到等着她的四名队友"
+    },
+    {
+      "id": "SRC-130402",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep7",
+      "cue": "诹访彩排时，桃香宣布想在这场演出之后退团"
+    },
+    {
+      "id": "SRC-130403",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep13",
+      "cue": "五人演出《運命の華》，仁菜这次在台上以吉他加入"
+    },
+    {
+      "id": "SRC-130404",
+      "kind": "internal",
+      "doc": "DOC-021011",
+      "anchor": "ep2",
+      "cue": "昴后来在仁菜屋里把没有灯罩的灯装起来"
+    },
+    {
+      "id": "SRC-130405",
+      "kind": "internal",
+      "doc": "DOC-021011",
+      "anchor": "ep4",
+      "cue": "昴回排练室对仁菜说清自己为何不满，也明确说会继续留在乐队"
+    },
+    {
+      "id": "SRC-130406",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep11",
+      "cue": "昴问仁菜即使这次演出不如意能否一直做团，两人勾住小指后才跟桃香离开"
+    },
+    {
+      "id": "SRC-130407",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep7",
+      "cue": "智向仁菜谈自己也中途离开学校，家中关系已使她搬出来生活"
+    },
+    {
+      "id": "SRC-130408",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "仁菜仍然接着练，智再说她弹得不行，这一次也留在旁边陪她练"
+    },
+    {
+      "id": "SRC-130409",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep13",
+      "cue": "仁菜反对靠对手补票，当着四人把自己练过的吉他弹给他们听"
+    },
+    {
+      "id": "SRC-130410",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep10",
+      "cue": "卢帕谈起自己曾经推迟与家人通话，后来再没有机会"
+    },
+    {
+      "id": "SRC-130411",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep13",
+      "cue": "仁菜借红生姜这个旧队名提出五人继续做团的约定"
+    },
+    {
+      "id": "SRC-130412",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep5",
+      "cue": "桃香把临近出道时路线发生变化、旧团曾请她留下而自己最终退出的经历，讲给仁菜和昴"
+    },
+    {
+      "id": "SRC-130413",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep8",
+      "cue": "昴告诉桃香，五人的音乐节申请已通过最终审查"
+    },
+    {
+      "id": "SRC-130414",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep8",
+      "cue": "智明确表示若团内长期这样下去她会走"
+    },
+    {
+      "id": "SRC-130415",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "智在排练室向桃香直说新曲照初版做下去太平常；桃香同意还有可改之处"
+    },
+    {
+      "id": "SRC-130416",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep6",
+      "cue": "五人做首次试奏，键盘与贝斯进入此前的三人编制，桃香接受两人一起做团"
+    },
+    {
+      "id": "SRC-130417",
+      "kind": "internal",
+      "doc": "DOC-021013",
+      "anchor": "ep12",
+      "cue": "卢帕提到这场较量会给对方公开证明实力的机会"
+    },
+    {
+      "id": "SRC-130418",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep6",
+      "cue": "红生姜两人认出常来的仁菜与昴，主动提议把两个组合的力量合起来"
+    },
+    {
+      "id": "SRC-130419",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep7",
+      "cue": "诹访途中卢帕提议五人拍合照"
+    },
+    {
+      "id": "SRC-130420",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "卢帕向仁菜和昴转述了旧队散伙的经过"
+    },
+    {
+      "id": "SRC-130421",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep6",
+      "cue": "智与卢帕回看三人的现场录像；红生姜二人已经有一起做歌、录音的工作方式"
+    },
+    {
+      "id": "SRC-130422",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "智和卢帕原先还有别的合奏伙伴，旧队里的意见冲突最终以散队告终"
+    },
+    {
+      "id": "SRC-130423",
+      "kind": "internal",
+      "doc": "DOC-021012",
+      "anchor": "ep9",
+      "cue": "卢帕提到旧队散伙后智曾请她帮忙担保租房，后来她们住在一起"
+    }
+  ],
+  "claims": [
+    {
+      "id": "GBC-CLAIM-13001",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "仁菜从熊本回到川崎站前，在最初与桃香认识的地方见到等她的桃香和另外三名队友。",
+      "event": "GBC-EVT-2010",
+      "revealed_in": "GBC-UNIT-1010",
+      "sources": [
+        "SRC-130401"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "重聚",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13002",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "诹访彩排时，桃香当着包括仁菜在内的队友宣布想在这场演出之后退团。",
+      "event": "GBC-EVT-1704",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-130402"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "宣布退团计划",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13003",
+      "subject": "GBC-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从第1话听众与街唱者，经第8话直面旧伤与第10话填词托付，到第13话并肩弹唱，两人形成能争执也能共同扛下决定的核心搭档关系。",
+      "event": "GBC-EVT-2309",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-130403"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13004",
+      "subject": "GBC-CHAR-0003",
+      "kind": "fact",
+      "text": "仁菜带回的灯摔破灯罩后，昴到仁菜屋里帮忙把没有灯罩的灯装起来。",
+      "event": "GBC-EVT-1206",
+      "revealed_in": "GBC-UNIT-1002",
+      "sources": [
+        "SRC-130404"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "帮装无罩灯",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13005",
+      "subject": "GBC-CHAR-0003",
+      "kind": "fact",
+      "text": "片场被仁菜带开后，昴回排练室对仁菜说清自己的不满，并明确表示会继续留在乐队。",
+      "event": "GBC-EVT-1406",
+      "revealed_in": "GBC-UNIT-1004",
+      "sources": [
+        "SRC-130405"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "排练室摊牌留队",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13006",
+      "subject": "GBC-CHAR-0003",
+      "kind": "interpretation",
+      "text": "从第2话的成见与示好，到第4话摊牌留队、第11话发信后拉勾，两人建立起直来直去又互相兜底的同龄信任。",
+      "event": "GBC-EVT-2102",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-130406"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13007",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "诹访途中休息站里，智向仁菜谈起自己也中途离开学校，家中关系使她搬出来生活。",
+      "event": "GBC-EVT-1703",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-130407"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "倾诉中退经历",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13008",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "仁菜在河边坚持继续练吉他后，智虽然仍说她弹得不行，但也留下来陪她练。",
+      "event": "GBC-EVT-1905",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130408"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "留下来陪练",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13009",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "仁菜反对靠对手补票，当着智与另外三位队友弹出了自己练过的吉他。",
+      "event": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-130409"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "展示练习成果",
+        "target": "GBC-CHAR-0004"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13010",
+      "subject": "GBC-CHAR-0001",
+      "kind": "interpretation",
+      "text": "从第7话休息站初步交底到第9话河边严格陪练、第13话当众验收，两人以不敷衍的直接反馈建立起技术与性格上的互认。",
+      "event": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-130409"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0004"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13011",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "卢帕将回熊本的新干线车票交给仁菜，并谈起自己曾推迟与家人通话却再没机会的经历。",
+      "event": "GBC-EVT-2004",
+      "revealed_in": "GBC-UNIT-1010",
+      "sources": [
+        "SRC-130410"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "赠票并倾诉",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13012",
+      "subject": "GBC-CHAR-0001",
+      "kind": "fact",
+      "text": "回到曾认识红生姜的牛丼店旁，仁菜借卢帕与智的旧队名提出五人继续做团的约定。",
+      "event": "GBC-EVT-2308",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-130411"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "借旧队名起誓",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13013",
+      "subject": "GBC-CHAR-0005",
+      "kind": "interpretation",
+      "text": "卢帕以先递台阶再交还决定的方式托住仁菜，从第6话合作邀约走到第10话转交返乡票，最终在第13话由仁菜回以对红生姜历史的承认。",
+      "event": "GBC-EVT-2308",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-130411"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0001"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13014",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "在烧鸟店里，桃香把临近出道时路线发生变化、旧团挽留而自己最终退出的经历讲给仁菜和昴。",
+      "event": "GBC-EVT-1503",
+      "revealed_in": "GBC-UNIT-1005",
+      "sources": [
+        "SRC-130412"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "重讲退团经历",
+        "target": "GBC-CHAR-0003"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13015",
+      "subject": "GBC-CHAR-0003",
+      "kind": "fact",
+      "text": "昴单独告诉桃香，五人的音乐节申请已通过最终审查。",
+      "event": "GBC-EVT-1803",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-130413"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "单独通报机会",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13016",
+      "subject": "GBC-CHAR-0003",
+      "kind": "interpretation",
+      "text": "昴在桃香与仁菜之间既会搭台阶也会摆出真实筹码，从第2话介绍入队走到第8话单独通报音乐节动向，构成稳固的现实推进搭档。",
+      "event": "GBC-EVT-1803",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-130413"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13017",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "仁菜与桃香持续争执时，智明确表示若团内长期这样下去她会走。",
+      "event": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "划出离开底线",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13018",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "智在排练室直说新曲照初版做下去太平常后，桃香同意还有可改之处。",
+      "event": "GBC-EVT-1906",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130415"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "接纳编曲批评",
+        "target": "GBC-CHAR-0004"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13019",
+      "subject": "GBC-CHAR-0004",
+      "kind": "interpretation",
+      "text": "两人关系从第6话因声音合拍而并团，经第8话智以退团划底线，至第9话转为作品层面可直言批评也能接住的对等创作搭档。",
+      "event": "GBC-EVT-1906",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130415"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13020",
+      "subject": "GBC-CHAR-0002",
+      "kind": "fact",
+      "text": "五人做首次试奏，键盘与贝斯进入此前的三人编制，桃香接受卢帕与智一起做团。",
+      "event": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-130416"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "接受合团试奏",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13021",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "讨论情人节售票较量时，卢帕向包括桃香在内的队友指出这场较量会给对方公开证明实力的机会。",
+      "event": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "sources": [
+        "SRC-130417"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "指出对手获利",
+        "target": "GBC-CHAR-0002"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13022",
+      "subject": "GBC-CHAR-0002",
+      "kind": "interpretation",
+      "text": "同为乐队中的年长成员，两人从第6话接纳合团走到第12话在同一张桌上掂量赛事规模与现实代价，展现克制而务实的共同判断。",
+      "event": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "sources": [
+        "SRC-130417"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13023",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "在牛丼店认出常来的仁菜与昴后，智与卢帕主动提议把两个组合的力量合起来。",
+      "event": "GBC-EVT-1603",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-130418"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "提出合团邀约",
+        "target": "GBC-CHAR-0003"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13024",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "面对桃香与仁菜的持续争执，智在包含昴在内的队友面前表明若团内长期这样下去她会走。",
+      "event": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "当众表明底线",
+        "target": "GBC-CHAR-0003"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13025",
+      "subject": "GBC-CHAR-0003",
+      "kind": "interpretation",
+      "text": "昴通过卢帕的转述理解智对旧团散伙的顾虑，两人形成先照顾对话能否继续与先问问题是否落到演奏上的互补协作。",
+      "event": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130420"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0004"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13026",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "诹访远征途中，卢帕提议五人拍合照，包括昴在内的成员共同入镜。",
+      "event": "GBC-EVT-1708",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-130419"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "提议五人合照",
+        "target": "GBC-CHAR-0003"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13027",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "卢帕向仁菜和昴转述了红生姜旧队散伙的经过。",
+      "event": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130420"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "转述旧团散伙",
+        "target": "GBC-CHAR-0003"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13028",
+      "subject": "GBC-CHAR-0003",
+      "kind": "interpretation",
+      "text": "两人常在群像里承担协调氛围与托底信息的角色，从第7话促成合照到第9话共享旧团历史，私下单独对手戏仍稀薄，写作宜从协作习惯切入。",
+      "event": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130420"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13029",
+      "subject": "GBC-CHAR-0005",
+      "kind": "fact",
+      "text": "红生姜二人回看三人现场录像时，智与卢帕已有一起做歌、录音的工作方式。",
+      "event": "GBC-EVT-1601",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-130421"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "共同做歌录音",
+        "target": "GBC-CHAR-0004"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13030",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "旧队里的意见冲突最终以散队告终，但智与卢帕没有停止合作。",
+      "event": "GBC-EVT-1902",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130422"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "散队后继续合作",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13031",
+      "subject": "GBC-CHAR-0004",
+      "kind": "fact",
+      "text": "卢帕转述旧队散伙后，智曾请她帮忙担保租房，后来两人住在一起。",
+      "event": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130423"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "请对方担保租房",
+        "target": "GBC-CHAR-0005"
+      }
+    },
+    {
+      "id": "GBC-CLAIM-13032",
+      "subject": "GBC-CHAR-0004",
+      "kind": "interpretation",
+      "text": "历经旧团解散与合租打工，两人早已超越普通乐队搭档；并入无刺有刺后，从封闭二人组逐步转为向新队友开放评价与生活信任。",
+      "event": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "sources": [
+        "SRC-130423"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "阶段演变",
+        "target": "GBC-CHAR-0005"
+      }
+    }
+  ],
+  "knowledge": [
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13001",
+      "at": "GBC-EVT-2010",
+      "revealed_in": "GBC-UNIT-1010",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130401"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13001",
+      "at": "GBC-EVT-2010",
+      "revealed_in": "GBC-UNIT-1010",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130401"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13002",
+      "at": "GBC-EVT-1704",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130402"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13002",
+      "at": "GBC-EVT-1704",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130402"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13004",
+      "at": "GBC-EVT-1206",
+      "revealed_in": "GBC-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130404"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13004",
+      "at": "GBC-EVT-1206",
+      "revealed_in": "GBC-UNIT-1002",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130404"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13005",
+      "at": "GBC-EVT-1406",
+      "revealed_in": "GBC-UNIT-1004",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130405"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13005",
+      "at": "GBC-EVT-1406",
+      "revealed_in": "GBC-UNIT-1004",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130405"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13007",
+      "at": "GBC-EVT-1703",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130407"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13007",
+      "at": "GBC-EVT-1703",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130407"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13008",
+      "at": "GBC-EVT-1905",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130408"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13008",
+      "at": "GBC-EVT-1905",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130408"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13009",
+      "at": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130409"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13009",
+      "at": "GBC-EVT-2305",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130409"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13011",
+      "at": "GBC-EVT-2004",
+      "revealed_in": "GBC-UNIT-1010",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130410"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13011",
+      "at": "GBC-EVT-2004",
+      "revealed_in": "GBC-UNIT-1010",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130410"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13012",
+      "at": "GBC-EVT-2308",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130411"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13012",
+      "at": "GBC-EVT-2308",
+      "revealed_in": "GBC-UNIT-1013",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130411"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13014",
+      "at": "GBC-EVT-1503",
+      "revealed_in": "GBC-UNIT-1005",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130412"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13014",
+      "at": "GBC-EVT-1503",
+      "revealed_in": "GBC-UNIT-1005",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130412"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13015",
+      "at": "GBC-EVT-1803",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130413"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13015",
+      "at": "GBC-EVT-1803",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130413"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13017",
+      "at": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13017",
+      "at": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13018",
+      "at": "GBC-EVT-1906",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130415"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13018",
+      "at": "GBC-EVT-1906",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130415"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13020",
+      "at": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130416"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13020",
+      "at": "GBC-EVT-1604",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130416"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13021",
+      "at": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130417"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0002",
+      "claim": "GBC-CLAIM-13021",
+      "at": "GBC-EVT-2203",
+      "revealed_in": "GBC-UNIT-1012",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130417"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13023",
+      "at": "GBC-EVT-1603",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130418"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13023",
+      "at": "GBC-EVT-1603",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130418"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13024",
+      "at": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13024",
+      "at": "GBC-EVT-1802",
+      "revealed_in": "GBC-UNIT-1008",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130414"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13026",
+      "at": "GBC-EVT-1708",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130419"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13026",
+      "at": "GBC-EVT-1708",
+      "revealed_in": "GBC-UNIT-1007",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130419"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13027",
+      "at": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "stated",
+      "sources": [
+        "SRC-130420"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13027",
+      "at": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "heard",
+      "sources": [
+        "SRC-130420"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13029",
+      "at": "GBC-EVT-1601",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130421"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13029",
+      "at": "GBC-EVT-1601",
+      "revealed_in": "GBC-UNIT-1006",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130421"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0004",
+      "claim": "GBC-CLAIM-13030",
+      "at": "GBC-EVT-1902",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130422"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13030",
+      "at": "GBC-EVT-1902",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130422"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0005",
+      "claim": "GBC-CLAIM-13031",
+      "at": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "seen",
+      "sources": [
+        "SRC-130423"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0001",
+      "claim": "GBC-CLAIM-13031",
+      "at": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-130423"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "person": "GBC-CHAR-0003",
+      "claim": "GBC-CLAIM-13031",
+      "at": "GBC-EVT-1904",
+      "revealed_in": "GBC-UNIT-1009",
+      "state": "knows",
+      "via": "told",
+      "sources": [
+        "SRC-130423"
+      ],
+      "review": "text_checked"
+    }
+  ]
+}

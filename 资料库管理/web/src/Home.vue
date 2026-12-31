@@ -14,7 +14,7 @@ const spots = computed(() => [
     id: 'spring', image: tomori, alt: '高松灯与 MyGO!!!!! 在舞台上演出',
     title: '三次奏响《春日影》', tag: 'MyGO!!!!! × Ave Mujica',
     intro: '同一段前奏响起，祥子却站在了观众席。\n从 CRYCHIC 初演，读到五个人在 RiNG 重聚。',
-    btn: '查看演出时间线', url: routeTo('timeline', { q: '春日影', order: 'story' }), song: '春日影'
+    btn: '查看演出时间线', url: routeTo('timeline', { songs: 'BD-SONG-0001', person: 'BD-CHAR-0001', order: 'story' }), song: '春日影'
   },
   {
     id: 'letter', image: azusa, alt: '冬天的中野梓抱着礼物',
