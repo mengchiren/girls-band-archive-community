@@ -3,6 +3,7 @@ import {ref,computed,watch} from 'vue'
 import {ArrowRight,ArrowLeftRight,ChevronRight,Network} from 'lucide-vue-next'
 import {lib,by,personMatch,peopleInEvents,entityName,unitName,route,routeTo,updateRoute,label,units,workName,watchOrder} from './library'
 import EvidenceLinks from './EvidenceLinks.vue'
+import { getCharTheme, getWorkThemeById } from './charThemes'
 const init=route.value.params
 const person=ref(init.person||'BD-CHAR-0001'),pair=ref(init.pair||''), work=ref(init.work||''),page=ref(0)
 const size=8
@@ -48,6 +49,10 @@ function center(id,prev){
 watch([person,pair,work],()=>updateRoute('graph',{person:person.value,pair:pair.value,work:work.value}))
 watch(work,()=>{page.value=0;pair.value=''})
 function selectPerson(e){center(e.target.value)}
+function personWorkClass(id){
+  const info=getCharTheme(by(id))
+  return 'work-'+(info?.workKey||getWorkThemeById(id).key)
+}
 </script>
 
 <template>
@@ -60,21 +65,22 @@ function selectPerson(e){center(e.target.value)}
   <span class="hint">查看两人的互动、在场记录与出处。按观看进度核对人物所知可打开<a class="link" :href="routeTo('context',{person,track:by(work)?.track})">创作检索</a>。</span>
 </div>
 <div class="graph-grid" v-if="current">
-  <div class="panel map">
+  <div class="panel map" :class="personWorkClass(person)">
     <svg viewBox="0 0 420 342" role="group" aria-label="人物关系网络">
       <circle cx="210" cy="171" r="137" class="map-orbit" aria-hidden="true"/>
       <line v-for="n in nodes" :key="n.id" class="edge" :class="{selected:current.id===n.id}" aria-hidden="true" x1="210" y1="171" :x2="n.x" :y2="n.y" :stroke-dasharray="n.claims.length?'':'3 3'"/>
-      <g v-for="n in nodes" :key="n.id" :class="{'selected':current.id===n.id}" class="node"
+      <g v-for="n in nodes" :key="n.id" :class="[personWorkClass(n.id),{'selected':current.id===n.id}]" class="node"
           role="button" tabindex="0" :aria-label="'查看与'+entityName(n.id)+'的关系'" :aria-pressed="current.id===n.id" aria-controls="graph-relation" @click="pair=n.id" @keydown.enter="pair=n.id" @keydown.space.prevent="pair=n.id">
         <rect :x="n.x-43" :y="n.y-20" width="86" height="40" rx="3"/>
         <text :x="n.x" :y="n.y+5" :font-size="nodeSize(n.id,78)">{{entityName(n.id)}}</text>
       </g>
-      <rect x="157" y="148" width="106" height="46" rx="3" fill="var(--ink)"/>
-      <text x="210" y="177" :font-size="nodeSize(person,96)" fill="#fff">{{entityName(person)}}</text>
+      <rect class="center-rect" x="157" y="148" width="106" height="46" rx="4" fill="var(--ink)"/>
+      <text class="center-text" x="210" y="177" :font-size="nodeSize(person,96)" fill="var(--ink-inverse)">{{entityName(person)}}</text>
     </svg>
     <div class="map-footer">
       <div class="legend"><span>互动记录</span><span>共同场景</span></div>
       <div v-if="neighbors.length>size" class="pages"><button @click="page--" :disabled="!page">上一组</button><span>{{page+1}} / {{Math.ceil(neighbors.length/size)}}</span><button @click="page++" :disabled="(page+1)*size>=neighbors.length">下一组</button></div>
+      <p class="map-hint">点选节点切换关联记录</p>
     </div>
   </div>
   <div class="relation" id="graph-relation">

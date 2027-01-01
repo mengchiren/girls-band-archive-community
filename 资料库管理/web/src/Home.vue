@@ -1,12 +1,24 @@
 <script setup>
 import { ref, computed, nextTick } from 'vue'
-import { ArrowUpRight, ArrowRight, ArrowLeft, Headphones, Disc3, UsersRound, PencilLine, X, Network, BookOpen, TextSearch, Route, Undo2 } from 'lucide-vue-next'
+import { ArrowUpRight, ArrowRight, ArrowLeft, Headphones, Disc3, UsersRound, PencilLine, X, Network, BookOpen, TextSearch, Route, Undo2, CircleAlert } from 'lucide-vue-next'
 import { lib, by, people, collections, btrFolder, routeTo, pathLink, docLink, recent, save, folderName, writingPaths } from './library'
 import { covers } from './covers'
+import { getWorkThemeByFolder } from './charThemes'
 import tomori from './covers/tomori.jpg'
 import azusa from './covers/azusa.jpg'
 import nina from './covers/nina.jpg'
 import hitori from './covers/hitori.jpg'
+
+const WORK_COLOR_VARS = {
+  KON: 'var(--work-kon)',
+  MyGO: 'var(--work-mygo)',
+  AveMujica: 'var(--work-avemujica)',
+  GBC: 'var(--work-gbc)',
+  BTR: 'var(--work-btr)',
+  BD: 'var(--work-bd)'
+}
+const workKey = folder => getWorkThemeByFolder(folder).key
+const workAccent = folder => WORK_COLOR_VARS[workKey(folder)] || 'var(--accent)'
 
 const selected = ref(0)
 const spots = computed(() => [
@@ -37,6 +49,50 @@ const spots = computed(() => [
 ].filter(x=>x.url))
 const spot = computed(() => spots.value[selected.value])
 const dirs = computed(() => collections.value.map(c=>({...c, n:lib.value.documents.filter(d=>d.folder===c.folder).length, cover:covers[c.folder]})).filter(x=>x.n))
+const deepTopics = computed(() => [
+  {
+    stage: 'P10', label: '人物', tone: 'primary',
+    title: '24 位核心人物深读',
+    stat: '4 作品 24 位主角的关键选择与相处',
+    colorVar: 'var(--work-mygo)',
+    url: pathLink('00_跨作品关联/乐队写作资料/00_乐队写作总导航.md', 'character-studies')
+  },
+  {
+    stage: 'P11', label: '关系', tone: 'secondary',
+    title: '54 组核心双人关系',
+    stat: '团内 46 组与跨团 8 组关系演变',
+    colorVar: 'var(--work-avemujica)',
+    url: pathLink('00_跨作品关联/乐队写作资料/00_乐队写作总导航.md', 'pair-studies')
+  },
+  {
+    stage: 'P12', label: '考据', tone: 'secondary',
+    title: '两季动画深度考据',
+    stat: '26 话 24 条伏笔回收与信息差台账',
+    colorVar: 'var(--work-bd)',
+    url: pathLink('BanG Dream!/08_伏笔与剧情考据/01_伏笔回收台账.md', 'p12-foreshadow-ledger')
+  },
+  {
+    stage: 'P13', label: '漫画', tone: 'warn',
+    title: '原作漫画与官方外传',
+    stat: '独立漫画轨与外传资料边界整理',
+    colorVar: 'var(--work-btr)',
+    url: pathLink('00_跨作品关联/乐队写作资料/00_乐队写作总导航.md', 'manga-studies')
+  },
+  {
+    stage: 'P14', label: '器乐', tone: 'secondary',
+    title: '25 件代表乐器与曲目',
+    stat: '编制设备、演奏分析与制作访谈',
+    colorVar: 'var(--work-kon)',
+    url: pathLink('00_跨作品关联/乐队写作资料/00_乐队写作总导航.md', 'music-studies')
+  },
+  {
+    stage: 'P15', label: '实景', tone: 'primary',
+    title: '日本现实参考资料',
+    stat: '33 条一手与 49 条二手现实制度/场馆',
+    colorVar: 'var(--work-gbc)',
+    url: pathLink('00_跨作品关联/乐队写作资料/00_乐队写作总导航.md', 'realworld-studies')
+  }
+].filter(t => t.url))
 const picks = computed(()=>[
   ['从前辈乐队走进两团','BanG Dream!/00_总索引/02_全系列阅读地图.md','邦多利'],
   ['两季信息差与回收','BanG Dream!/08_伏笔与剧情考据/02_两季信息差与回收.md','MyGO!!!!! × Ave Mujica'],
@@ -116,9 +172,34 @@ function turn(step){ selected.value = (selected.value + spots.value.length + ste
     </div>
   </div>
   <div class="cardgrid">
-    <a v-for="c in dirs.filter(c=>!c.reference||c.cover)" class="tape" :class="{'reference-tile':c.reference}" :href="routeTo('works',{folder:c.folder})" :key="c.folder">
+    <a v-for="c in dirs.filter(c=>!c.reference||c.cover)"
+      class="tape"
+      :class="['work-'+workKey(c.folder), {'reference-tile':c.reference}]"
+      :style="{'--tape-accent': workAccent(c.folder)}"
+      :href="routeTo('works',{folder:c.folder})"
+      :key="c.folder">
       <div v-if="c.cover" :class="['jacket',c.cover.slug]"><img :src="c.cover.image" alt="" width="480" height="300" :style="{objectPosition:c.cover.focus}"/></div>
       <div class="spine"><strong>{{c.title}}</strong><span>{{c.n}} 篇</span></div>
+    </a>
+  </div>
+</section>
+
+<section v-if="deepTopics.length" class="topics-section" aria-labelledby="topics-title">
+  <div class="topics-head">
+    <div class="topics-title-group">
+      <h2 id="topics-title">深度专题</h2>
+      <span class="topics-eyebrow">P10–P15</span>
+    </div>
+    <a v-if="writingGuide" :href="writingGuide" class="more">写作总导航 <ArrowRight :size="15" aria-hidden="true"/></a>
+  </div>
+  <div class="topics-grid">
+    <a v-for="t in deepTopics" :key="t.stage" class="topic-card" :href="t.url" :style="{'--topic-accent': t.colorVar}">
+      <div class="topic-card-top">
+        <span class="topic-stage" :class="'is-'+t.tone">{{t.stage}} · {{t.label}}</span>
+        <ArrowUpRight class="topic-arrow" :size="16" aria-hidden="true"/>
+      </div>
+      <strong>{{t.title}}</strong>
+      <p>{{t.stat}}</p>
     </a>
   </div>
 </section>
@@ -138,6 +219,7 @@ function turn(step){ selected.value = (selected.value + spots.value.length + ste
       <a href="#/timeline"><Route/><span>剧情时间线</span><small>场景与演出</small><ArrowRight :size="16"/></a>
       <a href="#/graph"><Network/><span>人物关系</span><small>互动与共同场景</small><ArrowRight :size="16"/></a>
       <a href="#/sources"><BookOpen/><span>资料来源</span><small>原文与引用</small><ArrowRight :size="16"/></a>
+      <a href="#/issues"><CircleAlert/><span>疑点清单</span><small>待核分歧与边界</small><ArrowRight :size="16"/></a>
       <a href="#/context"><TextSearch/><span>创作检索</span><small>限定人物和剧情进度</small><ArrowRight :size="16"/></a>
     </div>
   </section>

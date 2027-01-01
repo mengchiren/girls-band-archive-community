@@ -195,7 +195,7 @@ onBeforeUnmount(stop)
         </div>
       </div>
     </section>
-    <div class="controls music-filters">
+    <div class="controls music-filters music-filters-sticky">
       <select v-model="world" aria-label="曲库作品">
         <option value="">全部作品</option>
         <option v-for="(item, id) in musicWorlds" :key="id" :value="id">{{item.name}}</option>

@@ -8,6 +8,12 @@ const refs=shallowRef(null), error=ref('')
 function docOf(item){
   return by(item.doc||item.link?.split('/')[2]||item.target)
 }
+function badgeClass(value){
+  if(value==='open')return 'audit-badge audit-warn'
+  if(value==='deferred')return 'audit-badge audit-secondary'
+  if(value==='resolved')return 'audit-badge audit-primary'
+  return 'audit-badge audit-text'
+}
 const records=computed(()=>issues?lib.value.issues:mode.value==='web'?refs.value||[]:lib.value.sources)
 const matches=computed(()=>records.value.filter(item=>{
   if(issues&&status.value&&item.status!==status.value)return false
@@ -45,7 +51,7 @@ watch([q,folder,status,mode],()=>{
 <template v-else>
   <section class="statement evidence-record" v-for="(r,i) in matches.slice(0,limit)" :key="r.id||i">
     <small class="evidence-meta">
-      <span class="tag" v-if="r.status||r.kind" :class="{warn:r.status==='open'}">{{label(r.status||r.kind)}}</span>
+      <span v-if="r.status||r.kind" :class="badgeClass(r.status||r.kind)">{{label(r.status||r.kind)}}</span>
       <span class="evidence-id" v-if="r.id">{{r.id}}</span>
       <span class="evidence-doc" v-if="docOf(r)||by(r.target)?.name">{{folderName(docOf(r)?.folder)}}　{{docOf(r)?.title||by(r.target)?.name}}</span>
     </small>

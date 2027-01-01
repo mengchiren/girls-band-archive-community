@@ -3,6 +3,7 @@ import {ref,computed,watch} from 'vue'
 import { Search, X, ChevronDown, ArrowRight, ArrowLeft, Network, ExternalLink } from 'lucide-vue-next'
 import { lib,by,peopleInEvents,workName,unitName,entityName,query,route,routeTo,updateRoute,label,contains,units,workOrder,storyOrder,watchOrder } from './library'
 import EvidenceLinks from './EvidenceLinks.vue'
+import { getWorkThemeById } from './charThemes'
 const init=route.value.params
 const q=ref(init.q||''), world=ref(init.world||''), work=ref(init.work||''), unit=ref(init.unit||''), person=ref(init.person||''), role=ref(init.role||''), order=ref(init.order||'watch')
 const songs=ref((init.songs||'').split(',').filter(id=>id.includes('-SONG-')&&by(id)))
@@ -35,6 +36,13 @@ watch(world,()=>{
 watch(work,()=>unit.value='')
 watch([q,world,work,unit,person,role,order,songs],()=>updateRoute('timeline',{q:q.value,world:world.value,work:work.value,unit:unit.value,person:person.value,role:role.value,order:order.value,songs:songs.value.join(',')}))
 function toggle(id){expanded.value=expanded.value.includes(id)?expanded.value.filter(k=>k!==id):[...expanded.value,id]}
+function eventWorkClass(e){
+  const workId=by(e.unit)?.work||e.unit
+  const title=by(workId)?.title||''
+  if(/mygo/i.test(title))return 'work-MyGO'
+  if(/ave\s*mujica/i.test(title))return 'work-AveMujica'
+  return 'work-'+getWorkThemeById(workId).key
+}
 </script>
 
 <template>
@@ -60,7 +68,7 @@ function toggle(id){expanded.value=expanded.value.includes(id)?expanded.value.fi
 <div v-else class="crumbs"><a class="more" href="#/timeline"><ArrowLeft :size="15"/>全部场景</a></div>
 <div class="empty" v-if="!list.length">未找到匹配的场景。可减少条件，或在全库搜索更多资料。</div>
 <div class="timeline">
-  <section class="event" v-for="e in list" :key="e.id">
+  <section class="event" :class="[eventWorkClass(e),{'is-expanded':expanded.includes(e.id)}]" v-for="e in list" :key="e.id">
     <div class="event-tag"><span>{{unitName(e.unit)}}</span><span v-if="e.place" class="event-place">{{entityName(e.place)}}</span><small>#{{e.id.split('-').pop()}}</small></div>
     <div class="panel">
       <button class="event-title" @click="toggle(e.id)" :aria-expanded="expanded.includes(e.id)" :aria-controls="'details-'+e.id">

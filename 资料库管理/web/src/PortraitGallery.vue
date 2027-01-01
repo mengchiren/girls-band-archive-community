@@ -1,15 +1,53 @@
 <script setup>
-import { computed, nextTick, ref } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { ChevronLeft, ChevronRight, Expand, ExternalLink, X } from 'lucide-vue-next'
 import { externalURL, localPortrait } from './media'
 import PortraitImage from './PortraitImage.vue'
 
-const props = defineProps({ person: Object, record: Object })
+const props = defineProps({
+  person: Object,
+  record: Object,
+  theme: { type: Object, default: null },
+  framingClass: { type: String, default: '' },
+  prevPerson: { type: Object, default: null },
+  nextPerson: { type: Object, default: null },
+  linkFor: { type: Function, default: null },
+})
+
 const selected = ref(0), dialog = ref(), open = ref(false), trigger = ref()
 const images = computed(() => (props.record?.images || []).filter(img => localPortrait(img.src)))
 const active = computed(() => images.value[selected.value])
 const source = computed(() => externalURL(active.value?.source)?.href)
 const info = computed(() => active.value ? [props.person.name, active.value.kind, '第 ' + (selected.value + 1) + ' 张'].filter(Boolean).join(' · ') : '')
+
+const activeFraming = computed(() => {
+  const pic = active.value
+  if (!pic) return props.framingClass || ''
+  if (pic.kind === '立绘' && /^(BD|GBC)-/.test(props.person?.id || '') && /\.(png|webp)$/i.test(pic.file || '')) return 'portrait-art'
+  if (pic.kind === '头像') return 'portrait-face'
+  if (pic.kind === '剧照') return 'portrait-still'
+  return ''
+})
+
+const canStep = computed(() => Boolean(
+  props.linkFor && props.prevPerson && props.nextPerson && props.prevPerson.id !== props.person?.id
+))
+
+const watermark = computed(() => {
+  const role = props.theme?.role
+  if (role) return role.split('/')[0].trim().toUpperCase()
+  const group = String(props.person?.group || '').trim()
+  if (/^[A-Za-z]/.test(group)) {
+    const word = group.replace(/!+/g, '').split(/\s+/)[0]
+    return word.slice(0, 6).toUpperCase()
+  }
+  return String(props.person?.id || '').split('-')[0].toUpperCase()
+})
+
+function pad2(n) {
+  return String(n).padStart(2, '0')
+}
+
 async function view() {
   open.value = true
   await nextTick()
@@ -22,19 +60,50 @@ function closeViewer() {
 function select(index) {
   selected.value = (images.value.length + index) % images.value.length
 }
+
+watch(() => props.person?.id, () => {
+  selected.value = 0
+})
 </script>
 
 <template>
   <section v-if="images.length" class="portrait-gallery" aria-label="人物图片">
-    <button ref="trigger" class="portrait-main" type="button" aria-haspopup="dialog" aria-label="打开人物图鉴" @click="view">
-      <PortraitImage :image="active" :alt="info" defer-gif/>
-      <span class="portrait-expand"><Expand :size="15" aria-hidden="true"/>打开图鉴</span>
-    </button>
+    <div class="portrait-stage bg-gridlines">
+      <div class="portrait-stage-top">
+        <span class="stage-id-pill">{{person.id}}</span>
+        <span v-if="images.length > 1" class="stage-index-pill">{{pad2(selected + 1)}} / {{pad2(images.length)}}</span>
+      </div>
+      <div v-if="watermark" class="watermark-stroke stage-watermark" aria-hidden="true">{{watermark}}</div>
+      <div class="portrait-stage-center">
+        <a
+          v-if="canStep"
+          :href="linkFor(prevPerson.id)"
+          class="stage-nav prev"
+          :aria-label="'上一位成员：' + prevPerson.name"
+          :title="'上一位：' + prevPerson.name"
+        ><ChevronLeft :size="18" aria-hidden="true"/></a>
+        <button ref="trigger" class="portrait-main" :class="activeFraming" type="button" aria-haspopup="dialog" aria-label="打开人物图鉴" @click="view">
+          <span class="portrait-frame-box" :class="activeFraming">
+            <PortraitImage :image="active" :alt="info" defer-gif/>
+          </span>
+          <span class="portrait-expand"><Expand :size="14" aria-hidden="true"/>打开图鉴</span>
+        </button>
+        <a
+          v-if="canStep"
+          :href="linkFor(nextPerson.id)"
+          class="stage-nav next"
+          :aria-label="'下一位成员：' + nextPerson.name"
+          :title="'下一位：' + nextPerson.name"
+        ><ChevronRight :size="18" aria-hidden="true"/></a>
+      </div>
+    </div>
     <div v-if="images.length > 1" class="portrait-options" aria-label="选择其他图片" role="group">
       <button v-for="(image, index) in images" :key="image.src" type="button"
+        class="visual-pill"
         :aria-label="'查看第 ' + (index + 1) + ' 张 · ' + image.kind"
         :aria-pressed="index === selected" @click="select(index)">
-        <PortraitImage :image="image" alt="" defer-gif/>
+        <span class="visual-pill-thumb"><PortraitImage :image="image" alt="" defer-gif/></span>
+        <span class="visual-pill-label">Visual {{pad2(index + 1)}}</span>
       </button>
     </div>
     <div class="portrait-credit">
@@ -71,7 +140,31 @@ function select(index) {
     </dialog>
   </section>
   <section v-else-if="record" class="portrait-gallery portrait-missing" aria-label="图片缺失说明">
-    <PortraitImage fallback="暂无可核对图片"/>
+    <div class="portrait-stage portrait-stage-missing bg-gridlines">
+      <div class="portrait-stage-top">
+        <span class="stage-id-pill">{{person.id}}</span>
+      </div>
+      <div v-if="watermark" class="watermark-stroke stage-watermark" aria-hidden="true">{{watermark}}</div>
+      <div class="portrait-stage-center">
+        <a
+          v-if="canStep"
+          :href="linkFor(prevPerson.id)"
+          class="stage-nav prev"
+          :aria-label="'上一位成员：' + prevPerson.name"
+          :title="'上一位：' + prevPerson.name"
+        ><ChevronLeft :size="18" aria-hidden="true"/></a>
+        <div class="portrait-missing-box">
+          <PortraitImage fallback="暂无可核对图片"/>
+        </div>
+        <a
+          v-if="canStep"
+          :href="linkFor(nextPerson.id)"
+          class="stage-nav next"
+          :aria-label="'下一位成员：' + nextPerson.name"
+          :title="'下一位：' + nextPerson.name"
+        ><ChevronRight :size="18" aria-hidden="true"/></a>
+      </div>
+    </div>
     <p v-if="record.note" class="portrait-note">{{record.note}}</p>
   </section>
 </template>

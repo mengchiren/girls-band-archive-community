@@ -18,7 +18,9 @@ def create_api(catalog, web, legacy, media=None):
         response.headers["Cache-Control"]="no-store"
         if not request.url.path.startswith("/legacy/"):
             response.headers["Content-Security-Policy"]=(
-                "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+                "default-src 'self'; "
+                "script-src 'self' 'sha256-VbXbZgbXWNg1+pE+1QVgUCalqkW8mQUWdw1hMMAFMTQ='; "
+                "style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
                 f"media-src 'self' https://{PREVIEW_HOST}; "
                 "object-src 'none'; frame-ancestors 'none'; base-uri 'none'")
         return response

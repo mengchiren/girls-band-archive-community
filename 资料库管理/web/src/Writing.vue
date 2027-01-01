@@ -135,7 +135,13 @@ async function copy(){
   </div>
   <section class="output">
     <div class="title-row"><h2>{{displayName}} <span class="count" role="status">{{result?.items.length??0}} 条</span></h2><button v-if="result?.items.length" @click="copy" class="more"><Copy :size="15"/>{{message||'复制结果与链接'}}</button></div>
-    <p class="hint">{{mode==='reader'?'读者已看到的事件不代表人物本人知情。':'只列有证据说明人物在此时已知的事。'}}</p>
+    <div class="spoiler-banner" role="note" aria-label="防剧透截止点">
+      <ShieldCheck :size="18" aria-hidden="true"/>
+      <div class="spoiler-banner-body">
+        <strong>防剧透截止点：{{trackName(track)}}{{by(unit)?' · '+progressName(by(unit)):''}}</strong>
+        <span>当前视角：<b>{{mode==='reader'?'读者视角':'人物所知'}}</b><template v-if="at"> · 故事时点：{{at.split('-').pop()}}</template> — {{mode==='reader'?'读者已看到的事件不代表人物本人知情，此进度之后的内容已隔离。':'只列有证据说明人物在此时已知的事，此进度之后的内容已隔离。'}}</span>
+      </div>
+    </div>
     <p v-if="error" class="warning" role="status">{{error}}</p>
     <p v-else-if="!result" class="empty" role="status">正在检索…</p>
     <div v-else-if="!result.items.length" class="empty context-empty">
