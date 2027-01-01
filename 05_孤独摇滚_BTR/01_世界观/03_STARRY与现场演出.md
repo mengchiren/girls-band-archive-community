@@ -34,3 +34,42 @@ STARRY 是下北泽的剧中 Live House，即以现场音乐演出为主的小�
 | ワンドリンク | 票务与入场时的一份饮品机制，按活动可以另收饮品费。与乐队承担的演出门票配额各有用途。 [藤森元生谈作品中的饮品制度](https://news.livedoor.com/article/detail/24388876/) · [SHELTER 当期演出公告](https://www.loft-prj.co.jp/shelter) |
 | PA | 通常指面向观众的现场扩声，也可指音响岗位。剧中人物「PAさん」沿用岗位称呼。 [舞台官方稽古报告](https://bocchi.rocks/stage/2023/news/?id=63579) · [乐器与扩声](06_乐器设备与品牌.md) |
 | アー写 | 「アーティスト写真」的缩略说法，供宣传使用的艺人照片。四人拍照给还在成形的乐队一个对外的共同形象。 [近松店长回忆动画中的拍照地点](https://realsound.jp/movie/2023/01/post-1243883.html) · [本库第 4 话](../04_剧情详解/04_第04话.md#ep4) |
+
+<a id="p15-realworld-audit"></a>
+
+## P15 现实参考补充：Livehouse 运营机制、演出日流程与排练室行情
+
+> 核查日期：`2027-01-01`。本节汇总日本现实 Livehouse 与排练室的公开制度与收费样本，仅作写作与考据对照，**不直接套用为 STARRY 剧内未明示的参数**。
+
+### 1 Drink 制度（ワンドリンク制）
+
+- **基本机制与账目分离**：门票之外须于入场当日另付一杯饮品费（现金结算仍占多数，即便预购门票亦多在入口另付），通常换领饮品券/硬币到吧台兑换；许多 Livehouse 以「飲食店許可」「特定遊興飲食店許可」名义营业，门票归主办/出演方，饮品收入成为场馆维持运营的独立收入项。（`secondary_checked`：[チケット流通センター](https://www.ticket.co.jp/entx/knowhow/one_drink_system/)、[Livehouse Navi](https://www.livehouse-navi.com/blog/drink-guide)、[Backbeat Magazine](https://backbeatmagazine.net/2026/11/06/livehouse-drink-charge/)、[Browse Music](https://browse-music.com/2026/11/05/livehouse-drink-charge/)）
+- **价格与兑换时机**：长期常见 500 日元（「ワンコイン」），近年多涨至 **600～700 日元**，都心或设备较完备的场馆亦常见 **700～800 日元**；`⚠️存疑`：部分旧文章（如 [UtaTen](https://utaten.com/live/live-drink-fee/)）仍写「500 日元居多」，属年代滞后差异。部分场馆终演后不再兑换，拼盘演出多建议在换场期间兑换。
+
+### 三种出演结算机制与ノルマ行情
+
+| 机制 | 规则要点 | 未达标风险承担 |
+| --- | --- | --- |
+| **ノルマ制** | 出演者保证最低售票张数，未达差额自付；双方合意作为出演合同条件本身不违法 | 出演者 |
+| **チケットバック制（ノルマなし）** | 售出部分按约定比例或定额返还出演者，未售出通常无需倒贴 | 主办方 / 场馆 |
+| **ギャラ制** | 主办方 / 场馆直接向出演者支付固定出演报酬 | 主办方 / 场馆 |
+
+- 东京/大阪一般行情：单价 **1,500～3,500 日元**、**10～25 张**；东京 100 人以下小场馆常见 **10～15 张**（单价 2,000～2,500 日元，未达最大负担约 **2～4 万日元**）。（`secondary_checked`：[TOKIO WORLD](https://tokio.world/contents/livehouse-norma)、[EMMUS](https://emmus.jp/livehouse-ticket-quota-guide/)）
+- **チャージバック（返还）**：起算口径分「超过ノルマ张数起算」「超过约定张数起算」「第 1 人起算」三种；票价 3,000 日元常见每张返还 **1,000～2,000 日元**。收支公式为 `収支＝バックの合計−不足枚数×チケット単価−機材費`。`⚠️存疑`：UtaTen 称超额部分「原则上全额返还」，但多家场馆实务为按约定比例部分返还，具体以合同为准。自主企画（包场）无ノルマ但须付固定场地费，参考案例中 4 组共租平日场地约每组 12～13 张可覆盖场租。
+
+### 演出日 6 阶段流程与「順リハ／逆リハ」
+
+- **标准流程**：`入り（到场搬入）→ リハ（试音彩排）→ ミーティング/開場 → 本番（含换场転換）→ 撤収 → 精算（含物贩交流）`。时间表分「演职人员详细版」与「观众公开版」；建议至少提前 **30 分钟**到场核对 PA 表与歌单。（`primary_checked`：[南堀江 rumio 出演者手册](https://rumio.jp/2019/05/31/1045/)，系单店手册样本；`secondary_checked`：[set-zu](https://set-zu.jp/column/livehouse-hatsushutsuen/)、[INDEPENDENT ARTIST](https://independent-artist.net/live-day-timetable/)）
+- **彩排方式与时长**：按出演顺序彩排为 **順リハ**，从压轴倒排至开场乐队为 **逆リハ**（优点是开场乐队器材可留在台上直接开演）；彩排每组通常 **10～30 分钟**，换场 **5～15 分钟**，须留意时间表标注的演奏时长是否「転換込み」。
+- **试音与结算要点**：以正式演出音量试副歌段落，监听一般按「人声 → 鼓（尤其底鼓）→ 贝斯 → 吉他」自下而上叠加；终演后需与店方逐张核对票券存根并现场完成精算与零钱结算。（`secondary_checked`：[Music Color](https://music-color.jp/column/audition/live-house-first-gig.html)、[membo](https://membo.info/blog/archives/117)）
+
+### 音乐排练室收费样本（含夜间套餐）
+
+- **Studio NOAH**（`primary_checked`：[官网](https://www.studionoah.jp/)）：提供 3 叠人声间至 85 叠大型排练室房型，支持 `SELF TIME` 网页预约结算。
+- **Studio Penta**（`primary_checked`：[官网](https://studiopenta.jp/)、[横滨店价目](https://studiopenta.jp/rehearsal/yokohama/)）：东京、神奈川、千叶共 12 店舗 106 间；横滨店个人练习全时段全房型通用为 **单人 ¥880/h、双人 ¥1,100/h**；A&B 室乐队练为 09:00–14:00 **¥1,870/h**、14:00–18:00 **¥2,178/h**、18:00–09:00 **¥2,530/h**。
+- **STUDIO BAYD 高轮店**（`primary_checked`：[官网](https://www.studio-bayd.com/takanawa/)）：24 小时营业，前一日 16 点后接受 1～2 人临时个人练（1 人 **¥700**、2 人 **¥1,200**）；平日 3 小时以上 Day Pack / 深夜 Night Pack 享通常价 **8 折（20% 割引）**。
+- **公共设施样本「北とぴあ」第 2 音乐排练室**（`primary_checked`：[官网](https://www.hokutopia.jp/hall-guide/music_studio/music_studio02)）：定员 15 人、21㎡，鼓组/钢琴须另行申请。
+- **连锁排练室常备器材型号样本（SOUND STUDIO NOAH 下北泽店）**：（`primary_checked`：[全店器材清单](https://www.studionoah.jp/shimokita/gear/)、[A2st (8帖)](https://www.studionoah.jp/shimokita/a2st/)、[B1st (15帖)](https://www.studionoah.jp/shimokita/b1st/)）
+  - **吉他音箱**：`Marshall JCM900 4100 + 1960A` 与 `Roland JC-120`（全店标准双机标配），大房另常配 `Fender Twin Reverb 65"`。
+  - **贝斯音箱**：主力 `Ampeg SVT` 系列（`SVT-3pro + SVT610HF/810E`、`SVT450H + SVT810E`、`Venture V7 SVT-810E` 等）。
+  - **鼓组与镲片**：`Pearl`（MSX / Reference / Carbonply Maple 等）、`CANOPUS`（刃 SERIES）、`SAKAE`（The Almighty）、`DW`（Collector's Maple Set），镲片标配 `A.Zildjian（14"+16"+18"+20"）`。

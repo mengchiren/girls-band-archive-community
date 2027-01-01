@@ -2,6 +2,8 @@
 
 2026-12-29 · [P9 资料质量提升](docs/P9_资料质量提升.md) · 打开本机阅读站 · 曲库 · 人物图鉴 · 创作检索
 
+**现实参考资料**　[总导航](../00_跨作品关联/乐队写作资料/00_乐队写作总导航.md#realworld-studies) · [Livehouse 与排练室](../05_孤独摇滚_BTR/01_世界观/03_STARRY与现场演出.md#p15-realworld-audit) · [校园与轻音赛事](../01_轻音少女/01_世界观/舞台与时代背景.md#p15-realworld-audit) · [打工与街头许可](../04_哭泣少女乐队_GBC/01_世界观/作品主题与社会氛围.md#p15-realworld-audit) · [武道馆与音乐行业](<../BanG Dream!/01_统一世界观/03_学校场馆与音乐行业.md#p15-realworld-audit>) · [P15 整理说明](docs/P15_现实参考资料.md)。
+
 **音乐与乐器**　[轻音乐器与爱称](../01_轻音少女/01_世界观/专有名词与术语/乐器与爱称.md#p14-music-audit) · [孤独摇滚！乐器设备](../05_孤独摇滚_BTR/01_世界观/06_乐器设备与品牌.md#p14-music-audit) · [GBC agehasprings 制作体制](<../04_哭泣少女乐队_GBC/03_其他资料/制作与声优/音乐制作体制 agehasprings.md#p14-music-audit>) · [邦多利两季舞台与曲目](<../BanG Dream!/07_音乐与演出/02_两季舞台与曲目.md#p14-music-audit>) · [P14 整理与复核说明](docs/P14_音乐与乐器.md)。
 
 **原作漫画与外传**　[轻音漫画与外传](../01_轻音少女/05_乐队写作资料/06_原作大学高中与Shuffle.md#p13-manga-audit) · [孤独摇滚！原作](../05_孤独摇滚_BTR/05_漫画与外传/01_原作分卷与时间线.md#p13-manga-audit) · [MyGO!!!!!《雨中祈晴》](../02_MyGO!!!!!/03_其他资料/出版作品/漫画雨中祈晴.md#p13-manga-audit) · [Ave Mujica《manuscriptus》](<../03_AveMujica/03_其他资料/出版作品/漫画 manuscriptus.md#p13-manga-audit>) · [GBC 漫画版](../04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版.md#p13-manga-audit) · [P13 整理与复核说明](docs/P13_原作漫画与外传.md)。
