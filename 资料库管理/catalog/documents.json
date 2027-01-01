@@ -38,7 +38,7 @@
     {
       "id": "DOC-000007",
       "path": "BanG Dream!/07_音乐与演出/02_两季舞台与曲目.md",
-      "sha256": "4ec78747d806609db38016e627f1ddc51f8032c9f71594c308318f7747801adf"
+      "sha256": "a764e5d2f30f13563d073160c9695ce4fbbf086e2e6850ea995bf4cc79b254aa"
     },
     {
       "id": "DOC-000008",
@@ -93,7 +93,7 @@
     {
       "id": "DOC-000018",
       "path": "01_轻音少女/01_世界观/专有名词与术语/乐器与爱称.md",
-      "sha256": "50cc28ec9a0df04264fbfbafcfc386c8a9a08f296d5d035490c9f7f21cd842e9"
+      "sha256": "8be050bf63266d337ee6007ef04eedf00c33079f02ec4dbb4016d06911ddd6b9"
     },
     {
       "id": "DOC-000019",
@@ -763,7 +763,7 @@
     {
       "id": "DOC-000152",
       "path": "01_轻音少女/03_其他资料/制作与声优/音乐制作团队.md",
-      "sha256": "8c85e395408a1395c2b482a30ba6080ca9ade1a2f7229ce029d422eca223f1f7"
+      "sha256": "30fc793dc1f0c507e6f5d6dec7baecfab664153ebf0a905e3040ab7043787a59"
     },
     {
       "id": "DOC-000153",
@@ -1378,7 +1378,7 @@
     {
       "id": "DOC-000275",
       "path": "02_MyGO!!!!!/03_其他资料/制作与声优/音乐制作体制.md",
-      "sha256": "932419379ddcec61ba52d7f8ce557b42949f18f277474853c2d3fa1489eae17a"
+      "sha256": "90964facf96b2d8051c577aa1d108ffed1f2866b958791cefaf5b22e41786939"
     },
     {
       "id": "DOC-000276",
@@ -2078,7 +2078,7 @@
     {
       "id": "DOC-000415",
       "path": "03_AveMujica/03_其他资料/音乐作品/剧中歌曲一览.md",
-      "sha256": "fb4396cee10c97f9db100940a7cf4f2caa93f4376e1cd0bbb7f05b35b6825d41"
+      "sha256": "889006005b6117be191623183e8ba312ec5c1ffc242fc05dd35158efceb3588b"
     },
     {
       "id": "DOC-000416",
@@ -2473,7 +2473,7 @@
     {
       "id": "DOC-000494",
       "path": "04_哭泣少女乐队_GBC/03_其他资料/制作与声优/音乐制作体制 agehasprings.md",
-      "sha256": "791954081148bb0df2fddb58b4835bb8c5e282bc97fbd963fa5a7d055be3062c"
+      "sha256": "db106f181d9527c0f6ecd28c0ccc64b454d1ade9a16e0f57c66cc13de4b690a8"
     },
     {
       "id": "DOC-000495",
@@ -2673,12 +2673,12 @@
     {
       "id": "DOC-000534",
       "path": "04_哭泣少女乐队_GBC/03_其他资料/音乐作品/空之箱.md",
-      "sha256": "e04813ee57ae61f7a5b752937b6a1049f696358e2e0ad42735d4b29553fb771a"
+      "sha256": "45326d1f0bd73267a75696e33d8f4864016d46ea6c06cb0fb827d85cc86c6cc3"
     },
     {
       "id": "DOC-000535",
       "path": "04_哭泣少女乐队_GBC/03_其他资料/音乐作品/空白とカタルシス.md",
-      "sha256": "176383055abed18d4440c89793738ad14cdc6d9b6b5adbd89f63babd5d482d2d"
+      "sha256": "5b7656fd10ca8925860ffd96ae8678cd1ef33287b51ac30238978161d074d8f4"
     },
     {
       "id": "DOC-000536",
@@ -3423,7 +3423,7 @@
     {
       "id": "DOC-000684",
       "path": "05_孤独摇滚_BTR/01_世界观/06_乐器设备与品牌.md",
-      "sha256": "0f2e2adbfc4bcd4d13cdec393718519bbf84f347a15ac4a25e091bb36bb0dc47"
+      "sha256": "4ab47c1b52c0b649a821e3be73f3083c194d72670fe3d61db542b70af6101ed5"
     },
     {
       "id": "DOC-000685",
@@ -3728,7 +3728,7 @@
     {
       "id": "DOC-000745",
       "path": "05_孤独摇滚_BTR/03_其他资料/音乐与演出/04_制作访谈与音乐参照.md",
-      "sha256": "5d6256796ae927c909ebd48db064a65dbbd7976456f98a1f43bcaa50c66e9883"
+      "sha256": "ab79c7a4a5d498e6b955ac2d197ed474ed2de3ae683e05d1cc8f893b7aa983b6"
     },
     {
       "id": "DOC-000746",
@@ -3743,7 +3743,7 @@
     {
       "id": "DOC-000748",
       "path": "00_跨作品关联/乐队写作资料/00_乐队写作总导航.md",
-      "sha256": "f862a79d8aab0e22401fdb15e56302b1451e4b37aab2179d45facb5fc1efd244"
+      "sha256": "c8be609cda8c320bfd954c1bd161d0cebf76415e2e184da0b7faf86ab6b1b4ae"
     },
     {
       "id": "DOC-000749",
@@ -4334,7 +4334,11 @@
     "expansions/p13_bd_manga.json": "4714845fbceb28abb33e992fc2b7a7420a781f1b357f84b678f3f62fe7eb99b4",
     "expansions/p13_btr_manga.json": "4bef720528f4ebe05ea04164e8a025b872c1dd92498809731f382daeb6a17397",
     "expansions/p13_gbc_manga.json": "e48c494bd8d0188d075e152a817d85955c5f716666bc92fd5628dc9dc431de91",
-    "expansions/p13_kon_manga.json": "ffb0dbf68358f3fee51d395da7f85d6220eb885a8feccaa7bb7ff6c41d8b1ef3"
+    "expansions/p13_kon_manga.json": "ffb0dbf68358f3fee51d395da7f85d6220eb885a8feccaa7bb7ff6c41d8b1ef3",
+    "expansions/p14_bd_music.json": "1aa3c1ab2156481e5b6a66b448c77feb537e5f5b1ac456c42cbf2713fbfcdb4b",
+    "expansions/p14_btr_music.json": "3f35ca12c92c91ae83b8108e4823edb7e02de957e9da30c1c23a2d172019861a",
+    "expansions/p14_gbc_music.json": "8ca39c3b6a0fc85585bb2b1265f405e8b303ae8b62f3e5be51351942d080ded2",
+    "expansions/p14_kon_music.json": "2237ac989f1c9616840f26bfac7b6fdba1a07c21b040c39bb500724beace4b18"
   },
   "auto_highest": 755
 }

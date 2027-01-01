@@ -1,0 +1,483 @@
+{
+  "version": "1.0",
+  "entities": [
+    {
+      "id": "KON-ITEM-16001",
+      "name": "ギー太",
+      "aliases": [
+        "吉太",
+        "Gibson Les Paul Standard",
+        "平泽唯的吉他"
+      ]
+    },
+    {
+      "id": "KON-ITEM-16002",
+      "name": "エリザベス",
+      "aliases": [
+        "伊丽莎白",
+        "Elizabeth",
+        "Fender Jazz Bass 左撇子",
+        "秋山澪的贝斯"
+      ]
+    },
+    {
+      "id": "KON-ITEM-16003",
+      "name": "むったん",
+      "aliases": [
+        "木炭",
+        "Fender Japan Mustang",
+        "中野梓的吉他"
+      ]
+    },
+    {
+      "id": "KON-ITEM-16004",
+      "name": "Yamaha Hipgig",
+      "aliases": [
+        "律的鼓组",
+        "Hipgig (Mellow Yellow)",
+        "田井中律的鼓组"
+      ]
+    },
+    {
+      "id": "KON-ITEM-16005",
+      "name": "KORG TRITON Extreme 76",
+      "aliases": [
+        "TRITON Extreme",
+        "紬的键盘",
+        "琴吹紬的主键盘"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-160001",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story102.html",
+      "locator": "各話紹介 第2話「楽器！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1001"
+    },
+    {
+      "id": "SRC-160002",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story106.html",
+      "locator": "各話紹介 第6話「学園祭！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1005"
+    },
+    {
+      "id": "SRC-160003",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story109.html",
+      "locator": "各話紹介 第9話「新入部員！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1008"
+    },
+    {
+      "id": "SRC-160004",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story111.html",
+      "locator": "各話紹介 第11話「ピンチ！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1010"
+    },
+    {
+      "id": "SRC-160005",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story112.html",
+      "locator": "各話紹介 第12話「軽音！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1011"
+    },
+    {
+      "id": "SRC-160006",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story203.html",
+      "locator": "各話紹介 第2期第3話「ドラマー！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1016"
+    },
+    {
+      "id": "SRC-160007",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story206.html",
+      "locator": "各話紹介 第2期第6話「梅雨！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1019"
+    },
+    {
+      "id": "SRC-160008",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story220.html",
+      "locator": "各話紹介 第2期第20話「またまた学園祭！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1033"
+    },
+    {
+      "id": "SRC-160009",
+      "kind": "official",
+      "url": "https://www.tbs.co.jp/anime/k-on/k-on_tv/story/story224.html",
+      "locator": "各話紹介 第2期第24話「卒業式！」・あらすじ",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1037"
+    },
+    {
+      "id": "SRC-160010",
+      "kind": "official",
+      "url": "https://www.kyotoanimation.co.jp/works/k-on03/",
+      "locator": "スタッフ：楽器設定 高橋博行 / 音楽 百石元 / 音楽プロデューサー 小森茂生",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1041"
+    },
+    {
+      "id": "SRC-160011",
+      "kind": "interview",
+      "url": "https://realsound.jp/2018/04/post-185438.html",
+      "locator": "Real Sound 2018-04-22 乐评分析：动画式柔和歌声与业余乐队感演奏叠合",
+      "checked_on": "2027-01-01",
+      "visible_from": "KON-UNIT-1011"
+    },
+    {
+      "id": "SRC-160012",
+      "kind": "internal",
+      "doc": "DOC-000018",
+      "anchor": "p14-music-audit",
+      "cue": "双线圈拾音器通常带来较厚实的中低频与延音"
+    },
+    {
+      "id": "SRC-160013",
+      "kind": "internal",
+      "doc": "DOC-000018",
+      "anchor": "p14-music-audit",
+      "cue": "双单线圈结构偏清晰颗粒感，承担低频根音锚点与律动推进"
+    },
+    {
+      "id": "SRC-160014",
+      "kind": "internal",
+      "doc": "DOC-000018",
+      "anchor": "p14-music-audit",
+      "cue": "短有效弦长与较细琴颈便于手小演奏者按弦"
+    },
+    {
+      "id": "SRC-160015",
+      "kind": "internal",
+      "doc": "DOC-000018",
+      "anchor": "p14-music-audit",
+      "cue": "便携紧凑型鼓组适配部室排练，外出演出常借用现场鼓只带鼓棒"
+    },
+    {
+      "id": "SRC-160016",
+      "kind": "internal",
+      "doc": "DOC-000018",
+      "anchor": "p14-music-audit",
+      "cue": "KORG TRITON Extreme 76 键配 Roland KC-880 音箱"
+    },
+    {
+      "id": "SRC-160017",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "作中作词署名秋山澪；实际作曲前泽宽之；2009-05-20 单曲"
+    },
+    {
+      "id": "SRC-160018",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "作词稲叶エミ、作曲藤末树、编曲百石元；收录于《放課後ティータイム》"
+    },
+    {
+      "id": "SRC-160019",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "第二季剧中歌，收录于同名双 A 面单曲及《放課後ティータイムII》"
+    },
+    {
+      "id": "SRC-160020",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "作词稲叶エミ，第二季毕业季代表剧中歌"
+    },
+    {
+      "id": "SRC-160021",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "编曲百石元（第一季第 1 话插入歌）"
+    },
+    {
+      "id": "SRC-160022",
+      "kind": "internal",
+      "doc": "DOC-000152",
+      "anchor": "p14-music-audit",
+      "cue": "作词稲叶エミ、作曲川口进，收录于《放課後ティータイム》"
+    }
+  ],
+  "events": [
+    {
+      "id": "KON-EVT-16001",
+      "name": "剧场版乐器设定与音乐制作职员表登记",
+      "unit": "KON-UNIT-1041",
+      "participants": [
+        {
+          "person": "KON-CHAR-0004",
+          "role": "present"
+        }
+      ],
+      "sources": [
+        "SRC-160010"
+      ],
+      "review": "primary_checked"
+    }
+  ],
+  "claims": [
+    {
+      "id": "KON-CLAIM-16001",
+      "event": "KON-EVT-1004",
+      "subject": "KON-ITEM-16001",
+      "kind": "fact",
+      "text": "第 1 期第 2 话「楽器！」中，唯得知吉他价格后感到吃惊，四人决定于休息日前往乐器店选购吉他。",
+      "revealed_in": "KON-UNIT-1001",
+      "sources": [
+        "SRC-160001"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-16002",
+      "event": "KON-EVT-1006",
+      "subject": "KON-ITEM-16001",
+      "kind": "fact",
+      "text": "平泽唯使用的吉他爱称「ギー太（吉太）」，型号在日/英维基二手资料中归纳为 Gibson Les Paul Standard（Heritage Cherry Sunburst），于 S1E2 购入。",
+      "revealed_in": "KON-UNIT-1001",
+      "sources": [
+        "SRC-160012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16003",
+      "event": "KON-EVT-1037",
+      "subject": "KON-ITEM-16001",
+      "kind": "fact",
+      "text": "第 1 期第 11 话「ピンチ！」中，唯自述最近吉他音色状态不佳，梓查看琴况后对其缺乏保养的状态感到愕然。",
+      "revealed_in": "KON-UNIT-1010",
+      "sources": [
+        "SRC-160004"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-16004",
+      "event": "KON-EVT-1042",
+      "subject": "KON-ITEM-16001",
+      "kind": "fact",
+      "text": "第 1 期第 12 话「軽音！」为第一季最终回，TBS 各话介绍标示本话聚焦学校讲堂学园祭 live 的排练与登台。",
+      "revealed_in": "KON-UNIT-1011",
+      "sources": [
+        "SRC-160005"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-16005",
+      "event": "KON-EVT-1071",
+      "subject": "KON-ITEM-16001",
+      "kind": "interpretation",
+      "text": "从一般乐器声学特征与乐队分工分析，Les Paul 双线圈拾音器通常带来较厚实的中低频与延音，撑起 HTT 流行摇滚段落厚度；S2E6 雨中护琴与换弦进一步强化了其作为角色伙伴的叙事地位。",
+      "revealed_in": "KON-UNIT-1019",
+      "sources": [
+        "SRC-160007",
+        "SRC-160012"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16006",
+      "event": "KON-EVT-1059",
+      "subject": "KON-ITEM-16002",
+      "kind": "fact",
+      "text": "秋山澪使用的贝斯爱称「エリザベス（伊丽莎白）」，型号在二手资料中归纳为左撇子规格 Fender Jazz Bass（3 Tone Sunburst）；S2E3 律的乐器轮换试验未改动澪的贝斯位置。",
+      "revealed_in": "KON-UNIT-1016",
+      "sources": [
+        "SRC-160013"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16007",
+      "event": "KON-EVT-1029",
+      "subject": "KON-ITEM-16003",
+      "kind": "fact",
+      "text": "第 1 期第 9 话「新入部員！」中，自称「会一点吉他」的新生中野梓造访轻音部，应四人要求当面试奏吉他。",
+      "revealed_in": "KON-UNIT-1008",
+      "sources": [
+        "SRC-160003"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-16008",
+      "event": "KON-EVT-1072",
+      "subject": "KON-ITEM-16003",
+      "kind": "fact",
+      "text": "中野梓使用的吉他为 Fender Japan Mustang（Old Candy Apple Red），在 S2E6「梅雨！」剧情中获得爱称「むったん」（型号属维基二手归纳）。",
+      "revealed_in": "KON-UNIT-1019",
+      "sources": [
+        "SRC-160007",
+        "SRC-160014"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16009",
+      "event": "KON-EVT-1058",
+      "subject": "KON-ITEM-16004",
+      "kind": "fact",
+      "text": "田井中律使用的鼓组在二手资料中归纳为 Yamaha Hipgig（Mellow Yellow）配 Zildjian 镲片；第 2 期第 3 话「ドラマー！」中律看到活动报告照片后因鼓手位置不够显眼而爆发不满。",
+      "revealed_in": "KON-UNIT-1016",
+      "sources": [
+        "SRC-160006",
+        "SRC-160015"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16010",
+      "event": "KON-EVT-1060",
+      "subject": "KON-ITEM-16005",
+      "kind": "fact",
+      "text": "琴吹紬的主键盘在二手资料中归纳为 KORG TRITON Extreme 76 键配 Roland KC-880 音箱；S2E3 乐队回归常规阵型后紬拿出新曲。",
+      "revealed_in": "KON-UNIT-1016",
+      "sources": [
+        "SRC-160016"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16011",
+      "event": "KON-EVT-16001",
+      "subject": "KON-ITEM-16005",
+      "kind": "fact",
+      "text": "京都动画剧场版《映画けいおん！》官方职员表列「楽器設定 高橋博行」，并列百石元为「音楽」、小森茂生为「音楽プロデューサー」。",
+      "revealed_in": "KON-UNIT-1041",
+      "sources": [
+        "SRC-160010"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "KON-CLAIM-16012",
+      "event": "KON-EVT-1003",
+      "subject": "KON-SONG-0001",
+      "kind": "fact",
+      "text": "第一季第 1 话插入歌《翼をください》由剧伴担当百石元负责编曲。",
+      "revealed_in": "KON-UNIT-0831",
+      "sources": [
+        "SRC-160021"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16013",
+      "event": "KON-EVT-1020",
+      "subject": "KON-SONG-0002",
+      "kind": "fact",
+      "text": "《ふわふわ時間》作中作词署名为秋山澪，实际作曲为前泽宽之，2009-05-20 发行单曲并收录于《放課後ティータイム》；S1E6「学園祭！」为该曲初次学园祭演出单元。",
+      "revealed_in": "KON-UNIT-1005",
+      "sources": [
+        "SRC-160002",
+        "SRC-160017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16014",
+      "event": "KON-EVT-1044",
+      "subject": "KON-SONG-0002",
+      "kind": "interpretation",
+      "text": "编曲与发行结构分析认为，《ふわふわ時間》以轻快流行摇滚骨架与高辨识度副歌记忆点承担 HTT 核心代表曲功能，单曲附去各乐器伴奏版便利乐迷跟练。",
+      "revealed_in": "KON-UNIT-1011",
+      "sources": [
+        "SRC-160017"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16015",
+      "event": "KON-EVT-1020",
+      "subject": "KON-SONG-0003",
+      "kind": "fact",
+      "text": "《わたしの恋はホッチキス》由稲叶エミ作词、藤末树作曲、百石元编曲，收录于迷你专辑《放課後ティータイム》。",
+      "revealed_in": "KON-UNIT-1005",
+      "sources": [
+        "SRC-160018"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16016",
+      "event": "KON-EVT-1044",
+      "subject": "KON-SONG-0003",
+      "kind": "interpretation",
+      "text": "编曲分析认为，《わたしの恋はホッチキス》采用节奏明朗的校园流行摇滚编配，并在横滨演唱会的声优实弹曲目中承担展示早期合奏磨合的功能。",
+      "revealed_in": "KON-UNIT-1011",
+      "sources": [
+        "SRC-160018"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16017",
+      "event": "KON-EVT-1044",
+      "subject": "KON-SONG-0004",
+      "kind": "fact",
+      "text": "《ふでペン 〜ボールペン〜》由稲叶エミ作词、川口进作曲，收录于迷你专辑《放課後ティータイム》。",
+      "revealed_in": "KON-UNIT-1011",
+      "sources": [
+        "SRC-160022"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16018",
+      "event": "KON-EVT-1121",
+      "subject": "KON-SONG-0006",
+      "kind": "fact",
+      "text": "《ごはんはおかず》为第二季剧中歌，收录于同名双 A 面单曲及《放課後ティータイムII》；对应 S2E20「またまた学園祭！」讲堂演出单元。",
+      "revealed_in": "KON-UNIT-1033",
+      "sources": [
+        "SRC-160008",
+        "SRC-160019"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16019",
+      "event": "KON-EVT-1137",
+      "subject": "KON-SONG-0008",
+      "kind": "fact",
+      "text": "《天使にふれたよ！》作词为稲叶エミ（歌ネット访谈检索摘要，未全文抓取），为第二季毕业季代表剧中歌，对应 S2E24「卒業式！」四人给梓唱赠曲单元。",
+      "revealed_in": "KON-UNIT-1037",
+      "sources": [
+        "SRC-160009",
+        "SRC-160020"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "KON-CLAIM-16020",
+      "event": "KON-EVT-1044",
+      "subject": "KON-SONG-0002",
+      "kind": "interpretation",
+      "text": "Real Sound 2018-04-22 乐评分析认为，《轻音少女》代表歌曲通过叠合「动画式柔和歌声」与「业余乐队感的演奏」形成鲜明听感辨识度（此为乐评观点，非官方制作声明）。",
+      "revealed_in": "KON-UNIT-1011",
+      "sources": [
+        "SRC-160011"
+      ],
+      "review": "primary_checked"
+    }
+  ]
+}

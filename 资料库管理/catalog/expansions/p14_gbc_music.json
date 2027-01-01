@@ -1,0 +1,495 @@
+{
+  "version": "1.0",
+  "entities": [
+    {
+      "id": "GBC-ITEM-16001",
+      "name": "G&L Tribute Series ASAT Classic",
+      "aliases": [
+        "ASAT Classic",
+        "Butterscotch Blonde ASAT Classic",
+        "井芹仁菜的电吉他"
+      ]
+    },
+    {
+      "id": "GBC-ITEM-16002",
+      "name": "Psychederhythm Psychomaster",
+      "aliases": [
+        "Psychomaster",
+        "Costa Azul Metallic Psychomaster",
+        "河原木桃香的电吉他"
+      ]
+    },
+    {
+      "id": "GBC-ITEM-16003",
+      "name": "Pearl ROADSHOW 鼓组",
+      "aliases": [
+        "Pearl ROADSHOW",
+        "Charcoal Metallic ROADSHOW",
+        "安和すばる的鼓组"
+      ]
+    },
+    {
+      "id": "GBC-ITEM-16004",
+      "name": "Nord Electro 6 HP",
+      "aliases": [
+        "Nord Electro",
+        "海老塚智的键盘"
+      ]
+    },
+    {
+      "id": "GBC-ITEM-16005",
+      "name": "Gibson SG Standard Bass",
+      "aliases": [
+        "SG Standard Bass",
+        "SG Bass Ebony",
+        "ルパ的贝斯"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-160401",
+      "kind": "official",
+      "url": "https://agehasprings.com/work/1721/",
+      "locator": "agehasprings 官方作品页《ガールズバンドクライ》，玉井健二担任音乐制作人、田中ユウスケ担任剧伴及开播前发行概况",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1007"
+    },
+    {
+      "id": "SRC-160402",
+      "kind": "official",
+      "url": "https://stagegear.jp/20240316gbc",
+      "locator": "STAGE 器材媒体《トゲナシトゲアリ 1st ONE-MAN LIVE “薄明の序奏”》现场与使用乐器器材报道",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1007"
+    },
+    {
+      "id": "SRC-160403",
+      "kind": "official",
+      "url": "https://www.universal-music.co.jp/togenashitogeari/news/2024-04-06/",
+      "locator": "环球音乐日本《OP主題歌 & 第1話挿入歌、2曲同時配信》公告（含《空の箱》第1话川崎站前合唱信息）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-0841"
+    },
+    {
+      "id": "SRC-160404",
+      "kind": "official",
+      "url": "https://news.agehasprings.com/news/4105/",
+      "locator": "agehasprings 官方新闻《6th & 7th Single 同時リリース》（《空の箱》词曲编与制作署名）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-0841"
+    },
+    {
+      "id": "SRC-160405",
+      "kind": "official",
+      "url": "https://girls-band-cry.com/news/post-148.html",
+      "locator": "动画官网新闻《ETERNAL FLAME ～空の箱～ 音楽配信スタート》（第8话插入歌）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1008"
+    },
+    {
+      "id": "SRC-160406",
+      "kind": "official",
+      "url": "https://news.agehasprings.com/news/4522/",
+      "locator": "agehasprings 官方新闻《2nd Album『棘ナシ』リリース》（收录《空の箱》与《ETERNAL FLAME》）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1008"
+    },
+    {
+      "id": "SRC-160407",
+      "kind": "official",
+      "url": "https://news.agehasprings.com/news/4346/",
+      "locator": "agehasprings 官方新闻，钻石星尘《Cycle Of Sorrow》由玉井健二与 agehasprings 创作者制作",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1011"
+    },
+    {
+      "id": "SRC-160408",
+      "kind": "official",
+      "url": "https://www.universal-music.co.jp/togenashitogeari/news/2024-06-15-3/",
+      "locator": "环球音乐日本 9th Single《空白とカタルシス》公告（UMCK-5758、第11话插入歌、仁菜首次作词）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1011"
+    },
+    {
+      "id": "SRC-160409",
+      "kind": "official",
+      "url": "https://store.universal-music.co.jp/products/umck1776",
+      "locator": "环球音乐官方原声集 UMCK-1776 商品页（收录《空白とカタルシス》BAYCAMP 现场剪辑与制作署名）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-1011"
+    },
+    {
+      "id": "SRC-160410",
+      "kind": "official",
+      "url": "https://girls-band-cry.com/goods/post-42.html",
+      "locator": "动画官网 2nd Album《棘ナシ》商品页（曲序及初回盘无字幕第1话《空の箱》影像）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-0841"
+    },
+    {
+      "id": "SRC-160411",
+      "kind": "official",
+      "url": "https://natalie.mu/music/news/641356",
+      "locator": "音乐 Natalie 日本武道馆公演报道（《空の箱》按第1话弹唱顺序演出）",
+      "checked_on": "2027-01-01",
+      "visible_from": "GBC-UNIT-0841"
+    },
+    {
+      "id": "SRC-160421",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "G&L Tribute Series ASAT Classic（Butterscotch Blonde）"
+    },
+    {
+      "id": "SRC-160422",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "Psychederhythm Psychomaster（Costa Azul Metallic）"
+    },
+    {
+      "id": "SRC-160423",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "Pearl ROADSHOW 鼓组（Charcoal Metallic 等）"
+    },
+    {
+      "id": "SRC-160424",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "Nord Electro 6 HP"
+    },
+    {
+      "id": "SRC-160425",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "Gibson SG Standard Bass（Ebony）"
+    },
+    {
+      "id": "SRC-160426",
+      "kind": "internal",
+      "doc": "DOC-000494",
+      "anchor": "p14-music-audit",
+      "cue": "剧内不同名义（如新川崎（仮）、beni-shouga、トゲナシトゲアリ、ダイヤモンドダスト）的曲目仍由同一音乐制作体制统筹"
+    },
+    {
+      "id": "SRC-160427",
+      "kind": "internal",
+      "doc": "DOC-000534",
+      "anchor": "p14-music-audit",
+      "cue": "采用迪斯科风格的八度贝斯推进与带新浪潮色彩的吉他切音"
+    },
+    {
+      "id": "SRC-160428",
+      "kind": "internal",
+      "doc": "DOC-000534",
+      "anchor": "p14-music-audit",
+      "cue": "后者的编曲者由南田健吾更换为大西省吾"
+    },
+    {
+      "id": "SRC-160429",
+      "kind": "internal",
+      "doc": "DOC-000534",
+      "anchor": "p14-music-audit",
+      "cue": "不虚构精确 BPM、调式、每段小节数或完整和弦进行"
+    },
+    {
+      "id": "SRC-160430",
+      "kind": "internal",
+      "doc": "DOC-000535",
+      "anchor": "p14-music-audit",
+      "cue": "以偏 Loud Rock 质感的失真贝斯与主唱切入"
+    },
+    {
+      "id": "SRC-160431",
+      "kind": "internal",
+      "doc": "DOC-000535",
+      "anchor": "p14-music-audit",
+      "cue": "朱李聚光灯下贝斯独奏后衔接夕莉点弦吉他独奏"
+    },
+    {
+      "id": "SRC-160432",
+      "kind": "internal",
+      "doc": "DOC-000535",
+      "anchor": "p14-music-audit",
+      "cue": "第二编曲者存在「百田留衣」与「石田留衣」两种公开写法"
+    }
+  ],
+  "claims": [
+    {
+      "id": "GBC-CLAIM-16001",
+      "event": "GBC-EVT-1706",
+      "subject": "GBC-ITEM-16001",
+      "kind": "fact",
+      "text": "井芹仁菜的代表电吉他为 G&L Tribute Series ASAT Classic（Butterscotch Blonde），具备 T 型机身与 MFD 拾音器，输出偏高且颗粒犀利。",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-160421"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16002",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-ITEM-16002",
+      "kind": "fact",
+      "text": "河原木桃香与夕莉的代表电吉他为 Psychederhythm Psychomaster（Costa Azul Metallic），系东京惠比寿工坊制 Offset Jazzmaster 型主战琴。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160422"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16003",
+      "event": "GBC-EVT-1706",
+      "subject": "GBC-ITEM-16003",
+      "kind": "fact",
+      "text": "安和すばる的剧中参考鼓组配置为 Pearl ROADSHOW 鼓组（Charcoal Metallic 等），定位贴近排练室常见标准设备。",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-160423"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16004",
+      "event": "GBC-EVT-1706",
+      "subject": "GBC-ITEM-16004",
+      "kind": "fact",
+      "text": "海老塚智与凪都的舞台键盘代表型号为 Nord Electro 6 HP，采用标志性红色机身，剧中贴有爬虫类主题贴纸。",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-160424"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16005",
+      "event": "GBC-EVT-1706",
+      "subject": "GBC-ITEM-16005",
+      "kind": "fact",
+      "text": "ルパ与朱李的代表贝斯为 Gibson SG Standard Bass（Ebony），为约 30 英寸短弦长设计，低频厚实且具有明显琴头下垂手感特征。",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-160425"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16006",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-ITEM-16002",
+      "kind": "interpretation",
+      "text": "河原木桃香的 Psychomaster 与井芹仁菜的 ASAT Classic 在拾音与机身气质上构成互补，但具体录音室单曲是否全程使用同款实琴仍待器材手记复核。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160421",
+        "SRC-160422"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16007",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-SONG-0001",
+      "kind": "fact",
+      "text": "《空の箱》在 TV 第 1 话作为井芹仁菜与河原木桃香川崎站前演出的插入歌登场，作词松原沙织、作曲南田健吾，仁菜・桃香版编曲为玉井健二与南田健吾。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160403",
+        "SRC-160404"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16008",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-SONG-0001",
+      "kind": "fact",
+      "text": "库内整理显示《空の箱》仁菜・桃香合唱版保留民谣式旋律骨架，但以迪斯科式八度贝斯与新浪潮色彩吉他切音形成 Alternative 编曲反差。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160427"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16009",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-SONG-0001",
+      "kind": "fact",
+      "text": "《空の箱》收录于 2nd 专辑《棘ナシ》，并在 2025 年 9 月 23 日日本武道馆公演中按动画第 1 话弹唱顺序演绎。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160410",
+        "SRC-160411"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16010",
+      "event": "GBC-EVT-1106",
+      "subject": "GBC-SONG-0001",
+      "kind": "interpretation",
+      "text": "《空の箱》在全篇以旧体制版、弹唱版、合唱版与对手新体制版反复出现；因未逐帧核对波形，本库暂不推定精确 BPM、调式或和弦进行。",
+      "revealed_in": "GBC-UNIT-0841",
+      "sources": [
+        "SRC-160429"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16011",
+      "event": "GBC-EVT-1805",
+      "subject": "GBC-SONG-0003",
+      "kind": "fact",
+      "text": "钻石星尘《ETERNAL FLAME ～空の箱～》于 2024 年 5 月 25 日起作为 TV 第 8 话插入歌配信，并收录于 2nd 专辑《棘ナシ》。",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-160405",
+        "SRC-160406"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16012",
+      "event": "GBC-EVT-1805",
+      "subject": "GBC-SONG-0003",
+      "kind": "fact",
+      "text": "《ETERNAL FLAME ～空の箱～》与《空の箱》共享松原沙织/南田健吾词曲，但编曲者由南田健吾更换为大西省吾。",
+      "revealed_in": "GBC-UNIT-1008",
+      "sources": [
+        "SRC-160428"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16013",
+      "event": "GBC-EVT-2106",
+      "subject": "GBC-SONG-0008",
+      "kind": "fact",
+      "text": "《空白とカタルシス》是トゲナシトゲアリ第 9 张单曲（UMCK-5758）表题曲与 TV 第 11 话插入歌，剧中设定为井芹仁菜首次作词的超高速摇滚。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160408"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16014",
+      "event": "GBC-EVT-2106",
+      "subject": "GBC-SONG-0008",
+      "kind": "fact",
+      "text": "官方原声集 UMCK-1776 收录《空白とカタルシス》的 BAYCAMP 现场剪辑版。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160409"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16015",
+      "event": "GBC-EVT-2106",
+      "subject": "GBC-SONG-0008",
+      "kind": "fact",
+      "text": "库内考据记录《空白とカタルシス》以偏 Loud Rock 质感的失真贝斯与主唱切入，小调主轴上叠加流行旋律、硬摇滚桥段、哇音与点弦/推弦吉他技巧。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160430"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16016",
+      "event": "GBC-EVT-2106",
+      "subject": "GBC-SONG-0008",
+      "kind": "fact",
+      "text": "在 2026 年 11 月 3 日「赤色の響祭」现场编排中，《空白とカタルシス》加入了朱李贝斯独奏衔接夕莉点弦吉他独奏的段落。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160431"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16017",
+      "event": "GBC-EVT-2106",
+      "subject": "GBC-SONG-0008",
+      "kind": "interpretation",
+      "text": "《空白とカタルシス》的第二编曲者存在「百田留衣」与「石田留衣」两种公开写法，在核对实体 CD 内页与正式音轨前不宜武断定稿。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160432"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16018",
+      "event": "GBC-EVT-1706",
+      "subject": "GBC-SONG-0005",
+      "kind": "fact",
+      "text": "《名もなき何もかも》作为 agehasprings 玉井健二音乐制作体制下开播前先发乐队路线的一环被纳入 1st 阶段发行与现场演出曲目。",
+      "revealed_in": "GBC-UNIT-1007",
+      "sources": [
+        "SRC-160401",
+        "SRC-160402"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16019",
+      "event": "GBC-EVT-1306",
+      "subject": "GBC-SONG-0002",
+      "kind": "fact",
+      "text": "剧中以新川崎（仮）名义推出的《声なき魚》仍由同一 agehasprings 音乐制作体制统筹。",
+      "revealed_in": "GBC-UNIT-1003",
+      "sources": [
+        "SRC-160426"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16020",
+      "event": "GBC-EVT-1601",
+      "subject": "GBC-SONG-0006",
+      "kind": "fact",
+      "text": "剧中以 beni-shouga 名义推出的《心象的フラクタル》仍由同一 agehasprings 音乐制作体制统筹。",
+      "revealed_in": "GBC-UNIT-1006",
+      "sources": [
+        "SRC-160426"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16021",
+      "event": "GBC-EVT-2103",
+      "subject": "GBC-SONG-0007",
+      "kind": "fact",
+      "text": "对手乐队钻石星尘的商业单曲《Cycle Of Sorrow》同样由玉井健二制作、agehasprings 创作者参与。",
+      "revealed_in": "GBC-UNIT-1011",
+      "sources": [
+        "SRC-160407"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "GBC-CLAIM-16022",
+      "event": "GBC-EVT-2309",
+      "subject": "GBC-SONG-0009",
+      "kind": "fact",
+      "text": "《運命の華》作为 TV 第 13 话插入歌与第 9 张单曲耦合曲发行，与《空白とカタルシス》共同构成最终阶段的两首核心曲目。",
+      "revealed_in": "GBC-UNIT-1013",
+      "sources": [
+        "SRC-160408",
+        "SRC-160409"
+      ],
+      "review": "primary_checked"
+    }
+  ]
+}

@@ -1,0 +1,601 @@
+{
+  "version": "1.0",
+  "entities": [
+    {
+      "id": "BD-ITEM-16001",
+      "name": "高松灯的舞台麦克风与歌词笔记本",
+      "aliases": ["高松灯 マイク", "歌詞ノート", "Tomori Microphone & Lyric Notebook"]
+    },
+    {
+      "id": "BD-ITEM-16002",
+      "name": "ESP ULTRATONE Anon",
+      "aliases": ["ULTRATONE Anon", "千早爱音 吉他", "See Thru Surf Green"]
+    },
+    {
+      "id": "BD-ITEM-16003",
+      "name": "ESP POTBELLY FM Rāna",
+      "aliases": ["POTBELLY FM Rāna", "POTBELLY PM Rāna", "要乐奈 吉他", "Distressed See Thru Wine Red"]
+    },
+    {
+      "id": "BD-ITEM-16004",
+      "name": "ESP GB Soyo",
+      "aliases": ["GB Soyo", "长崎爽世 贝斯", "3 Tone Sunburst"]
+    },
+    {
+      "id": "BD-ITEM-16005",
+      "name": "Pearl 190H/TAKI",
+      "aliases": ["190H/TAKI", "椎名立希 签名鼓棒", "MyGO!!!!! 立希 鼓棒"]
+    },
+    {
+      "id": "BD-ITEM-16006",
+      "name": "SCHECTER AC-AR-07-AveMujica/Doloris/SIG",
+      "aliases": ["BC-AveMujica/Doloris", "Doloris 7弦吉他", "三角初华 吉他"]
+    },
+    {
+      "id": "BD-ITEM-16007",
+      "name": "SCHECTER AC-EX-7-AveMujica/Mortis/SIG",
+      "aliases": ["BC-AveMujica/Mortis", "Mortis 7弦吉他", "若叶睦 吉他"]
+    },
+    {
+      "id": "BD-ITEM-16008",
+      "name": "SCHECTER AC-EXB-5-AveMujica/Timoris/SIG",
+      "aliases": ["BC-AveMujica/Timoris", "Timoris 5弦贝斯", "八幡海铃 贝斯"]
+    },
+    {
+      "id": "BD-ITEM-16009",
+      "name": "Roland FANTOM-08",
+      "aliases": ["Roland VR-730", "Oblivionis 键盘", "丰川祥子 合成器"]
+    },
+    {
+      "id": "BD-ITEM-16010",
+      "name": "LERNI H-140AM",
+      "aliases": ["H-140AM", "Amoris 签名鼓棒", "祐天寺若麦 鼓棒"]
+    }
+  ],
+  "sources": [
+    {
+      "id": "SRC-160601",
+      "kind": "official",
+      "url": "https://espguitars.co.jp/collaborationseries/bang_dream/mygo/",
+      "locator": "ESP 官方 BanG Dream! MyGO!!!!! 联动系列总页：ULTRATONE Anon、POTBELLY FM/PM Rāna、GB Soyo 三款弦乐器",
+      "visible_from": "BD-UNIT-0001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160602",
+      "kind": "official",
+      "url": "https://espguitars.co.jp/product/mygo-chihaya-anon/",
+      "locator": "ESP 官方千早爱音型号页：ULTRATONE Anon（See Thru Surf Green、35mm 赤杨木琴身、SH-1n/SH-11）",
+      "visible_from": "BD-UNIT-0001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160603",
+      "kind": "official",
+      "url": "https://pearldrum.com/products/drumsticks/artist-models/190h-taki",
+      "locator": "Pearl 官方艺术家鼓棒页：MyGO!!!!! 椎名立希型号 190H/TAKI（14.5mm×408mm、山核桃木、Arrow Tip）",
+      "visible_from": "BD-UNIT-0001",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160604",
+      "kind": "official",
+      "url": "https://schecter.co.jp/collaboration/avemujica/",
+      "locator": "SCHECTER 官方 Ave Mujica 联动总页：Doloris/Mortis 7弦吉他、Timoris 5弦贝斯 Full Spec 与 BC 系列",
+      "visible_from": "BD-UNIT-0004",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160605",
+      "kind": "official",
+      "url": "https://komakimusic.co.jp/products/lerni-signature-stick-h-140am-ave-mujica-amorice",
+      "locator": "Komaki Music 官方 LERNI H-140AM Ave Mujica AMORIS 签名鼓棒商品页（山核桃木、日本制造）",
+      "visible_from": "BD-UNIT-0004",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160606",
+      "kind": "official",
+      "url": "https://bang-dream.com/discographies/4051/",
+      "locator": "BanG Dream! 官方曲目页：Ave Mujica《Imprisoned XII》（第10话插入歌、乐队首次加入木吉他）",
+      "visible_from": "BD-UNIT-0118",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160607",
+      "kind": "official",
+      "url": "https://bang-dream.com/discographies/4080/",
+      "locator": "BanG Dream! 官方曲目页：Ave Mujica《天球(そら)のMúsica》（最终话插入歌）",
+      "visible_from": "BD-UNIT-0121",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160608",
+      "kind": "official",
+      "url": "https://bang-dream.com/discographies/4025/",
+      "locator": "BanG Dream! 官方专辑页：Ave Mujica 1st Album《Completeness》（2025-04-23 发售）",
+      "visible_from": "BD-UNIT-0121",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160609",
+      "kind": "interview",
+      "url": "https://www.lisani.jp/0000238892/",
+      "locator": "リスアニ！连载第5回：長谷川大介×木下龍平×札ノ辻泰紀×緒方航貴座谈（MyGO!!!!! 乐曲制作与演奏理念）",
+      "visible_from": "BD-UNIT-0109",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160610",
+      "kind": "interview",
+      "url": "https://natalie.mu/music/pp/avemujica01",
+      "locator": "音楽ナタリー特集：Ave Mujica 迷你专辑《ELEMENTS》Diggy-MO' 访谈（作词、人声指导与文学意象）",
+      "visible_from": "BD-UNIT-0004",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160611",
+      "kind": "interview",
+      "url": "https://www.billboard-japan.com/special/detail/5516",
+      "locator": "Billboard JAPAN 特集（前篇）：Diggy-MO' 谈 Ave Mujica 声音制作与综合舞台统筹",
+      "visible_from": "BD-UNIT-0004",
+      "checked_on": "2027-01-01"
+    },
+    {
+      "id": "SRC-160651",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "无联名弦乐器；以朗诵与呐喊式主唱承担核心辨识度"
+    },
+    {
+      "id": "SRC-160652",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "自定义电贝斯"
+    },
+    {
+      "id": "SRC-160653",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "火焰枫木贴面、重度做旧漆面"
+    },
+    {
+      "id": "SRC-160654",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "舞台以教堂风琴式装饰箱体包裹，承担交响与管风琴音色层"
+    },
+    {
+      "id": "SRC-160655",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "MyGO!!!!! 维持标准 6 弦双吉他加 4 弦贝斯的情绪摇滚编制"
+    },
+    {
+      "id": "SRC-160656",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "以更宽的低音弦扩展支撑哥特与交响金属所需的厚重 riff"
+    },
+    {
+      "id": "SRC-160657",
+      "kind": "internal",
+      "doc": "DOC-000007",
+      "anchor": "p14-music-audit",
+      "cue": "MyGO!!!!! 侧重「现实与虚拟同步」的直白现场感"
+    },
+    {
+      "id": "SRC-160661",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "旧队版以风琴与钟琴营造上品感；第 7 话无键盘版本改由乐奈与爱音双吉他接管和声"
+    },
+    {
+      "id": "SRC-160662",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "由祥子以钢琴试奏灯的笔记文字开启，编排克制、贴合「灯的视角过滤」的脆弱感"
+    },
+    {
+      "id": "SRC-160663",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "第 7 话开场灯的声音一度被乐器淹没，直至看到观众席旧友才放开音量"
+    },
+    {
+      "id": "SRC-160664",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "以灯独白朗诵为起点，乐奈、立希、爱音、爽世依次加入乐器"
+    },
+    {
+      "id": "SRC-160665",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "确立乐队难读汉字曲名识别与情绪摇滚基调，双吉他扫弦与强鼓点承载高密度朗诵/呐喊副歌"
+    },
+    {
+      "id": "SRC-160666",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "在《迷星叫》曲间灯向队友逐一告白后由乐奈吉他衔接切入"
+    },
+    {
+      "id": "SRC-160667",
+      "kind": "internal",
+      "doc": "DOC-000275",
+      "anchor": "p14-music-audit",
+      "cue": "高松灯的歌词与演唱将「心の叫び」落实为接近诗歌朗诵的段落"
+    },
+    {
+      "id": "SRC-160671",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "Elements Garden（上松范康 / 藤间仁）制作，面具首演代表曲，交响弦乐与重型节奏齐备"
+    },
+    {
+      "id": "SRC-160672",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "并非 Ave Mujica 曲目；由灯重写词句、旧五人于 RiNG 重奏"
+    },
+    {
+      "id": "SRC-160673",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "复演第二首暨该话片尾功能曲，由 o-saka 作曲编曲、Diggy-MO' 作词"
+    },
+    {
+      "id": "SRC-160674",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "并非 Ave Mujica 曲目；RiNG 侧双吉他 emo-rock 演出曲，与 Ave Mujica 剧场线交错剪辑"
+    },
+    {
+      "id": "SRC-160675",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "并非 Ave Mujica 曲目；長谷川大介作曲编曲，作为 RiNG 终幕曲承接五人牵手谢幕"
+    },
+    {
+      "id": "SRC-160676",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "あらケン作曲编曲、Diggy-MO' 作词，最终话剧场段开场高能舞动感金属曲"
+    },
+    {
+      "id": "SRC-160677",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "木下龙平作曲编曲、Diggy-MO' 作词，衔接《八芒星ダンス》与人偶剧对白转折"
+    },
+    {
+      "id": "SRC-160678",
+      "kind": "internal",
+      "doc": "DOC-000415",
+      "anchor": "p14-music-audit",
+      "cue": "高桥凉作曲编曲、Diggy-MO' 作词，官方曲目页明载为最终话插入歌"
+    }
+  ],
+  "claims": [
+    {
+      "id": "BD-CLAIM-16001",
+      "subject": "BD-ITEM-16001",
+      "kind": "fact",
+      "text": "高松灯作为 MyGO!!!!! 主唱无官方联名弦乐器型号，舞台代表器材为手持麦克风与歌词笔记本，通过朗诵与呐喊式主唱建立乐队声音辨识度。",
+      "event": "BD-EVT-0134",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": ["SRC-160651"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16002",
+      "subject": "BD-ITEM-16002",
+      "kind": "fact",
+      "text": "ESP 官方产品页确认千早爱音代表电吉他为 ULTRATONE Anon（See Thru Surf Green 配色），采用 35mm 厚赤杨木琴身并搭载 Seymour Duncan SH-1n/SH-11 拾音器。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160601", "SRC-160602"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16003",
+      "subject": "BD-ITEM-16003",
+      "kind": "fact",
+      "text": "要乐奈代表电吉他为 ESP POTBELLY FM Rāna（Distressed See Thru Wine Red），特点为火焰枫木贴面与重度做旧漆面，承担高辨识度延音与即兴旋律。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160601", "SRC-160653"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16004",
+      "subject": "BD-ITEM-16004",
+      "kind": "fact",
+      "text": "长崎爽世代表电贝斯为 ESP GB Soyo（3 Tone Sunburst 配色），为基于 ESP GB 打造的自定义四弦电贝斯。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160601", "SRC-160652"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16005",
+      "subject": "BD-ITEM-16005",
+      "kind": "fact",
+      "text": "Pearl 官方艺术家鼓棒页确认椎名立希联名型号为 190H/TAKI，规格 14.5mm×408mm、山核桃木材质并采用箭头型鼓棒头（Arrow Tip）。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160603"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16006",
+      "subject": "BD-ITEM-16006",
+      "kind": "fact",
+      "text": "SCHECTER 官方 Ave Mujica 联动页确认 Doloris（三角初华）代表型号为 7 弦电吉他 AC-AR-07-AveMujica/Doloris/SIG，另设普及联动款 BC-AveMujica/Doloris。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160604"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16007",
+      "subject": "BD-ITEM-16007",
+      "kind": "fact",
+      "text": "SCHECTER 官方 Ave Mujica 联动页确认 Mortis（若叶睦）代表型号为 7 弦电吉他 AC-EX-7-AveMujica/Mortis/SIG，另设普及联动款 BC-AveMujica/Mortis。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160604"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16008",
+      "subject": "BD-ITEM-16008",
+      "kind": "fact",
+      "text": "SCHECTER 官方 Ave Mujica 联动页确认 Timoris（八幡海铃）代表型号为 5 弦电贝斯 AC-EXB-5-AveMujica/Timoris/SIG，另设普及联动款 BC-AveMujica/Timoris。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160604"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16009",
+      "subject": "BD-ITEM-16009",
+      "kind": "fact",
+      "text": "Oblivionis（丰川祥子）在舞台上使用 Roland FANTOM-08（辅以 VR-730）并置于教堂风琴式装饰箱体内，承担交响与管风琴音色层；SCHECTER 仅推出 SPA-Oblivionis 联名拨片。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160654"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16010",
+      "subject": "BD-ITEM-16010",
+      "kind": "fact",
+      "text": "Komaki Music 官方商品页确认 Amoris（祐天寺若麦）联名鼓棒型号为 LERNI H-140AM，采用美国山核桃木并于日本国内制造。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160605"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16011",
+      "subject": "BD-SONG-0001",
+      "kind": "fact",
+      "text": "《春日影》由 Elements Garden（織田あすか作词、藤田淳平作曲编曲）制作；CRYCHIC 旧队版以风琴与钟琴营造上品感，MyGO!!!!! 第 7 话无键盘版本则改由乐奈与爱音双吉他接管和声。",
+      "event": "BD-EVT-0001",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160661"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16012",
+      "subject": "BD-SONG-0002",
+      "kind": "fact",
+      "text": "《人間になりたいうた》由系列构成綾奈ゆにこ作词、藤田淳平作曲编曲，在 MyGO 第 3 话由祥子以钢琴试奏灯的笔记文字开启。",
+      "event": "BD-EVT-0004",
+      "revealed_in": "BD-UNIT-0003",
+      "sources": ["SRC-160662"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16013",
+      "subject": "BD-SONG-0003",
+      "kind": "fact",
+      "text": "《碧天伴走》由 SUPA LOVE 的木下龍平作曲编曲、藤原優樹作词；第 7 话 RiNG 首演开场灯的声音一度被乐器淹没，直至认出观众席旧友才放开音量。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160663"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16014",
+      "subject": "BD-SONG-0004",
+      "kind": "fact",
+      "text": "《詩超絆》由藤原優樹作词、横地健太作曲编曲；在第 10 话中以灯独白朗诵为起点，乐奈、立希、爱音、爽世依次加入乐器完成五人合奏。",
+      "event": "BD-EVT-0139",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": ["SRC-160664"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16015",
+      "subject": "BD-SONG-0005",
+      "kind": "fact",
+      "text": "《迷星叫》由 SUPA LOVE 的長谷川大介作曲编曲、藤原優樹作词，确立了 MyGO!!!!! 难读汉字曲名识别与情绪摇滚基调。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": ["SRC-160609", "SRC-160665"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16016",
+      "subject": "BD-SONG-0006",
+      "kind": "fact",
+      "text": "《迷路日々》由藤原優樹作词、松坂康司作曲编曲，在第 12 话《迷星叫》曲间灯向队友逐一告白后由乐奈吉他衔接切入。",
+      "event": "BD-EVT-0144",
+      "revealed_in": "BD-UNIT-0109",
+      "sources": ["SRC-160666"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16017",
+      "subject": "BD-SONG-0007",
+      "kind": "fact",
+      "text": "组合同名曲《Ave Mujica》由 Elements Garden（上松范康作曲、藤间仁编曲）制作，于《BanG Dream! It's MyGO!!!!!》第 13 话作为面具首演代表曲登场。",
+      "event": "BD-EVT-0152",
+      "revealed_in": "BD-UNIT-0110",
+      "sources": ["SRC-160671"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16018",
+      "subject": "BD-SONG-0008",
+      "kind": "fact",
+      "text": "《人間になりたいうたⅡ》在《BanG Dream! Ave Mujica》第 7 话由 CRYCHIC 旧五人于 RiNG 重奏，而非 Ave Mujica 曲目。",
+      "event": "BD-EVT-0003",
+      "revealed_in": "BD-UNIT-0002",
+      "sources": ["SRC-160672"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16019",
+      "subject": "BD-SONG-0009",
+      "kind": "fact",
+      "text": "官方曲目页确认《Imprisoned XII》为《BanG Dream! Ave Mujica》第 10 话插入歌，也是 Ave Mujica 首次加入木吉他的中速曲。",
+      "event": "BD-EVT-0250",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": ["SRC-160606"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16020",
+      "subject": "BD-SONG-0010",
+      "kind": "fact",
+      "text": "《Crucifix X》在第 10 话 RiNG 复演中作为第二首插入歌并承担片尾功能，由 o-saka 作曲编曲、Diggy-MO' 作词。",
+      "event": "BD-EVT-0250",
+      "revealed_in": "BD-UNIT-0118",
+      "sources": ["SRC-160673"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16021",
+      "subject": "BD-SONG-0011",
+      "kind": "fact",
+      "text": "《聿日箋秋》由 MyGO!!!!! 在《BanG Dream! Ave Mujica》第 13 话 RiNG 侧演出，并非 Ave Mujica 曲目，与剧场线交错剪辑。",
+      "event": "BD-EVT-0262",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160674"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16022",
+      "subject": "BD-SONG-0012",
+      "kind": "fact",
+      "text": "《焚音打》由長谷川大介作曲编曲、MyGO!!!!! 于《BanG Dream! Ave Mujica》第 13 话 RiNG 终幕演出，并非 Ave Mujica 曲目。",
+      "event": "BD-EVT-0262",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160675"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16023",
+      "subject": "BD-SONG-0013",
+      "kind": "fact",
+      "text": "《八芒星ダンス》由あらケン作曲编曲、Diggy-MO' 作词，于《BanG Dream! Ave Mujica》第 13 话剧场段作为高能舞动感金属曲登场。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160676"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16024",
+      "subject": "BD-SONG-0014",
+      "kind": "fact",
+      "text": "《顔》由木下龙平作曲编曲、Diggy-MO' 作词，于第 13 话剧场段衔接《八芒星ダンス》与人偶剧对白转折。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160677"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16025",
+      "subject": "BD-SONG-0015",
+      "kind": "fact",
+      "text": "官方曲目页确认《天球(そら)のMúsica》为《BanG Dream! Ave Mujica》最终话插入歌，并收录于 2025-04-23 发售的 1st Album《Completeness》。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160607", "SRC-160608"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16026",
+      "subject": "BD-BAND-0002",
+      "kind": "interpretation",
+      "text": "两团编制差异直接映射到声音语言：MyGO!!!!! 维持 6 弦双吉他加 4 弦贝斯的标准情绪摇滚编制，强化「现实与虚拟同步」的直白现场感与失误留白。",
+      "event": "BD-EVT-0121",
+      "revealed_in": "BD-UNIT-0001",
+      "sources": ["SRC-160655", "SRC-160657"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16027",
+      "subject": "BD-BAND-0003",
+      "kind": "interpretation",
+      "text": "Ave Mujica 全线采用 7 弦双吉他（AC-AR-07 / AC-EX-7）与 5 弦贝斯（AC-EXB-5），配合键盘管风琴层构建哥特/交响金属的宽厚低频与剧场压迫感。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160604", "SRC-160656"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16028",
+      "subject": "BD-SONG-0004",
+      "kind": "interpretation",
+      "text": "从创作与声乐配合上看，高松灯把「心の叫び」落实为接近诗歌朗诵的段落，这使《詩超絆》成为朗诵式主唱与即时合奏叙事结合最紧密的代表曲。",
+      "event": "BD-EVT-0139",
+      "revealed_in": "BD-UNIT-0107",
+      "sources": ["SRC-160664", "SRC-160667"],
+      "review": "text_checked"
+    },
+    {
+      "id": "BD-CLAIM-16029",
+      "subject": "BD-BAND-0003",
+      "kind": "interpretation",
+      "text": "依据音楽ナタリー与 Billboard JAPAN 访谈，Diggy-MO' 通过细致人声指导、文学意象与综合演出统筹，强化了 Ave Mujica 暗黑戏剧化的统一美学。",
+      "event": "BD-EVT-0205",
+      "revealed_in": "BD-UNIT-0004",
+      "sources": ["SRC-160610", "SRC-160611"],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BD-CLAIM-16030",
+      "subject": "BD-SONG-0015",
+      "kind": "interpretation",
+      "text": "《天球(そら)のMúsica》虽被官方曲目页列为最终话插入歌，但在第 13 话尾声同时承担片尾功能，其与《八芒星ダンス》《顔》共同完成「忘却与记忆」主题收束。",
+      "event": "BD-EVT-0263",
+      "revealed_in": "BD-UNIT-0121",
+      "sources": ["SRC-160607", "SRC-160678"],
+      "review": "text_checked"
+    }
+  ]
+}

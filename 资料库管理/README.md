@@ -2,6 +2,8 @@
 
 2026-12-29 · [P9 资料质量提升](docs/P9_资料质量提升.md) · 打开本机阅读站 · 曲库 · 人物图鉴 · 创作检索
 
+**音乐与乐器**　[轻音乐器与爱称](../01_轻音少女/01_世界观/专有名词与术语/乐器与爱称.md#p14-music-audit) · [孤独摇滚！乐器设备](../05_孤独摇滚_BTR/01_世界观/06_乐器设备与品牌.md#p14-music-audit) · [GBC agehasprings 制作体制](<../04_哭泣少女乐队_GBC/03_其他资料/制作与声优/音乐制作体制 agehasprings.md#p14-music-audit>) · [邦多利两季舞台与曲目](<../BanG Dream!/07_音乐与演出/02_两季舞台与曲目.md#p14-music-audit>) · [P14 整理与复核说明](docs/P14_音乐与乐器.md)。
+
 **原作漫画与外传**　[轻音漫画与外传](../01_轻音少女/05_乐队写作资料/06_原作大学高中与Shuffle.md#p13-manga-audit) · [孤独摇滚！原作](../05_孤独摇滚_BTR/05_漫画与外传/01_原作分卷与时间线.md#p13-manga-audit) · [MyGO!!!!!《雨中祈晴》](../02_MyGO!!!!!/03_其他资料/出版作品/漫画雨中祈晴.md#p13-manga-audit) · [Ave Mujica《manuscriptus》](<../03_AveMujica/03_其他资料/出版作品/漫画 manuscriptus.md#p13-manga-audit>) · [GBC 漫画版](../04_哭泣少女乐队_GBC/03_其他资料/出版作品/漫画版.md#p13-manga-audit) · [P13 整理与复核说明](docs/P13_原作漫画与外传.md)。
 
 **两季动画深度考据**　[MyGO!!!!! 深度考据](../02_MyGO!!!!!/04_剧情详解/01_从雨夜到春日影.md#deep-audit) · [Ave Mujica 深度考据](../03_AveMujica/04_剧情详解/01_从揭面到旧友重聚.md#deep-audit) · [伏笔回收台账](<../BanG Dream!/08_伏笔与剧情考据/01_伏笔回收台账.md#p12-foreshadow-ledger>) · [访谈核验](<../BanG Dream!/09_官方访谈与设定集/01_从访谈回看剧情.md#p12-interview-audit>) · [P12 整理与复核说明](docs/P12_动画深度考据.md)。

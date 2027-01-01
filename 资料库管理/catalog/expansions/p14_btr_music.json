@@ -1,0 +1,509 @@
+{
+  "version": "1.0",
+  "worlds": [],
+  "works": [],
+  "entities": [
+    {
+      "id": "BTR-ITEM-16001",
+      "name": "后藤一里早期黑色电吉他",
+      "aliases": [
+        "Les Paul Custom",
+        "黑色 Les Paul Custom",
+        "レスポールカスタム"
+      ]
+    },
+    {
+      "id": "BTR-ITEM-16002",
+      "name": "后藤一里特注新电吉他",
+      "aliases": [
+        "Yamaha PACIFICA611VFM",
+        "PACIFICA611V BTR LTD",
+        "特注 Pacifica"
+      ]
+    },
+    {
+      "id": "BTR-ITEM-16003",
+      "name": "山田凉白色贝斯",
+      "aliases": [
+        "Precision Bass",
+        "白色四弦贝斯",
+        "プレシジョンベース"
+      ]
+    },
+    {
+      "id": "BTR-ITEM-16004",
+      "name": "喜多郁代蓝色电吉他",
+      "aliases": [
+        "Gibson Les Paul Junior",
+        "Les Paul Jr.",
+        "蓝色双缺角电吉他"
+      ]
+    },
+    {
+      "id": "BTR-ITEM-16005",
+      "name": "伊地知虹夏红色鼓组",
+      "aliases": [
+        "TAMA Imperialstar",
+        "IP52CBTR",
+        "红色 Imperialstar 鼓组"
+      ]
+    }
+  ],
+  "documents": [],
+  "sources": [
+    {
+      "id": "SRC-160201",
+      "kind": "interview",
+      "url": "https://realsound.jp/book/2022/12/post-1225887.html",
+      "locator": "はまじあき访谈：先定人物造型再按粉色头发与运动衣搭配选取黑色 Les Paul Custom",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0001"
+    },
+    {
+      "id": "SRC-160202",
+      "kind": "official",
+      "url": "https://jp.yamaha.com/musical-instruments/guitars-basses-amps/explore/btr-collabo/index.html",
+      "locator": "Yamaha 动画合作页：剧中特制 Pacifica 对应 PACIFICA611VFM 特别定制，及 THR5/UR/Ampeg/Marshall 标注",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0012"
+    },
+    {
+      "id": "SRC-160203",
+      "kind": "official",
+      "url": "https://jp.yamaha.com/musical-instruments/guitars-basses-amps/products/electric-guitars/pac611vbtrltd/",
+      "locator": "Yamaha PACIFICA611V BTR LTD 限量复刻产品页：无木纹亮黑漆面、黑色护板、缎面琴颈、SP-90/TB-14",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0012"
+    },
+    {
+      "id": "SRC-160204",
+      "kind": "official",
+      "url": "https://www.tamabtr.com/",
+      "locator": "TAMA 联名专题页：伊地知虹夏剧中红色 Imperialstar 鼓组及 IP52CBTR 联名复刻套装",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0001"
+    },
+    {
+      "id": "SRC-160205",
+      "kind": "official",
+      "url": "https://online.aniplex.co.jp/itemQSIYpMKf.html",
+      "locator": "Aniplex 官方商品页：喜多郁代蓝色电吉他联名采用 Gibson Les Paul Jr. 形制",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0003"
+    },
+    {
+      "id": "SRC-160206",
+      "kind": "interview",
+      "url": "https://gibson.jp/news-events/26153",
+      "locator": "Gibson 官方长谷川育美 × 三井律郎对谈：喜多练习用琴与剧中蓝色 Les Paul Jr. 外形对应",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0003"
+    },
+    {
+      "id": "SRC-160207",
+      "kind": "interview",
+      "url": "https://www.lisani.jp/0000219176/",
+      "locator": "リスアニ！长谷川育美 × 三井律郎 × 冈村弦座谈前篇：首专编曲分工与四人演奏水平适配",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0008"
+    },
+    {
+      "id": "SRC-160208",
+      "kind": "interview",
+      "url": "https://www.lisani.jp/0000219176/2/",
+      "locator": "リスアニ！长谷川育美 × 三井律郎 × 冈村弦座谈后篇：第 8 话台风夜鼓点偏拍与节奏吉他偶发漏弹录音",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0008"
+    },
+    {
+      "id": "SRC-160209",
+      "kind": "interview",
+      "url": "https://cocotame.jp/series/108865/",
+      "locator": "Sony Cocotame 音乐制作团队访谈①：西田圭稀、安谷屋光生与 SICK HACK《ワタシダケユウレイ》制作分工",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0010"
+    },
+    {
+      "id": "SRC-160210",
+      "kind": "interview",
+      "url": "https://cocotame.jp/series/108993/",
+      "locator": "Sony Cocotame 音乐制作团队访谈②：第 12 话秀华祭《星座になれたら》瓶颈滑棒奏法与参考演奏",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0012"
+    },
+    {
+      "id": "SRC-160211",
+      "kind": "official",
+      "url": "https://bocchi.rocks/kessokuband/info/?article_id=62218",
+      "locator": "官网第 12 话秀华祭曲目公告：《忘れてやらない》《星座になれたら》",
+      "checked_on": "2027-01-01",
+      "visible_from": "BTR-UNIT-0012"
+    },
+    {
+      "id": "SRC-160212",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "一里早期黑琴 Les Paul Custom 视觉选型与断弦换琴边界"
+    },
+    {
+      "id": "SRC-160213",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "一里特注新琴 PACIFICA611VFM 与限量复刻规格"
+    },
+    {
+      "id": "SRC-160214",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "凉的 Precision Bass 型白色四弦贝斯未官宣品牌边界"
+    },
+    {
+      "id": "SRC-160215",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "喜多蓝色 Les Paul Junior 形制与第 3 话六弦贝斯误购区分"
+    },
+    {
+      "id": "SRC-160216",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "虹夏红色 TAMA Imperialstar 鼓组（非 Pearl）纠偏"
+    },
+    {
+      "id": "SRC-160217",
+      "kind": "internal",
+      "doc": "DOC-000684",
+      "anchor": "p14-music-audit",
+      "cue": "周边音箱 THR5 与 Ampeg/Marshall 系列待逐帧核边界"
+    },
+    {
+      "id": "SRC-160218",
+      "kind": "internal",
+      "doc": "DOC-000745",
+      "anchor": "p14-music-audit",
+      "cue": "《ギターと孤独と蒼い惑星》试演与台风夜失配双版本对比"
+    },
+    {
+      "id": "SRC-160219",
+      "kind": "internal",
+      "doc": "DOC-000745",
+      "anchor": "p14-music-audit",
+      "cue": "《あのバンド》路演器乐版与即兴导入结构"
+    },
+    {
+      "id": "SRC-160220",
+      "kind": "internal",
+      "doc": "DOC-000745",
+      "anchor": "p14-music-audit",
+      "cue": "《ワタシダケユウレイ》三人迷幻编制与原班署名"
+    },
+    {
+      "id": "SRC-160221",
+      "kind": "internal",
+      "doc": "DOC-000745",
+      "anchor": "p14-music-audit",
+      "cue": "《忘れてやらない》秀华祭开场与异样前奏"
+    },
+    {
+      "id": "SRC-160222",
+      "kind": "internal",
+      "doc": "DOC-000745",
+      "anchor": "p14-music-audit",
+      "cue": "《星座になれたら》断弦改写滑奏段与完整版独奏差异"
+    }
+  ],
+  "units": [],
+  "events": [],
+  "claims": [
+    {
+      "id": "BTR-CLAIM-16001",
+      "subject": "BTR-ITEM-16001",
+      "kind": "fact",
+      "text": "原作者はまじあき在访谈中说明，后藤一里早期使用的黑色 Les Paul Custom 是在确定人物造型后，按能与粉色头发和运动衣搭配的视觉需求选定的型号系列。",
+      "event": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "sources": [
+        "SRC-160201"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "使用者",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16002",
+      "subject": "BTR-ITEM-16001",
+      "kind": "fact",
+      "text": "第 12 话秀华祭演奏《星座になれたら》时，一里早期黑色 Les Paul Custom 发生断弦与失准故障，随后以酒杯滑棒接续，并在同话后续购入新琴。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160212"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16003",
+      "subject": "BTR-ITEM-16002",
+      "kind": "fact",
+      "text": "第 12 话后藤一里在御茶之水购入的新琴在 Yamaha 动画合作页对应 PACIFICA611VFM 特别定制款，限量复刻型号为 PACIFICA611V BTR LTD。",
+      "event": "BTR-EVT-0070",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160202",
+        "SRC-160203"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "购买者",
+        "target": "BTR-CHAR-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16004",
+      "subject": "BTR-ITEM-16002",
+      "kind": "fact",
+      "text": "Yamaha 复刻型号 PACIFICA611V BTR LTD 与量产 PACIFICA611VFM（TBL）在木纹色泽及琴颈处理上有明显差异，采用无木纹亮黑漆面、黑色护板、缎面琴颈以及 SP-90 与 TB-14 拾音器。",
+      "event": "BTR-EVT-0070",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160213"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16005",
+      "subject": "BTR-ITEM-16003",
+      "kind": "fact",
+      "text": "山田凉使用的白色四弦贝斯呈 Precision Bass 形制（白色琴身配分体式单线圈拾音器）；动画与原作未官宣具体厂牌型号，现实常参照 Fender Player Precision Bass 但须保留未官宣边界。",
+      "event": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "sources": [
+        "SRC-160214"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "使用者",
+        "target": "BTR-CHAR-0003"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16006",
+      "subject": "BTR-ITEM-16004",
+      "kind": "fact",
+      "text": "喜多郁代后期舞台使用的蓝色电吉他官方联名商品采用 Gibson Les Paul Jr. 形制，长谷川育美在 Gibson 对谈中亦确认该外形与剧中琴对应。",
+      "event": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-160205",
+        "SRC-160206"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "使用者",
+        "target": "BTR-CHAR-0004"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16007",
+      "subject": "BTR-ITEM-16004",
+      "kind": "fact",
+      "text": "喜多郁代在第 3 话误购的六弦贝斯与她后期使用的蓝色 Les Paul Junior 分属不同乐器与场景，蓝琴具体年份及动画定制细节仍待核。",
+      "event": "BTR-EVT-0015",
+      "revealed_in": "BTR-UNIT-0003",
+      "sources": [
+        "SRC-160215"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16008",
+      "subject": "BTR-ITEM-16005",
+      "kind": "fact",
+      "text": "伊地知虹夏在 Live House 使用的红色鼓组经 TAMA 官方联名专题页确认对应 Imperialstar 系列，2026 年 12 月联名复刻套装编号为 IP52CBTR。",
+      "event": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "sources": [
+        "SRC-160204"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "使用者",
+        "target": "BTR-CHAR-0002"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16009",
+      "subject": "BTR-ITEM-16005",
+      "kind": "fact",
+      "text": "本库复核纠偏：伊地知虹夏的剧中鼓组品牌为 TAMA Imperialstar（非 Pearl），每话的具体收音麦克风与摆位仍待逐帧核对。",
+      "event": "BTR-EVT-0004",
+      "revealed_in": "BTR-UNIT-0001",
+      "sources": [
+        "SRC-160216"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16010",
+      "subject": "BTR-ITEM-16002",
+      "kind": "fact",
+      "text": "Yamaha 合作页同时列出 THR5、THR30II Wireless、Steinberg UR 系列以及 Ampeg SVT / Marshall JCM 系列，但具体镜头接线与效果器参数仍待逐帧核。",
+      "event": "BTR-EVT-0070",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160217"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16011",
+      "subject": "BTR-SONG-0001",
+      "kind": "fact",
+      "text": "《ギターと孤独と蒼い惑星》（作词 ZAQ、作曲 音羽-otoha-、编曲 akkin）在第 5 话作为结束乐队争取正式演出资格的试演曲目登场。",
+      "event": "BTR-EVT-0024",
+      "revealed_in": "BTR-UNIT-0005",
+      "sources": [
+        "SRC-160218"
+      ],
+      "review": "text_checked",
+      "relation": {
+        "type": "试演曲目",
+        "target": "BTR-BAND-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16012",
+      "subject": "BTR-SONG-0001",
+      "kind": "fact",
+      "text": "冈村弦在リスアニ！座谈后篇说明，第 8 话台风夜演出的《ギターと孤独と蒼い惑星》伴奏刻意让鼓点偏拍并伴随节奏吉他偶发漏弹，以体现全队尚未对齐的现场状态。",
+      "event": "BTR-EVT-0039",
+      "revealed_in": "BTR-UNIT-0008",
+      "sources": [
+        "SRC-160208"
+      ],
+      "review": "primary_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16013",
+      "subject": "BTR-SONG-0002",
+      "kind": "fact",
+      "text": "《あのバンド》（作词 樋口愛、作曲 草野華余子、编曲 三井律郎）在第 6 话以一里吉他加广井菊理贝斯的金泽八景双人器乐路演版本先行出现。",
+      "event": "BTR-EVT-0029",
+      "revealed_in": "BTR-UNIT-0006",
+      "sources": [
+        "SRC-160219"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16014",
+      "subject": "BTR-SONG-0002",
+      "kind": "fact",
+      "text": "《あのバンド》由三井律郎按四人演奏水平与个性进行编曲，在第 8 话台风夜先由一里以即兴独奏破局再拉入全编制合奏。",
+      "event": "BTR-EVT-0040",
+      "revealed_in": "BTR-UNIT-0008",
+      "sources": [
+        "SRC-160207",
+        "SRC-160208"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "演出曲目",
+        "target": "BTR-BAND-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16015",
+      "subject": "BTR-SONG-0003",
+      "kind": "fact",
+      "text": "《ワタシダケユウレイ》由西田圭稀作词、安谷屋光生作曲、akkin 编曲，在第 10 话新宿 FOLT 作为 SICK HACK 三人迷幻摇滚演出的曲目登场。",
+      "event": "BTR-EVT-0052",
+      "revealed_in": "BTR-UNIT-0010",
+      "sources": [
+        "SRC-160209"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "演出乐队",
+        "target": "BTR-BAND-0002"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16016",
+      "subject": "BTR-SONG-0003",
+      "kind": "fact",
+      "text": "《ワタシダケユウレイ》由千本木彩花演唱并负责唱片和声，录音班底高間有一、比田井修、akkin 与剧中三人角色岗位分开登记。",
+      "event": "BTR-EVT-0052",
+      "revealed_in": "BTR-UNIT-0010",
+      "sources": [
+        "SRC-160220"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16017",
+      "subject": "BTR-SONG-0004",
+      "kind": "fact",
+      "text": "《忘れてやらない》为 TV 第 12 话秀华祭体育馆舞台第一首正式演出曲目。",
+      "event": "BTR-EVT-0064",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160211"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "演出乐队",
+        "target": "BTR-BAND-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16018",
+      "subject": "BTR-SONG-0004",
+      "kind": "interpretation",
+      "text": "从演出编排看，《忘れてやらない》承担秀华祭开场正面推进情绪的作用，也为紧随其后的断弦故障与救场形成情绪落差。",
+      "event": "BTR-EVT-0064",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160221"
+      ],
+      "review": "text_checked"
+    },
+    {
+      "id": "BTR-CLAIM-16019",
+      "subject": "BTR-SONG-0005",
+      "kind": "fact",
+      "text": "《星座になれたら》为 TV 第 12 话秀华祭第二首曲目；官方访谈说明演出段包含喜多即兴衔接与一里借酒杯作临时滑棒的瓶颈奏法。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160210",
+        "SRC-160211"
+      ],
+      "review": "primary_checked",
+      "relation": {
+        "type": "演出乐队",
+        "target": "BTR-BAND-0001"
+      }
+    },
+    {
+      "id": "BTR-CLAIM-16020",
+      "subject": "BTR-SONG-0005",
+      "kind": "interpretation",
+      "text": "对比专辑完整版保留原规划吉他独奏与动画版改写滑棒衔接段，两种版本分别承载“理想演奏蓝图”与“现场事故修复”两层叙事意义。",
+      "event": "BTR-EVT-0065",
+      "revealed_in": "BTR-UNIT-0012",
+      "sources": [
+        "SRC-160222"
+      ],
+      "review": "text_checked"
+    }
+  ],
+  "issues": []
+}
