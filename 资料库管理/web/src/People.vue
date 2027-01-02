@@ -8,6 +8,8 @@ import MediaPager from './MediaPager.vue'
 import PortraitImage from './PortraitImage.vue'
 import PortraitGallery from './PortraitGallery.vue'
 import BandStrip from './BandStrip.vue'
+import BandStage from './BandStage.vue'
+import { resolveBandSkin } from './bandSkins'
 
 const BAND_TABS = [
   { key: 'all', label: '全部', world: '', group: '', workKey: 'BD' },
@@ -47,6 +49,7 @@ function charStyle(person) {
   }
 }
 const personTheme = computed(() => p ? getCharTheme(p) : null)
+const bandSkin = computed(() => p ? resolveBandSkin(p) : { key: 'archive', tier: 3 })
 const isCore = computed(() => Boolean(p && isCoreCharacter(p.id)))
 const worldName = computed(() => p ? (by(p.id.split('-')[0])?.name || p.id.split('-')[0]) : '')
 
@@ -187,7 +190,26 @@ onMounted(load)
       :band-label="p.group"
     />
   </div>
-  <div class="profile portrait-profile char-themed" :class="p.id.split('-')[0]" :style="charStyle(p)">
+  <div class="profile portrait-profile char-themed" :class="[p.id.split('-')[0], { 'band-stage': bandSkin.tier < 3 }]"
+    :data-skin="bandSkin.tier < 3 ? bandSkin.key : undefined" :data-tier="bandSkin.tier < 3 ? bandSkin.tier : undefined" :style="charStyle(p)">
+    <BandStage
+      v-if="bandSkin.tier < 3"
+      :p="p"
+      :record="portrait(p)"
+      :portraits="portraits"
+      :theme="personTheme"
+      :is-core="isCore"
+      :portrait-count="portraitCount"
+      :roles-count="roles.length"
+      :issues-count="linked.length"
+      :world-name="worldName"
+      :siblings="siblings"
+      :prev-person="prevPerson"
+      :next-person="nextPerson"
+      :link-for="siblingURL"
+      :framing-class="framing(p)"
+    />
+    <template v-else>
     <div class="profile-copy">
       <div class="profile-eyebrow">
         <template v-if="personTheme?.role">
@@ -234,6 +256,7 @@ onMounted(load)
     <div v-else-if="error" class="portrait-stage-status bg-gridlines">
       <p class="media-portrait-status hint">{{error}} <button class="more" @click="load"><RefreshCw :size="14"/>重新加载图片</button></p>
     </div>
+    </template>
   </div>
   <div v-if="(isCore && p.main) || roles.length" class="chips portrait-actions-bar">
     <a v-if="isCore && p.main" class="primary p10-study-link" :href="docLink(p.main, 'character-study')"><Sparkles :size="15" aria-hidden="true"/>P10 人物深读</a>

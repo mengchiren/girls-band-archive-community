@@ -12,16 +12,21 @@ const props = defineProps({
   prevPerson: { type: Object, default: null },
   nextPerson: { type: Object, default: null },
   linkFor: { type: Function, default: null },
+  stageIndex: { type: Number, default: null },
 })
 
 const selected = ref(0), dialog = ref(), open = ref(false), trigger = ref()
 const images = computed(() => (props.record?.images || []).filter(img => localPortrait(img.src)))
 const active = computed(() => images.value[selected.value])
+const stageActive = computed(() => {
+  const i = props.stageIndex
+  return typeof i === 'number' && i >= 0 && i < images.value.length ? images.value[i] : active.value
+})
 const source = computed(() => externalURL(active.value?.source)?.href)
-const info = computed(() => active.value ? [props.person.name, active.value.kind, '第 ' + (selected.value + 1) + ' 张'].filter(Boolean).join(' · ') : '')
+const info = computed(() => stageActive.value ? [props.person.name, stageActive.value.kind, '第 ' + (images.value.indexOf(stageActive.value) + 1) + ' 张'].join(' · ') : '')
 
 const activeFraming = computed(() => {
-  const pic = active.value
+  const pic = stageActive.value
   if (!pic) return props.framingClass || ''
   if (pic.kind === '立绘' && /^(BD|GBC)-/.test(props.person?.id || '') && /\.(png|webp)$/i.test(pic.file || '')) return 'portrait-art'
   if (pic.kind === '头像') return 'portrait-face'
@@ -84,7 +89,7 @@ watch(() => props.person?.id, () => {
         ><ChevronLeft :size="18" aria-hidden="true"/></a>
         <button ref="trigger" class="portrait-main" :class="activeFraming" type="button" aria-haspopup="dialog" aria-label="打开人物图鉴" @click="view">
           <span class="portrait-frame-box" :class="activeFraming">
-            <PortraitImage :image="active" :alt="info" defer-gif/>
+            <PortraitImage :image="stageActive" :alt="info" defer-gif/>
           </span>
           <span class="portrait-expand"><Expand :size="14" aria-hidden="true"/>打开图鉴</span>
         </button>
