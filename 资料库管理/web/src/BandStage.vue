@@ -94,6 +94,9 @@ const gbcFoodTags = computed(() => isTier1.value && gbcInfo.value ? gbcInfo.valu
 const gbcHobbyTags = computed(() => isTier1.value && gbcInfo.value ? gbcInfo.value.hobbyTags : (props.p.aliases || []).filter(a => a.length <= 12).slice(0, 2).map(a => '#' + a))
 const gbcBioText = computed(() => isTier1.value && gbcInfo.value ? gbcInfo.value.bioCn : (props.p.note || '暂无更多简介。'))
 const gbcBandLabel = computed(() => isTier1.value && gbcInfo.value ? gbcInfo.value.bandFrom : (props.p.group || props.worldName))
+const gbcOptX = computed(() => isTier1.value && gbcInfo.value?.optX ? gbcInfo.value.optX : '0%')
+const gbcPassNo = computed(() => isTier1.value && gbcInfo.value?.passNo ? gbcInfo.value.passNo : props.p.id.slice(-2))
+const gbcWatermark = computed(() => isTier1.value && gbcInfo.value ? gbcInfo.value.shortRoman : (props.p.group || props.worldName).slice(0, 8))
 
 // --- Ave ---
 const aveInfo = computed(() => AVE_SKIN_DATA[props.p.id] || null)
@@ -269,84 +272,140 @@ const bannerSkinStyle = computed(() => ({ '--char-accent': props.theme?.accent |
           <div class="btr-stat"><span>所属乐队</span><b>{{ p.group || '結束バンド' }}</b></div>
           <div class="btr-stat"><span>担当乐器</span><b>{{ isTier1 && btrInfo ? btrInfo.instCn : instLabel(theme?.role) }}</b></div>
           <div class="btr-stat"><span>相关场景</span><b>{{ rolesCount }} 个</b></div>
-          <div class="btr-stat"><span>深读档案</span><b>{{ isCore ? '已收录 P10' : '普通档案' }}</b></div>
+          <div class="btr-stat"><span>深读档案</span><b>{{ isCore ? '已收录深读' : '普通档案' }}</b></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ================= GBC skin ================= -->
+<!-- ================= GBC skin (Street Rock Zine + Physical Backstage Pass) ================= -->
 <section v-else-if="skin.key === 'gbc'" class="skin-body gbc-skin">
-  <div class="gbc2-inner">
-    <div class="gbc2-headwrap">
-      <div class="gbc2-kicker">GIRLS BAND CRY // TOGENASHI TOGEARI</div>
-      <h2 class="gbc2-bigttl">CHARACTER</h2>
-      <div class="gbc2-check" aria-hidden="true">Check now!</div>
-    </div>
-    <div class="gbc2-frame">
-      <div class="gbc2-photo">
-        <div class="gbc2-street" aria-hidden="true"></div>
-        <div class="gbc2-halftone" aria-hidden="true"></div>
-        <div class="gbc2-grain" aria-hidden="true"></div>
-        <PortraitGallery class="band-gallery" :person="p" :record="record || { images: [], note: '' }" :theme="theme"
-          :framing-class="framingClass" :prev-person="prevPerson" :next-person="nextPerson" :link-for="linkFor" />
-        <a v-if="prevPerson" class="gbc2-arr prev" :href="linkFor(prevPerson.id)" aria-label="上一位成员"><svg viewBox="0 0 24 36" aria-hidden="true"><path d="M19,4 L5,18 L19,32"/></svg></a>
-        <a v-if="nextPerson" class="gbc2-arr next" :href="linkFor(nextPerson.id)" aria-label="下一位成员"><svg viewBox="0 0 24 36" aria-hidden="true"><path d="M5,4 L19,18 L5,32"/></svg></a>
+  <div class="gbc3-slash" aria-hidden="true"></div>
+  <div class="gbc3-dots" aria-hidden="true"></div>
+  <div class="gbc3-grain" aria-hidden="true"></div>
+  <div class="gbc3-inner">
+    <header class="gbc3-head">
+      <div class="gbc3-head-left">
+        <span class="gbc3-badge">GIRLS BAND CRY</span>
+        <span class="gbc3-kicker">{{ isTier1 ? 'TOGENASHI TOGEARI // OFFICIAL PROFILE' : (p.group || worldName) }}</span>
+        <h2 class="gbc3-bigttl">CHARACTER</h2>
       </div>
-      <div class="gbc2-pass">
-        <div>
-          <div class="gb-lab">ARTIST</div>
-          <div class="gb-nameplate">
-            <span class="gb-vo-script" aria-hidden="true">{{ gbcInfo?.partScript || theme?.role || 'Vo.' }}</span>
-            <h1 class="gb-sig">{{ p.name }}</h1>
-            <span v-if="gbcInfo && isTier1" class="gb-jp-mini">{{ gbcInfo.artistJp }}</span>
-            <span class="gb-en-name">{{ gbcInfo && isTier1 ? gbcInfo.romanOff : (p.aliases?.find(a => /^[A-Za-z ]+$/.test(a)) || '') }}</span>
+      <div class="gbc3-head-right">
+        <span class="gbc3-pass-code">BACK STAGE PASS // NO.{{ gbcPassNo }}</span>
+        <a class="gbc3-back" :href="routeTo('people', { group: p.group || '无刺有刺' })">← 返回列表</a>
+      </div>
+    </header>
+
+    <div class="gbc3-grid">
+      <div class="gbc3-visual">
+        <div class="gbc3-spot" aria-hidden="true"></div>
+        <div class="gbc3-watermark" aria-hidden="true">{{ gbcWatermark }}</div>
+        <div class="gbc3-ribbon" aria-hidden="true"></div>
+        <PortraitGallery
+          class="band-gallery"
+          :style="{ '--gbc-opt-x': gbcOptX }"
+          :person="p"
+          :record="record || { images: [], note: '' }"
+          :theme="theme"
+          :framing-class="framingClass"
+          :prev-person="prevPerson"
+          :next-person="nextPerson"
+          :link-for="linkFor"
+        />
+        <a v-if="prevPerson" class="gbc3-arr prev" :href="linkFor(prevPerson.id)" aria-label="上一位成员">
+          <svg viewBox="0 0 24 36" aria-hidden="true"><path d="M19,4 L5,18 L19,32"/></svg>
+        </a>
+        <a v-if="nextPerson" class="gbc3-arr next" :href="linkFor(nextPerson.id)" aria-label="下一位成员">
+          <svg viewBox="0 0 24 36" aria-hidden="true"><path d="M5,4 L19,18 L5,32"/></svg>
+        </a>
+      </div>
+
+      <article class="gbc3-pass">
+        <div class="gbc3-lanyard">
+          <span class="gbc3-punch" aria-hidden="true"></span>
+          <span class="gbc3-lanyard-txt">ACCESS ALL AREA</span>
+          <span class="gbc3-lanyard-no">NO.{{ gbcPassNo }}</span>
+        </div>
+        <div class="gbc3-card-body">
+          <div class="gbc3-nameplate">
+            <span class="gbc3-part" aria-hidden="true">{{ gbcInfo?.partScript || theme?.role || 'Vo.' }}</span>
+            <h1 class="gbc3-h1">{{ p.name }}</h1>
+            <div class="gbc3-name-meta">
+              <span v-if="gbcInfo && isTier1" class="gbc3-jp">{{ gbcInfo.artistJp }}</span>
+              <span class="gbc3-roman">{{ gbcInfo && isTier1 ? gbcInfo.romanOff : (p.aliases?.find(a => /^[A-Za-z ]+$/.test(a)) || '') }}</span>
+            </div>
+          </div>
+
+          <div class="gbc3-twocol">
+            <div class="gbc3-cell">
+              <span class="gbc3-lab">{{ isTier1 && gbcInfo ? 'CV' : 'PART' }}</span>
+              <strong class="gbc3-val">{{ isTier1 && gbcInfo ? gbcInfo.cv : instLabel(theme?.role) }}</strong>
+            </div>
+            <div class="gbc3-cell">
+              <span class="gbc3-lab">FROM</span>
+              <strong class="gbc3-val">{{ gbcBandLabel }}</strong>
+            </div>
+          </div>
+
+          <div class="gbc3-section">
+            <span class="gbc3-lab">PROFILE</span>
+            <div class="gbc3-tags">
+              <span v-for="t in gbcProfileTags" :key="t" class="gbc3-tag">{{ t }}</span>
+            </div>
+          </div>
+
+          <div class="gbc3-twocol">
+            <div class="gbc3-section">
+              <span class="gbc3-lab">{{ isTier1 && gbcInfo ? 'FAVORITE FOOD' : 'ALIASES' }}</span>
+              <div class="gbc3-tags">
+                <span v-for="t in gbcFoodTags" :key="t" class="gbc3-tag is-outline">{{ t }}</span>
+              </div>
+            </div>
+            <div class="gbc3-section">
+              <span class="gbc3-lab">{{ isTier1 && gbcInfo ? 'HOBBY' : 'TAGS' }}</span>
+              <div class="gbc3-tags">
+                <span v-for="t in gbcHobbyTags" :key="t" class="gbc3-tag is-red">{{ t }}</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="gbc3-bio">{{ gbcBioText }}</p>
+
+          <div class="gbc3-actions">
+            <a v-if="p.main" class="band-link primary" :href="docLink(p.main)">阅读主档</a>
+            <a v-for="id in p.seasons" :key="id" class="band-link" :href="docLink(id)">{{ folderName(by(id)?.folder) }} 分季档</a>
+            <a class="band-link outline" :href="routeTo('search', { q: p.name })">检索资料</a>
+          </div>
+
+          <div class="gbc3-stamp-row">
+            <span v-if="isTier1" class="gbc3-source-note">资料参考：GBC 官方角色页公开档案</span>
+            <span class="gbc3-barcode" aria-hidden="true"></span>
           </div>
         </div>
-        <div class="gb-twocol">
-          <div>
-            <div class="gb-lab">{{ isTier1 && gbcInfo ? 'CV' : 'PART' }}</div>
-            <div class="gb-whitebar">{{ isTier1 && gbcInfo ? gbcInfo.cv : instLabel(theme?.role) }}</div>
-          </div>
-          <div><div class="gb-lab">FROM</div><div class="gb-whitebar bandbar">{{ gbcBandLabel }}</div></div>
-        </div>
-        <div class="gb-block">
-          <div class="gb-lab">PROFILE</div>
-          <div class="gb-tags"><span v-for="t in gbcProfileTags" :key="t" class="gb-tag">{{ t }}</span></div>
-        </div>
-        <div class="gb-block">
-          <div class="gb-lab">{{ isTier1 && gbcInfo ? 'FAVORITE FOOD' : 'ALIASES' }}</div>
-          <div class="gb-tags"><span v-for="t in gbcFoodTags" :key="t" class="gb-tag">{{ t }}</span></div>
-        </div>
-        <div class="gb-block">
-          <div class="gb-lab">{{ isTier1 && gbcInfo ? 'HOBBY' : 'TAGS' }}</div>
-          <div class="gb-tags"><span v-for="t in gbcHobbyTags" :key="t" class="gb-tag hash">{{ t }}</span></div>
-        </div>
-        <p class="gb-bio">{{ gbcBioText }}</p>
-        <div class="gb-bottom-stamp">
-          <div class="gb-hollow" aria-hidden="true">{{ gbcInfo && isTier1 ? gbcInfo.shortRoman : String(p.name).slice(0, 4) }}</div>
-          <div class="gb-pass-en">BACK STAGE PASS</div>
-          <div class="gb-pass-sub">ACCESS ALL AREA</div>
-          <div v-if="isTier1" class="gb-source-note">资料参考：GBC 官方角色页公开档案</div>
-        </div>
-      </div>
+      </article>
     </div>
 
-    <div v-if="siblings.length >= 2" class="gbc2-thumbs" role="group" aria-label="切换乐队成员">
-      <a v-for="m in siblings" :key="m.id" class="gb-thumb" :class="{ 'is-current': m.id === p.id }" :href="linkFor(m.id)" :title="m.name" :aria-label="'切换到 ' + m.name">
-        <span class="crop-frame" :class="GBC_SKIN_DATA[m.id]?.bustCrop ? 'is-cropped' : 'is-fit'" :style="swatchVars(GBC_SKIN_DATA[m.id]?.bustCrop)">
-          <PortraitImage v-if="firstImageOf(m)" :image="firstImageOf(m)" alt="" defer-gif />
+    <div v-if="siblings.length >= 2" class="gbc3-dock" role="group" aria-label="切换乐队成员">
+      <a
+        v-for="m in siblings"
+        :key="m.id"
+        class="gbc3-thumb"
+        :class="{ 'is-current': m.id === p.id }"
+        :href="linkFor(m.id)"
+        :title="m.name"
+        :aria-label="'切换到 ' + m.name"
+      >
+        <span class="gbc3-thumb-img">
+          <span class="crop-frame" :class="GBC_SKIN_DATA[m.id]?.bustCrop ? 'is-cropped' : 'is-fit'" :style="swatchVars(GBC_SKIN_DATA[m.id]?.bustCrop)">
+            <PortraitImage v-if="firstImageOf(m)" :image="firstImageOf(m)" alt="" defer-gif />
+          </span>
+        </span>
+        <span class="gbc3-thumb-meta">
+          <small>{{ GBC_SKIN_DATA[m.id]?.partScript || '' }}</small>
+          <strong>{{ m.name }}</strong>
         </span>
       </a>
-    </div>
-    <div class="gb-docwrap">
-      <div class="band-doclinks">
-        <a v-if="p.main" class="band-link primary" :href="docLink(p.main)">阅读主档</a>
-        <a v-for="id in p.seasons" :key="id" class="band-link" :href="docLink(id)">{{ folderName(by(id)?.folder) }} 分季档</a>
-        <a class="band-link ghost" :href="routeTo('search', { q: p.name })">检索相关资料</a>
-        <a class="band-link primary outline-red" :href="routeTo('people', { group: p.group || '无刺有刺' })">BACK TO LIST</a>
-      </div>
     </div>
   </div>
 </section>

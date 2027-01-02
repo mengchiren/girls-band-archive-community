@@ -6,6 +6,7 @@ import './scenes.css'
 import './media.css'
 import './home.css'
 import './band-skins.css'
+import './p17.css'
 
 const THEME_COLORS = { light: '#f8f8f5', sepia: '#f4efe6', dark: '#12151c' }
 try {

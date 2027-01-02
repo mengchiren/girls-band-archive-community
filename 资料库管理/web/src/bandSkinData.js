@@ -126,6 +126,8 @@ export const GBC_SKIN_DATA = {
     ],
     "bioCn": "有点内向的普通女孩。从小学到中学都不算显眼，成绩也很普通。原本没有特别宏大的梦想，总是察言观色、配合着大家生活。",
     "shortRoman": "NINA",
+    "passNo": "01",
+    "optX": "1.6%",
     "bustCrop": {
       "rw": 1.5489,
       "rh": 4.0234,
@@ -158,6 +160,8 @@ export const GBC_SKIN_DATA = {
     ],
     "bioCn": "20 岁的街头音乐人。性格直爽利落，带点男孩子气。不喜欢女孩子气的打扮，头发与穿着都很素净。开朗又会照顾人，像运动社团里值得信赖的前辈。",
     "shortRoman": "MOMOKA",
+    "passNo": "02",
+    "optX": "3.4%",
     "bustCrop": {
       "rw": 1.4359,
       "rh": 3.7298,
@@ -194,6 +198,8 @@ export const GBC_SKIN_DATA = {
     ],
     "bioCn": "就读于演艺学校的女孩，作为备受期待的新人也参与广告拍摄。擅长待人接物、人缘很好的美少女，美貌即便被称作模特也不为过，内心却是个要强不服输的大小姐。",
     "shortRoman": "SUBARU",
+    "passNo": "03",
+    "optX": "-4.3%",
     "bustCrop": {
       "rw": 1.2339,
       "rh": 3.2051,
@@ -228,6 +234,8 @@ export const GBC_SKIN_DATA = {
     ],
     "bioCn": "原本是在老家也算富裕人家的千金小姐，如今与他人合租住在公寓里。性格冷淡，看世界总带点斜睨的角度。像刺猬一样戒备心极强，不轻易对人敞开心扉。",
     "shortRoman": "TOMO",
+    "passNo": "04",
+    "optX": "-0.2%",
     "bustCrop": {
       "rw": 1.3684,
       "rh": 3.5545,
@@ -261,6 +269,8 @@ export const GBC_SKIN_DATA = {
     ],
     "bioCn": "拥有南亚父亲与日本母亲的混血少女，气质略带异域。艺术感受力出众、头脑聪明，属于天才型。温和的说话方式与谦逊态度让大家另眼相看；爱小酌和胆太沉是小小的缺点。",
     "shortRoman": "RUPA",
+    "passNo": "05",
+    "optX": "10.2%",
     "bustCrop": {
       "rw": 1.1648,
       "rh": 3.0256,

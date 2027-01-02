@@ -117,6 +117,11 @@ export function preference(name,defaultValue){
 export function save(name,value){
   try {localStorage.setItem('band-archive:'+name,JSON.stringify(value))}catch{}
 }
+export const auditMode=ref(preference('audit-mode',false))
+export function toggleAuditMode(){
+  auditMode.value=!auditMode.value
+  save('audit-mode',auditMode.value)
+}
 export const recent=ref(preference('reading',[]))
 export function remember(id,anchor) {
   recent.value=[{id,anchor},...recent.value.filter(d=>d.id!==id)].slice(0,7)
