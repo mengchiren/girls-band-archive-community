@@ -18,7 +18,7 @@
   <a href="https://mengchiren.github.io/girls-band-archive-community/">在线阅读站</a> ·
   <a href="#快速开始三种阅读方式">离线双击打开</a> ·
   <a href="#收录作品与导航">作品导航</a> ·
-  <a href="#近期深度专题p9p15">P9–P15 深度专题</a> ·
+  <a href="#近期更新与深度专题p9p17">P9–P17 专题与重构</a> ·
   <a href="NOTICE.md">版权与权利反馈</a>
 </p>
 
@@ -34,12 +34,12 @@
 
 | 功能模块 | 直达入口 | 内容亮点 |
 | --- | --- | --- |
-| **总览与全文检索** | [进入总览](https://mengchiren.github.io/girls-band-archive-community/) | 跨七大资料目录全文检索、阅读目录导航与字号调节 |
-| **曲库** | [/#/music](https://mengchiren.github.io/girls-band-archive-community/#/music) | 2,330 个曲目版本、397 张官方封面，附试听、MV 与现场入口 |
-| **人物图鉴** | [/#/people](https://mengchiren.github.io/girls-band-archive-community/#/people) | 221 张随公开版分发的人物配图，逐张标注来源页面与版权署名 |
-| **剧情时间线** | [/#/timeline](https://mengchiren.github.io/girls-band-archive-community/#/timeline) | 按观看顺序或故事时序浏览场景与关键节点 |
-| **人物关系图** | [/#/graph](https://mengchiren.github.io/girls-band-archive-community/#/graph) | 核心双人互动脉络可视化，支持回查对应场景出处 |
-| **防剧透创作检索** | [/#/context](https://mengchiren.github.io/girls-band-archive-community/#/context) | 按人物、媒介、观看截止点与证据类型筛选角色当时所知 |
+| **极简策展首页与三主题** | [进入首页](https://mengchiren.github.io/girls-band-archive-community/) | 五部作品展柜、人话策展精选专题、五色星芒拨片品牌标、浅色/暖纸/暗夜三主题 |
+| **统一作品主页** | [孤独摇滚！例](https://mengchiren.github.io/girls-band-archive-community/#/work/btr) | `概览导读 / 人物 / 曲库 / 剧情与专题` 四切签，文档按语义分区折叠，告别平铺长列表 |
+| **跨页试听曲库** | [/#/music](https://mengchiren.github.io/girls-band-archive-community/#/music) | 2,330 个曲目版本、397 张官方封面，升级**跨页不断音的底部迷你试听条**与乐队快筛 |
+| **人物图鉴与五团舞台** | [/#/people](https://mengchiren.github.io/girls-band-archive-community/#/people) | 221 张随公开版分发的人物配图；五主团全宽通栏官网风舞台（含 GBC v3 实体后台通行证、Ave 双形态切换与「档案/场景/关系/待核」页签） |
+| **长文阅读器** | [总导航例](https://mengchiren.github.io/girls-band-archive-community/#/doc/DOC-000001) | 左侧可折叠**本作品目录侧栏**、右侧文内 TOC、专注模式、字号调节与一键**考据模式**开关 |
+| **后台「研究台」** | [/#/studio](https://mengchiren.github.io/girls-band-archive-community/#/studio) | 统一收口 6 项重度工具：防剧透创作检索 / 剧情时间线 / 人物关系图 / 资料来源 / 疑点清单 / 全库文档检索（旧路由全部兼容） |
 
 ---
 
@@ -59,13 +59,15 @@
 
 ---
 
-## 近期深度专题（P9–P15）
+## 近期更新与深度专题（P9–P17）
 
 > [!NOTE]
-> 以下专题包含各作品后续发展、转折与结局剧透；需要按观看进度隔离视角时，请使用阅读站的「防剧透创作检索」。
+> 以下内容专题包含各作品后续发展、转折与结局剧透；需要按观看进度隔离视角时，请使用「研究台 → 创作检索」。
 
 | 阶段 | 专题内容 | 核心成果 | 直达文档与锚点 |
 | --- | --- | --- | --- |
+| **P17** | 阅读站双模式重构与品牌升级 | 「前台日式唱片画册 + 后台研究台」双模式分流、五部作品主页四切签、跨页不断音迷你试听条、阅读器左侧作品目录与考据模式开关、GBC v3 通栏后台通行证舞台（含实测光学居中）及五色星芒吉他拨片品牌标与 favicon | [在线阅读站](https://mengchiren.github.io/girls-band-archive-community/) · [前端说明](资料库管理/web/README.md) |
+| **P16** | 三主题与五主团差异化人物舞台 | 浅色白纸 / 护眼暖纸 / 暗夜舞台三套离线主题（零外链），以及 BTR / GBC / Ave Mujica / MyGO / K-ON 五主团官网风差异化角色舞台 | [人物图鉴](https://mengchiren.github.io/girls-band-archive-community/#/people) |
 | **P9** | 资料质量提升 | 补齐 59／59 已登记剧情曲目挂接、外部出处披露边界（`visible_from`）与疑点预览 | [P9 资料质量提升](资料库管理/docs/P9_资料质量提升.md) |
 | **P10** | 24 位核心人物深读 | 从排练、舞台与私下谈话回看人物选择，覆盖五支乐队 24 位核心角色主档 | [深读总导航](00_跨作品关联/乐队写作资料/00_乐队写作总导航.md#character-studies) · [P10 整理说明](资料库管理/docs/P10_核心人物深读.md) |
 | **P11** | 54 组核心双人关系与演变 | 覆盖 46 组团内关系与 8 组 MyGO!!!!! × Ave Mujica 跨团关系的阶段演变 | [关系演变总导航](00_跨作品关联/乐队写作资料/00_乐队写作总导航.md#pair-studies) · [P11 人物关系研究](资料库管理/docs/P11_人物关系研究.md) |
